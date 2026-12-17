@@ -1,4 +1,4 @@
-> English translation of the original protocol file experiments/runs/evidence/diagnostics/PROTOCOL_D_amendment_1.md; original SHA-256 fdfd1a1c7605f19805945af975267e1c32712118fa86d299f3b6442c3e974601. This translation is not hashed.
+> English translation of the original protocol file experiments/runs/evidence/diagnostics/PROTOCOL_D_amendment_1.md; original SHA-256 fdfd1a1c7605f19805945af975267e1c32712118fa86d299f3b6442c3e974601. The SHA-256 of this translated copy is listed in `PROTOCOLS.md`.
 
 # Diagnostic D, amendment 1 (before the numbers): evaluation-only CI in D2, probe details
 

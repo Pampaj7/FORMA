@@ -1,4 +1,4 @@
-> English translation of the original protocol file experiments/runs/evidence/diagnostics/PROTOCOL_D3_amendment_2.md; original SHA-256 0a6c6367d0855eb2238a77d1d35a1a9c30a3b33e9669f3b048b55c5c560c8500. This translation is not hashed.
+> English translation of the original protocol file experiments/runs/evidence/diagnostics/PROTOCOL_D3_amendment_2.md; original SHA-256 0a6c6367d0855eb2238a77d1d35a1a9c30a3b33e9669f3b048b55c5c560c8500. The SHA-256 of this translated copy is listed in `PROTOCOLS.md`.
 
 # Diagnostic D3, amendment 2 (POST HOC, AFTER the numbers): extended lambda grid, rescaled loss, joint head
 

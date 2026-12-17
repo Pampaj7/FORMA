@@ -1,4 +1,4 @@
-> English translation of the original protocol file experiments/runs/evidence/faceverse_neutral/PROTOCOL.md; original SHA-256 10e91fb06b62246a052eee90c2041c2d6964b8f87a12bcd818badfb7d9f1868e. This translation is not hashed.
+> English translation of the original protocol file experiments/runs/evidence/faceverse_neutral/PROTOCOL.md; original SHA-256 10e91fb06b62246a052eee90c2041c2d6964b8f87a12bcd818badfb7d9f1868e. The SHA-256 of this translated copy is listed in `PROTOCOLS.md`.
 
 # Neutral FaceVerse versus FaceVerse with expressions: protocol (written on 10 October 2026, BEFORE any computation)
 

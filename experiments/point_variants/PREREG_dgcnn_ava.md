@@ -1,4 +1,4 @@
-> English translation of the original protocol file experiments/point_variants/PREREG_dgcnn_ava.md; original SHA-256 4470f10e5a49894b960c437d8a453d3707ea87d2a543c110e479a2b0fd08b96c. This translation is not hashed.
+> English translation of the original protocol file experiments/point_variants/PREREG_dgcnn_ava.md; original SHA-256 4470f10e5a49894b960c437d8a453d3707ea87d2a543c110e479a2b0fd08b96c. The SHA-256 of this translated copy is listed in `PROTOCOLS.md`.
 
 # FORMA-DGCNN Compact: preregistration of the post hoc evaluations and of Ava-256 (28 October)
 

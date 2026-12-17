@@ -1,4 +1,4 @@
-> English translation of the original protocol file experiments/runs/evidence/diagnostics/PROTOCOL_G0.md; original SHA-256 eee7afefe2d7baf1a4cd67e935e5d34e670d35ac2003bfada037e3f7f9b4c17c. This translation is not hashed.
+> English translation of the original protocol file experiments/runs/evidence/diagnostics/PROTOCOL_G0.md; original SHA-256 eee7afefe2d7baf1a4cd67e935e5d34e670d35ac2003bfada037e3f7f9b4c17c. The SHA-256 of this translated copy is listed in `PROTOCOLS.md`.
 
 # Gate G0: does the ArcFace-render teacher, used as a metric, order the pairs like the FR/SR GTs? (protocol, written BEFORE the numbers)
 

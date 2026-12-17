@@ -9,7 +9,7 @@ This file is not modified after the numbers: `e1_summarize.py` copies it at the 
 **Variety is supported if C3F - C2F and C3M - C2M are both > 0 on the graded distance
 `nocrop_cross` of HIFI3D, with the 95% CI excluding 0.**
 
-How I apply it, with no room for interpretation afterwards:
+How it is applied, with no room for interpretation afterwards:
 - metric: Spearman between latent distance and the `maxabs` GT of HIFI3D, mesh-pair, 20 ordered pairs of
   topologies without crop, clean (the column "HIFI3D mesh-pair without crop" (without crop) of
   `experiments/runs/data_scale_ood/curve.md`);

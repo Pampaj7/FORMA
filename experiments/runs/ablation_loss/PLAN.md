@@ -1,4 +1,4 @@
-> English translation of the original protocol file experiments/runs/ablation_loss/PLAN.md; original SHA-256 cdf3450f8f82e6a9ed246cbac07e5bf9f0c1174ab30d66a1802bc57c6cd6b67f. This translation is not hashed.
+> English translation of the original protocol file experiments/runs/ablation_loss/PLAN.md; original SHA-256 cdf3450f8f82e6a9ed246cbac07e5bf9f0c1174ab30d66a1802bc57c6cd6b67f. The SHA-256 of this translated copy is listed in `PROTOCOLS.md`.
 
 # Loss ablation: plan
 
@@ -34,7 +34,7 @@ definitions tested by `test_loss_arms.py`, commit <commit>):
 | A3 | L_id | `--no-use_id_loss` | S^subj, S^mesh, 0.5 R^subj, 0.5 R^mesh, size | 1 |
 | A4 | L_S^mesh and L_R^mesh | `--lambda_mesh 0` | S^subj, 0.5 R^subj, 0.25 id, size | only if slots remain |
 
-**Removed (decision of the authors of 29/10, after the reservations of the internal review):**
+**Removed (decision of the authors of 29/10, after the objections of the internal review):**
 - **A6**, a single embedding on FR: it is already covered by the control "Single FR embedding" of `supp:tab:full_fr`
   (`ctrlfr` of the Compact recipe, `c3f_runs/ctrlfr` and `ctrlfr_s2345`);
 - **A5**, without scale augmentation.
@@ -98,7 +98,7 @@ leaving only 5 GB of margin. It stays at 48G, as decided.
 - Evaluation: ≤ 1 GPU-h per run for embedding and c (24-53 min on V100), plus the scores on CPU.
 
 **Schedule.**
-- Cap: 12 GPUs in normal. I use 1 (V100, timing measurement). The DGCNN-Open chain runs on CPU.
+- Cap: 12 GPUs in normal. One is used (V100, timing measurement). The DGCNN-Open chain runs on CPU.
 - The 12 runs are queued together; they start as T4 slots of 48G free up.
 - **With today's 4 slots:** 3 waves of ~24-27 h (20-26 h plus start-up and queue), with launch on the night of 29/10:
   - trainings finished on **2/11 between morning and evening**;

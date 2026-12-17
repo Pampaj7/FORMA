@@ -1,4 +1,4 @@
-> English translation of the original protocol file experiments/runs/evidence/stream/ablation_2x2/PROTOCOL.md; original SHA-256 e7df116b6a4c1530808016736a4667513fdbc3d7933c92c24e80488c1450ce63. This translation is not hashed.
+> English translation of the original protocol file experiments/runs/evidence/stream/ablation_2x2/PROTOCOL.md; original SHA-256 e7df116b6a4c1530808016736a4667513fdbc3d7933c92c24e80488c1450ce63. The SHA-256 of this translated copy is listed in `PROTOCOLS.md`.
 
 # 2x2 ablation of the stream: FLAME 2023 as fourth generator x variable partiality (protocol, BEFORE the numbers)
 

@@ -1,4 +1,4 @@
-> English translation of the original protocol file experiments/runs/evidence/baselines_param/PROTOCOL_amendment_1.md; original SHA-256 3d06ab086fb1844d03300d0adae1d5c00a5a70f949c9a010361d8a1a3b191fda. This translation is not hashed.
+> English translation of the original protocol file experiments/runs/evidence/baselines_param/PROTOCOL_amendment_1.md; original SHA-256 3d06ab086fb1844d03300d0adae1d5c00a5a70f949c9a010361d8a1a3b191fda. The SHA-256 of this translated copy is listed in `PROTOCOLS.md`.
 
 # Parametric competitors, amendment 1 (POST HOC): fit without expression, model in the loop, surface error
 

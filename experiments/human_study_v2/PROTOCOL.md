@@ -1,4 +1,4 @@
-> English translation of the original protocol file experiments/human_study_v2/PROTOCOL.md; original SHA-256 e3863ad74e6fe166cb222fb2298193449dcf3e2d5ca9c92517ec5f9fd9a649b1. This translation is not hashed. Archive edit: two references to files not included (the study page and the hash file) are reworded; the hash is in `PROTOCOLS.md`.
+> English translation of the original protocol file experiments/human_study_v2/PROTOCOL.md; original SHA-256 e3863ad74e6fe166cb222fb2298193449dcf3e2d5ca9c92517ec5f9fd9a649b1. The SHA-256 of this translated copy is listed in `PROTOCOLS.md`. Archive edit: two references to files not included (the study page and the hash file) are reworded; the hash is in `PROTOCOLS.md`.
 
 # Human study v2: protocol (9 October 2026, revision 4, BEFORE any human response)
 
@@ -112,9 +112,9 @@ Fingerprint of the triplets shown: **`triplets_hash` = `1b116bc49c39c436`**.
   "Ignore light and shadows". The word "shape" does not appear, and the common rendering ("grey material, same lighting, same
   camera") is stated only once.
 - **Consent:** lists what is recorded (choices, times, browser, window size, DPR) and the note in
-  `localStorage` (progress and "already taken part" flag). It declares that fonts and submission go through Google, and cites GNM
+  `localStorage` (progress and "already taken part" flag). It declares that fonts and the sending of the answers go through Google, and cites GNM
   Head.
-- **Double participation:** after a successful submission, the same browser shows "already taken part".
+- **Double participation:** after the answers are sent successfully, the same browser shows "already taken part".
 - **Payload:** `study_version: "v2"`, id `v2_*`, `triplets_hash`.
 
 ## 5. Analysis (`analyze_v2.py`), fixed now

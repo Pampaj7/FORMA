@@ -1,4 +1,4 @@
-> English translation of the original protocol file experiments/runs/evidence/baselines_param/PROTOCOL_amendment_3.md; original SHA-256 c52cd1e4a52cbeda95dac9a8ae56d193cf96bc60018d0f0a8d12b03bcf488c85. This translation is not hashed.
+> English translation of the original protocol file experiments/runs/evidence/baselines_param/PROTOCOL_amendment_3.md; original SHA-256 c52cd1e4a52cbeda95dac9a8ae56d193cf96bc60018d0f0a8d12b03bcf488c85. The SHA-256 of this translated copy is listed in `PROTOCOLS.md`.
 
 # Parametric competitors, amendment 3 (POST HOC): arms on the region of B, in-distribution crop, corrections to the text
 

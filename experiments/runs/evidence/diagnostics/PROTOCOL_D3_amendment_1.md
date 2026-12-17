@@ -1,4 +1,4 @@
-> English translation of the original protocol file experiments/runs/evidence/diagnostics/PROTOCOL_D3_amendment_1.md; original SHA-256 3f75da659ffca2bb168dafee7f4d113c1a4369ddfe63e579fcd587ad4e652c1a. This translation is not hashed.
+> English translation of the original protocol file experiments/runs/evidence/diagnostics/PROTOCOL_D3_amendment_1.md; original SHA-256 3f75da659ffca2bb168dafee7f4d113c1a4369ddfe63e579fcd587ad4e652c1a. The SHA-256 of this translated copy is listed in `PROTOCOLS.md`.
 
 # Diagnostic D3, amendment 1 (before the D3 numbers): leave-one-generator-out design, heads (i)-(iii)
 

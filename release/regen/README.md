@@ -4,8 +4,8 @@ This guide explains how to obtain the third-party assets and how the included co
 the evaluation identities and the references. It provides no restricted model or scan. Placeholders in angle
 brackets must be replaced with local paths, after acquiring the necessary rights.
 
-What was run for the supplementary archive from which this repository is derived (it also held the two Open
-checkpoints), from the extracted archive itself: the FORMA-Open and FORMA-DGCNN-Open examples on GNM Head
+The following checks were run on an earlier internal build that also included the two Open checkpoints (not
+included in this public release, pending license review): the FORMA-Open and FORMA-DGCNN-Open examples on GNM Head
 meshes (`tools/forma_open_example.py`, outputs in `README.md`); the table generators on the included results;
 `sha256sum -c SHA256SUMS`; the loading of the FORMA-Open and FORMA-DGCNN-Open weights, whose tensors are identical to those
 of the training checkpoints; the lossless unpacking of `training_records/FORMA-Open/views_used.npz` against the 690 original logs.

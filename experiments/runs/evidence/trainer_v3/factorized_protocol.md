@@ -1,4 +1,4 @@
-> English translation of the original protocol file experiments/runs/evidence/trainer_v3/factorized_protocol.md; original SHA-256 514f10e154c6add3aacf468cf22d94d5cb8678f7d5a31e21752a5f452e1acfa4. This translation is not hashed.
+> English translation of the original protocol file experiments/runs/evidence/trainer_v3/factorized_protocol.md; original SHA-256 514f10e154c6add3aacf468cf22d94d5cb8678f7d5a31e21752a5f452e1acfa4. The SHA-256 of this translated copy is listed in `PROTOCOLS.md`.
 
 # Training on "form" (E12 GT-FR): protocol declared before the numbers
 

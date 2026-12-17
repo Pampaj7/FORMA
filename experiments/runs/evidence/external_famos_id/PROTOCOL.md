@@ -1,4 +1,4 @@
-> English translation of the original protocol file experiments/runs/evidence/external_famos_id/PROTOCOL.md; original SHA-256 701eebc1bbd32ed5079379a0a99ae5c70350813f6db081c8a2341133808f13c2. This translation is not hashed.
+> English translation of the original protocol file experiments/runs/evidence/external_famos_id/PROTOCOL.md; original SHA-256 701eebc1bbd32ed5079379a0a99ae5c70350813f6db081c8a2341133808f13c2. The SHA-256 of this translated copy is listed in `PROTOCOLS.md`.
 
 # Protocol: external validation on FaMoS, identity recognition on raw scans
 

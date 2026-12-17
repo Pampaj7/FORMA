@@ -1,4 +1,4 @@
-> English translation of the original protocol file experiments/runs/evidence/e1/protocol.md; original SHA-256 493941994cd41864d2d2b815ca257e53bf6cc46913b075c1aec7155a3deb29f6. This translation is not hashed.
+> English translation of the original protocol file experiments/runs/evidence/e1/protocol.md; original SHA-256 493941994cd41864d2d2b815ca257e53bf6cc46913b075c1aec7155a3deb29f6. The SHA-256 of this translated copy is listed in `PROTOCOLS.md`.
 
 # E1: 3DMM variety versus quantity of identities (protocol, written BEFORE the numbers)
 
@@ -11,7 +11,7 @@ This file is not modified after the numbers: `e1_summarize.py` copies it at the 
 **Variety is supported if C3F - C2F and C3M - C2M are both > 0 on the graded distance
 `nocrop_cross` of HIFI3D, with the 95% CI excluding 0.**
 
-How I apply it, with no room for interpretation afterwards:
+How it is applied, with no room for interpretation afterwards:
 - metric: Spearman between latent distance and the `maxabs` GT of HIFI3D, mesh-pair, 20 ordered pairs of
   topologies without crop, clean (the column "HIFI3D mesh-pair without crop" (without crop) of
   `experiments/runs/data_scale_ood/curve.md`);

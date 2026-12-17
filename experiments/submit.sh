@@ -35,7 +35,7 @@ if [[ ! -f "$script" ]]; then
     exit 2
 fi
 
-# The log and output dirs must exist BEFORE submission: Slurm does not create them.
+# The log and output dirs must exist BEFORE the job is queued: Slurm does not create them.
 mkdir -p "$EXPERIMENTS_LOGS" "$EXPERIMENTS_RUNS"
 
 exec sbatch \

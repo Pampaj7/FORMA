@@ -1,17 +1,96 @@
-# FORMA
+<h1 align="center">FORMA</h1>
 
-**Form, Shape, Alignment: What Should 3D Face Distances Preserve?**
+<h3 align="center">Form, Shape, Alignment: What Should 3D Face Distances Preserve?</h3>
 
-Leonardo Pampaloni, Claudio Ferrari, Federico Nocentini, Andrea Cavallaro, Birkan Tunc, Stefano Berretti, Andreas Møgelmose
+<p align="center">
+Leonardo Pampaloni<sup>1</sup> · Claudio Ferrari<sup>2</sup> · Federico Nocentini<sup>3</sup> · Andrea Cavallaro<sup>4</sup> · Birkan Tunc<sup>5</sup> · Stefano Berretti<sup>2</sup> · Andreas Møgelmose<sup>1</sup>
+<br>
+<sup>1</sup>Aalborg University · <sup>2</sup>University of Florence · <sup>3</sup>Trinity College Dublin · <sup>4</sup>EPFL · <sup>5</sup>Children's Hospital of Philadelphia
+</p>
 
-Paper: arXiv (link added on publication). Code, protocols and aggregated results of the paper.
+<p align="center">
+<img src="https://img.shields.io/badge/arXiv-coming%20soon-b31b1b.svg" alt="arXiv: coming soon">
+<a href="LICENSE"><img src="https://img.shields.io/badge/code-MIT-blue.svg" alt="Code: MIT"></a>
+<a href="LICENSES.md"><img src="https://img.shields.io/badge/results-CC%20BY%204.0-lightgrey.svg" alt="Results: CC BY 4.0"></a>
+<img src="https://img.shields.io/badge/python-3.10-3776AB.svg" alt="Python 3.10">
+</p>
 
-This repository holds the code of the benchmark and of FORMA, the pre-registered protocols, the aggregated results
-behind the tables and figures, the subject splits and the training records of FORMA-Open. No mesh or scan of real
-people, no third-party 3D morphable model and no ground-truth matrix is included: they are obtained from their providers
-("Data") and recomputed with the code. The weights of FORMA-Open and FORMA-DGCNN-Open (seed 1234) are documented in
-`weights/` and will be published after license review. The FORMA-Compact and FORMA-Full weights will not be released,
-because they were trained on non-open sources.
+<p align="center">
+<img src="docs/figures/teaser.png" width="620" alt="Pairwise registration, 3DMM fitting and FORMA compared">
+</p>
+<p align="center"><sub><b>Encode once, compare form and shape.</b> Pairwise registration aligns each mesh pair, while 3DMM
+fitting optimizes a model for each mesh. FORMA encodes each mesh once and compares either form (size kept) or shape
+(size removed). Times: all pairs of 10,000 meshes on one V100 node (rigid ICP projected); ρ: Spearman correlation with
+the form reference. For rigid ICP and the fits, ρ is the value obtained after applying the size-and-shape
+composition.</sub></p>
+
+> **Alignment is not a preprocessing step: it is the definition of what is being measured.**
+
+## The idea
+
+Two faces can differ in size, in proportions, or in both. Meshes from different scanners and models do not share a
+topology, so most methods align two surfaces before comparing them, and that alignment silently decides which
+differences survive: rigid alignment keeps size, per-pair scaling or size normalization removes it. We make the choice
+explicit with two geometric references that need no pairwise registration:
+
+- **Form (FR)** preserves physical size, in millimeters;
+- **Shape (SR)** removes it.
+
+Neither is right in general. In our experiments, form helps to recognize the same person across real scans, while
+shape agrees better with human judgments of resemblance.
+
+## Highlights
+
+- **Alignment decides what a distance measures.** On unseen real subjects, removing size lowers agreement with the
+  form reference.
+- **Size helps recognition; resemblance follows shape.** Retaining size can improve identity verification, whereas
+  human resemblance judgments rely primarily on shape.
+- **A recipe that needs no training.** Building on Kendall's size-and-shape decomposition, a size estimate per face and
+  a shape distance per pair combine into a form distance in millimeters. It improves rigid ICP and morphable-model fits
+  in 14 of 15 settings.
+- **Encode once.** FORMA distills this formulation into a single forward pass per mesh. Its fastest variant compares
+  all pairs of 10,000 meshes in about a minute, with an error similar to that of morphable-model fits, which take at
+  least ten times longer, while rigid ICP takes days.
+
+## Removing size changes which face is closer
+
+<p align="center">
+<img src="docs/figures/alignment.png" width="620" alt="Per-vertex distances under three alignments">
+</p>
+<p align="center"><sub><b>A</b> has the shape of <b>R</b> but is larger; <b>B</b> has its size but different
+proportions. Colors: per-vertex distance to <b>R</b>. Rigid alignment (P1, as in the form reference, FR) keeps the size
+difference and finds <b>B</b> closer; per-pair scale (P2) and size normalization with non-rigid registration (P3) remove
+it, as the shape reference (SR) does, and find <b>A</b> closer, as did 75% of the participants who rated this
+pair.</sub></p>
+
+## What additional alignment removes
+
+<p align="center">
+<img src="docs/figures/alignment_ladder.png" width="620" alt="Loss of agreement with FR at each alignment step">
+</p>
+<p align="center"><sub>Loss of Spearman agreement with FR at each step, with 95% confidence intervals. Step 2 compares
+rigid ICP with pairwise non-rigid ICP on size-normalized meshes. Open marker: unresolved on Ava-256 because more than 5%
+of registrations fail.</sub></p>
+
+## Agreement versus cost
+
+<p align="center">
+<img src="docs/figures/agreement_vs_cost.png" width="480" alt="Spearman agreement with FR and SR against computation time">
+</p>
+<p align="center"><sub>Agreement on Ava-256: Spearman with FR (top) and SR (bottom) against the time for all pairs of
+10,000 meshes on one V100 node; pairwise and rendered-feature times projected. Marker details are in the paper.</sub></p>
+
+## Getting started
+
+- **Reproduce the tables of the paper** from the aggregated results, with the Python standard library only:
+  `python3 figures/scripts/paper_tables.py`. Every command, with its inputs, is listed in
+  [Reproducing the tables and figures](#reproducing-the-tables-and-figures).
+- **Set up the environment** for the rest of the code: [Installation and example](#installation-and-example).
+- **Obtain the data** from their providers: [Data](#data). No mesh or scan of real people, no third-party 3D
+  morphable model and no ground-truth matrix is included; they are recomputed with the code.
+- **Weights.** The FORMA-Open and FORMA-DGCNN-Open checkpoints are documented in [`weights/`](weights/) and will be
+  published after license review; the usage example `tools/forma_open_example.py` is ready for them. The FORMA-Compact
+  and FORMA-Full weights will not be released, because they were trained on non-open sources.
 
 ## Citation
 
@@ -23,6 +102,13 @@ because they were trained on non-open sources.
   year    = {2026}
 }
 ```
+
+---
+
+# Reproducibility guide
+
+This repository holds the code of the benchmark and of FORMA, the pre-registered protocols, the aggregated results
+behind the tables and figures, the subject splits and the training records of FORMA-Open.
 
 ## Contents
 
@@ -168,7 +254,10 @@ paper (not included); `experiments/retrieve_verify/rv_ext.py eval` needs the dis
 needs the full evaluation folders of the DGCNN arms; `posthoc/cost_famos/forma_famos.py report` needs the timing work
 folder of the run; the `tex` step of `experiments/famos_domain/size_forma.py` reads the LaTeX source of the paper. The
 frozen Ava-256 run (`experiments/ava256/FROZEN.md`) is a historical record: its job script `experiments/ava256/conf.sbatch` and
-the spec `experiments/ava256/spec/ava256.json` are not included. The CSV files these scripts summarize are included.
+the spec `experiments/ava256/spec/ava256.json` are not included, nor the per-step outputs of its shakedown
+(`experiments/runs/evidence/ava256_conf/shakedown/`), whose outcomes are tabulated in the protocol.
+`experiments/backbone_ablation/test_launch_env.sh`, `bb_ablation.sh` and `launch_v2.sh` call the launcher
+`experiments/scaling_pilot/launch.sh` of the original repository, which is not included. The CSV files these scripts summarize are included.
 
 ## Additional results
 

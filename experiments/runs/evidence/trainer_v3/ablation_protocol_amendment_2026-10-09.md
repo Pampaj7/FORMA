@@ -1,4 +1,4 @@
-> English translation of the original protocol file experiments/runs/evidence/trainer_v3/ablation_protocol_amendment_2026-10-09.md; original SHA-256 71488f03aa4b04f7e912b0d86ba04f9cfe08974da73032486fa2870b4e23f3cf. This translation is not hashed.
+> English translation of the original protocol file experiments/runs/evidence/trainer_v3/ablation_protocol_amendment_2026-10-09.md; original SHA-256 71488f03aa4b04f7e912b0d86ba04f9cfe08974da73032486fa2870b4e23f3cf. The SHA-256 of this translated copy is listed in `PROTOCOLS.md`.
 
 # Ablations of trainer v3: amendment of 9 October 2026 (loss arm `loginv`, limitation of `ugtmix`)
 

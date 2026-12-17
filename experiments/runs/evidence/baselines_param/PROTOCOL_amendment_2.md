@@ -1,4 +1,4 @@
-> English translation of the original protocol file experiments/runs/evidence/baselines_param/PROTOCOL_amendment_2.md; original SHA-256 91a0fc536357733933cdbe3924277caa3150a9ca86d3d3a4d3a2ce62f6d68072. This translation is not hashed.
+> English translation of the original protocol file experiments/runs/evidence/baselines_param/PROTOCOL_amendment_2.md; original SHA-256 91a0fc536357733933cdbe3924277caa3150a9ca86d3d3a4d3a2ce62f6d68072. The SHA-256 of this translated copy is listed in `PROTOCOLS.md`.
 
 # Parametric competitors, amendment 2 (POST HOC): B on the crop and on all_cross, composition B shape + B size, measured costs, sensitivity to sigma
 

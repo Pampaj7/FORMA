@@ -1,4 +1,4 @@
-> English translation of the original protocol file experiments/runs/evidence/diagnostics/PROTOCOL_D4.md; original SHA-256 77a93f61326790536812bf9bd0fa9c309e0662a4fb947fd94004bc414cd4b0ac. This translation is not hashed.
+> English translation of the original protocol file experiments/runs/evidence/diagnostics/PROTOCOL_D4.md; original SHA-256 77a93f61326790536812bf9bd0fa9c309e0662a4fb947fd94004bc414cd4b0ac. The SHA-256 of this translated copy is listed in `PROTOCOLS.md`.
 
 # Diagnostic D4: canonical rediscretization at test time (protocol, written BEFORE the numbers)
 

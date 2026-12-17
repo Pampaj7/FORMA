@@ -1,4 +1,4 @@
-> English translation of the original protocol file experiments/runs/evidence/e1/protocol_amendment.md; original SHA-256 48d92c68d4d314e367b9c9c3f88ce53557e5b813b2e189285b62cec5be92180d. This translation is not hashed.
+> English translation of the original protocol file experiments/runs/evidence/e1/protocol_amendment.md; original SHA-256 48d92c68d4d314e367b9c9c3f88ce53557e5b813b2e189285b62cec5be92180d. The SHA-256 of this translated copy is listed in `PROTOCOLS.md`.
 
 # E1, amendment 1 to the protocol (written BEFORE any number of the new cells)
 

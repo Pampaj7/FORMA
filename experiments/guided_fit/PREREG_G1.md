@@ -1,4 +1,4 @@
-> English translation of the original protocol file experiments/guided_fit/PREREG_G1.md; original SHA-256 ea4d50dcd03088c7a226757ac082f14eedd4aad048bafe730c3ea9fea9f05914. This translation is not hashed.
+> English translation of the original protocol file experiments/guided_fit/PREREG_G1.md; original SHA-256 ea4d50dcd03088c7a226757ac082f14eedd4aad048bafe730c3ea9fea9f05914. The SHA-256 of this translated copy is listed in `PROTOCOLS.md`.
 
 # Preregistration of G2/G3 of the FORMA-guided fit (DRAFT, to be reviewed internally)
 
