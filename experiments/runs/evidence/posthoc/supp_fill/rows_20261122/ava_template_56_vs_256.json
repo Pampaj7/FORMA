@@ -1,0 +1,68 @@
+{
+ "label": "POST HOC, descriptive; changes nothing in the protocol",
+ "procedura": "ava_neutral.py template: per capture mean of the EXP_neutral_peak frames rigidly aligned (used vertices) to the first; similarity GPA (10 iterations, tol 1e-6). Same anchor = frame and size of the first of the 256 captures (that of the original template), which does not enter the mean unless it is in the set",
+ "insiemi": {
+  "tutti": 256,
+  "calibration": 56,
+  "evaluation": 200,
+  "first_of_256_is_calibration": false
+ },
+ "controlli": {
+  "template_256_vs_template_npz_max_abs_mm": 7.389644451905042e-13,
+  "R_dominio_256_vs_frame_json_max_abs": 4.0592529337857286e-16,
+  "rms_similarity_literal_minus_same_anchor_mm": 8.572148546548419e-11
+ },
+ "metrics": "on the 1,478 points of the unified region with the area weights (correspondence map of the 256 for both templates): weighted RMS after weighted similarity and after weighted rigid alignment (Umeyama), angle of the rigid alignment, angle between the domain R (frame.json: rotation of the inputs, ava_gt.domain_frame). NOT FR (FR uses the robust rigid alignment towards mu). Size not reported: it is that of the anchor capture",
+ "values": {
+  "56_calibration_same_anchor": {
+   "rms_dopo_similarita_regione_mm": 0.44536641568288154,
+   "rms_dopo_rigida_regione_mm": 0.45184263001283,
+   "rotazione_rigida_regione_deg": 0.3633550160189258,
+   "domain_R_angle_deg": 0.3624964162557322
+  },
+  "200_evaluation_same_anchor": {
+   "rms_dopo_similarita_regione_mm": 0.12408255322854356,
+   "rms_dopo_rigida_regione_mm": 0.12526644940324325,
+   "rotazione_rigida_regione_deg": 0.10119146260694811,
+   "domain_R_angle_deg": 0.10095272141150398
+  },
+  "56_calibration_procedura_letterale": {
+   "rms_dopo_similarita_regione_mm": 0.44536641559716006,
+   "rms_dopo_rigida_regione_mm": 0.5766941810377143,
+   "rotazione_rigida_regione_deg": 0.5988182251283055,
+   "domain_R_angle_deg": 0.5958223577622619
+  },
+  "256_only_anchor_changed": {
+   "rms_dopo_similarita_regione_mm": 7.543760352025411e-10,
+   "rms_dopo_rigida_regione_mm": 0.5666931236930618,
+   "rotazione_rigida_regione_deg": 0.44158503022634005,
+   "domain_R_angle_deg": 0.4415850302395459
+  }
+ },
+ "sottoinsiemi_casuali_56": {
+  "n": 40,
+  "seme": 20261122,
+  "estrazione": "56 of the 256 without replacement, default_rng(seme).choice",
+  "ancora": "first of the 256",
+  "rms_dopo_similarita_regione_mm": {
+   "mediana": 0.49971234791794783,
+   "p5": 0.39514179277839334,
+   "p95": 0.6550666880770737
+  },
+  "rms_dopo_rigida_regione_mm": {
+   "mediana": 0.5517111706793004,
+   "p5": 0.4063188999764201,
+   "p95": 0.6980083554061871
+  },
+  "rotazione_rigida_regione_deg": {
+   "mediana": 0.21172569961357043,
+   "p5": 0.11851236521459607,
+   "p95": 0.46523322316199434
+  },
+  "domain_R_angle_deg": {
+   "mediana": 0.2097232732567739,
+   "p5": 0.11716730502123414,
+   "p95": 0.46561829516230535
+  }
+ }
+}

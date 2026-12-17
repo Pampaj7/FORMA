@@ -1,0 +1,197 @@
+{
+ "label": "POST HOC / descriptive",
+ "celle": {
+  "hifi3d": {
+   "fr": {
+    "different": 0.46649089480079314,
+    "different_lo": 0.3823481455737088,
+    "different_hi": 0.5423684461540105,
+    "stessa": 0.7064623727370979,
+    "stessa_lo": 0.6195438091034022,
+    "stessa_hi": 0.7768957379996222,
+    "delta": -0.23997147793630474,
+    "delta_lo": -0.27113043789671515,
+    "delta_hi": -0.21407185465260728,
+    "n_different": 98224.0,
+    "n_stessa": 24750.0
+   },
+   "sr": {
+    "different": 0.22794662036370789,
+    "different_lo": 0.18276137169402035,
+    "different_hi": 0.2707106097644641,
+    "stessa": 0.5038871780179012,
+    "stessa_lo": 0.4153213059373995,
+    "stessa_hi": 0.5876610278554635,
+    "delta": -0.2759405576541933,
+    "delta_lo": -0.31801088457140503,
+    "delta_hi": -0.23102893365255442,
+    "n_different": 98224.0,
+    "n_stessa": 24750.0
+   },
+   "seme": 990708
+  },
+  "facescape": {
+   "fr": {
+    "different": 0.1641772271377639,
+    "different_lo": 0.1386913682966137,
+    "different_hi": 0.18699241392717234,
+    "stessa": 0.4976853174499665,
+    "stessa_lo": 0.4249977759834536,
+    "stessa_hi": 0.5605476005345369,
+    "delta": -0.33350809031220263,
+    "delta_lo": -0.37731376877626793,
+    "delta_hi": -0.2830605541335864,
+    "n_different": 88724.0,
+    "n_stessa": 24750.0
+   },
+   "sr": {
+    "different": 0.17766756776626347,
+    "different_lo": 0.14578440593394815,
+    "different_hi": 0.20859708734959478,
+    "stessa": 0.4276622408405294,
+    "stessa_lo": 0.3561735279970651,
+    "stessa_hi": 0.49534206279730136,
+    "delta": -0.24999467307426593,
+    "delta_lo": -0.29505698778364203,
+    "delta_hi": -0.2039549333152986,
+    "n_different": 88724.0,
+    "n_stessa": 24750.0
+   },
+   "seme": 796786
+  },
+  "faceverse": {
+   "fr": {
+    "different": 0.19559298313156193,
+    "different_lo": 0.12465560028992835,
+    "different_hi": 0.2605712229446299,
+    "stessa": 0.23185872835087348,
+    "stessa_lo": 0.1497115487958469,
+    "stessa_hi": 0.30180480712045554,
+    "delta": -0.03626574521931156,
+    "delta_lo": -0.05529425262093311,
+    "delta_hi": -0.01855160199728041,
+    "n_different": 99000.0,
+    "n_stessa": 24750.0
+   },
+   "sr": {
+    "different": 0.18314443418153306,
+    "different_lo": 0.12196098784964736,
+    "different_hi": 0.2331393394598608,
+    "stessa": 0.2339559003226013,
+    "stessa_lo": 0.16573543319947323,
+    "stessa_hi": 0.2900428407458514,
+    "delta": -0.05081146614106824,
+    "delta_lo": -0.0704628422451446,
+    "delta_hi": -0.031008320837789025,
+    "n_different": 99000.0,
+    "n_stessa": 24750.0
+   },
+   "seme": 271049
+  },
+  "faceverse_neutral": {
+   "fr": {
+    "different": 0.23402456393926388,
+    "different_lo": 0.156640331754586,
+    "different_hi": 0.306670518848881,
+    "stessa": 0.3244356038527824,
+    "stessa_lo": 0.22461193366190196,
+    "stessa_hi": 0.40687038718424323,
+    "delta": -0.09041103991351854,
+    "delta_lo": -0.11731174431167002,
+    "delta_hi": -0.0625839631686551,
+    "n_different": 99000.0,
+    "n_stessa": 24750.0
+   },
+   "sr": {
+    "different": 0.22462002687798172,
+    "different_lo": 0.1601019132022651,
+    "different_hi": 0.27784637476426766,
+    "stessa": 0.34936257324665176,
+    "stessa_lo": 0.2681975822325203,
+    "stessa_hi": 0.4166341443253012,
+    "delta": -0.12474254636867005,
+    "delta_lo": -0.15093072374705246,
+    "delta_hi": -0.09840458916042691,
+    "n_different": 99000.0,
+    "n_stessa": 24750.0
+   },
+   "seme": 271049
+  }
+ },
+ "controlli": {
+  "hifi3d": {
+   "plugin:gw/euclid_128_cgw2|fr view_data = npz": 0.0,
+   "plugin:gw/euclid_128_cgw2|sr view_data = npz": 0.0,
+   "plugin:gw/euclid_128_cgw2|fr fr different (saved)": 5.551115123125783e-17,
+   "plugin:gw/euclid_128_cgw2|sr sr different (saved)": 8.326672684688674e-17,
+   "plugin:stirling|mm fr tutte": 7.632783294297951e-17,
+   "plugin:stirling|mm sr tutte": 9.020562075079397e-17,
+   "solver check 200 pairs max_abs": 0.0,
+   "new nan": 0,
+   "same-variant rows in the mask / finite GW fr": [
+    29700,
+    24750
+   ],
+   "plugin:stirling|mm fr after the filling": 7.632783294297951e-17,
+   "plugin:stirling|mm sr after the filling": 9.020562075079397e-17,
+   "plugin:gw/euclid_128_cgw2|fr fr different after the filling": 5.551115123125783e-17,
+   "plugin:gw/euclid_128_cgw2|sr sr different after the filling": 8.326672684688674e-17
+  },
+  "facescape": {
+   "plugin:gw/euclid_128_cgw2|fr view_data = npz": 0.0,
+   "plugin:gw/euclid_128_cgw2|sr view_data = npz": 0.0,
+   "plugin:gw/euclid_128_cgw2|fr fr different (saved)": 2.7755575615628914e-17,
+   "plugin:gw/euclid_128_cgw2|sr sr different (saved)": 8.326672684688674e-17,
+   "plugin:stirling|mm fr tutte": 5.551115123125783e-17,
+   "plugin:stirling|mm sr tutte": 9.020562075079397e-17,
+   "solver check 200 pairs max_abs": 0.0,
+   "new nan": 0,
+   "same-variant rows in the mask / finite GW fr": [
+    29700,
+    24750
+   ],
+   "plugin:stirling|mm fr after the filling": 5.551115123125783e-17,
+   "plugin:stirling|mm sr after the filling": 9.020562075079397e-17,
+   "plugin:gw/euclid_128_cgw2|fr fr different after the filling": 2.7755575615628914e-17,
+   "plugin:gw/euclid_128_cgw2|sr sr different after the filling": 8.326672684688674e-17
+  },
+  "faceverse": {
+   "plugin:gw/euclid_128_cgw2|fr view_data = npz": 0.0,
+   "plugin:gw/euclid_128_cgw2|sr view_data = npz": 0.0,
+   "plugin:gw/euclid_128_cgw2|fr fr different (saved)": 5.551115123125783e-17,
+   "plugin:gw/euclid_128_cgw2|sr sr different (saved)": 5.551115123125783e-17,
+   "plugin:stirling|mm fr tutte": 9.194034422677078e-17,
+   "plugin:stirling|mm sr tutte": 8.326672684688674e-17,
+   "solver check 200 pairs max_abs": 0.0,
+   "new nan": 0,
+   "same-variant rows in the mask / finite GW fr": [
+    29700,
+    24750
+   ],
+   "plugin:stirling|mm fr after the filling": 9.194034422677078e-17,
+   "plugin:stirling|mm sr after the filling": 8.326672684688674e-17,
+   "plugin:gw/euclid_128_cgw2|fr fr different after the filling": 5.551115123125783e-17,
+   "plugin:gw/euclid_128_cgw2|sr sr different after the filling": 5.551115123125783e-17
+  },
+  "faceverse_neutral": {
+   "plugin:gw/euclid_128_cgw2|fr view_data = npz": 0.0,
+   "plugin:gw/euclid_128_cgw2|sr view_data = npz": 0.0,
+   "plugin:gw/euclid_128_cgw2|fr fr different (saved)": 8.326672684688674e-17,
+   "plugin:gw/euclid_128_cgw2|sr sr different (saved)": 5.551115123125783e-17,
+   "plugin:stirling|mm fr tutte": 8.847089727481716e-17,
+   "plugin:stirling|mm sr tutte": 9.627715291671279e-17,
+   "solver check 200 pairs max_abs": 0.0,
+   "new nan": 0,
+   "same-variant rows in the mask / finite GW fr": [
+    29700,
+    24750
+   ],
+   "plugin:stirling|mm fr after the filling": 8.847089727481716e-17,
+   "plugin:stirling|mm sr after the filling": 9.627715291671279e-17,
+   "plugin:gw/euclid_128_cgw2|fr fr different after the filling": 8.326672684688674e-17,
+   "plugin:gw/euclid_128_cgw2|sr sr different after the filling": 5.551115123125783e-17
+  }
+ },
+ "reproduction_max_abs": 9.627715291671279e-17,
+ "reproduction_superata": true
+}

@@ -1,0 +1,183 @@
+quantity,condition,method,domain,estimate,ci95_low,ci95_high
+spearman_of_ranking,Discretization,"FORMA-Compact, s1",HIFI3D,0.987,0.983,0.989
+spearman_of_ranking,Discretization,"FORMA-Compact, s1",FaceScape,0.938,0.932,0.944
+spearman_of_ranking,Discretization,"FORMA-Compact, s1",FaceVerse,0.864,0.815,0.878
+spearman_of_ranking,Discretization,"FORMA-Compact, s1",FaceVerse neutral,0.972,0.966,0.975
+spearman_of_ranking,Discretization,"FORMA-Compact, s2",HIFI3D,0.982,0.979,0.985
+spearman_of_ranking,Discretization,"FORMA-Compact, s2",FaceScape,0.935,0.93,0.942
+spearman_of_ranking,Discretization,"FORMA-Compact, s2",FaceVerse,0.863,0.85,0.875
+spearman_of_ranking,Discretization,"FORMA-Compact, s2",FaceVerse neutral,0.976,0.971,0.98
+spearman_of_ranking,Discretization,FORMA-Full,HIFI3D,0.987,0.985,0.99
+spearman_of_ranking,Discretization,FORMA-Full,FaceScape,0.961,0.956,0.965
+spearman_of_ranking,Discretization,FORMA-Full,FaceVerse,0.799,0.772,0.814
+spearman_of_ranking,Discretization,FORMA-Full,FaceVerse neutral,0.855,0.835,0.87
+spearman_of_ranking,Discretization,FORMA-Open,HIFI3D,0.985,0.981,0.988
+spearman_of_ranking,Discretization,FORMA-Open,FaceScape,0.849,0.832,0.866
+spearman_of_ranking,Discretization,FORMA-Open,FaceVerse,0.784,0.757,0.806
+spearman_of_ranking,Discretization,FORMA-Open,FaceVerse neutral,0.89,0.876,0.902
+spearman_of_ranking,Discretization,FORMA-DGCNN (3 seeds),HIFI3D,0.979,0.973,0.982
+spearman_of_ranking,Discretization,FORMA-DGCNN (3 seeds),FaceScape,0.901,0.888,0.91
+spearman_of_ranking,Discretization,FORMA-DGCNN (3 seeds),FaceVerse,0.846,0.82,0.864
+spearman_of_ranking,Discretization,FORMA-DGCNN (3 seeds),FaceVerse neutral,0.973,0.971,0.976
+spearman_of_ranking,Discretization,FORMA-DGCNN-Open (2 seeds),HIFI3D,0.977,0.972,0.982
+spearman_of_ranking,Discretization,FORMA-DGCNN-Open (2 seeds),FaceScape,0.935,0.926,0.942
+spearman_of_ranking,Discretization,FORMA-DGCNN-Open (2 seeds),FaceVerse,0.834,0.8,0.857
+spearman_of_ranking,Discretization,FORMA-DGCNN-Open (2 seeds),FaceVerse neutral,0.967,0.962,0.969
+spearman_of_ranking,Discretization,"Rigid ICP + Chamfer, mm",HIFI3D,0.949,0.939,0.953
+spearman_of_ranking,Discretization,"Rigid ICP + Chamfer, mm",FaceScape,0.877,0.86,0.891
+spearman_of_ranking,Discretization,"Rigid ICP + Chamfer, mm",FaceVerse,0.854,0.818,0.866
+spearman_of_ranking,Discretization,"Rigid ICP + Chamfer, mm",FaceVerse neutral,0.961,0.955,0.964
+spearman_of_ranking,Discretization,NoW metrical,HIFI3D,0.992,0.991,0.993
+spearman_of_ranking,Discretization,NoW metrical,FaceScape,0.985,0.984,0.986
+spearman_of_ranking,Discretization,NoW metrical,FaceVerse,0.829,0.803,0.857
+spearman_of_ranking,Discretization,NoW metrical,FaceVerse neutral,0.993,0.993,0.994
+spearman_of_ranking,Discretization,Stirling/ESRC,HIFI3D,0.995,0.994,0.995
+spearman_of_ranking,Discretization,Stirling/ESRC,FaceScape,0.989,0.987,0.989
+spearman_of_ranking,Discretization,Stirling/ESRC,FaceVerse,0.723,0.667,0.754
+spearman_of_ranking,Discretization,Stirling/ESRC,FaceVerse neutral,0.996,0.996,0.996
+spearman_of_ranking,Discretization,"GNM fit, size + shape",HIFI3D,0.996,0.995,0.997
+spearman_of_ranking,Discretization,"GNM fit, size + shape",FaceScape,0.987,0.985,0.991
+spearman_of_ranking,Discretization,"GNM fit, size + shape",FaceVerse,0.893,0.869,0.906
+spearman_of_ranking,Discretization,"GNM fit, size + shape",FaceVerse neutral,0.995,0.993,0.995
+spearman_of_ranking,"Template, common region","FORMA-Compact, s1",HIFI3D,0.973,0.965,0.979
+spearman_of_ranking,"Template, common region","FORMA-Compact, s1",FaceScape,0.959,0.952,0.963
+spearman_of_ranking,"Template, common region","FORMA-Compact, s1",FaceVerse,0.954,0.949,0.964
+spearman_of_ranking,"Template, common region","FORMA-Compact, s2",HIFI3D,0.97,0.965,0.976
+spearman_of_ranking,"Template, common region","FORMA-Compact, s2",FaceScape,0.956,0.951,0.962
+spearman_of_ranking,"Template, common region","FORMA-Compact, s2",FaceVerse,0.946,0.933,0.952
+spearman_of_ranking,"Template, common region",FORMA-Full,HIFI3D,0.933,0.916,0.946
+spearman_of_ranking,"Template, common region",FORMA-Full,FaceScape,0.837,0.803,0.865
+spearman_of_ranking,"Template, common region",FORMA-Full,FaceVerse,0.928,0.904,0.941
+spearman_of_ranking,"Template, common region",FORMA-Open,HIFI3D,0.953,0.945,0.963
+spearman_of_ranking,"Template, common region",FORMA-Open,FaceScape,0.86,0.826,0.887
+spearman_of_ranking,"Template, common region",FORMA-Open,FaceVerse,0.944,0.938,0.952
+spearman_of_ranking,"Template, common region",FORMA-DGCNN (3 seeds),HIFI3D,0.969,0.961,0.974
+spearman_of_ranking,"Template, common region",FORMA-DGCNN (3 seeds),FaceScape,0.942,0.935,0.948
+spearman_of_ranking,"Template, common region",FORMA-DGCNN (3 seeds),FaceVerse,0.948,0.941,0.955
+spearman_of_ranking,"Template, common region",FORMA-DGCNN-Open (2 seeds),HIFI3D,0.972,0.965,0.975
+spearman_of_ranking,"Template, common region",FORMA-DGCNN-Open (2 seeds),FaceScape,0.948,0.942,0.954
+spearman_of_ranking,"Template, common region",FORMA-DGCNN-Open (2 seeds),FaceVerse,0.957,0.951,0.962
+spearman_of_ranking,"Template, common region","Rigid ICP + Chamfer, mm",HIFI3D,0.959,0.954,0.962
+spearman_of_ranking,"Template, common region","Rigid ICP + Chamfer, mm",FaceScape,0.951,0.948,0.953
+spearman_of_ranking,"Template, common region","Rigid ICP + Chamfer, mm",FaceVerse,0.928,0.92,0.934
+spearman_of_ranking,"Template, common region",NoW metrical,HIFI3D,0.968,0.965,0.97
+spearman_of_ranking,"Template, common region",NoW metrical,FaceScape,0.958,0.957,0.961
+spearman_of_ranking,"Template, common region",NoW metrical,FaceVerse,0.942,0.937,0.949
+spearman_of_ranking,"Template, common region","NICP to a template, mm",HIFI3D,0.907,0.886,0.929
+spearman_of_ranking,"Template, common region","NICP to a template, mm",FaceScape,0.754,0.655,0.828
+spearman_of_ranking,"Template, common region","NICP to a template, mm",FaceVerse,0.878,0.858,0.895
+spearman_of_ranking,"Template, full patch","FORMA-Compact, s1",HIFI3D,0.534,0.488,0.573
+spearman_of_ranking,"Template, full patch","FORMA-Compact, s1",FaceScape,0.62,0.568,0.666
+spearman_of_ranking,"Template, full patch","FORMA-Compact, s1",FaceVerse,0.724,0.698,0.757
+spearman_of_ranking,"Template, full patch","FORMA-Compact, s2",HIFI3D,0.446,0.413,0.511
+spearman_of_ranking,"Template, full patch","FORMA-Compact, s2",FaceScape,0.604,0.56,0.641
+spearman_of_ranking,"Template, full patch","FORMA-Compact, s2",FaceVerse,0.703,0.673,0.723
+spearman_of_ranking,"Template, full patch",FORMA-Full,HIFI3D,0.874,0.837,0.9
+spearman_of_ranking,"Template, full patch",FORMA-Full,FaceScape,0.795,0.773,0.811
+spearman_of_ranking,"Template, full patch",FORMA-Full,FaceVerse,0.772,0.745,0.805
+spearman_of_ranking,"Template, full patch",FORMA-Open,HIFI3D,0.615,0.568,0.64
+spearman_of_ranking,"Template, full patch",FORMA-Open,FaceScape,0.63,0.596,0.686
+spearman_of_ranking,"Template, full patch",FORMA-Open,FaceVerse,0.573,0.56,0.634
+spearman_of_ranking,"Template, full patch",FORMA-DGCNN (3 seeds),HIFI3D,0.537,0.502,0.575
+spearman_of_ranking,"Template, full patch",FORMA-DGCNN (3 seeds),FaceScape,0.654,0.601,0.698
+spearman_of_ranking,"Template, full patch",FORMA-DGCNN (3 seeds),FaceVerse,0.684,0.635,0.719
+spearman_of_ranking,"Template, full patch",FORMA-DGCNN-Open (2 seeds),HIFI3D,0.701,0.668,0.727
+spearman_of_ranking,"Template, full patch",FORMA-DGCNN-Open (2 seeds),FaceScape,0.677,0.606,0.71
+spearman_of_ranking,"Template, full patch",FORMA-DGCNN-Open (2 seeds),FaceVerse,0.771,0.748,0.787
+spearman_of_ranking,"Template, full patch","Rigid ICP + Chamfer, mm",HIFI3D,0.737,0.71,0.769
+spearman_of_ranking,"Template, full patch","Rigid ICP + Chamfer, mm",FaceScape,0.828,0.816,0.84
+spearman_of_ranking,"Template, full patch","Rigid ICP + Chamfer, mm",FaceVerse,0.762,0.742,0.787
+spearman_of_ranking,"Template, full patch","NICP to a template, mm",HIFI3D,0.637,0.505,0.726
+spearman_of_ranking,"Template, full patch","NICP to a template, mm",FaceScape,0.628,0.523,0.696
+spearman_of_ranking,"Template, full patch","NICP to a template, mm",FaceVerse,0.561,0.512,0.703
+overlap_top10,Discretization,"FORMA-Compact, s1",HIFI3D,0.85,0.83,0.86
+overlap_top10,Discretization,"FORMA-Compact, s1",FaceScape,0.71,0.69,0.74
+overlap_top10,Discretization,"FORMA-Compact, s1",FaceVerse,0.6,0.58,0.64
+overlap_top10,Discretization,"FORMA-Compact, s1",FaceVerse neutral,0.85,0.83,0.87
+overlap_top10,Discretization,"FORMA-Compact, s2",HIFI3D,0.84,0.82,0.86
+overlap_top10,Discretization,"FORMA-Compact, s2",FaceScape,0.73,0.7,0.75
+overlap_top10,Discretization,"FORMA-Compact, s2",FaceVerse,0.59,0.57,0.62
+overlap_top10,Discretization,"FORMA-Compact, s2",FaceVerse neutral,0.85,0.83,0.86
+overlap_top10,Discretization,FORMA-Full,HIFI3D,0.86,0.84,0.88
+overlap_top10,Discretization,FORMA-Full,FaceScape,0.775,0.75,0.8
+overlap_top10,Discretization,FORMA-Full,FaceVerse,0.54,0.51,0.56
+overlap_top10,Discretization,FORMA-Full,FaceVerse neutral,0.66,0.62,0.68
+overlap_top10,Discretization,FORMA-Open,HIFI3D,0.815,0.79,0.83
+overlap_top10,Discretization,FORMA-Open,FaceScape,0.62,0.59,0.64
+overlap_top10,Discretization,FORMA-Open,FaceVerse,0.49,0.47,0.52
+overlap_top10,Discretization,FORMA-Open,FaceVerse neutral,0.65,0.63,0.66
+overlap_top10,Discretization,FORMA-DGCNN (3 seeds),HIFI3D,0.79,0.777,0.81
+overlap_top10,Discretization,FORMA-DGCNN (3 seeds),FaceScape,0.662,0.643,0.677
+overlap_top10,Discretization,FORMA-DGCNN (3 seeds),FaceVerse,0.582,0.553,0.61
+overlap_top10,Discretization,FORMA-DGCNN (3 seeds),FaceVerse neutral,0.837,0.82,0.85
+overlap_top10,Discretization,FORMA-DGCNN-Open (2 seeds),HIFI3D,0.805,0.785,0.825
+overlap_top10,Discretization,FORMA-DGCNN-Open (2 seeds),FaceScape,0.71,0.69,0.73
+overlap_top10,Discretization,FORMA-DGCNN-Open (2 seeds),FaceVerse,0.557,0.53,0.595
+overlap_top10,Discretization,FORMA-DGCNN-Open (2 seeds),FaceVerse neutral,0.795,0.785,0.81
+overlap_top10,Discretization,"Rigid ICP + Chamfer, mm",HIFI3D,0.8,0.77,0.82
+overlap_top10,Discretization,"Rigid ICP + Chamfer, mm",FaceScape,0.72,0.69,0.76
+overlap_top10,Discretization,"Rigid ICP + Chamfer, mm",FaceVerse,0.6,0.59,0.63
+overlap_top10,Discretization,"Rigid ICP + Chamfer, mm",FaceVerse neutral,0.825,0.8,0.86
+overlap_top10,Discretization,NoW metrical,HIFI3D,0.92,0.9,0.93
+overlap_top10,Discretization,NoW metrical,FaceScape,0.89,0.88,0.9
+overlap_top10,Discretization,NoW metrical,FaceVerse,0.56,0.54,0.58
+overlap_top10,Discretization,NoW metrical,FaceVerse neutral,0.92,0.92,0.93
+overlap_top10,Discretization,Stirling/ESRC,HIFI3D,0.93,0.92,0.94
+overlap_top10,Discretization,Stirling/ESRC,FaceScape,0.91,0.9,0.92
+overlap_top10,Discretization,Stirling/ESRC,FaceVerse,0.415,0.38,0.45
+overlap_top10,Discretization,Stirling/ESRC,FaceVerse neutral,0.94,0.94,0.96
+overlap_top10,Discretization,"GNM fit, size + shape",HIFI3D,0.93,0.92,0.94
+overlap_top10,Discretization,"GNM fit, size + shape",FaceScape,0.89,0.88,0.9
+overlap_top10,Discretization,"GNM fit, size + shape",FaceVerse,0.62,0.59,0.64
+overlap_top10,Discretization,"GNM fit, size + shape",FaceVerse neutral,0.92,0.91,0.93
+overlap_top10,"Template, common region","FORMA-Compact, s1",HIFI3D,0.806,0.791,0.82
+overlap_top10,"Template, common region","FORMA-Compact, s1",FaceScape,0.768,0.736,0.789
+overlap_top10,"Template, common region","FORMA-Compact, s1",FaceVerse,0.791,0.764,0.814
+overlap_top10,"Template, common region","FORMA-Compact, s2",HIFI3D,0.802,0.781,0.82
+overlap_top10,"Template, common region","FORMA-Compact, s2",FaceScape,0.759,0.736,0.771
+overlap_top10,"Template, common region","FORMA-Compact, s2",FaceVerse,0.786,0.764,0.796
+overlap_top10,"Template, common region",FORMA-Full,HIFI3D,0.678,0.662,0.722
+overlap_top10,"Template, common region",FORMA-Full,FaceScape,0.578,0.558,0.602
+overlap_top10,"Template, common region",FORMA-Full,FaceVerse,0.729,0.7,0.75
+overlap_top10,"Template, common region",FORMA-Open,HIFI3D,0.719,0.704,0.74
+overlap_top10,"Template, common region",FORMA-Open,FaceScape,0.591,0.55,0.614
+overlap_top10,"Template, common region",FORMA-Open,FaceVerse,0.771,0.757,0.789
+overlap_top10,"Template, common region",FORMA-DGCNN (3 seeds),HIFI3D,0.791,0.767,0.801
+overlap_top10,"Template, common region",FORMA-DGCNN (3 seeds),FaceScape,0.724,0.701,0.737
+overlap_top10,"Template, common region",FORMA-DGCNN (3 seeds),FaceVerse,0.768,0.75,0.78
+overlap_top10,"Template, common region",FORMA-DGCNN-Open (2 seeds),HIFI3D,0.786,0.767,0.803
+overlap_top10,"Template, common region",FORMA-DGCNN-Open (2 seeds),FaceScape,0.724,0.701,0.742
+overlap_top10,"Template, common region",FORMA-DGCNN-Open (2 seeds),FaceVerse,0.796,0.779,0.802
+overlap_top10,"Template, common region","Rigid ICP + Chamfer, mm",HIFI3D,0.816,0.802,0.827
+overlap_top10,"Template, common region","Rigid ICP + Chamfer, mm",FaceScape,0.789,0.772,0.803
+overlap_top10,"Template, common region","Rigid ICP + Chamfer, mm",FaceVerse,0.738,0.725,0.752
+overlap_top10,"Template, common region",NoW metrical,HIFI3D,0.836,0.828,0.851
+overlap_top10,"Template, common region",NoW metrical,FaceScape,0.814,0.8,0.825
+overlap_top10,"Template, common region",NoW metrical,FaceVerse,0.772,0.754,0.789
+overlap_top10,"Template, common region","NICP to a template, mm",HIFI3D,0.531,0.491,0.593
+overlap_top10,"Template, common region","NICP to a template, mm",FaceScape,0.484,0.411,0.517
+overlap_top10,"Template, common region","NICP to a template, mm",FaceVerse,0.579,0.543,0.596
+overlap_top10,"Template, full patch","FORMA-Compact, s1",HIFI3D,0.286,0.257,0.336
+overlap_top10,"Template, full patch","FORMA-Compact, s1",FaceScape,0.364,0.329,0.381
+overlap_top10,"Template, full patch","FORMA-Compact, s1",FaceVerse,0.443,0.42,0.473
+overlap_top10,"Template, full patch","FORMA-Compact, s2",HIFI3D,0.273,0.254,0.289
+overlap_top10,"Template, full patch","FORMA-Compact, s2",FaceScape,0.379,0.357,0.407
+overlap_top10,"Template, full patch","FORMA-Compact, s2",FaceVerse,0.407,0.393,0.447
+overlap_top10,"Template, full patch",FORMA-Full,HIFI3D,0.52,0.5,0.547
+overlap_top10,"Template, full patch",FORMA-Full,FaceScape,0.473,0.457,0.49
+overlap_top10,"Template, full patch",FORMA-Full,FaceVerse,0.508,0.493,0.527
+overlap_top10,"Template, full patch",FORMA-Open,HIFI3D,0.307,0.293,0.338
+overlap_top10,"Template, full patch",FORMA-Open,FaceScape,0.42,0.395,0.45
+overlap_top10,"Template, full patch",FORMA-Open,FaceVerse,0.347,0.313,0.367
+overlap_top10,"Template, full patch",FORMA-DGCNN (3 seeds),HIFI3D,0.292,0.265,0.315
+overlap_top10,"Template, full patch",FORMA-DGCNN (3 seeds),FaceScape,0.383,0.363,0.413
+overlap_top10,"Template, full patch",FORMA-DGCNN (3 seeds),FaceVerse,0.432,0.402,0.462
+overlap_top10,"Template, full patch",FORMA-DGCNN-Open (2 seeds),HIFI3D,0.358,0.335,0.373
+overlap_top10,"Template, full patch",FORMA-DGCNN-Open (2 seeds),FaceScape,0.423,0.4,0.45
+overlap_top10,"Template, full patch",FORMA-DGCNN-Open (2 seeds),FaceVerse,0.522,0.495,0.54
+overlap_top10,"Template, full patch","Rigid ICP + Chamfer, mm",HIFI3D,0.535,0.511,0.554
+overlap_top10,"Template, full patch","Rigid ICP + Chamfer, mm",FaceScape,0.564,0.552,0.586
+overlap_top10,"Template, full patch","Rigid ICP + Chamfer, mm",FaceVerse,0.53,0.51,0.54
+overlap_top10,"Template, full patch","NICP to a template, mm",HIFI3D,0.264,0.243,0.296
+overlap_top10,"Template, full patch","NICP to a template, mm",FaceScape,0.476,0.453,0.486
+overlap_top10,"Template, full patch","NICP to a template, mm",FaceVerse,0.35,0.313,0.393

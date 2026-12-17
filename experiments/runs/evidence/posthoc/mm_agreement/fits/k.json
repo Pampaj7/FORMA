@@ -1,0 +1,26 @@
+{
+ "definition": {
+  "k_modello": "bp_e2.py heldout (PROTOCOL_amendment_2 sec. 2): median(d_P GT-SR x dP_per_unit) / median(SR of B / S(mu)) over the synthetic held-out pairs (fact_calib.heldout_pairs), model region",
+  "k_canonica": "same rule, same pairs and same held-out vb_beta (calib_e2/<modello>.npz), d_P of the fit = distance of the canonical pre-shapes (ma_fits.canonical: 1,478 points, Canon.to_F, rigid_robust, weights W), pairs with finite GT d_P, model d_P and canonical d_P"
+ },
+ "gnm": {
+  "k_modello": 1.6980957571420483,
+  "k_modello_calib_e2": 1.6980957571420483,
+  "k_canonica": 1.5687833970360294,
+  "mediana_dP_gt": 0.0712853841740877,
+  "mediana_dP_modello": 0.041979602077366576,
+  "mediana_dP_canonica": 0.04543991497409411,
+  "n_coppie": 297000,
+  "n_mesh": 1500
+ },
+ "flame2023": {
+  "k_modello": 1.6095664203411926,
+  "k_modello_calib_e2": 1.6095664203411926,
+  "k_canonica": 1.5126420390560622,
+  "mediana_dP_gt": 0.0712853841740877,
+  "mediana_dP_modello": 0.04428856322622385,
+  "mediana_dP_canonica": 0.04712640686528327,
+  "n_coppie": 297000,
+  "n_mesh": 1500
+ }
+}

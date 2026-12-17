@@ -1,0 +1,8 @@
+encoder,rank1_alone,rank1_3,rank1_5,rank1_10,rank1_20
+"FORMA-Compact, seed 1",0.853,0.893,0.9,0.913,0.933
+"FORMA-Compact, seed 2",0.82,0.887,0.913,0.927,0.933
+FORMA-Full (in-domain),0.88,0.92,0.92,0.933,0.94
+FORMA-Open,0.887,0.927,0.94,0.947,0.953
+"FORMA-DGCNN, seed 1",0.86,0.907,0.94,0.933,0.94
+"FORMA-DGCNN-Open, seed 1",0.92,0.947,0.94,0.953,0.953
+"rigid ICP, all pairs",0.947

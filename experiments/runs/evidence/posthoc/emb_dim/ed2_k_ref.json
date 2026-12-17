@@ -1,0 +1,76 @@
+{
+ "label": "POST HOC, EXPLORATORY",
+ "regola": "per model, k_ref = the smallest k in (4, 8, 12, 16, 24, 32) with mean over the 4 validation domains (HIFI3D, FaceScape, FaceVerse, FaMoS; equal weights) of rho(k) / rho(full) >= 0.95 (point estimates, PCA of the synthetic held-out); if none, k_ref = full (256)",
+ "k_ref": {
+  "factorized_s1234": 16,
+  "massive_open": 12,
+  "dgcnnopen_s1234": 12
+ },
+ "media_rel_validazione": {
+  "factorized_s1234": {
+   "4": 0.8797624954169415,
+   "8": 0.8805015200682198,
+   "12": 0.9333394972363103,
+   "16": 0.9552295916900904,
+   "24": 0.9767138096117212,
+   "32": 0.9864429232931553,
+   "256": 1.0
+  },
+  "massive_open": {
+   "4": 0.8612094126591218,
+   "8": 0.9362761888315639,
+   "12": 0.9868217055385329,
+   "16": 0.9933099303684753,
+   "24": 1.001966678211418,
+   "32": 1.0103555447236165,
+   "256": 1.0
+  },
+  "dgcnnopen_s1234": {
+   "4": 0.8450359462334733,
+   "8": 0.9309246351440927,
+   "12": 0.9568748155255044,
+   "16": 0.9721122154857827,
+   "24": 0.98071074566549,
+   "32": 0.9929145821536769,
+   "256": 1.0
+  }
+ },
+ "held_out": {
+  "factorized_s1234": {
+   "file": "experiments/runs/evidence/trainer_v3/factorized/calib_heldout/factorized_s1234/embeddings.npz",
+   "n_viste_totali": 1500,
+   "n_viste_usate": 1500,
+   "n_identita": 300,
+   "domains": [
+    "bfm|ict|gnm (fact_calib)"
+   ],
+   "filtro": "without crop"
+  },
+  "massive_open": {
+   "file": "experiments/runs/massive_eval/calib/open.npz",
+   "n_viste_totali": 576,
+   "n_viste_usate": 288,
+   "n_identita": 96,
+   "domains": [
+    "flame2023",
+    "gnm",
+    "ict"
+   ],
+   "filtro": "neutre"
+  },
+  "dgcnnopen_s1234": {
+   "file": "experiments/runs/evidence/posthoc/units_audit/dg_heldout.npz",
+   "n_viste_totali": 576,
+   "n_viste_usate": 288,
+   "n_identita": 96,
+   "domains": [
+    "flame2023",
+    "gnm",
+    "ict"
+   ],
+   "filtro": "neutre"
+  }
+ },
+ "codice": "<commit>",
+ "fonte": "ed2_trunc_val.csv"
+}

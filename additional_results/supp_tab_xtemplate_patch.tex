@@ -1,0 +1,26 @@
+% Omitted from the paper: table supp:tab:xtemplate_patch ("Full-patch variant") of an earlier version of the supplementary,
+% kept as written there. Its per-source evaluation folders (full-patch variant of posthoc/gapfill/xtemplate/eval/) are not
+% included; the values are those of this table.
+\begin{table}[tp]
+  \centering
+  \scriptsize
+  \caption{\textbf{Full-patch variant}: templates also differ in mesh extent (forehead, neck, ears). Cross-template same-identity invariance over all template pairs, measured by AUC and rank-1. Colors rank the methods within each column, from \colorbox{accentblue!60}{best} to \colorbox{accentred!50}{worst}; the in-domain row is not ranked.}
+  \label{supp:tab:xtemplate_patch}
+  \setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}lcccc@{}}
+\toprule
+ & \multicolumn{2}{c}{HIFI3D} & \multicolumn{2}{c}{FaceScape} \\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}
+Distance & AUC & rank-1 & AUC & rank-1 \\
+\midrule
+\ours{FORMA-Compact}, s1 & \cellcolor{accentred!36}0.792 & \cellcolor{accentred!36}0.174 & \cellcolor{accentred!36}0.713 & \cellcolor{accentred!36}0.171 \\  %
+\ours{FORMA-Compact}, s2 & \cellcolor{accentred!50}0.765 & \cellcolor{accentred!50}0.155 & \cellcolor{accentred!50}0.699 & \cellcolor{accentred!50}0.165 \\  %
+\ours{FORMA-Full}$^{\mathrm{in}}$ & 0.939 & 0.546 & 0.846 & 0.552 \\  %
+\ours{FORMA-Open} & \cellcolor{accentblue!25}0.811 & \cellcolor{accentblue!25}0.221 & \cellcolor{accentblue!25}0.749 & \cellcolor{accentblue!25}0.231 \\  %
+\ours{FORMA-DGCNN} (3 seeds) & \cellcolor{accentred!23}0.802 & \cellcolor{accentred!23}0.202 & \cellcolor{accentred!23}0.731 & \cellcolor{accentred!23}0.191 \\
+\ours{FORMA-DGCNN-Open} & \cellcolor{accentblue!42}0.863 & \cellcolor{accentblue!42}0.316 & \cellcolor{accentblue!42}0.763 & \cellcolor{accentblue!42}0.307 \\
+Rigid ICP, mm & \cellcolor{accentblue!60}0.924 & \cellcolor{accentblue!60}0.737 & \cellcolor{accentblue!60}0.928 & \cellcolor{accentblue!60}0.775 \\  %
+\bottomrule
+\end{tabular}
+  \par\smallskip{\footnotesize\raggedright $^{\mathrm{in}}$In-domain: generators of all three sources seen in training. FORMA-DGCNN: Compact recipe with a DGCNN encoder, mean of three seeds. FORMA-DGCNN-Open: seed 1; seed 2 gives AUC/rank-1 0.867/0.316 and 0.767/0.286 on HIFI3D and FaceScape (all template pairs, so the Compact-pair and Open-unseen readings coincide).\par}
+\end{table}

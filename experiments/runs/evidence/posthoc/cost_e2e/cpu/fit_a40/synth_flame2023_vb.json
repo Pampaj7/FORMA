@@ -1,0 +1,138 @@
+{
+ "meta": {
+  "host": "<host>",
+  "job": "<job>",
+  "set": "synth",
+  "model": "flame2023",
+  "variant": "vb",
+  "cpu": "AMD EPYC 7302 16-Core Processor",
+  "cpu_fissate": [
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19,
+   20,
+   21,
+   22
+  ],
+  "loadavg_inizio": [
+   5.2470703125,
+   12.416015625,
+   16.12744140625
+  ],
+  "inizio": "2026-10-30 17:37:03",
+  "loadavg_fine_misura": [
+   18.46923828125,
+   15.21435546875,
+   16.65673828125
+  ],
+  "fine_misura": "2026-10-30 17:39:25"
+ },
+ "n_mesh": 800,
+ "fallite": [],
+ "a_muro_s": 143.96792779909447,
+ "avvio_s": 3.970624436158687,
+ "mesh_a_muro_s": 139.31716366810724,
+ "coppie_s": 0.6393628562800586,
+ "coppie": 319600,
+ "core_s_mesh": 1829.997391731944,
+ "core_h": 0.5096131608401063,
+ "fasi_s": {
+  "caricamento": {
+   "n": 800,
+   "somma": 9.70687735453248,
+   "media": 0.0121335966931656,
+   "mediana": 0.011357427341863513,
+   "p90": 0.023509326390922073,
+   "max": 0.02869683876633644
+  },
+  "registrazione": {
+   "n": 800,
+   "somma": 1016.3672732077539,
+   "media": 1.2704590915096923,
+   "mediana": 1.2452671679202467,
+   "p90": 1.5725442665163427,
+   "max": 2.332566029857844
+  },
+  "coefficients": {
+   "n": 800,
+   "somma": 206.3494119895622,
+   "media": 0.2579367649869528,
+   "mediana": 0.2699335489887744,
+   "p90": 0.30100751589052377,
+   "max": 0.3246812033466995
+  },
+  "vB": {
+   "n": 800,
+   "somma": 579.1974357021973,
+   "media": 0.7239967946277466,
+   "mediana": 0.7112072266172618,
+   "p90": 0.8577606169041246,
+   "max": 1.0420233472250402
+  },
+  "mappa_allineamento": {
+   "n": 800,
+   "somma": 18.37639347789809,
+   "media": 0.022970491847372612,
+   "mediana": 0.020294044399634004,
+   "p90": 0.03218930754810572,
+   "max": 0.09334525093436241
+  }
+ },
+ "per_mesh_s": {
+  "n": 800,
+  "somma": 1829.997391731944,
+  "media": 2.2874967396649297,
+  "mediana": 2.2808163836598396,
+  "p90": 2.6030550811439754,
+  "max": 3.636107518337667
+ },
+ "proiezione_N1e4": {
+  "a_muro_s": 1520.3335553427894,
+  "coppie_s": 86.67746861604974,
+  "coppie_come": "MISURATE a blocchi su 10000 righe (le 800 ripetute)",
+  "mesh_s": 1429.685462290581,
+  "formula": "startup + 10^4 x mean core-s per mesh / 16 + pairs at 10^4 (in blocks)"
+ },
+ "controlli": {
+  "fr_vs_ma_fits_max_abs": 2.503473832682346e-07,
+  "comp_vs_ma_fits_max_abs": 2.3577194951940328e-07,
+  "mesh_controllate": 800,
+  "k_canonica": 1.5126420390560622,
+  "loop": {
+   "sigma": 2.0,
+   "tau": 5.0,
+   "iters": 5
+  },
+  "regione_vertici": {
+   "gnm": 1549,
+   "ict": 1736
+  },
+  "expression_libera": {
+   "gnm": false,
+   "ict": false
+  },
+  "ciclo_isolato": {
+   "coppie": 100000,
+   "s": 16.71158844884485,
+   "per_coppia_s": 0.0001671158844884485,
+   "proiezione_tutte_le_coppie_10k_core_s": 8354.958644999984,
+   "fr_vs_blocco_max_abs": 1.0145329021327143e-11,
+   "comp_vs_blocco_max_abs": 1.2142287175720412e-11
+  },
+  "lista": "e2e.stage: first DG_E2E_N _GTready_ meshes of GNM_DISTILL and ICT_SCALE in shard order",
+  "n_per_dominio": {
+   "gnm": 400,
+   "ict": 400
+  }
+ }
+}

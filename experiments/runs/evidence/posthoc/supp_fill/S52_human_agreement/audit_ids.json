@@ -1,0 +1,188 @@
+{
+ "label": "POST HOC, audit",
+ "study": {
+  "n": 100,
+  "k": 170,
+  "aliases": 300
+ },
+ "gnm_distill_ids_with_weights": 10100,
+ "generator_probe": {
+  "(1234,0,0)_same_state_as_1234": true,
+  "stream_sampler_from_rng1234": {
+   "n_coef": 1,
+   "coincident_lt_1e-6": 0,
+   "min_dist": 18.03193691300825,
+   "median_min_dist": 20.571007512302074
+  },
+  "plain_normal_from_rng1234": {
+   "n_coef": 1,
+   "coincident_lt_1e-6": 1,
+   "min_dist": 0.0,
+   "median_min_dist": 18.853416609150024
+  }
+ },
+ "forma_dgcnn_compact": {
+  "s1234": {
+   "run": "experiments/runs/evidence/trainer_v3/ablations/c3f_runs/factorizeddgcnnpure/v3_mixed_xtopo_xyz_dn_rank0.50_id0.25_z256_w428_b4_bs5_poolmeanmax_noise60_sampler-balanced_pooling-area_meanmax_inputnorm-global_areaweights-smooth_emadecay-0.999_head-factorized_seed1234__cc90c418",
+   "split_json": "experiments/runs/evidence/trainer_v3/ablations/c3f/split.json",
+   "data_spec": "experiments/runs/evidence/trainer_v3/ablations/c3f/spec.json",
+   "train": {
+    "n_ids": 5793,
+    "by_source": {
+     "other tars (SCALE_ALL shard_*)": 4219,
+     "tar GNM_DISTILL": 844,
+     "viste train_ready/npz_withops": 338,
+     "viste REMESH/npz_data_topo_500_withops_areanorm": 392
+    },
+    "n_gnm": 844,
+    "name_intersection": 0,
+    "n_coef": 844,
+    "coincident_lt_1e-6": 0,
+    "min_dist": 14.260952917221175,
+    "median_min_dist": 15.751286382965878
+   },
+   "calibration": {
+    "embeddings": "experiments/runs/evidence/backbone_ablation/compact/calib/factorizeddgcnnpurenative_s1234/embeddings.npz",
+    "n_ids": 300,
+    "n_gnm": 100,
+    "declared_gnm": 100,
+    "name_intersection": 0,
+    "train_overlap": 0,
+    "n_coef": 100,
+    "coincident_lt_1e-6": 0,
+    "min_dist": 14.970191339761506,
+    "median_min_dist": 16.29166897089069
+   }
+  },
+  "s2345": {
+   "run": "experiments/runs/evidence/trainer_v3/ablations/c3f_runs/factorizeddgcnnpure_s2345/v3_mixed_xtopo_xyz_dn_rank0.50_id0.25_z256_w428_b4_bs5_poolmeanmax_noise60_sampler-balanced_pooling-area_meanmax_inputnorm-global_areaweights-smooth_emadecay-0.999_head-factorized_seed2345__ea9984f6",
+   "split_json": "experiments/runs/evidence/trainer_v3/ablations/c3f/split.json",
+   "data_spec": "experiments/runs/evidence/trainer_v3/ablations/c3f/spec_s2345.json",
+   "train": {
+    "n_ids": 5793,
+    "by_source": {
+     "other tars (SCALE_ALL shard_*)": 4219,
+     "tar GNM_DISTILL": 844,
+     "viste train_ready/npz_withops": 338,
+     "viste REMESH/npz_data_topo_500_withops_areanorm": 392
+    },
+    "n_gnm": 844,
+    "name_intersection": 0,
+    "n_coef": 844,
+    "coincident_lt_1e-6": 0,
+    "min_dist": 14.260952917221175,
+    "median_min_dist": 15.751286382965878
+   },
+   "calibration": {
+    "embeddings": "experiments/runs/evidence/backbone_ablation/compact/calib/factorizeddgcnnpurenative_s2345/embeddings.npz",
+    "n_ids": 300,
+    "n_gnm": 100,
+    "declared_gnm": 100,
+    "name_intersection": 0,
+    "train_overlap": 0,
+    "n_coef": 100,
+    "coincident_lt_1e-6": 0,
+    "min_dist": 14.970191339761506,
+    "median_min_dist": 16.29166897089069
+   }
+  },
+  "s3456": {
+   "run": "experiments/runs/evidence/trainer_v3/ablations/c3f_runs/factorizeddgcnnpure_s3456/v3_mixed_xtopo_xyz_dn_rank0.50_id0.25_z256_w428_b4_bs5_poolmeanmax_noise60_sampler-balanced_pooling-area_meanmax_inputnorm-global_areaweights-smooth_emadecay-0.999_head-factorized_seed3456__57ffa7c6",
+   "split_json": "experiments/runs/evidence/trainer_v3/ablations/c3f/split.json",
+   "data_spec": "experiments/runs/evidence/trainer_v3/ablations/c3f/spec_s3456.json",
+   "train": {
+    "n_ids": 5793,
+    "by_source": {
+     "other tars (SCALE_ALL shard_*)": 4219,
+     "tar GNM_DISTILL": 844,
+     "viste train_ready/npz_withops": 338,
+     "viste REMESH/npz_data_topo_500_withops_areanorm": 392
+    },
+    "n_gnm": 844,
+    "name_intersection": 0,
+    "n_coef": 844,
+    "coincident_lt_1e-6": 0,
+    "min_dist": 14.260952917221175,
+    "median_min_dist": 15.751286382965878
+   },
+   "calibration": {
+    "embeddings": "experiments/runs/evidence/backbone_ablation/compact/calib/factorizeddgcnnpurenative_s3456/embeddings.npz",
+    "n_ids": 300,
+    "n_gnm": 100,
+    "declared_gnm": 100,
+    "name_intersection": 0,
+    "train_overlap": 0,
+    "n_coef": 100,
+    "coincident_lt_1e-6": 0,
+    "min_dist": 14.970191339761506,
+    "median_min_dist": 16.29166897089069
+   }
+  }
+ },
+ "forma_dgcnn_open": {
+  "s1234": {
+   "run": "experiments/runs/massive_release/release_open_dgcnn_geom/runs/v3_mixed_xtopo_xyz_dn_rank0.50_id0.25_z256_w428_b4_bs5_poolmeanmax_noise60_forward-groups_pooling-area_meanmax_inputnorm-global_areaweights-smooth_emadecay-0.999_head-factorized_seed1234__d81dd183",
+   "train": {
+    "views_used_files": 690,
+    "gnm_view_rows": 1116090,
+    "gnm_rows_without_seed": 0,
+    "n_gnm_groups": 186015,
+    "seed0_values": [
+     20261009
+    ],
+    "seeds_with_study_generator_state": 0,
+    "n_coef": 186015,
+    "coincident_lt_1e-6": 0,
+    "min_dist": 13.805310936459861,
+    "median_min_dist": 15.574009182499047
+   },
+   "calibration": {
+    "heldout": "datasets/MASSIVE_HELDOUT",
+    "source_line": "release_open_dgcnn_geom/code/experiments/massive_eval/me_calib.py",
+    "n_gnm": 32,
+    "name_intersection": 0,
+    "zid_vs_regen_max_abs": 0.0,
+    "n_coef": 32,
+    "coincident_lt_1e-6": 0,
+    "min_dist": 15.803394352773854,
+    "median_min_dist": 18.01586636388641
+   }
+  },
+  "s2345": {
+   "run": "experiments/runs/massive_release/release_open_dgcnn_geom_s2345/runs/v3_mixed_xtopo_xyz_dn_rank0.50_id0.25_z256_w428_b4_bs5_poolmeanmax_noise60_forward-groups_pooling-area_meanmax_inputnorm-global_areaweights-smooth_emadecay-0.999_head-factorized_seed2345__3cd60ba4",
+   "train": {
+    "views_used_files": 690,
+    "gnm_view_rows": 1044816,
+    "gnm_rows_without_seed": 0,
+    "n_gnm_groups": 174136,
+    "seed0_values": [
+     20263354
+    ],
+    "seeds_with_study_generator_state": 0,
+    "n_coef": 174136,
+    "coincident_lt_1e-6": 0,
+    "min_dist": 14.323889613155858,
+    "median_min_dist": 15.578360718326248
+   },
+   "calibration": {
+    "heldout": "datasets/MASSIVE_HELDOUT",
+    "source_line": "release_open_dgcnn_geom_s2345/code/experiments/massive_eval/me_calib.py",
+    "n_gnm": 32,
+    "name_intersection": 0,
+    "zid_vs_regen_max_abs": 0.0,
+    "n_coef": 32,
+    "coincident_lt_1e-6": 0,
+    "min_dist": 15.803394352773854,
+    "median_min_dist": 18.01586636388641
+   }
+  }
+ },
+ "massive_heldout_open_gnm (not read by DGCNN-Open calibration)": {
+  "n_gnm": 32,
+  "zid_vs_regen_max_abs": 0.0,
+  "n_coef": 32,
+  "coincident_lt_1e-6": 0,
+  "min_dist": 15.803394352773854,
+  "median_min_dist": 18.01586636388641
+ }
+}

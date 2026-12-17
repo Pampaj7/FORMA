@@ -1,0 +1,13 @@
+{
+ "model": "FORMA-DGCNN-Open, seed 1234, final EMA checkpoint (epoch 230)",
+ "epoch": 230,
+ "generators": ["gnm", "ict", "flame2023"],
+ "dp_per_unit": 0.24411710201003828,
+ "n_views": 241,
+ "n_pairs": 7474,
+ "median_dP_gt": 0.08106190809611279,
+ "median_dP_model": 0.2613689341124346,
+ "c_median": 0.31014362273537033,
+ "c_ls": 0.3129914348556292,
+ "definition": "experiments/massive_eval/me_calib.py (calib): held-out monitoring identities, pairs of the same domain, different identities and labels, no crop, neutral views only; c = median(d_P GT) / median(d_P model). Values of calib_e230.json of the run (not included), fixed before any evaluation."
+}

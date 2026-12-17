@@ -1,0 +1,1583 @@
+{
+ "label": "POST HOC / descriptive",
+ "ci_rule": "per seed: the 95% percentile interval of the paper pipeline (subject/identity bootstrap, 1,000 replicates); seed mean: mean of the seeds replicate by replicate (same bootstrap replicates for every seed within each analysis), 95% percentile interval of the averaged replicates",
+ "models": {
+  "FORMA-DGCNN": {
+   "columns": [
+    "factorizeddgcnnpurenative_s1234",
+    "factorizeddgcnnpurenative_s2345",
+    "factorizeddgcnnpurenative_s3456"
+   ],
+   "seeds": [
+    1234,
+    2345,
+    3456
+   ]
+  },
+  "FORMA-DGCNN-Open": {
+   "columns": [
+    "dgcnnopen_s1234",
+    "dgcnnopen_s2345"
+   ],
+   "seeds": [
+    1234,
+    2345
+   ]
+  }
+ },
+ "reproduction": {
+  "xdisc_cost_vs_paper": {
+   "rows": 672,
+   "rows_ref": 672,
+   "max_abs": 0.0
+  },
+  "rs_xdisc_vs_paper": {
+   "rows": 1344,
+   "rows_ref": 1344,
+   "max_abs": 0.0
+  },
+  "rs_xdisc_dgcnn_compact_vs_confirm": {
+   "rows": 192,
+   "rows_ref": 192,
+   "max_abs": 0.0
+  },
+  "ct_compact_pairs_vs_paper": {
+   "rows": 1242,
+   "rows_ref": 8278,
+   "max_abs": 3.8970215943123776e-13
+  },
+  "ct_open_own_vs_paper": {
+   "rows": 1242,
+   "rows_ref": 8278,
+   "max_abs": 3.8970215943123776e-13
+  },
+  "ct_dgcnn_compact_vs_posthoc_dgcnn_ct": [
+   {
+    "seed": 1234,
+    "source": "hifi3d",
+    "rows": 414,
+    "rows_ref": 692,
+    "max_abs": 0.0
+   },
+   {
+    "seed": 1234,
+    "source": "facescape",
+    "rows": 414,
+    "rows_ref": 692,
+    "max_abs": 0.0
+   },
+   {
+    "seed": 1234,
+    "source": "faceverse",
+    "rows": 414,
+    "rows_ref": 588,
+    "max_abs": 0.0
+   },
+   {
+    "seed": 2345,
+    "source": "hifi3d",
+    "rows": 414,
+    "rows_ref": 692,
+    "max_abs": 0.0
+   },
+   {
+    "seed": 2345,
+    "source": "facescape",
+    "rows": 414,
+    "rows_ref": 692,
+    "max_abs": 0.0
+   },
+   {
+    "seed": 2345,
+    "source": "faceverse",
+    "rows": 414,
+    "rows_ref": 588,
+    "max_abs": 0.0
+   },
+   {
+    "seed": 3456,
+    "source": "hifi3d",
+    "rows": 414,
+    "rows_ref": 692,
+    "max_abs": 0.0
+   },
+   {
+    "seed": 3456,
+    "source": "facescape",
+    "rows": 414,
+    "rows_ref": 692,
+    "max_abs": 0.0
+   },
+   {
+    "seed": 3456,
+    "source": "faceverse",
+    "rows": 414,
+    "rows_ref": 588,
+    "max_abs": 0.0
+   }
+  ],
+  "ct_dgcnn_open_vs_own_ct_cpu": [
+   {
+    "seed": 1234,
+    "source": "hifi3d",
+    "rows": 414,
+    "rows_ref": 414,
+    "max_abs": 0.0
+   },
+   {
+    "seed": 1234,
+    "source": "facescape",
+    "rows": 414,
+    "rows_ref": 414,
+    "max_abs": 0.0
+   },
+   {
+    "seed": 1234,
+    "source": "faceverse",
+    "rows": 414,
+    "rows_ref": 414,
+    "max_abs": 0.0
+   },
+   {
+    "seed": 2345,
+    "source": "hifi3d",
+    "rows": 414,
+    "rows_ref": 414,
+    "max_abs": 0.0
+   },
+   {
+    "seed": 2345,
+    "source": "facescape",
+    "rows": 414,
+    "rows_ref": 414,
+    "max_abs": 0.0
+   },
+   {
+    "seed": 2345,
+    "source": "faceverse",
+    "rows": 414,
+    "rows_ref": 414,
+    "max_abs": 0.0
+   }
+  ],
+  "rs_xtemplate_vs_paper": {
+   "rows": 204,
+   "rows_ref": 984,
+   "max_abs": 0.0
+  },
+  "rs_xtemplate_dgcnn_compact_vs_posthoc": [
+   {
+    "seed": 1234,
+    "rows": 204,
+    "rows_ref": 372,
+    "max_abs": 0.0
+   },
+   {
+    "seed": 2345,
+    "rows": 204,
+    "rows_ref": 372,
+    "max_abs": 0.0
+   },
+   {
+    "seed": 3456,
+    "rows": 204,
+    "rows_ref": 372,
+    "max_abs": 0.0
+   }
+  ],
+  "ct_embed_control_open": {
+   "1234": {
+    "hifi3d": {
+     "dev": "experiments/runs/massive_release/release_open_dgcnn_geom/dev_eval_native/embed/form_hifi/data_328f2bfc1a/scale_v3factorizedreleaseopendgcnngeomfulle230_embed/zs_zeroshot/embeddings.npz",
+     "n": 100,
+     "failed": 0,
+     "max_abs": 0.011520475149154663,
+     "median_abs": 0.0036275163292884827,
+     "max_rel_l2": 0.008660700554544815
+    },
+    "facescape": {
+     "dev": "experiments/runs/massive_release/release_open_dgcnn_geom/dev_eval_native/embed/form_devfs/data_aca84a16c6/scale_v3factorizedreleaseopendgcnngeomfulle230_embed/zs_zeroshot/embeddings.npz",
+     "n": 100,
+     "failed": 0,
+     "max_abs": 0.01118093729019165,
+     "median_abs": 0.004444066435098648,
+     "max_rel_l2": 0.00890209420171122
+    },
+    "faceverse": {
+     "dev": "experiments/runs/massive_release/release_open_dgcnn_geom/dev_eval_native/embed/embed/data_184ec4171e/scale_v3factorizedreleaseopendgcnngeomfulle230_embed/zs_zeroshot/embeddings.npz",
+     "n": 100,
+     "failed": 0,
+     "max_abs": 0.02260813140310347,
+     "median_abs": 0.007143065333366394,
+     "max_rel_l2": 0.017850776441073593
+    }
+   },
+   "2345": {
+    "hifi3d": {
+     "dev": "experiments/runs/massive_release/release_open_dgcnn_geom_s2345/dev_eval_native/embed/form_hifi/data_328f2bfc1a/scale_v3factorizedreleaseopendgcnngeoms2345fulle230_embed/zs_zeroshot/embeddings.npz",
+     "n": 100,
+     "failed": 0,
+     "max_abs": 0.009695082902908325,
+     "median_abs": 0.003273695707321167,
+     "max_rel_l2": 0.007489395918930458
+    },
+    "facescape": {
+     "dev": "experiments/runs/massive_release/release_open_dgcnn_geom_s2345/dev_eval_native/embed/form_devfs/data_aca84a16c6/scale_v3factorizedreleaseopendgcnngeoms2345fulle230_embed/zs_zeroshot/embeddings.npz",
+     "n": 100,
+     "failed": 0,
+     "max_abs": 0.017136722803115845,
+     "median_abs": 0.004741474986076355,
+     "max_rel_l2": 0.012138956221744764
+    },
+    "faceverse": {
+     "dev": "experiments/runs/massive_release/release_open_dgcnn_geom_s2345/dev_eval_native/embed/embed/data_184ec4171e/scale_v3factorizedreleaseopendgcnngeoms2345fulle230_embed/zs_zeroshot/embeddings.npz",
+     "n": 100,
+     "failed": 0,
+     "max_abs": 0.013387143611907959,
+     "median_abs": 0.007298126816749573,
+     "max_rel_l2": 0.009320243444907983
+    }
+   }
+  }
+ },
+ "cells": {
+  "FORMA-DGCNN": {
+   "per_seed": {
+    "1234": {
+     "xdisc_fr|hifi3d": {
+      "same": 0.7562394917538653,
+      "diff": 0.7381188104643858,
+      "delta": -0.0181206812894795,
+      "lo": -0.0226475716555668,
+      "hi": -0.0145605139525398
+     },
+     "xdisc_sr|hifi3d": {
+      "same": 0.6490986846473891,
+      "diff": 0.638565802190049,
+      "delta": -0.01053288245734,
+      "lo": -0.0143852949965648,
+      "hi": -0.0073626366919672
+     },
+     "rs_xdisc_spearman|hifi3d": {
+      "median": 0.9788200371057512,
+      "lo": 0.9715139146567716,
+      "hi": 0.9827767470624614
+     },
+     "rs_xdisc_overlap10|hifi3d": {
+      "median": 0.79,
+      "lo": 0.7700000000000001,
+      "hi": 0.8100000000000002
+     },
+     "xdisc_fr|facescape": {
+      "same": 0.7320071856555438,
+      "diff": 0.5939017590474474,
+      "delta": -0.1381054266080964,
+      "lo": -0.1664023723840533,
+      "hi": -0.1145595061626053
+     },
+     "xdisc_sr|facescape": {
+      "same": 0.8153991307689162,
+      "diff": 0.6463194784446461,
+      "delta": -0.1690796523242701,
+      "lo": -0.2002048917717447,
+      "hi": -0.1406041004204292
+     },
+     "rs_xdisc_spearman|facescape": {
+      "median": 0.9245355596784168,
+      "lo": 0.9206542980828694,
+      "hi": 0.9361187384044524
+     },
+     "rs_xdisc_overlap10|facescape": {
+      "median": 0.6950000000000001,
+      "lo": 0.6699999999999999,
+      "hi": 0.7100000000000001
+     },
+     "xdisc_fr|faceverse": {
+      "same": 0.3300171876263655,
+      "diff": 0.3288043373280858,
+      "delta": -0.0012128502982796,
+      "lo": -0.0081885056772161,
+      "hi": 0.0059171708403394
+     },
+     "xdisc_sr|faceverse": {
+      "same": 0.3225184387268064,
+      "diff": 0.3232378690652067,
+      "delta": 0.0007194303384002,
+      "lo": -0.0064733336868196,
+      "hi": 0.0083159631121215
+     },
+     "rs_xdisc_spearman|faceverse": {
+      "median": 0.8309740259740259,
+      "lo": 0.7983945578231293,
+      "hi": 0.860726035868893
+     },
+     "rs_xdisc_overlap10|faceverse": {
+      "median": 0.5799999999999998,
+      "lo": 0.5400000000000001,
+      "hi": 0.6
+     },
+     "xdisc_fr|faceverse_neutral": {
+      "same": 0.4190915574556398,
+      "diff": 0.4153375942297991,
+      "delta": -0.0037539632258407,
+      "lo": -0.0061993286589508,
+      "hi": -0.0014957238550222
+     },
+     "xdisc_sr|faceverse_neutral": {
+      "same": 0.4323172604110893,
+      "diff": 0.4267541919042128,
+      "delta": -0.0055630685068764,
+      "lo": -0.0086110600460194,
+      "hi": -0.0026421475490563
+     },
+     "rs_xdisc_spearman|faceverse_neutral": {
+      "median": 0.9712900432900432,
+      "lo": 0.968351267779839,
+      "hi": 0.9755460729746444
+     },
+     "rs_xdisc_overlap10|faceverse_neutral": {
+      "median": 0.8300000000000003,
+      "lo": 0.8200000000000001,
+      "hi": 0.85
+     },
+     "xtemplate_fr|hifi3d": {
+      "same": 0.770318476682996,
+      "cross": 0.7612563365671124,
+      "delta": -0.0090621401158835,
+      "lo": -0.0124607482214703,
+      "hi": -0.0063577643807149,
+      "n_cross": 204934,
+      "n_same": 29211
+     },
+     "rs_xtemplate_spearman|hifi3d": {
+      "median": 0.9716558785130216,
+      "lo": 0.9630088641517208,
+      "hi": 0.9773756613756612
+     },
+     "rs_xtemplate_overlap10|hifi3d": {
+      "median": 0.7911111111111109,
+      "lo": 0.7711111111111107,
+      "hi": 0.811111111111111
+     },
+     "rs_xtemplate_unseen_spearman|hifi3d": {
+      "median": 0.9686799769998703,
+      "lo": 0.962236218196435,
+      "hi": 0.9745784948251274
+     },
+     "xtemplate_fr|facescape": {
+      "same": 0.7991397837385974,
+      "cross": 0.774425707791926,
+      "delta": -0.0247140759466714,
+      "lo": -0.0327527700066666,
+      "hi": -0.0174183446988436,
+      "n_cross": 161568,
+      "n_same": 24981
+     },
+     "rs_xtemplate_spearman|facescape": {
+      "median": 0.9443020584857318,
+      "lo": 0.9358538740171396,
+      "hi": 0.9517817632103344
+     },
+     "rs_xtemplate_overlap10|facescape": {
+      "median": 0.7249999999999999,
+      "lo": 0.6972222222222222,
+      "hi": 0.7357142857142855
+     },
+     "rs_xtemplate_unseen_spearman|facescape": {
+      "median": 0.9395826780928821,
+      "lo": 0.9253597196454341,
+      "hi": 0.9457435580292723
+     },
+     "xtemplate_fr|faceverse": {
+      "same": 0.4481855321470887,
+      "cross": 0.4356297684578754,
+      "delta": -0.0125557636892133,
+      "lo": -0.0214846746970275,
+      "hi": -0.0038806024264405,
+      "n_cross": 132171,
+      "n_same": 21440
+     },
+     "rs_xtemplate_spearman|faceverse": {
+      "median": 0.9491711576405456,
+      "lo": 0.9400789233442296,
+      "hi": 0.957070412580616
+     },
+     "rs_xtemplate_overlap10|faceverse": {
+      "median": 0.7642857142857137,
+      "lo": 0.7380952380952382,
+      "hi": 0.7809523809523811
+     },
+     "rs_xtemplate_unseen_spearman|faceverse": {
+      "median": 0.9542010341286234,
+      "lo": 0.9455960143195046,
+      "hi": 0.9610276692081627
+     }
+    },
+    "2345": {
+     "xdisc_fr|hifi3d": {
+      "same": 0.7155756706533701,
+      "diff": 0.7002415720099785,
+      "delta": -0.0153340986433916,
+      "lo": -0.0190143626410311,
+      "hi": -0.012266263777053
+     },
+     "xdisc_sr|hifi3d": {
+      "same": 0.633420592510516,
+      "diff": 0.6169677161590794,
+      "delta": -0.0164528763514365,
+      "lo": -0.0221997746681357,
+      "hi": -0.0120624880777842
+     },
+     "rs_xdisc_spearman|hifi3d": {
+      "median": 0.9775293753865182,
+      "lo": 0.9704774273345702,
+      "hi": 0.9822906617192332
+     },
+     "rs_xdisc_overlap10|hifi3d": {
+      "median": 0.78,
+      "lo": 0.76,
+      "hi": 0.8099999999999999
+     },
+     "xdisc_fr|facescape": {
+      "same": 0.6803763656681583,
+      "diff": 0.5152717004200879,
+      "delta": -0.1651046652480704,
+      "lo": -0.1929641824915401,
+      "hi": -0.1406049943127543
+     },
+     "xdisc_sr|facescape": {
+      "same": 0.7746983311191096,
+      "diff": 0.635609119986614,
+      "delta": -0.1390892111324956,
+      "lo": -0.1672595782012563,
+      "hi": -0.1146907332043045
+     },
+     "rs_xdisc_spearman|facescape": {
+      "median": 0.8938095238095238,
+      "lo": 0.8710055658627087,
+      "hi": 0.9048113790970934
+     },
+     "rs_xdisc_overlap10|facescape": {
+      "median": 0.6400000000000002,
+      "lo": 0.6100000000000001,
+      "hi": 0.67
+     },
+     "xdisc_fr|faceverse": {
+      "same": 0.3077704290687115,
+      "diff": 0.3073469353078955,
+      "delta": -0.0004234937608159,
+      "lo": -0.0074124516576374,
+      "hi": 0.0060402112996989
+     },
+     "xdisc_sr|faceverse": {
+      "same": 0.3070598044643695,
+      "diff": 0.3090679206108161,
+      "delta": 0.0020081161464465,
+      "lo": -0.0050729113387133,
+      "hi": 0.0085613866496791
+     },
+     "rs_xdisc_spearman|faceverse": {
+      "median": 0.8375405071119357,
+      "lo": 0.8126048237476811,
+      "hi": 0.8558565244279531
+     },
+     "rs_xdisc_overlap10|faceverse": {
+      "median": 0.5650000000000001,
+      "lo": 0.54,
+      "hi": 0.6199999999999999
+     },
+     "xdisc_fr|faceverse_neutral": {
+      "same": 0.368947023114016,
+      "diff": 0.3654549350668604,
+      "delta": -0.0034920880471555,
+      "lo": -0.0061472474918429,
+      "hi": -0.0008692168673852
+     },
+     "xdisc_sr|faceverse_neutral": {
+      "same": 0.3909550323743895,
+      "diff": 0.3862604224095019,
+      "delta": -0.0046946099648875,
+      "lo": -0.0076910508909925,
+      "hi": -0.0016905909028912
+     },
+     "rs_xdisc_spearman|faceverse_neutral": {
+      "median": 0.9694965986394558,
+      "lo": 0.9666493506493504,
+      "hi": 0.975952999381571
+     },
+     "rs_xdisc_overlap10|faceverse_neutral": {
+      "median": 0.8400000000000001,
+      "lo": 0.8200000000000001,
+      "hi": 0.86
+     },
+     "xtemplate_fr|hifi3d": {
+      "same": 0.7592273345809752,
+      "cross": 0.7497000681430813,
+      "delta": -0.0095272664378939,
+      "lo": -0.0131768297510347,
+      "hi": -0.0064470909184496,
+      "n_cross": 204934,
+      "n_same": 29211
+     },
+     "rs_xtemplate_spearman|hifi3d": {
+      "median": 0.9687716622002336,
+      "lo": 0.9582887377173092,
+      "hi": 0.9744726173297598
+     },
+     "rs_xtemplate_overlap10|hifi3d": {
+      "median": 0.7933333333333328,
+      "lo": 0.7511111111111107,
+      "hi": 0.7999999999999995
+     },
+     "rs_xtemplate_unseen_spearman|hifi3d": {
+      "median": 0.9626150873512291,
+      "lo": 0.9479497023813198,
+      "hi": 0.9710287230142695
+     },
+     "xtemplate_fr|facescape": {
+      "same": 0.7889870074660801,
+      "cross": 0.7633782332576874,
+      "delta": -0.0256087742083926,
+      "lo": -0.0357684047587166,
+      "hi": -0.0165139028092609,
+      "n_cross": 161568,
+      "n_same": 24981
+     },
+     "rs_xtemplate_spearman|facescape": {
+      "median": 0.9397087836577632,
+      "lo": 0.9310279667422524,
+      "hi": 0.94398710133404
+     },
+     "rs_xtemplate_overlap10|facescape": {
+      "median": 0.7196428571428575,
+      "lo": 0.6963392857142858,
+      "hi": 0.7357142857142859
+     },
+     "rs_xtemplate_unseen_spearman|facescape": {
+      "median": 0.9273449951409136,
+      "lo": 0.9136211090496804,
+      "hi": 0.9345850340136054
+     },
+     "xtemplate_fr|faceverse": {
+      "same": 0.4538041900067971,
+      "cross": 0.4392260860859922,
+      "delta": -0.0145781039208049,
+      "lo": -0.0243193585595918,
+      "hi": -0.0051331290236167,
+      "n_cross": 132171,
+      "n_same": 21440
+     },
+     "rs_xtemplate_spearman|faceverse": {
+      "median": 0.9471476426068264,
+      "lo": 0.9410800424065736,
+      "hi": 0.9581831433872248
+     },
+     "rs_xtemplate_overlap10|faceverse": {
+      "median": 0.7714285714285712,
+      "lo": 0.75,
+      "hi": 0.7857142857142856
+     },
+     "rs_xtemplate_unseen_spearman|faceverse": {
+      "median": 0.9527964499381384,
+      "lo": 0.9399020228041558,
+      "hi": 0.9555655781325474
+     }
+    },
+    "3456": {
+     "xdisc_fr|hifi3d": {
+      "same": 0.7126755885663036,
+      "diff": 0.7008085590966597,
+      "delta": -0.0118670294696439,
+      "lo": -0.0150380164847129,
+      "hi": -0.0092388231390345
+     },
+     "xdisc_sr|hifi3d": {
+      "same": 0.6364374660291615,
+      "diff": 0.6252940479829285,
+      "delta": -0.0111434180462329,
+      "lo": -0.0149612663358488,
+      "hi": -0.0074613477764033
+     },
+     "rs_xdisc_spearman|hifi3d": {
+      "median": 0.9806017316017316,
+      "lo": 0.9748707482993196,
+      "hi": 0.983586889301175
+     },
+     "rs_xdisc_overlap10|hifi3d": {
+      "median": 0.8000000000000002,
+      "lo": 0.7800000000000001,
+      "hi": 0.8200000000000001
+     },
+     "xdisc_fr|facescape": {
+      "same": 0.719694626516339,
+      "diff": 0.5645072743722132,
+      "delta": -0.1551873521441258,
+      "lo": -0.1855859894495571,
+      "hi": -0.1317955693573249
+     },
+     "xdisc_sr|facescape": {
+      "same": 0.811393471781222,
+      "diff": 0.6891344026764618,
+      "delta": -0.1222590691047602,
+      "lo": -0.1471073873765827,
+      "hi": -0.1023860001354684
+     },
+     "rs_xdisc_spearman|facescape": {
+      "median": 0.8841440940012368,
+      "lo": 0.8643290043290044,
+      "hi": 0.8955020098948671
+     },
+     "rs_xdisc_overlap10|facescape": {
+      "median": 0.6500000000000001,
+      "lo": 0.6200000000000002,
+      "hi": 0.6699999999999999
+     },
+     "xdisc_fr|faceverse": {
+      "same": 0.3292559234136306,
+      "diff": 0.3299585428440822,
+      "delta": 0.0007026194304516,
+      "lo": -0.0055220227777679,
+      "hi": 0.0065120008517282
+     },
+     "xdisc_sr|faceverse": {
+      "same": 0.3153962864907811,
+      "diff": 0.3180219547588804,
+      "delta": 0.0026256682680993,
+      "lo": -0.0039139066309311,
+      "hi": 0.0088986524256558
+     },
+     "rs_xdisc_spearman|faceverse": {
+      "median": 0.8692696351267779,
+      "lo": 0.8301249226963513,
+      "hi": 0.8813953308596164
+     },
+     "rs_xdisc_overlap10|faceverse": {
+      "median": 0.5999999999999999,
+      "lo": 0.57,
+      "hi": 0.6399999999999999
+     },
+     "xdisc_fr|faceverse_neutral": {
+      "same": 0.4003887473680008,
+      "diff": 0.4000003100098075,
+      "delta": -0.0003884373581932,
+      "lo": -0.0022714981516581,
+      "hi": 0.0015768406718069
+     },
+     "xdisc_sr|faceverse_neutral": {
+      "same": 0.419950982092186,
+      "diff": 0.4183733310987905,
+      "delta": -0.0015776509933954,
+      "lo": -0.0038614457149368,
+      "hi": 0.00062145709822
+     },
+     "rs_xdisc_spearman|faceverse_neutral": {
+      "median": 0.977808905380334,
+      "lo": 0.9754557823129252,
+      "hi": 0.979960420531849
+     },
+     "rs_xdisc_overlap10|faceverse_neutral": {
+      "median": 0.8400000000000003,
+      "lo": 0.8099999999999999,
+      "hi": 0.8600000000000001
+     },
+     "xtemplate_fr|hifi3d": {
+      "same": 0.7508664436250947,
+      "cross": 0.742700866964808,
+      "delta": -0.0081655766602867,
+      "lo": -0.0116628937653594,
+      "hi": -0.0048140663325086,
+      "n_cross": 204934,
+      "n_same": 29211
+     },
+     "rs_xtemplate_spearman|hifi3d": {
+      "median": 0.9677825877825876,
+      "lo": 0.9614333814333812,
+      "hi": 0.9724713117570258
+     },
+     "rs_xtemplate_overlap10|hifi3d": {
+      "median": 0.7877777777777775,
+      "lo": 0.7666666666666667,
+      "hi": 0.7999999999999995
+     },
+     "rs_xtemplate_unseen_spearman|hifi3d": {
+      "median": 0.9663666546074334,
+      "lo": 0.9581852376373832,
+      "hi": 0.970617304339603
+     },
+     "xtemplate_fr|facescape": {
+      "same": 0.7999250177634866,
+      "cross": 0.7871294815251516,
+      "delta": -0.0127955362383349,
+      "lo": -0.0202372607167717,
+      "hi": -0.0064684905876698,
+      "n_cross": 161568,
+      "n_same": 24981
+     },
+     "rs_xtemplate_spearman|facescape": {
+      "median": 0.9411098595282268,
+      "lo": 0.933718477289906,
+      "hi": 0.9513680537149928
+     },
+     "rs_xtemplate_overlap10|facescape": {
+      "median": 0.728174603174603,
+      "lo": 0.6972222222222225,
+      "hi": 0.7499999999999999
+     },
+     "rs_xtemplate_unseen_spearman|facescape": {
+      "median": 0.9301685955767588,
+      "lo": 0.9222824159967015,
+      "hi": 0.9396165739022881
+     },
+     "xtemplate_fr|faceverse": {
+      "same": 0.4267944436016312,
+      "cross": 0.4050359017696948,
+      "delta": -0.0217585418319364,
+      "lo": -0.0311877867358856,
+      "hi": -0.0117049334372044,
+      "n_cross": 132171,
+      "n_same": 21440
+     },
+     "rs_xtemplate_spearman|faceverse": {
+      "median": 0.9474896928468356,
+      "lo": 0.9357569867773952,
+      "hi": 0.9528097299525868
+     },
+     "rs_xtemplate_overlap10|faceverse": {
+      "median": 0.7696428571428571,
+      "lo": 0.7416071428571425,
+      "hi": 0.7866666666666666
+     },
+     "rs_xtemplate_unseen_spearman|faceverse": {
+      "median": 0.943557740191913,
+      "lo": 0.9330785494109417,
+      "hi": 0.9506152796638803
+     }
+    }
+   },
+   "mean": {
+    "xdisc_fr|hifi3d": {
+     "delta": -0.015107269800838355,
+     "lo": -0.01861795585506234,
+     "hi": -0.012291352461082358,
+     "same": 0.7281635836578464,
+     "diff": 0.713056313857008
+    },
+    "xdisc_sr|hifi3d": {
+     "delta": -0.012709725618336535,
+     "lo": -0.01666168999441674,
+     "hi": -0.009488770947435247,
+     "same": 0.6396522477290222,
+     "diff": 0.6269425221106856
+    },
+    "rs_xdisc_spearman|hifi3d": {
+     "median": 0.9789837146980004,
+     "lo": 0.973492032570604,
+     "hi": 0.9821891671820243
+    },
+    "rs_xdisc_overlap10|hifi3d": {
+     "median": 0.79,
+     "lo": 0.7766666666666667,
+     "hi": 0.8099999999999999
+    },
+    "xdisc_fr|facescape": {
+     "delta": -0.15279914800009756,
+     "lo": -0.17988797972717088,
+     "hi": -0.1300050956315536,
+     "same": 0.7106927259466803,
+     "diff": 0.5578935779465829
+    },
+    "xdisc_sr|facescape": {
+     "delta": -0.14347597752050867,
+     "lo": -0.1703024027667982,
+     "hi": -0.12035679310165925,
+     "same": 0.8004969778897492,
+     "diff": 0.6570210003692406
+    },
+    "rs_xdisc_spearman|facescape": {
+     "median": 0.9008297258297259,
+     "lo": 0.8882302308802309,
+     "hi": 0.9098521748093176
+    },
+    "rs_xdisc_overlap10|facescape": {
+     "median": 0.6616666666666668,
+     "lo": 0.6433333333333332,
+     "hi": 0.6766666666666667
+    },
+    "xdisc_fr|faceverse": {
+     "delta": -0.0003112415428813131,
+     "lo": -0.006153182568604227,
+     "hi": 0.005598770305385223,
+     "same": 0.32234784670290256,
+     "diff": 0.32203660516002114
+    },
+    "xdisc_sr|faceverse": {
+     "delta": 0.0017844049176487335,
+     "lo": -0.0049089166319326635,
+     "hi": 0.008298774795997728,
+     "same": 0.31499150989398567,
+     "diff": 0.3167759148116344
+    },
+    "rs_xdisc_spearman|faceverse": {
+     "median": 0.8459280560709131,
+     "lo": 0.8197178829107401,
+     "hi": 0.8638040610183468
+    },
+    "rs_xdisc_overlap10|faceverse": {
+     "median": 0.5816666666666667,
+     "lo": 0.5533333333333333,
+     "hi": 0.6100833333333332
+    },
+    "xdisc_fr|faceverse_neutral": {
+     "delta": -0.0025448295437298465,
+     "lo": -0.004471140614756654,
+     "hi": -0.0007607583623001778,
+     "same": 0.3961424426458855,
+     "diff": 0.3935976131021557
+    },
+    "xdisc_sr|faceverse_neutral": {
+     "delta": -0.003945109821719843,
+     "lo": -0.006317172829596849,
+     "hi": -0.0016522629349674668,
+     "same": 0.41440775829255494,
+     "diff": 0.4104626484708351
+    },
+    "rs_xdisc_spearman|faceverse_neutral": {
+     "median": 0.9728651824366109,
+     "lo": 0.9709339311482168,
+     "hi": 0.9761678829107401
+    },
+    "rs_xdisc_overlap10|faceverse_neutral": {
+     "median": 0.8366666666666669,
+     "lo": 0.82,
+     "hi": 0.85
+    },
+    "xtemplate_fr|hifi3d": {
+     "delta": -0.008918327738021406,
+     "lo": -0.0118776695463575,
+     "hi": -0.0062804787277121014,
+     "same": 0.7601374182963553,
+     "cross": 0.7512190905583339
+    },
+    "rs_xtemplate_spearman|hifi3d": {
+     "median": 0.9694033761652809,
+     "lo": 0.9613343548867359,
+     "hi": 0.9740630356856546
+    },
+    "rs_xtemplate_overlap10|hifi3d": {
+     "median": 0.7907407407407403,
+     "lo": 0.7666666666666663,
+     "hi": 0.8007499999999999
+    },
+    "rs_xtemplate_unseen_spearman|hifi3d": {
+     "median": 0.9658872396528443,
+     "lo": 0.9584078071881409,
+     "hi": 0.9715503166688686
+    },
+    "xtemplate_fr|facescape": {
+     "delta": -0.02103946213113302,
+     "lo": -0.02894506126660009,
+     "hi": -0.014125101091439963,
+     "same": 0.7960172696560547,
+     "cross": 0.7749778075249217
+    },
+    "rs_xtemplate_spearman|facescape": {
+     "median": 0.9417069005572406,
+     "lo": 0.9350930780922276,
+     "hi": 0.9481322669519948
+    },
+    "rs_xtemplate_overlap10|facescape": {
+     "median": 0.7242724867724868,
+     "lo": 0.7009027777777779,
+     "hi": 0.7369047619047618
+    },
+    "rs_xtemplate_unseen_spearman|facescape": {
+     "median": 0.9323654229368515,
+     "lo": 0.9216709549331997,
+     "hi": 0.9386250822118166
+    },
+    "xtemplate_fr|faceverse": {
+     "delta": -0.016297469813984927,
+     "lo": -0.024328465823044113,
+     "hi": -0.008078111224533962,
+     "same": 0.44292805525183904,
+     "cross": 0.4266305854378541
+    },
+    "rs_xtemplate_spearman|faceverse": {
+     "median": 0.9479361643647358,
+     "lo": 0.9406563766920909,
+     "hi": 0.955013380893483
+    },
+    "rs_xtemplate_overlap10|faceverse": {
+     "median": 0.7684523809523807,
+     "lo": 0.7503869047619047,
+     "hi": 0.780079365079365
+    },
+    "rs_xtemplate_unseen_spearman|faceverse": {
+     "median": 0.9501850747528916,
+     "lo": 0.941002659103245,
+     "hi": 0.954978323587576
+    }
+   },
+   "main_table_12": [
+    -0.015107269800838355,
+    -0.15279914800009756,
+    -0.0025448295437298465,
+    0.9789837146980004,
+    0.9008297258297259,
+    0.9728651824366109,
+    -0.008918327738021406,
+    -0.02103946213113302,
+    -0.016297469813984927,
+    0.9694033761652809,
+    0.9417069005572406,
+    0.9479361643647358
+   ]
+  },
+  "FORMA-DGCNN-Open": {
+   "per_seed": {
+    "1234": {
+     "xdisc_fr|hifi3d": {
+      "same": 0.81760193403895,
+      "diff": 0.8055188938984899,
+      "delta": -0.0120830401404601,
+      "lo": -0.0162125266234518,
+      "hi": -0.0087815393336508
+     },
+     "xdisc_sr|hifi3d": {
+      "same": 0.6450902198565414,
+      "diff": 0.6341018141351477,
+      "delta": -0.0109884057213937,
+      "lo": -0.0150583527764973,
+      "hi": -0.0071076090898014
+     },
+     "rs_xdisc_spearman|hifi3d": {
+      "median": 0.9757897340754482,
+      "lo": 0.9717951762523191,
+      "hi": 0.9813877551020406
+     },
+     "rs_xdisc_overlap10|hifi3d": {
+      "median": 0.8000000000000002,
+      "lo": 0.7700000000000001,
+      "hi": 0.8100000000000002
+     },
+     "xdisc_fr|facescape": {
+      "same": 0.7941189587947379,
+      "diff": 0.7228678062225385,
+      "delta": -0.0712511525721993,
+      "lo": -0.0884488540477995,
+      "hi": -0.0555937079902102
+     },
+     "xdisc_sr|facescape": {
+      "same": 0.8419182722695038,
+      "diff": 0.7655117952525258,
+      "delta": -0.076406477016978,
+      "lo": -0.0978565148459086,
+      "hi": -0.0571025905243606
+     },
+     "rs_xdisc_spearman|facescape": {
+      "median": 0.939269635126778,
+      "lo": 0.9256870748299318,
+      "hi": 0.9452801484230058
+     },
+     "rs_xdisc_overlap10|facescape": {
+      "median": 0.71,
+      "lo": 0.68,
+      "hi": 0.7299999999999999
+     },
+     "xdisc_fr|faceverse": {
+      "same": 0.3695750207404815,
+      "diff": 0.370238810772707,
+      "delta": 0.0006637900322254,
+      "lo": -0.0067854371523556,
+      "hi": 0.0074236325797462
+     },
+     "xdisc_sr|faceverse": {
+      "same": 0.3839046964277819,
+      "diff": 0.3875818934550223,
+      "delta": 0.0036771970272403,
+      "lo": -0.0037824212996474,
+      "hi": 0.0110021052505568
+     },
+     "rs_xdisc_spearman|faceverse": {
+      "median": 0.8262789115646259,
+      "lo": 0.7987111935683363,
+      "hi": 0.8537118119975263
+     },
+     "rs_xdisc_overlap10|faceverse": {
+      "median": 0.555,
+      "lo": 0.53,
+      "hi": 0.6
+     },
+     "xdisc_fr|faceverse_neutral": {
+      "same": 0.4854846507965928,
+      "diff": 0.4832393216520418,
+      "delta": -0.002245329144551,
+      "lo": -0.0045463991940559,
+      "hi": 0.0002770987823196
+     },
+     "xdisc_sr|faceverse_neutral": {
+      "same": 0.5153136796930529,
+      "diff": 0.5136658344893296,
+      "delta": -0.0016478452037232,
+      "lo": -0.0045663293744055,
+      "hi": 0.0013284257284856
+     },
+     "rs_xdisc_spearman|faceverse_neutral": {
+      "median": 0.968504638218924,
+      "lo": 0.962938775510204,
+      "hi": 0.9708942486085343
+     },
+     "rs_xdisc_overlap10|faceverse_neutral": {
+      "median": 0.8100000000000002,
+      "lo": 0.8000000000000002,
+      "hi": 0.8300000000000003
+     },
+     "xtemplate_fr|hifi3d": {
+      "same": 0.8423491204727207,
+      "cross": 0.8354347042449971,
+      "delta": -0.0069144162277235,
+      "lo": -0.0103534569311252,
+      "hi": -0.0040959254013841,
+      "n_cross": 204934,
+      "n_same": 29211
+     },
+     "rs_xtemplate_spearman|hifi3d": {
+      "median": 0.9740830069401498,
+      "lo": 0.9668403765546624,
+      "hi": 0.9784800384800384
+     },
+     "rs_xtemplate_overlap10|hifi3d": {
+      "median": 0.793333333333333,
+      "lo": 0.7755555555555553,
+      "hi": 0.8177777777777776
+     },
+     "rs_xtemplate_unseen_spearman|hifi3d": {
+      "median": 0.9721978678599152,
+      "lo": 0.9660033913304198,
+      "hi": 0.9752895709447126
+     },
+     "xtemplate_fr|facescape": {
+      "same": 0.8699935962836327,
+      "cross": 0.8523698361328141,
+      "delta": -0.0176237601508185,
+      "lo": -0.0235437528975105,
+      "hi": -0.0122034062607023,
+      "n_cross": 161568,
+      "n_same": 24981
+     },
+     "rs_xtemplate_spearman|facescape": {
+      "median": 0.9501692581794624,
+      "lo": 0.9458771387342814,
+      "hi": 0.9596386606590692
+     },
+     "rs_xtemplate_overlap10|facescape": {
+      "median": 0.7250000000000001,
+      "lo": 0.7035714285714288,
+      "hi": 0.7392857142857142
+     },
+     "rs_xtemplate_unseen_spearman|facescape": {
+      "median": 0.9458392673086551,
+      "lo": 0.9362226345083489,
+      "hi": 0.9549193980622551
+     },
+     "xtemplate_fr|faceverse": {
+      "same": 0.4746917006051355,
+      "cross": 0.4688598942117749,
+      "delta": -0.0058318063933606,
+      "lo": -0.0147619524667564,
+      "hi": 0.0028002515981172,
+      "n_cross": 132171,
+      "n_same": 21440
+     },
+     "rs_xtemplate_spearman|faceverse": {
+      "median": 0.959627396413111,
+      "lo": 0.9541107871720116,
+      "hi": 0.9659395706334478
+     },
+     "rs_xtemplate_overlap10|faceverse": {
+      "median": 0.8017857142857141,
+      "lo": 0.7819940476190473,
+      "hi": 0.8107142857142853
+     },
+     "rs_xtemplate_unseen_spearman|faceverse": {
+      "median": 0.9576509029610927,
+      "lo": 0.947717250349062,
+      "hi": 0.9641267329427731
+     },
+     "xtemplate_own_unseen_fr|hifi3d": {
+      "same": 0.8461442106146628,
+      "cross": 0.8366101078271216,
+      "delta": -0.0095341027875411,
+      "lo": -0.0131191013525202,
+      "hi": -0.0066394404166486
+     },
+     "xtemplate_own_unseen_fr|facescape": {
+      "same": 0.8712854928382493,
+      "cross": 0.8517615785957734,
+      "delta": -0.0195239142424759,
+      "lo": -0.0259035658360019,
+      "hi": -0.0141156625434616
+     },
+     "xtemplate_own_unseen_fr|faceverse": {
+      "same": 0.4733240998686607,
+      "cross": 0.4703944005943095,
+      "delta": -0.0029296992743512,
+      "lo": -0.0101985296339793,
+      "hi": 0.0039080071423181
+     }
+    },
+    "2345": {
+     "xdisc_fr|hifi3d": {
+      "same": 0.8183490378677125,
+      "diff": 0.8076605492320534,
+      "delta": -0.010688488635659,
+      "lo": -0.0141895699119988,
+      "hi": -0.0081756438426862
+     },
+     "xdisc_sr|hifi3d": {
+      "same": 0.6526062120662108,
+      "diff": 0.6412719890172167,
+      "delta": -0.0113342230489941,
+      "lo": -0.0151117027273411,
+      "hi": -0.007809714777511
+     },
+     "rs_xdisc_spearman|hifi3d": {
+      "median": 0.9783265306122448,
+      "lo": 0.9698033395176252,
+      "hi": 0.982105132962276
+     },
+     "rs_xdisc_overlap10|hifi3d": {
+      "median": 0.8100000000000002,
+      "lo": 0.7899999999999999,
+      "hi": 0.8399999999999999
+     },
+     "xdisc_fr|facescape": {
+      "same": 0.7980582167437478,
+      "diff": 0.7160453783707768,
+      "delta": -0.082012838372971,
+      "lo": -0.0980893671109256,
+      "hi": -0.0683425326803921
+     },
+     "xdisc_sr|facescape": {
+      "same": 0.858871907438288,
+      "diff": 0.7508770571416405,
+      "delta": -0.1079948502966474,
+      "lo": -0.1301502996767924,
+      "hi": -0.0885425097000481
+     },
+     "rs_xdisc_spearman|facescape": {
+      "median": 0.9310636982065552,
+      "lo": 0.9213729128014844,
+      "hi": 0.941590599876314
+     },
+     "rs_xdisc_overlap10|facescape": {
+      "median": 0.7100000000000001,
+      "lo": 0.6900000000000001,
+      "hi": 0.7399999999999999
+     },
+     "xdisc_fr|faceverse": {
+      "same": 0.3394020489388717,
+      "diff": 0.3396654589255616,
+      "delta": 0.0002634099866898,
+      "lo": -0.0061269375729722,
+      "hi": 0.0066517814182766
+     },
+     "xdisc_sr|faceverse": {
+      "same": 0.3689205505943925,
+      "diff": 0.3715032161404036,
+      "delta": 0.0025826655460111,
+      "lo": -0.0037908118454355,
+      "hi": 0.0090835246481256
+     },
+     "rs_xdisc_spearman|faceverse": {
+      "median": 0.8416413110698826,
+      "lo": 0.7909016697588126,
+      "hi": 0.8633333333333333
+     },
+     "rs_xdisc_overlap10|faceverse": {
+      "median": 0.5599999999999998,
+      "lo": 0.53,
+      "hi": 0.5999999999999999
+     },
+     "xdisc_fr|faceverse_neutral": {
+      "same": 0.452885368819667,
+      "diff": 0.4486365460068141,
+      "delta": -0.0042488228128528,
+      "lo": -0.0070219386529335,
+      "hi": -0.001610408158963
+     },
+     "xdisc_sr|faceverse_neutral": {
+      "same": 0.4921155103357684,
+      "diff": 0.4880124570791195,
+      "delta": -0.0041030532566489,
+      "lo": -0.0069529951169177,
+      "hi": -0.0012387840660023
+     },
+     "rs_xdisc_spearman|faceverse_neutral": {
+      "median": 0.9655856524427952,
+      "lo": 0.9594769016697589,
+      "hi": 0.9685850340136052
+     },
+     "rs_xdisc_overlap10|faceverse_neutral": {
+      "median": 0.78,
+      "lo": 0.77,
+      "hi": 0.8
+     },
+     "xtemplate_fr|hifi3d": {
+      "same": 0.8347296458533452,
+      "cross": 0.8280189175256123,
+      "delta": -0.0067107283277328,
+      "lo": -0.0102376415039516,
+      "hi": -0.0035393207005488,
+      "n_cross": 204934,
+      "n_same": 29211
+     },
+     "rs_xtemplate_spearman|hifi3d": {
+      "median": 0.9698627087198516,
+      "lo": 0.961195629767058,
+      "hi": 0.974411598983028
+     },
+     "rs_xtemplate_overlap10|hifi3d": {
+      "median": 0.7777777777777775,
+      "lo": 0.7511111111111114,
+      "hi": 0.7999999999999992
+     },
+     "rs_xtemplate_unseen_spearman|hifi3d": {
+      "median": 0.9652371859375557,
+      "lo": 0.959754808765118,
+      "hi": 0.9724170020072659
+     },
+     "xtemplate_fr|facescape": {
+      "same": 0.8680939489258073,
+      "cross": 0.8500638149823353,
+      "delta": -0.0180301339434719,
+      "lo": -0.0252815783280049,
+      "hi": -0.0112886557518301,
+      "n_cross": 161568,
+      "n_same": 24981
+     },
+     "rs_xtemplate_spearman|facescape": {
+      "median": 0.945338418195561,
+      "lo": 0.9363331566392792,
+      "hi": 0.9508808198604112
+     },
+     "rs_xtemplate_overlap10|facescape": {
+      "median": 0.7232142857142858,
+      "lo": 0.6928571428571431,
+      "hi": 0.7527777777777775
+     },
+     "rs_xtemplate_unseen_spearman|facescape": {
+      "median": 0.9361884147598434,
+      "lo": 0.9302279942279942,
+      "hi": 0.942143475572047
+     },
+     "xtemplate_fr|faceverse": {
+      "same": 0.4790184972616406,
+      "cross": 0.4685206368742792,
+      "delta": -0.0104978603873613,
+      "lo": -0.0183223801537202,
+      "hi": -0.0030471040587788,
+      "n_cross": 132171,
+      "n_same": 21440
+     },
+     "rs_xtemplate_spearman|faceverse": {
+      "median": 0.9544031422092648,
+      "lo": 0.9484731670445956,
+      "hi": 0.9598380304502752
+     },
+     "rs_xtemplate_overlap10|faceverse": {
+      "median": 0.789285714285714,
+      "lo": 0.7642857142857141,
+      "hi": 0.7999999999999996
+     },
+     "rs_xtemplate_unseen_spearman|faceverse": {
+      "median": 0.9525287123284177,
+      "lo": 0.9460315510633486,
+      "hi": 0.9597108325523271
+     },
+     "xtemplate_own_unseen_fr|hifi3d": {
+      "same": 0.8448543899713845,
+      "cross": 0.8335320895740932,
+      "delta": -0.0113223003972913,
+      "lo": -0.0152272530740023,
+      "hi": -0.0082828117043684
+     },
+     "xtemplate_own_unseen_fr|facescape": {
+      "same": 0.8772797319182591,
+      "cross": 0.856940505320881,
+      "delta": -0.0203392265973781,
+      "lo": -0.0278169773251467,
+      "hi": -0.013880769559239
+     },
+     "xtemplate_own_unseen_fr|faceverse": {
+      "same": 0.4821377686853998,
+      "cross": 0.4728022929019087,
+      "delta": -0.0093354757834911,
+      "lo": -0.0156408771248331,
+      "hi": -0.0034089168606321
+     }
+    }
+   },
+   "mean": {
+    "xdisc_fr|hifi3d": {
+     "delta": -0.011385764388059605,
+     "lo": -0.014695383721542629,
+     "hi": -0.008838167627570753,
+     "same": 0.8179754859533312,
+     "diff": 0.8065897215652716
+    },
+    "xdisc_sr|hifi3d": {
+     "delta": -0.01116131438519391,
+     "lo": -0.014502996924732416,
+     "hi": -0.007818174718590813,
+     "same": 0.6488482159613761,
+     "diff": 0.6376869015761821
+    },
+    "rs_xdisc_spearman|hifi3d": {
+     "median": 0.9770581323438465,
+     "lo": 0.9716935064935065,
+     "hi": 0.9815943104514535
+    },
+    "rs_xdisc_overlap10|hifi3d": {
+     "median": 0.8050000000000002,
+     "lo": 0.785,
+     "hi": 0.825
+    },
+    "xdisc_fr|facescape": {
+     "delta": -0.0766319954725852,
+     "lo": -0.09207332745505838,
+     "hi": -0.06239020634901962,
+     "same": 0.7960885877692429,
+     "diff": 0.7194565922966576
+    },
+    "xdisc_sr|facescape": {
+     "delta": -0.09220066365681273,
+     "lo": -0.11323517895949853,
+     "hi": -0.07349690436160367,
+     "same": 0.8503950898538959,
+     "diff": 0.7581944261970832
+    },
+    "rs_xdisc_spearman|facescape": {
+     "median": 0.9351666666666667,
+     "lo": 0.9264478973407545,
+     "hi": 0.9420718614718617
+    },
+    "rs_xdisc_overlap10|facescape": {
+     "median": 0.71,
+     "lo": 0.69,
+     "hi": 0.7299999999999999
+    },
+    "xdisc_fr|faceverse": {
+     "delta": 0.00046360000945766533,
+     "lo": -0.006000279047494067,
+     "hi": 0.006683095962681842,
+     "same": 0.3544885348396766,
+     "diff": 0.3549521348491343
+    },
+    "xdisc_sr|faceverse": {
+     "delta": 0.0031299312866257534,
+     "lo": -0.0035016712809033713,
+     "hi": 0.009814758380378989,
+     "same": 0.3764126235110872,
+     "diff": 0.3795425547977129
+    },
+    "rs_xdisc_spearman|faceverse": {
+     "median": 0.8339601113172542,
+     "lo": 0.8001304885590599,
+     "hi": 0.8565528756957328
+    },
+    "rs_xdisc_overlap10|faceverse": {
+     "median": 0.5574999999999999,
+     "lo": 0.53,
+     "hi": 0.595
+    },
+    "xdisc_fr|faceverse_neutral": {
+     "delta": -0.0032470759787019687,
+     "lo": -0.005476532133367773,
+     "hi": -0.0010081051210647834,
+     "same": 0.46918500980812994,
+     "diff": 0.46593793382942794
+    },
+    "xdisc_sr|faceverse_neutral": {
+     "delta": -0.0028754492301861223,
+     "lo": -0.0054445375630284695,
+     "hi": -0.00013744617876529128,
+     "same": 0.5037145950144106,
+     "diff": 0.5008391457842245
+    },
+    "rs_xdisc_spearman|faceverse_neutral": {
+     "median": 0.9670451453308595,
+     "lo": 0.9622148423005565,
+     "hi": 0.9694504483611626
+    },
+    "rs_xdisc_overlap10|faceverse_neutral": {
+     "median": 0.7950000000000002,
+     "lo": 0.7850000000000001,
+     "hi": 0.81
+    },
+    "xtemplate_fr|hifi3d": {
+     "delta": -0.006812572277728246,
+     "lo": -0.009690869644852617,
+     "hi": -0.00433537018464587,
+     "same": 0.838539383163033,
+     "cross": 0.8317268108853046
+    },
+    "rs_xtemplate_spearman|hifi3d": {
+     "median": 0.9719728578300008,
+     "lo": 0.9652286126571843,
+     "hi": 0.9754392238713671
+    },
+    "rs_xtemplate_overlap10|hifi3d": {
+     "median": 0.7855555555555552,
+     "lo": 0.7666666666666664,
+     "hi": 0.8033333333333327
+    },
+    "rs_xtemplate_unseen_spearman|hifi3d": {
+     "median": 0.9687175268987355,
+     "lo": 0.9637075046976092,
+     "hi": 0.9736620069408137
+    },
+    "xtemplate_fr|facescape": {
+     "delta": -0.01782694704714527,
+     "lo": -0.023752731976462105,
+     "hi": -0.012152849921789754,
+     "same": 0.86904377260472,
+     "cross": 0.8512168255575747
+    },
+    "rs_xtemplate_spearman|facescape": {
+     "median": 0.9477538381875117,
+     "lo": 0.9420578881624799,
+     "hi": 0.9543498530003632
+    },
+    "rs_xtemplate_overlap10|facescape": {
+     "median": 0.724107142857143,
+     "lo": 0.7009821428571428,
+     "hi": 0.7422668650793656
+    },
+    "rs_xtemplate_unseen_spearman|facescape": {
+     "median": 0.9410138410342492,
+     "lo": 0.9342424426480549,
+     "hi": 0.9474372448979592
+    },
+    "xtemplate_fr|faceverse": {
+     "delta": -0.008164833390361032,
+     "lo": -0.015146961059381573,
+     "hi": -0.0013113303793547651,
+     "same": 0.47685509893338807,
+     "cross": 0.46869026554302706
+    },
+    "rs_xtemplate_spearman|faceverse": {
+     "median": 0.9570152693111879,
+     "lo": 0.9514906934996223,
+     "hi": 0.9617863032658952
+    },
+    "rs_xtemplate_overlap10|faceverse": {
+     "median": 0.795535714285714,
+     "lo": 0.7785714285714287,
+     "hi": 0.8023809523809521
+    },
+    "rs_xtemplate_unseen_spearman|faceverse": {
+     "median": 0.9550898076447552,
+     "lo": 0.9471736808829747,
+     "hi": 0.9611766057190315
+    },
+    "xtemplate_own_unseen_fr|hifi3d": {
+     "delta": -0.010428201592416253,
+     "lo": -0.013615143739094874,
+     "hi": -0.007934119918748673,
+     "same": 0.8454993002930237,
+     "cross": 0.8350710987006074
+    },
+    "xtemplate_own_unseen_fr|facescape": {
+     "delta": -0.019931570419927047,
+     "lo": -0.0265448070802256,
+     "hi": -0.014498837354996257,
+     "same": 0.8742826123782542,
+     "cross": 0.8543510419583271
+    },
+    "xtemplate_own_unseen_fr|faceverse": {
+     "delta": -0.006132587528921207,
+     "lo": -0.011896431401924312,
+     "hi": -0.000785643882426107,
+     "same": 0.4777309342770303,
+     "cross": 0.4715983467481091
+    }
+   },
+   "main_table_12": [
+    -0.011385764388059605,
+    -0.0766319954725852,
+    -0.0032470759787019687,
+    0.9770581323438465,
+    0.9351666666666667,
+    0.9670451453308595,
+    -0.006812572277728246,
+    -0.01782694704714527,
+    -0.008164833390361032,
+    0.9719728578300008,
+    0.9477538381875117,
+    0.9570152693111879
+   ]
+  }
+ },
+ "reference_compact_s1": {
+  "hifi3d/common|tutte|ref_fixed": [
+   0.973228612657184,
+   0.9648192812478524,
+   0.979162234590806
+  ],
+  "hifi3d/common|tutte|ref_a": [
+   0.9724986330018912,
+   0.9655895944298766,
+   0.9771967274307364
+  ],
+  "hifi3d/common|unseen:compact_s1234|ref_a": [
+   0.968290747283264,
+   0.9584896264804084,
+   0.9721996427045564
+  ],
+  "facescape/common|tutte|ref_fixed": [
+   0.9592941072532908,
+   0.9521705944282476,
+   0.9630868451276612
+  ],
+  "facescape/common|tutte|ref_a": [
+   0.9529715154460054,
+   0.9480629914303388,
+   0.9577405002405004
+  ],
+  "facescape/common|unseen:compact_s1234|ref_a": [
+   0.9451816120387548,
+   0.941828488971346,
+   0.95114491857349
+  ],
+  "faceverse/common|tutte|ref_fixed": [
+   0.9541023942044352,
+   0.9488762258150008,
+   0.9636047550333268
+  ],
+  "faceverse/common|tutte|ref_a": [
+   0.955762053658932,
+   0.9443297763929436,
+   0.9603342757358684
+  ],
+  "faceverse/common|unseen:compact_s1234|ref_a": [
+   0.9497911515587714,
+   0.938312800008437,
+   0.956361799362971
+  ]
+ },
+ "main_table_columns": [
+  "xdisc_fr|hifi3d",
+  "xdisc_fr|facescape",
+  "xdisc_fr|faceverse_neutral",
+  "rs_xdisc_spearman|hifi3d",
+  "rs_xdisc_spearman|facescape",
+  "rs_xdisc_spearman|faceverse_neutral",
+  "xtemplate_fr|hifi3d",
+  "xtemplate_fr|facescape",
+  "xtemplate_fr|faceverse",
+  "rs_xtemplate_spearman|hifi3d",
+  "rs_xtemplate_spearman|facescape",
+  "rs_xtemplate_spearman|faceverse"
+ ]
+}

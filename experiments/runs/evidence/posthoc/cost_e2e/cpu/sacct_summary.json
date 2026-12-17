@@ -1,0 +1,15 @@
+{
+ "note": "Aggregate CPU accounting of the FORMA end-to-end job (one process; the same job also ran the ICP pairs and FORMA-DGCNN). The CPU time of the DN process alone is not recorded: the estimate is about 1 core x wall clock, bounded by total_cpu_s minus the ICP pairs and DGCNN, which leaves 2,542-2,588 core-s for DN, staging, imports and report.",
+ "forma_dn": {
+  "total_cpu_s": 4642,
+  "icp_pairs_core_s": 2025.3,
+  "dgcnn_core_s": [
+   29,
+   75
+  ],
+  "cpu_core_h_estimate": [
+   0.65,
+   0.7
+  ]
+ }
+}

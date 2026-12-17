@@ -1,0 +1,37 @@
+{
+ "forma_open_vs_pubblicate": {
+  "n": 12,
+  "max_abs": 0.0
+ },
+ "coppie_non_finite": {
+  "massive_open|form": 0,
+  "massive_open|form_cal": 0,
+  "massive_open|shape": 0,
+  "dgcnnopen_s1234|form": 0,
+  "dgcnnopen_s1234|form_cal": 0,
+  "dgcnnopen_s1234|shape": 0,
+  "dgcnnopen_s2345|form": 0,
+  "dgcnnopen_s2345|form_cal": 0,
+  "dgcnnopen_s2345|shape": 0
+ },
+ "open": {
+  "dgcnnopen_s1234": {
+   "c": 0.31014362273537033,
+   "checkpoint": "<local-path>",
+   "sha256": "ce7d6013c84654e7652ada63022355c1419f647d679defe24a3b6cef4c16727d"
+  },
+  "dgcnnopen_s2345": {
+   "c": 0.3070350178651497,
+   "checkpoint": "<local-path>",
+   "sha256": "2208c3c9a5e3efbc39360737518b3842521657a9277ba5483d2b6a6c8fae9014"
+  }
+ },
+ "n_scans": 150,
+ "n_soggetti": 15,
+ "n_coppie": 11175,
+ "seconds": 28.490947484970093,
+ "host": "<host>",
+ "job": "<job>",
+ "date": "2026-11-05 11:29:11",
+ "ok": true
+}

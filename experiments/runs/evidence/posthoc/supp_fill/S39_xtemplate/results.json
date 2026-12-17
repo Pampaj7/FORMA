@@ -1,0 +1,231 @@
+{
+ "hifi3d": {
+  "n_meshes": 986,
+  "n_subjects": 100,
+  "seed": 990708,
+  "n_rows": {
+   "same_transfer": 43206,
+   "cross": 433075,
+   "cross_unseen:compact_s1234": 204934,
+   "same_transfer_unseen:compact_s1234": 29211
+  },
+  "spearman_fr": {
+   "icp|same_transfer": {
+    "rho": 0.6866681815426559,
+    "lo": 0.6270907070668409,
+    "hi": 0.7365897083952581
+   },
+   "icp|cross": {
+    "rho": 0.6588994277003111,
+    "lo": 0.5976941153292697,
+    "hi": 0.711405285655367
+   },
+   "icp|cross_unseen:compact_s1234": {
+    "rho": 0.6578606679725324,
+    "lo": 0.5988936394093224,
+    "hi": 0.7090300747718459
+   },
+   "icp|same_transfer_unseen:compact_s1234": {
+    "rho": 0.6941630408367013,
+    "lo": 0.6384482709494478,
+    "hi": 0.7421076207302593
+   },
+   "now|same_transfer": {
+    "rho": 0.6893073024857772,
+    "lo": 0.6253003300214764,
+    "hi": 0.7408148104737023
+   },
+   "now|cross": {
+    "rho": 0.7053477341107387,
+    "lo": 0.6431947151156183,
+    "hi": 0.7553916601492698
+   },
+   "now|cross_unseen:compact_s1234": {
+    "rho": 0.7109554118810224,
+    "lo": 0.650893205079679,
+    "hi": 0.7600508536168286
+   },
+   "now|same_transfer_unseen:compact_s1234": {
+    "rho": 0.694979171205211,
+    "lo": 0.6352486503134277,
+    "hi": 0.7446090109003557
+   }
+  },
+  "delta_fr": {
+   "icp|cross_unseen - same_transfer_unseen": {
+    "rho": -0.03630237286416893,
+    "lo": -0.04491684392180518,
+    "hi": -0.02893105796203771
+   },
+   "now|cross - same_transfer": {
+    "rho": 0.016040431624961493,
+    "lo": 0.012257199138691333,
+    "hi": 0.020373182217680207
+   },
+   "now|cross_unseen - same_transfer_unseen (informative)": {
+    "rho": 0.015976240675811382,
+    "lo": 0.011119836375248122,
+    "hi": 0.021199324041376845
+   }
+  },
+  "reproduction_max_abs": {
+   "icp same": 0.0,
+   "icp cross": 0.0,
+   "now cross": 0.0,
+   "icp delta": 7.632783294297951e-17
+  }
+ },
+ "facescape": {
+  "n_meshes": 844,
+  "n_subjects": 100,
+  "seed": 796786,
+  "n_rows": {
+   "same_transfer": 35112,
+   "cross": 312529,
+   "cross_unseen:compact_s1234": 161568,
+   "same_transfer_unseen:compact_s1234": 24981
+  },
+  "spearman_fr": {
+   "icp|same_transfer": {
+    "rho": 0.7133969991741052,
+    "lo": 0.6469773968988347,
+    "hi": 0.7696743090801779
+   },
+   "icp|cross": {
+    "rho": 0.6161811043752995,
+    "lo": 0.5331111962518694,
+    "hi": 0.6891588309954326
+   },
+   "icp|cross_unseen:compact_s1234": {
+    "rho": 0.6007965327937564,
+    "lo": 0.5227869306997874,
+    "hi": 0.6705492666802125
+   },
+   "icp|same_transfer_unseen:compact_s1234": {
+    "rho": 0.7222806605899023,
+    "lo": 0.6596746537134737,
+    "hi": 0.7751653485880496
+   },
+   "now|same_transfer": {
+    "rho": 0.6985542265307395,
+    "lo": 0.6200911598173982,
+    "hi": 0.763862934030027
+   },
+   "now|cross": {
+    "rho": 0.719916121909211,
+    "lo": 0.6371825526526068,
+    "hi": 0.7886357125371495
+   },
+   "now|cross_unseen:compact_s1234": {
+    "rho": 0.7121220350073901,
+    "lo": 0.6294182493960248,
+    "hi": 0.7813389686355512
+   },
+   "now|same_transfer_unseen:compact_s1234": {
+    "rho": 0.6953895768967796,
+    "lo": 0.6180248430877013,
+    "hi": 0.7614025299758003
+   }
+  },
+  "delta_fr": {
+   "icp|cross_unseen - same_transfer_unseen": {
+    "rho": -0.12148412779614581,
+    "lo": -0.14493467911545865,
+    "hi": -0.1000475843264577
+   },
+   "now|cross - same_transfer": {
+    "rho": 0.02136189537847144,
+    "lo": 0.012495203587524395,
+    "hi": 0.028377112200189878
+   },
+   "now|cross_unseen - same_transfer_unseen (informative)": {
+    "rho": 0.016732458110610526,
+    "lo": 0.008518666080222434,
+    "hi": 0.024554538676215463
+   }
+  },
+  "reproduction_max_abs": {
+   "icp same": 0.0,
+   "icp cross": 0.0,
+   "now cross": 0.0,
+   "icp delta": 5.551115123125783e-17
+  }
+ },
+ "faceverse": {
+  "n_meshes": 770,
+  "n_subjects": 100,
+  "seed": 271049,
+  "n_rows": {
+   "same_transfer": 31346,
+   "cross": 257172,
+   "cross_unseen:compact_s1234": 132171,
+   "same_transfer_unseen:compact_s1234": 21440
+  },
+  "spearman_fr": {
+   "icp|same_transfer": {
+    "rho": 0.3975478157468102,
+    "lo": 0.3212379195175913,
+    "hi": 0.46265889572582675
+   },
+   "icp|cross": {
+    "rho": 0.40309902787083657,
+    "lo": 0.3269213206964106,
+    "hi": 0.47097081617621867
+   },
+   "icp|cross_unseen:compact_s1234": {
+    "rho": 0.38542860558810105,
+    "lo": 0.30981490205155254,
+    "hi": 0.451838868892539
+   },
+   "icp|same_transfer_unseen:compact_s1234": {
+    "rho": 0.37720740573338346,
+    "lo": 0.30412185311245493,
+    "hi": 0.443434232317538
+   },
+   "now|same_transfer": {
+    "rho": 0.39786653782448045,
+    "lo": 0.32048762721487345,
+    "hi": 0.4666050372252435
+   },
+   "now|cross": {
+    "rho": 0.4214992067793053,
+    "lo": 0.34120333219449783,
+    "hi": 0.49316044944629156
+   },
+   "now|cross_unseen:compact_s1234": {
+    "rho": 0.411810157192088,
+    "lo": 0.3294187000470838,
+    "hi": 0.4835421153457128
+   },
+   "now|same_transfer_unseen:compact_s1234": {
+    "rho": 0.380209482873876,
+    "lo": 0.3006750653116583,
+    "hi": 0.4494222587383122
+   }
+  },
+  "delta_fr": {
+   "icp|cross_unseen - same_transfer_unseen": {
+    "rho": 0.008221199854717587,
+    "lo": -0.0028059167858557926,
+    "hi": 0.018987876535277726
+   },
+   "now|cross - same_transfer": {
+    "rho": 0.023632668954824854,
+    "lo": 0.015317484019960434,
+    "hi": 0.03196982854771525
+   },
+   "now|cross_unseen - same_transfer_unseen (informative)": {
+    "rho": 0.03160067431821201,
+    "lo": 0.020378052129829148,
+    "hi": 0.04310827958398551
+   }
+  },
+  "reproduction_max_abs": {
+   "icp same": 5.551115123125783e-17,
+   "icp cross": 5.551115123125783e-17,
+   "now cross": 5.551115123125783e-17,
+   "icp delta": 9.280770596475918e-17
+  }
+ },
+ "_reproduction_superata": true
+}

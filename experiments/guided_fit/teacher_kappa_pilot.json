@@ -1,0 +1,24 @@
+{
+ "kappa_T": 1.2499088569322359,
+ "mediana_SR": 0.07614394685701309,
+ "mediana_c_dP": 0.060919599404951855,
+ "c": 0.2685675847166179,
+ "n_coppie": 780,
+ "regola": "kappa_T = median(true SR, GT d_P on the 1,478 points) / median(c d_P FORMA-Open) over the pairs i < j of the HIFI3D pilot, frozen; target of C_SR = kappa_T c d_P (amendment E5 of 31/10/2026)",
+ "stamp": {
+  "data": "2026-10-30 21:44",
+  "commit": "<commit>",
+  "pulito": true,
+  "sha256": {
+   "gf_common.py": "c0eab954284550f2aa43669ac3783ee1ecd18fc968707910ca6040cc2e00e97b",
+   "gf_embed.sbatch": "912f2b065d33cab74c099bfb89fb077b2027ad836969a647afdece16dd60ef3a",
+   "gf_g0.py": "131456930401c761e10553a066e9082493f65f0b2e949ab31a00c9b4f3fd4a38",
+   "gf_g0.sbatch": "4f869977644118762eececab79b7020189935a65a883cd50fb271db63180f774",
+   "gf_g1.py": "8f6f6d5804be6b7e47b753e338811d68af24a3e5b651871956651bcc08fa3351",
+   "gf_g1.sbatch": "ad3089e36f92209a97304835f6cf347f6787716400ef10a7d11b8e9749903be4",
+   "gf_opt.py": "8ca96ebfe24a56cf5ebf63d7a0130fc6299989323a4a5578aa8a1fa50e84ab7d",
+   "gf_vb.py": "231c2e5978e32b6361369a26743fbc7c529cdaa2ce67783592992f715d670032",
+   "gf_vb.sbatch": "462a62af97604ffbb82e2c4697feab00a2b6ae4f51e8721f038b3518d611b839"
+  }
+ }
+}

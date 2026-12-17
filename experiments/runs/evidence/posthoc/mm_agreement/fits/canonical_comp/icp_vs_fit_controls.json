@@ -1,0 +1,22 @@
+{
+ "stamp": {
+  "data": "2026-10-28",
+  "commit": "<commit>"
+ },
+ "k_canonica": {
+  "gnm": 1.5687833970360294,
+  "flame2023": 1.5126420390560622
+ },
+ "k_icp_cs": 1.7075912151418042,
+ "ava256": {
+  "n_righe": 398000,
+  "n_righe_nocrop": 398000,
+  "icp_vs_composition": 0.0,
+  "delta_vs_composition|gnm|modello|comp": 6.938893903907228e-17,
+  "delta_vs_composition|flame2023|modello|comp": 8.326672684688674e-17,
+  "fit_vs_spearman.csv|gnm|canonica|comp": 0.0,
+  "fit_vs_spearman.csv|gnm|modello|comp": 0.0,
+  "fit_vs_spearman.csv|flame2023|canonica|comp": 0.0,
+  "fit_vs_spearman.csv|flame2023|modello|comp": 0.0
+ }
+}

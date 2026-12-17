@@ -1,0 +1,414 @@
+{
+ "variants": {
+  "ref": {
+   "family": "ref",
+   "what": "robust rigid towards mu, whole region, area weights",
+   "n_fit": 1478,
+   "n_sup": 1478,
+   "area_sup_frac": 1.0,
+   "target_rms_vs_mu_mm": 0.0,
+   "robust": true
+  },
+  "mu_gnm": {
+   "family": "mu",
+   "what": "target = mean of the GNM model (GT-F frame, mm)",
+   "n_fit": 1478,
+   "n_sup": 1478,
+   "area_sup_frac": 1.0,
+   "target_rms_vs_mu_mm": 1.0894875828439454,
+   "robust": true
+  },
+  "mu_flame2023": {
+   "family": "mu",
+   "what": "target = v_template of FLAME 2023 Open (GT-F frame, mm)",
+   "n_fit": 1478,
+   "n_sup": 1478,
+   "area_sup_frac": 1.0,
+   "target_rms_vs_mu_mm": 2.337786563133865,
+   "robust": true
+  },
+  "mu_lodo_flame": {
+   "family": "mu",
+   "what": "target = GPA of the means of the training domains without flame",
+   "n_fit": 1478,
+   "n_sup": 1478,
+   "area_sup_frac": 1.0,
+   "target_rms_vs_mu_mm": 0.331221623952582,
+   "robust": true
+  },
+  "mu_lodo_bfm": {
+   "family": "mu",
+   "what": "target = GPA of the means of the training domains without bfm",
+   "n_fit": 1478,
+   "n_sup": 1478,
+   "area_sup_frac": 1.0,
+   "target_rms_vs_mu_mm": 0.3939406915028822,
+   "robust": true
+  },
+  "mu_lodo_ict": {
+   "family": "mu",
+   "what": "target = GPA of the means of the training domains without ict",
+   "n_fit": 1478,
+   "n_sup": 1478,
+   "area_sup_frac": 1.0,
+   "target_rms_vs_mu_mm": 0.32822570345687974,
+   "robust": true
+  },
+  "mu_lodo_gnm": {
+   "family": "mu",
+   "what": "target = GPA of the means of the training domains without gnm",
+   "n_fit": 1478,
+   "n_sup": 1478,
+   "area_sup_frac": 1.0,
+   "target_rms_vs_mu_mm": 0.17909543019570295,
+   "robust": true
+  },
+  "mu_lodo_facescape": {
+   "family": "mu",
+   "what": "target = GPA of the means of the training domains without facescape",
+   "n_fit": 1478,
+   "n_sup": 1478,
+   "area_sup_frac": 1.0,
+   "target_rms_vs_mu_mm": 0.613062943756005,
+   "robust": true
+  },
+  "mu_famos_neutral": {
+   "family": "mu",
+   "what": "target = mean of the FaMoS TRAIN neutral meshes (80 subjects)",
+   "n_fit": 1478,
+   "n_sup": 1478,
+   "area_sup_frac": 1.0,
+   "target_rms_vs_mu_mm": 1.681785308349187,
+   "robust": true
+  },
+  "mu_famos_expr": {
+   "family": "mu",
+   "what": "target = mean of all saved FaMoS TRAIN frames (expressions included)",
+   "n_fit": 1478,
+   "n_sup": 1478,
+   "area_sup_frac": 1.0,
+   "target_rms_vs_mu_mm": 2.3689605425973363,
+   "robust": true
+  },
+  "region_inner": {
+   "family": "region",
+   "what": "alignment and distances on the inner face only",
+   "n_fit": 1155,
+   "n_sup": 1155,
+   "area_sup_frac": 0.5438151206481948,
+   "target_rms_vs_mu_mm": 0.0,
+   "robust": true
+  },
+  "region_blob_0": {
+   "family": "region",
+   "what": "alignment and distances on 80% of the points (blob removed, seed 20261022)",
+   "n_fit": 1182,
+   "n_sup": 1182,
+   "area_sup_frac": 0.9029647581505472,
+   "target_rms_vs_mu_mm": 0.0,
+   "robust": true
+  },
+  "region_blob_1": {
+   "family": "region",
+   "what": "alignment and distances on 80% of the points (blob removed, seed 20261023)",
+   "n_fit": 1182,
+   "n_sup": 1182,
+   "area_sup_frac": 0.9328556306742597,
+   "target_rms_vs_mu_mm": 0.0,
+   "robust": true
+  },
+  "region_blob_2": {
+   "family": "region",
+   "what": "alignment and distances on 80% of the points (blob removed, seed 20261024)",
+   "n_fit": 1182,
+   "n_sup": 1182,
+   "area_sup_frac": 0.8643366876837443,
+   "target_rms_vs_mu_mm": 0.0,
+   "robust": true
+  },
+  "weights_uniform": {
+   "family": "weights",
+   "what": "uniform weights in the alignment and in the distances",
+   "n_fit": 1478,
+   "n_sup": 1478,
+   "area_sup_frac": 1.0,
+   "target_rms_vs_mu_mm": 0.0,
+   "robust": true
+  },
+  "align_ls": {
+   "family": "align",
+   "what": "rigid least squares (not robust)",
+   "n_fit": 1478,
+   "n_sup": 1478,
+   "area_sup_frac": 1.0,
+   "target_rms_vs_mu_mm": 0.0,
+   "robust": false
+  },
+  "align_lmk7": {
+   "family": "align",
+   "what": "rigid least squares from the 7 NoW landmarks only, applied to the whole region",
+   "n_fit": 7,
+   "n_sup": 1478,
+   "area_sup_frac": 1.0,
+   "target_rms_vs_mu_mm": 0.0,
+   "robust": false
+  },
+  "align_inner": {
+   "family": "align",
+   "what": "robust rigid estimated on the inner face, applied to the whole region",
+   "n_fit": 1155,
+   "n_sup": 1478,
+   "area_sup_frac": 1.0,
+   "target_rms_vs_mu_mm": 0.0,
+   "robust": true
+  },
+  "support_inner": {
+   "family": "region",
+   "what": "robust rigid on the whole region, distances on the inner face only",
+   "n_fit": 1478,
+   "n_sup": 1155,
+   "area_sup_frac": 0.5438151206481948,
+   "target_rms_vs_mu_mm": 0.0,
+   "robust": true
+  },
+  "align_rob_conv": {
+   "family": "check",
+   "what": "robust rigid with convergence checked on the last update (max 2000 iterations)",
+   "n_fit": 1478,
+   "n_sup": 1478,
+   "area_sup_frac": 1.0,
+   "target_rms_vs_mu_mm": 0.0,
+   "robust": true
+  },
+  "edm": {
+   "family": "external",
+   "what": "EDMA of E12 (cgt.edm_features: 400 area-weighted points, internal distances, no alignment): EDM_F against FR, EDM_S (size-normalized) against SR",
+   "n_fit": 1478,
+   "n_sup": 1478,
+   "area_sup_frac": 1.0,
+   "target_rms_vs_mu_mm": 0.0,
+   "robust": true
+  }
+ },
+ "build": {
+  "gpa_all5_vs_mu_max_mm": 2.9177216198661426e-12,
+  "famos_means": {
+   "n_subjects": 80,
+   "n_frames": 51700
+  },
+  "lmk7_unified_idx": [
+   738,
+   1252,
+   1400,
+   196,
+   1202,
+   892,
+   340
+  ],
+  "lmk7_proxy_mm": [
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "n_inner": 1155,
+  "inner_area_frac": 0.5438151206481948
+ },
+ "gt_control": {
+  "hifi3d": {
+   "convergence": {
+    "n": 500,
+    "ref_iterations_max": 100,
+    "ref_at_limit": 3,
+    "ref_next_step_above_tol": 3,
+    "ref_next_step_dR": {
+     "median": 4.440892098500626e-16,
+     "max": 7.439286137968931e-06
+    },
+    "ref_next_step_dt_mm": {
+     "median": 1.6986412276764895e-14,
+     "max": 0.00019046364897690182
+    },
+    "conv_iterations": 286,
+    "conv_all": true,
+    "conv_last_dR_max": 9.908470710584538e-10,
+    "conv_last_dt_max_mm": 2.8983668798332474e-08,
+    "pose_diff_angle_deg_max": 0.01063601062303046,
+    "pose_diff_t_mm_max": 0.0047453695692887266,
+    "fr_abs_diff": {
+     "median": 1.412203687323199e-13,
+     "max": 0.004578142909522853,
+     "max_rel": 0.0002522470722024661
+    },
+    "sr_abs_diff": {
+     "median": 1.5126788710517758e-15,
+     "max": 5.9102001166155826e-05,
+     "max_rel": 0.000281117829684737
+    }
+   },
+   "ref_fr_vs_saved_max_rel": 4.446957455426574e-08,
+   "ref_sr_vs_saved_max_rel": 4.752331108930973e-08
+  },
+  "facescape": {
+   "convergence": {
+    "n": 500,
+    "ref_iterations_max": 100,
+    "ref_at_limit": 9,
+    "ref_next_step_above_tol": 8,
+    "ref_next_step_dR": {
+     "median": 4.440892098500626e-16,
+     "max": 2.196814433766403e-07
+    },
+    "ref_next_step_dt_mm": {
+     "median": 2.1316282072803006e-14,
+     "max": 9.643891331734267e-06
+    },
+    "conv_iterations": 209,
+    "conv_all": true,
+    "conv_last_dR_max": 9.610574280838335e-10,
+    "conv_last_dt_max_mm": 3.340035448218259e-08,
+    "pose_diff_angle_deg_max": 0.0002563880980314268,
+    "pose_diff_t_mm_max": 0.00015486282495658088,
+    "fr_abs_diff": {
+     "median": 2.788880237858393e-13,
+     "max": 0.00019810003532150233,
+     "max_rel": 2.3588387416980568e-05
+    },
+    "sr_abs_diff": {
+     "median": 2.546574062733953e-15,
+     "max": 2.683019812460552e-06,
+     "max_rel": 2.072946437540354e-05
+    }
+   },
+   "ref_fr_vs_saved_max_rel": 5.9538096147356546e-08,
+   "ref_sr_vs_saved_max_rel": 6.081432206244763e-08
+  },
+  "faceverse": {
+   "convergence": {
+    "n": 500,
+    "ref_iterations_max": 100,
+    "ref_at_limit": 2,
+    "ref_next_step_above_tol": 2,
+    "ref_next_step_dR": {
+     "median": 4.440892098500626e-16,
+     "max": 1.3540563392755445e-09
+    },
+    "ref_next_step_dt_mm": {
+     "median": 1.4210854715202004e-14,
+     "max": 1.171026227098082e-07
+    },
+    "conv_iterations": 104,
+    "conv_all": true,
+    "conv_last_dR_max": 9.792639477090859e-10,
+    "conv_last_dt_max_mm": 8.91377993639253e-08,
+    "pose_diff_angle_deg_max": 3.4150945850063763e-06,
+    "pose_diff_t_mm_max": 4.10787428961612e-07,
+    "fr_abs_diff": {
+     "median": 1.1723955140041653e-13,
+     "max": 2.1663614990785618e-07,
+     "max_rel": 1.863173388689086e-08
+    },
+    "sr_abs_diff": {
+     "median": 8.881784197001252e-16,
+     "max": 1.3148807598284407e-09,
+     "max_rel": 6.707347723304042e-09
+    }
+   },
+   "ref_fr_vs_saved_max_rel": 4.998266912655064e-08,
+   "ref_sr_vs_saved_max_rel": 5.345194254062954e-08
+  },
+  "famos": {
+   "convergence": {
+    "n": 15,
+    "ref_iterations_max": 22,
+    "ref_at_limit": 0,
+    "ref_next_step_above_tol": 0,
+    "ref_next_step_dR": {
+     "median": 3.3296976287289226e-13,
+     "max": 3.283476823767728e-10
+    },
+    "ref_next_step_dt_mm": {
+     "median": 2.354738626308972e-11,
+     "max": 2.970358536913409e-08
+    },
+    "conv_iterations": 22,
+    "conv_all": true,
+    "conv_last_dR_max": 6.383281125899032e-10,
+    "conv_last_dt_max_mm": 5.774571576466769e-08,
+    "pose_diff_angle_deg_max": 2.6998693283819165e-06,
+    "pose_diff_t_mm_max": 0.0,
+    "fr_abs_diff": {
+     "median": 0.0,
+     "max": 0.0,
+     "max_rel": 0.0
+    },
+    "sr_abs_diff": {
+     "median": 0.0,
+     "max": 0.0,
+     "max_rel": 0.0
+    }
+   },
+   "ref_fr_vs_saved_max_rel": 3.900840059622555e-08,
+   "ref_sr_vs_saved_max_rel": 4.364774825133428e-08
+  }
+ },
+ "rows_control": {
+  "hifi3d": {
+   "n_rows": 98224,
+   "seed": 990708,
+   "gt_fr_ratio_spread": 1.9652680024562241e-07,
+   "gt_sr_ratio_spread": 1.6667516984619383e-07
+  },
+  "facescape": {
+   "n_rows": 88724,
+   "seed": 796786,
+   "gt_fr_ratio_spread": 2.4187491296436767e-07,
+   "gt_sr_ratio_spread": 2.8258178201505727e-07
+  }
+ },
+ "repro": {
+  "facescape": {
+   "n_compared": 55,
+   "max_abs_diff_point_ci": 2.9877838682579316e-06,
+   "worst": "plugin:ulrssm/faces_xyz|tpl_fr fr",
+   "not_compared": [
+    "factorizeddgcnnpurenative_s1234|form_cal fr",
+    "factorizeddgcnnpurenative_s2345|form_cal fr",
+    "factorizeddgcnnpurenative_s3456|form_cal fr",
+    "dgcnnopen_s1234|form_cal fr",
+    "dgcnnopen_s2345|form_cal fr",
+    "factorizeddgcnnpurenative_s1234|shape sr",
+    "factorizeddgcnnpurenative_s2345|shape sr",
+    "factorizeddgcnnpurenative_s3456|shape sr",
+    "dgcnnopen_s1234|shape sr",
+    "dgcnnopen_s2345|shape sr"
+   ]
+  },
+  "hifi3d": {
+   "n_compared": 55,
+   "max_abs_diff_point_ci": 1.0816831366167179e-06,
+   "worst": "plugin:ulrssm/faces_xyz|pair_sr sr",
+   "not_compared": [
+    "factorizeddgcnnpurenative_s1234|form_cal fr",
+    "factorizeddgcnnpurenative_s2345|form_cal fr",
+    "factorizeddgcnnpurenative_s3456|form_cal fr",
+    "dgcnnopen_s1234|form_cal fr",
+    "dgcnnopen_s2345|form_cal fr",
+    "factorizeddgcnnpurenative_s1234|shape sr",
+    "factorizeddgcnnpurenative_s2345|shape sr",
+    "factorizeddgcnnpurenative_s3456|shape sr",
+    "dgcnnopen_s1234|shape sr",
+    "dgcnnopen_s2345|shape sr"
+   ]
+  }
+ },
+ "prior": [
+  "- E8, hifi3d (100 subjects): unified GT, Procrustes towards mu against pairwise Procrustes 1.0000 [1.0000, 1.0000]; native similarity with uniform weights against area weights 0.9066 [0.8849, 0.9257] (`experiments/runs/evidence/e8/evidence.json`).",
+  "- E8, faceverse (100 subjects): unified GT, Procrustes towards mu against pairwise Procrustes 1.0000 [1.0000, 1.0000]; native similarity with uniform weights against area weights 0.9775 [0.9713, 0.9819] (`experiments/runs/evidence/e8/evidence.json`).",
+  "- E12, FR rigid LS against robust: hifi3d 0.980 [0.961, 0.992]; faceverse 0.993 [0.987, 0.997]; facescape 0.993 [0.988, 0.996]; famos_test 1.000 [0.995, 1.000] (`experiments/runs/evidence/e12/gt_corr.csv`). Here the same choice is the variant `align_ls`, also for SR."
+ ],
+ "seconds": 1486.3353037834167
+}

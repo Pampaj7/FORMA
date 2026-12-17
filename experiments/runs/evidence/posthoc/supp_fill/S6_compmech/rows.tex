@@ -1,0 +1,23 @@
+% supp:tab:compmech (POST HOC, descriptive): new rows, format of the paper, without rank colors (to be redone with the new rows)
+% top block, FORMA rows (proposed position: before GNM fit; DGCNN = mean of the 3 seeds per replicate):
+  \ours{Compact} s1 & $c{=}1$ & $c{=}1$ & \ci{0.582}{0.516}{0.644} & \ci{6.12}{5.72}{6.60} & \ci{+6.12}{+5.72}{+6.60} & \ci{0.131}{0.095}{0.172} \\  % new
+  \ours{Compact} s1 & calibrated $c$ & $c{=}0.405$ & \ci{0.641}{0.580}{0.702} & \ci{1.06}{0.94}{1.19} & \ci{$-$0.47}{$-$0.66}{$-$0.26} & \ci{0.622}{0.527}{0.686} \\  % new
+  \ours{Full} & $c{=}1$ & $c{=}1$ & \ci{0.660}{0.606}{0.706} & \ci{5.54}{5.27}{5.86} & \ci{+5.54}{+5.27}{+5.86} & \ci{0.164}{0.122}{0.208} \\  % new
+  \ours{Full} & calibrated $c$ & $c{=}0.426$ & \ci{0.735}{0.690}{0.775} & \ci{0.87}{0.78}{0.96} & \ci{$-$0.57}{$-$0.72}{$-$0.41} & \ci{0.724}{0.646}{0.782} \\  % new
+  \ours{Open} & $c{=}1$ & $c{=}1$ & \ci{0.571}{0.505}{0.630} & \ci{12.48}{11.90}{13.10} & \ci{+12.48}{+11.90}{+13.10} & \ci{0.053}{0.038}{0.071} \\  % new
+  \ours{Open} & calibrated $c$ & $c{=}0.269$ & \ci{0.735}{0.687}{0.775} & \ci{0.86}{0.78}{0.95} & \ci{$-$0.41}{$-$0.57}{$-$0.25} & \ci{0.736}{0.671}{0.790} \\  % new
+  \ours{DGCNN}$^{\mathrm{ind}}$ & $c{=}1$ & $c{=}1$ & \ci{0.599}{0.536}{0.657} & \ci{4.52}{4.18}{4.93} & \ci{+4.52}{+4.18}{+4.93} & \ci{0.189}{0.139}{0.243} \\  % new
+  \ours{DGCNN}$^{\mathrm{ind}}$ & calibrated $c$ & $c{=}0.457$--$0.464$ & \ci{0.634}{0.575}{0.689} & \ci{1.12}{1.01}{1.24} & \ci{$-$0.55}{$-$0.74}{$-$0.33} & \ci{0.609}{0.521}{0.664} \\  % new
+  \ours{DGCNN-Open} & $c{=}1$ & $c{=}1$ & \ci{0.618}{0.554}{0.672} & \ci{8.54}{8.11}{9.00} & \ci{+8.54}{+8.11}{+9.00} & \ci{0.087}{0.066}{0.112} \\  % new
+  \ours{DGCNN-Open} & calibrated $c$ & $c{=}0.310$ & \ci{0.735}{0.686}{0.775} & \ci{1.08}{0.98}{1.19} & \ci{$-$0.89}{$-$1.04}{$-$0.73} & \ci{0.682}{0.595}{0.752} \\  % new
+% top block, between Rigid ICP direct $\times\alpha$ and Rigid ICP composed:
+  Rigid ICP & $k{=}1$ & $k{=}1$ & \ci{0.639}{0.581}{0.694} & \ci{1.98}{1.84}{2.13} & \ci{$-$1.83}{$-$2.02}{$-$1.64} & \ci{0.524}{0.405}{0.603} \\  % new
+% caption (1/c held-out): for FORMA, $1/c$ is computed on the held-out pairs used to calibrate $c$: the 297{,}000 synthetic pairs of the fits for FORMA-Compact and FORMA-DGCNN, 17{,}808 neutral-view pairs for FORMA-Full and 7{,}474 for FORMA-Open and FORMA-DGCNN-Open.
+% bottom block, FORMA rows (before GNM fit; last two columns: c x d_P/SR and 1/c held-out):
+  \ours{Compact} s1 & \ci{0.955}{0.950}{0.961} & \ci{0.839}{0.701}{0.979} & \ci{1.115}{0.976}{1.265} & \ci{2.302}{2.234}{2.380} & 0.933 & 2.468 \\  % new
+  \ours{Full} & \ci{0.995}{0.992}{0.998} & \ci{0.919}{0.840}{1.003} & \ci{1.057}{0.975}{1.155} & \ci{2.087}{2.038}{2.131} & 0.889 & 2.348 \\  % new
+  \ours{Open} & \ci{0.995}{0.992}{0.998} & \ci{0.939}{0.877}{1.011} & \ci{1.051}{0.988}{1.124} & \ci{3.382}{3.292}{3.472} & 0.908 & 3.723 \\  % new
+  \ours{DGCNN}$^{\mathrm{ind}}$ & \ci{0.961}{0.956}{0.966} & \ci{0.855}{0.717}{0.995} & \ci{1.154}{1.003}{1.329} & \ci{1.966}{1.907}{2.029} & 0.906 & 2.171 \\  % new
+  \ours{DGCNN-Open} & \ci{0.985}{0.981}{0.989} & \ci{0.916}{0.840}{0.997} & \ci{1.046}{0.959}{1.140} & \ci{2.688}{2.613}{2.761} & 0.834 & 3.224 \\  % new
+% bottom block, Rigid ICP row (the three size cells of cm_icp_size.py):
+  Rigid ICP & \ci{1.117}{1.114}{1.122} & \ci{1.142}{1.028}{1.272} & \ci{1.321}{1.176}{1.484} & \ci{0.471}{0.461}{0.480} & 0.804 & 0.586 \\

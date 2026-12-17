@@ -1,0 +1,53 @@
+{
+ "stamp": {
+  "data": "2026-10-30 17:22",
+  "commit": "<commit>"
+ },
+ "righe": 98224,
+ "definition_righe": "nocrop of ma.load (cross-topology)",
+ "vb_refined_fr": {
+  "rho": 0.673391492836678,
+  "paper": {
+   "rho": 0.673391492836678,
+   "riga": "experiments/runs/evidence/posthoc/mm_agreement/fits/canonical_appendix/spearman.csv:16",
+   "n_righe": 98224
+  },
+  "abs_diff": 0.0,
+  "pass": true
+ },
+ "vb_comp": {
+  "rho": 0.7006475745177768,
+  "paper": {
+   "rho": 0.7006475745177768,
+   "riga": "experiments/runs/evidence/posthoc/mm_agreement/fits/canonical_appendix/spearman.csv:2",
+   "n_righe": 98224
+  },
+  "abs_diff": 0.0,
+  "pass": true
+ },
+ "open": {
+  "rho": 0.7591434647803318,
+  "paper": {
+   "rho": 0.7591434647803318,
+   "riga": "experiments/runs/evidence/posthoc/mm_agreement/fits/canonical_appendix/spearman.csv:14",
+   "n_righe": 98224
+  },
+  "abs_diff": 0.0,
+  "pass": true
+ },
+ "open_teacher_recomputed": {
+  "rho": 0.7591434647803318,
+  "max_abs_vs_colonna_mm": 0.0
+ },
+ "original": {
+  "n_soggetti": 100,
+  "n_coppie": 4950,
+  "gt_recomputed_vs_salvata_max_abs_mm": 6.868454320851924e-07,
+  "rho_fr": {
+   "vb_refined_fr": 0.6820002153225022,
+   "vb_comp": 0.708129342260398,
+   "open": 0.7663891470948752
+  }
+ },
+ "pass": true
+}

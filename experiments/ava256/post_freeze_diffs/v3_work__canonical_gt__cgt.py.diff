@@ -1,0 +1,12 @@
+diff --git a/v3_work/canonical_gt/cgt.py b/v3_work/canonical_gt/cgt.py
+--- a/v3_work/canonical_gt/cgt.py
++++ b/v3_work/canonical_gt/cgt.py
+@@ -40,6 +40,8 @@ from shapes import Space, ids_range  # noqa: E402
+ OUT_DIR = REPO_ROOT / "datasets" / "CANONICAL_GT"          # GT matrices (outside git)
+ EVID_DIR = REPO_ROOT / "experiments" / "runs" / "evidence" / "e12"
+ FRAMES_JSON = EVID_DIR / "frames.json"                       # u_d, R_d, t_d of GT-F (written by gt.py)
++if C.OPEN:                                                   # open space (ugt.py): its own frames (unified.py)
++    FRAMES_JSON = C.DATA_ROOT / "frames.json"
+ TRANSFORMS = C.DATA_ROOT / "canonical_transforms.json"
+ DATASETS = REPO_ROOT / "datasets"
+ # evaluation sets: (folder, prefix of the raw GT of build_zs_gt.py, id offset)

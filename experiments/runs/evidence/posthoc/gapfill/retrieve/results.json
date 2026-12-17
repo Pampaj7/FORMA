@@ -1,0 +1,396 @@
+{
+ "note": "POST HOC, descriptive. supp:tab:retrieve, rank-1 on FaMoS; verifier rigid ICP + Chamfer in mm",
+ "reproduction": [
+  {
+   "stampata": "FORMA-Compact s1, $c{=}1$ & 0.853 & 0.893 & 0.900 & 0.913 & 0.933 & \\ci{$-$0.033}{$-$0.060}{$-$0.007} & \\ci{$-$0.013}{$-$0.033}{+0.000} \\\\",
+   "rifatta": "FORMA-Compact s1, $c{=}1$ & 0.853 & 0.893 & 0.900 & 0.913 & 0.933 & \\ci{$-$0.033}{$-$0.060}{$-$0.007} & \\ci{$-$0.013}{$-$0.033}{+0.000} \\\\",
+   "uguale": true
+  },
+  {
+   "stampata": "FORMA-Compact s2, $c{=}1$ & 0.820 & 0.887 & 0.913 & 0.927 & 0.933 & \\ci{$-$0.020}{$-$0.047}{+0.007} & \\ci{$-$0.013}{$-$0.027}{+0.000} \\\\",
+   "rifatta": "FORMA-Compact s2, $c{=}1$ & 0.820 & 0.887 & 0.913 & 0.927 & 0.933 & \\ci{$-$0.020}{$-$0.047}{+0.007} & \\ci{$-$0.013}{$-$0.027}{+0.000} \\\\",
+   "uguale": true
+  },
+  {
+   "stampata": "FORMA-Open, cal. & 0.887 & 0.927 & 0.940 & 0.947 & 0.953 & \\ci{+0.000}{$-$0.020}{+0.020} & \\ci{+0.007}{+0.000}{+0.020} \\\\",
+   "rifatta": "FORMA-Open, cal. & 0.887 & 0.927 & 0.940 & 0.947 & 0.953 & \\ci{+0.000}{$-$0.020}{+0.020} & \\ci{+0.007}{+0.000}{+0.020} \\\\",
+   "uguale": true
+  },
+  {
+   "stampata": "FORMA-Full$^{\\mathrm{in}}$, cal. & 0.880 & 0.920 & 0.920 & 0.933 & 0.940 & \\ci{$-$0.013}{$-$0.047}{+0.020} & \\ci{$-$0.007}{$-$0.027}{+0.013} \\\\",
+   "rifatta": "FORMA-Full$^{\\mathrm{in}}$, cal. & 0.880 & 0.920 & 0.920 & 0.933 & 0.940 & \\ci{$-$0.013}{$-$0.047}{+0.020} & \\ci{$-$0.007}{$-$0.027}{+0.013} \\\\",
+   "uguale": true
+  }
+ ],
+ "icp_completo_rank1": 0.9466666666666667,
+ "controlli_k10": {
+  "dgcnn_s1234|solo|rank1": {
+   "fonte": "experiments/runs/evidence/posthoc/retrieve_ext/metrics.csv",
+   "valore": 0.86,
+   "max_abs": 0.0
+  },
+  "dgcnn_s1234|ibrido|rank1": {
+   "fonte": "experiments/runs/evidence/posthoc/retrieve_ext/metrics.csv",
+   "valore": 0.9333333333333333,
+   "max_abs": 0.0
+  },
+  "dgcnn_s2345|solo|rank1": {
+   "fonte": "experiments/runs/evidence/posthoc/retrieve_ext/metrics.csv",
+   "valore": 0.8733333333333333,
+   "max_abs": 0.0
+  },
+  "dgcnn_s2345|ibrido|rank1": {
+   "fonte": "experiments/runs/evidence/posthoc/retrieve_ext/metrics.csv",
+   "valore": 0.92,
+   "max_abs": 0.0
+  },
+  "dgcnn_s3456|solo|rank1": {
+   "fonte": "experiments/runs/evidence/posthoc/retrieve_ext/metrics.csv",
+   "valore": 0.8533333333333334,
+   "max_abs": 0.0
+  },
+  "dgcnn_s3456|ibrido|rank1": {
+   "fonte": "experiments/runs/evidence/posthoc/retrieve_ext/metrics.csv",
+   "valore": 0.9333333333333333,
+   "max_abs": 0.0
+  },
+  "dgcnnopen_s1234|solo|rank1": {
+   "fonte": "experiments/runs/evidence/posthoc/retrieve_dgcnn_open/results.json",
+   "valore": 0.92,
+   "max_abs": 0.0
+  },
+  "dgcnnopen_s1234|ibrido|rank1": {
+   "fonte": "experiments/runs/evidence/posthoc/retrieve_dgcnn_open/results.json",
+   "valore": 0.9533333333333334,
+   "max_abs": 0.0
+  },
+  "dgcnnopen_s2345|solo|rank1": {
+   "fonte": "experiments/runs/evidence/posthoc/retrieve_dgcnn_open/results.json",
+   "valore": 0.9333333333333333,
+   "max_abs": 0.0
+  },
+  "dgcnnopen_s2345|ibrido|rank1": {
+   "fonte": "experiments/runs/evidence/posthoc/retrieve_dgcnn_open/results.json",
+   "valore": 0.96,
+   "max_abs": 0.0
+  }
+ },
+ "ok": true,
+ "fonti": {
+  "dgcnn_s1234": "datasets/FAMOS/external_id/eval/emb/dgcnn_s1234.npz; form_cal c=0.46433",
+  "dgcnn_s2345": "datasets/FAMOS/external_id/eval/emb/dgcnn_s2345.npz; form_cal c=0.45694",
+  "dgcnn_s3456": "datasets/FAMOS/external_id/eval/emb/dgcnn_s3456.npz; form_cal c=0.46050",
+  "dgcnnopen_s1234": "experiments/runs/evidence/dgcnn_open/famos_id/dgcnnopen_s1234.npz; form_cal c=0.31014",
+  "dgcnnopen_s2345": "experiments/runs/evidence/dgcnn_open/famos_id/dgcnnopen_s2345.npz; form_cal c=0.30704"
+ },
+ "dgcnn_media_3_seeds": {
+  "alone": {
+   "valore": 0.8622222222222223,
+   "ic": [
+    0.8088333333333333,
+    0.9155555555555556
+   ]
+  },
+  "k3": {
+   "valore": 0.8888888888888888,
+   "ic": [
+    0.8444444444444444,
+    0.9355555555555556
+   ]
+  },
+  "k5": {
+   "valore": 0.9111111111111111,
+   "ic": [
+    0.8755,
+    0.9466666666666667
+   ]
+  },
+  "k10": {
+   "valore": 0.928888888888889,
+   "ic": [
+    0.8977222222222222,
+    0.96
+   ]
+  },
+  "k20": {
+   "valore": 0.94,
+   "ic": [
+    0.9044444444444445,
+    0.971111111111111
+   ]
+  },
+  "delta_k10": {
+   "valore": -0.017777777777777743,
+   "ic": [
+    -0.03555555555555556,
+    -0.0022222222222221997
+   ]
+  },
+  "delta_k20": {
+   "valore": -0.006666666666666672,
+   "ic": [
+    -0.01777777777777778,
+    0.0
+   ]
+  }
+ },
+ "dgcnn_s1234": {
+  "alone": {
+   "valore": 0.86,
+   "ic": [
+    0.8066666666666666,
+    0.9133333333333333
+   ]
+  },
+  "k3": {
+   "valore": 0.9066666666666666,
+   "ic": [
+    0.8666666666666667,
+    0.9466666666666667
+   ]
+  },
+  "k5": {
+   "valore": 0.94,
+   "ic": [
+    0.9133333333333333,
+    0.9666666666666667
+   ]
+  },
+  "k10": {
+   "valore": 0.9333333333333333,
+   "ic": [
+    0.9,
+    0.9666666666666667
+   ]
+  },
+  "k20": {
+   "valore": 0.94,
+   "ic": [
+    0.9066666666666666,
+    0.9666666666666667
+   ]
+  },
+  "delta_k10": {
+   "valore": -0.013333333333333308,
+   "ic": [
+    -0.033333333333333326,
+    0.0
+   ]
+  },
+  "delta_k20": {
+   "valore": -0.00666666666666671,
+   "ic": [
+    -0.020000000000000018,
+    0.0
+   ]
+  }
+ },
+ "dgcnn_s2345": {
+  "alone": {
+   "valore": 0.8733333333333333,
+   "ic": [
+    0.82,
+    0.9266666666666666
+   ]
+  },
+  "k3": {
+   "valore": 0.88,
+   "ic": [
+    0.8333333333333334,
+    0.9266666666666666
+   ]
+  },
+  "k5": {
+   "valore": 0.8933333333333333,
+   "ic": [
+    0.8466666666666667,
+    0.9333333333333333
+   ]
+  },
+  "k10": {
+   "valore": 0.92,
+   "ic": [
+    0.88,
+    0.96
+   ]
+  },
+  "k20": {
+   "valore": 0.9333333333333333,
+   "ic": [
+    0.8933333333333333,
+    0.9666666666666667
+   ]
+  },
+  "delta_k10": {
+   "valore": -0.026666666666666616,
+   "ic": [
+    -0.05999999999999994,
+    0.0
+   ]
+  },
+  "delta_k20": {
+   "valore": -0.013333333333333308,
+   "ic": [
+    -0.033333333333333326,
+    0.0
+   ]
+  }
+ },
+ "dgcnn_s3456": {
+  "alone": {
+   "valore": 0.8533333333333334,
+   "ic": [
+    0.7866666666666666,
+    0.92
+   ]
+  },
+  "k3": {
+   "valore": 0.88,
+   "ic": [
+    0.8266666666666667,
+    0.9333333333333333
+   ]
+  },
+  "k5": {
+   "valore": 0.9,
+   "ic": [
+    0.8533333333333334,
+    0.9466666666666667
+   ]
+  },
+  "k10": {
+   "valore": 0.9333333333333333,
+   "ic": [
+    0.9,
+    0.9666666666666667
+   ]
+  },
+  "k20": {
+   "valore": 0.9466666666666667,
+   "ic": [
+    0.9133333333333333,
+    0.98
+   ]
+  },
+  "delta_k10": {
+   "valore": -0.013333333333333308,
+   "ic": [
+    -0.033333333333333326,
+    0.0
+   ]
+  },
+  "delta_k20": {
+   "valore": 0.0,
+   "ic": [
+    0.0,
+    0.0
+   ]
+  }
+ },
+ "dgcnnopen_s1234": {
+  "alone": {
+   "valore": 0.92,
+   "ic": [
+    0.88,
+    0.9534999999999999
+   ]
+  },
+  "k3": {
+   "valore": 0.9466666666666667,
+   "ic": [
+    0.9133333333333333,
+    0.9733333333333334
+   ]
+  },
+  "k5": {
+   "valore": 0.94,
+   "ic": [
+    0.9133333333333333,
+    0.9733333333333334
+   ]
+  },
+  "k10": {
+   "valore": 0.9533333333333334,
+   "ic": [
+    0.9266666666666666,
+    0.98
+   ]
+  },
+  "k20": {
+   "valore": 0.9533333333333334,
+   "ic": [
+    0.92,
+    0.9866666666666667
+   ]
+  },
+  "delta_k10": {
+   "valore": 0.00666666666666671,
+   "ic": [
+    -0.020000000000000018,
+    0.033333333333333326
+   ]
+  },
+  "delta_k20": {
+   "valore": 0.00666666666666671,
+   "ic": [
+    0.0,
+    0.020000000000000018
+   ]
+  }
+ },
+ "dgcnnopen_s2345": {
+  "alone": {
+   "valore": 0.9333333333333333,
+   "ic": [
+    0.9,
+    0.9666666666666667
+   ]
+  },
+  "k3": {
+   "valore": 0.9533333333333334,
+   "ic": [
+    0.9266666666666666,
+    0.98
+   ]
+  },
+  "k5": {
+   "valore": 0.96,
+   "ic": [
+    0.9333333333333333,
+    0.9866666666666667
+   ]
+  },
+  "k10": {
+   "valore": 0.96,
+   "ic": [
+    0.9333333333333333,
+    0.9866666666666667
+   ]
+  },
+  "k20": {
+   "valore": 0.9533333333333334,
+   "ic": [
+    0.92,
+    0.9866666666666667
+   ]
+  },
+  "delta_k10": {
+   "valore": 0.013333333333333308,
+   "ic": [
+    0.0,
+    0.033333333333333326
+   ]
+  },
+  "delta_k20": {
+   "valore": 0.00666666666666671,
+   "ic": [
+    0.0,
+    0.020000000000000018
+   ]
+  }
+ },
+ "riga_seme_2345_open": "FORMA-DGCNN-Open s2, cal. & 0.933 & 0.953 & 0.960 & 0.960 & 0.953 & \\ci{+0.013}{+0.000}{+0.033} & \\ci{+0.007}{+0.000}{+0.020} \\\\",
+ "host": "<host>",
+ "job": "<job>",
+ "date": "2026-11-05 11:28:45"
+}

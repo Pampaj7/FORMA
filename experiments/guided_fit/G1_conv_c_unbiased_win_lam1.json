@@ -1,0 +1,134 @@
+{
+ "braccio": "c_unbiased_win",
+ "lam": 1.0,
+ "schedule": "const",
+ "steps": [
+  3200,
+  6400
+ ],
+ "d_err_id_rel": 2.4349813275599822e-05,
+ "d_rho_fr": 1.7700934369146992e-05,
+ "plateau_400": 5.727463607929439e-06,
+ "dz_rel_shift": {
+  "mediana": 0.0003490822377285186,
+  "max": 0.0015088940090752286
+ },
+ "pass": true,
+ "soglie": {
+  "err_id_rel": 0.005,
+  "rho_fr": 0.002,
+  "plateau_400": 1e-05
+ },
+ "corte": {
+  "braccio": "c_unbiased_win",
+  "lam": 1.0,
+  "lotto": "pilot",
+  "steps": 3200,
+  "schedule": "const",
+  "calcolo": {
+   "secondi": 1.424318552017212,
+   "thread": 16,
+   "loss_ultimo": 1.640531694678808,
+   "plateau_400": 5.727463607929439e-06,
+   "loss_std_ultimi100": 6.489937459306694e-06,
+   "config": "b6281842a6a4033cb8f4a66490b345241331b341d51b42897e746b5307607ee3"
+  },
+  "metrics": {
+   "rho_fr": 0.7733031220528734,
+   "rho_fr_comp": 0.7815622010201554,
+   "rho_sr": 0.5646274136646409,
+   "mdae_mm": 0.8870694709726812,
+   "bias_mm": -0.5197986430487427,
+   "mdae_comp_mm": 0.9706637774375557,
+   "r_shape": 0.7094449722845653,
+   "slope_shape": 0.6971767169660623,
+   "r_size": 0.9891681397799517,
+   "slope_size": 0.9878976515034773,
+   "err_id_median_mm": 2.9563589859252586,
+   "n_id": 40,
+   "n_pairs": 780,
+   "rho_fr_in": 0.7663468318551578,
+   "mdae_in_mm": 0.9030916552725139,
+   "err_id_median_in_mm": 2.942707444670787,
+   "n_points": 1373,
+   "dove_coppie_mediana": 0.5930482169079547,
+   "dove_deviazione_mediana": 0.6196845953918881,
+   "dove_n_coppie": 780,
+   "estrapolazione": {
+    "quota_insieme": 0.11730008177909718,
+    "quota_mediana_identita": 0.08561193646052766,
+    "frac_identita_oltre_soglia": 0.5,
+    "quota_area": 0.04187799231883846,
+    "soglia": 0.084,
+    "flag": true
+   },
+   "dz_rel_da_vb_mediana": 0.2716613305278706,
+   "rho_maestro": 0.8673937536184186,
+   "accoppiamento_residui": 0.7017786125114367
+  }
+ },
+ "lunghe": {
+  "braccio": "c_unbiased_win",
+  "lam": 1.0,
+  "lotto": "pilot",
+  "steps": 6400,
+  "schedule": "const",
+  "calcolo": {
+   "secondi": 193.48973321914673,
+   "thread": 16,
+   "loss_ultimo": 1.6405182255194914,
+   "plateau_400": 7.0964912766092e-07,
+   "loss_std_ultimi100": 2.0042690805171234e-05,
+   "config": "e59307591b693a77fe22eaf8082b264fc5868b1e9608ff652c5250c42bec9f58"
+  },
+  "metrics": {
+   "rho_fr": 0.7732854211185043,
+   "rho_fr_comp": 0.7816071361064039,
+   "rho_sr": 0.564620535587286,
+   "mdae_mm": 0.8872379557711247,
+   "bias_mm": -0.5192840736110389,
+   "mdae_comp_mm": 0.9708467155355915,
+   "r_shape": 0.7094518938050771,
+   "slope_shape": 0.6971751916043979,
+   "r_size": 0.9891510303877228,
+   "slope_size": 0.9878927258332849,
+   "err_id_median_mm": 2.956430974467449,
+   "n_id": 40,
+   "n_pairs": 780,
+   "rho_fr_in": 0.7663408135374723,
+   "mdae_in_mm": 0.9022164529377728,
+   "err_id_median_in_mm": 2.942774593996599,
+   "n_points": 1373,
+   "dove_coppie_mediana": 0.5930654399375022,
+   "dove_deviazione_mediana": 0.6196648387414558,
+   "dove_n_coppie": 780,
+   "estrapolazione": {
+    "quota_insieme": 0.11728813188677838,
+    "quota_mediana_identita": 0.08561590849061279,
+    "frac_identita_oltre_soglia": 0.5,
+    "quota_area": 0.04187799231883846,
+    "soglia": 0.084,
+    "flag": true
+   },
+   "dz_rel_da_vb_mediana": 0.271663458908887,
+   "rho_maestro": 0.8673505886256072,
+   "accoppiamento_residui": 0.7016786116409417
+  }
+ },
+ "stamp": {
+  "data": "2026-10-30 20:24",
+  "commit": "<commit>",
+  "pulito": true,
+  "sha256": {
+   "gf_common.py": "c0eab954284550f2aa43669ac3783ee1ecd18fc968707910ca6040cc2e00e97b",
+   "gf_embed.sbatch": "912f2b065d33cab74c099bfb89fb077b2027ad836969a647afdece16dd60ef3a",
+   "gf_g0.py": "131456930401c761e10553a066e9082493f65f0b2e949ab31a00c9b4f3fd4a38",
+   "gf_g0.sbatch": "4f869977644118762eececab79b7020189935a65a883cd50fb271db63180f774",
+   "gf_g1.py": "4e9b26a1c08122827e59926232400e27377c4a9c0a060bf44032c6a4d38ee111",
+   "gf_g1.sbatch": "ad3089e36f92209a97304835f6cf347f6787716400ef10a7d11b8e9749903be4",
+   "gf_opt.py": "c904bfa1e3a8777f41e0453056bd88f447cf7980b8cdb559ba3cbde8fb25a69f",
+   "gf_vb.py": "231c2e5978e32b6361369a26743fbc7c529cdaa2ce67783592992f715d670032",
+   "gf_vb.sbatch": "462a62af97604ffbb82e2c4697feab00a2b6ae4f51e8721f038b3518d611b839"
+  }
+ }
+}

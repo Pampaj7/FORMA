@@ -1,0 +1,32 @@
+% Omitted from the paper: table supp:tab:xtemplate_inv of an earlier version of the supplementary (App. "Cross-template
+% comparison"), kept as written there. Sources: experiments/runs/evidence/cross_template/*.csv,
+% experiments/runs/evidence/posthoc/xdisc_dgcnn/ and experiments/runs/evidence/posthoc/gapfill/xtemplate/ (README.md).
+\begin{table}[tp]
+  \centering
+  \scriptsize
+  \caption{\textbf{Cross-template same-identity invariance within the common facial region}, for the methods of Tab.~\ref{supp:tab:xtemplate}: AUC and rank-1 of matching the same identity across template connectivities. Darker red: larger loss with respect to 1, on the scale of Tab.~\ref{tab:xdisc}.}
+  \label{supp:tab:xtemplate_inv}
+  \setlength{\tabcolsep}{3pt}
+  \begin{adjustbox}{max width=\linewidth}
+\begin{tabular}{@{}lcccccc@{}}
+\toprule
+ & \multicolumn{2}{c}{HIFI3D} & \multicolumn{2}{c}{FaceScape} & \multicolumn{2}{c}{FaceVerse} \\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}\cmidrule(lr){6-7}
+Distance & AUC & rank-1 & AUC & rank-1 & AUC & rank-1 \\
+\midrule
+\ours{FORMA-Compact}, s1 & 1.000 & 1.000 & 0.998 & \cellcolor{accentred!4}0.987 & 1.000 & 0.999 \\  %
+\ours{FORMA-Compact}, s2 & 1.000 & 0.999 & 0.997 & \cellcolor{accentred!4}0.987 & 1.000 & 1.000 \\  %
+\ours{FORMA-Full}$^{\mathrm{in}}$ & 0.999 & 0.993 & 0.996 & \cellcolor{accentred!13}0.951 & 1.000 & 1.000 \\  %
+\ours{FORMA-Open} & 0.999 & \cellcolor{accentred!4}0.984 & \cellcolor{accentred!5}0.983 & \cellcolor{accentred!34}0.877 & 1.000 & 0.999 \\  %
+\ours{FORMA-DGCNN} (3 seeds) & 1.000 & 0.996 & 0.997 & \cellcolor{accentred!4}0.984 & 1.000 & 0.999 \\
+\ours{FORMA-DGCNN-Open}$^\ast$ & 1.000 & 0.999 & 1.000 & 0.995 & 1.000 & 1.000 \\
+\ours{FORMA-DGCNN-Open} & 1.000 & 1.000 & 1.000 & 0.997 & 1.000 & 1.000 \\
+\midrule
+Rigid ICP, mm$^\ast$ & 1.000 & 0.999 & 1.000 & 1.000 & 1.000 & 1.000 \\  %
+NICP to a template, mm$^\ast$ & \cellcolor{accentred!23}0.916 & \cellcolor{accentred!70}0.405 & \cellcolor{accentred!56}0.797 & \cellcolor{accentred!70}0.324 & \cellcolor{accentred!21}0.922 & \cellcolor{accentred!70}0.588 \\  %
+NoW metrical$^{\S\ast}$ & 1.000 & 1.000 & 1.000 & 1.000 & 1.000 & 1.000 \\  %
+\bottomrule
+\end{tabular}
+  \end{adjustbox}
+  \par\smallskip{\footnotesize\raggedright Template pairs unseen by the model in training. $^{\mathrm{in}}$In-domain: generators of all three sources seen in training. $^\ast$Template pairs unseen by FORMA-Compact s1. $^\S$Oracle landmarks (projected from the original mesh). FORMA-DGCNN: Compact recipe with a DGCNN encoder, mean of three seeds. FORMA-DGCNN-Open: seed 1 (unmarked: pairs unseen by the Open recipe); seed 2 gives AUC/rank-1 1.000/0.998, 1.000/0.989, 1.000/1.000 ($^\ast$) and 1.000/0.999, 1.000/0.995, 1.000/1.000 on HIFI3D, FaceScape and FaceVerse.\par}
+\end{table}

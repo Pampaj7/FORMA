@@ -1,0 +1,412 @@
+{
+ "label": "POST HOC / descriptive",
+ "dominio": "Ava-256, 1.000 mesh nocrop (200 soggetti x 5 topologies)",
+ "prova": "triangle, unordered triple, exhaustive; v = (d_max - d_mid - d_min) / d_max; violation v > 1e-9",
+ "methods": [
+  {
+   "metodo": "Rigid ICP, mm",
+   "lettura": "mm, mean of the two directions",
+   "n_terne": 166167000,
+   "copertura": 1.0,
+   "n_violazioni": 909998,
+   "quota": 0.005476406265985424,
+   "v_max": 0.5447929396389113,
+   "v_mediana_violazioni": 0.09493919249325053,
+   "v_p99_violazioni": 0.3920925837290088,
+   "v_max_violazioni": 0.5447929396389113,
+   "coppie_finite": 499500,
+   "coppie_totali": 499500,
+   "asimmetria_max_rel": 0.47292616891752437,
+   "min_d": 1.097938591366496,
+   "post_hoc": "POST HOC / descriptive"
+  },
+  {
+   "metodo": "Rigid ICP + composition",
+   "lettura": "mesh cs S + k 1.708 x ICP cs / CS_ref, per direction, then mean of the directions",
+   "n_terne": 166167000,
+   "copertura": 1.0,
+   "n_violazioni": 196,
+   "quota": 1.1795362496765303e-06,
+   "v_max": 0.04967228477844502,
+   "v_mediana_violazioni": 0.011341081195804858,
+   "v_p99_violazioni": 0.04756350130422115,
+   "v_max_violazioni": 0.04967228477844502,
+   "coppie_finite": 499500,
+   "coppie_totali": 499500,
+   "asimmetria_max_rel": 0.4707245323157593,
+   "min_d": 1.8720761082936583,
+   "post_hoc": "POST HOC / descriptive"
+  },
+  {
+   "metodo": "NoW metrical",
+   "lettura": "lmk_det, mm, mean of the two directions",
+   "n_terne": 78804000,
+   "copertura": 0.47424578887504737,
+   "n_violazioni": 95233,
+   "quota": 0.0012084792650119284,
+   "v_max": 0.20231025189872737,
+   "v_mediana_violazioni": 0.024488805623400393,
+   "v_p99_violazioni": 0.12546976399489773,
+   "v_max_violazioni": 0.20231025189872737,
+   "coppie_finite": 398000,
+   "coppie_totali": 499500,
+   "asimmetria_max_rel": 0.0,
+   "min_d": 0.8942602370185471,
+   "post_hoc": "POST HOC / descriptive"
+  },
+  {
+   "metodo": "ULRSSM pairwise (pair_fr)",
+   "lettura": "pair_fr (mm), saved symmetric",
+   "n_terne": 164175000,
+   "copertura": 0.9880120601563487,
+   "n_violazioni": 370211,
+   "quota": 0.002254977919902543,
+   "v_max": 0.3306790123167602,
+   "v_mediana_violazioni": 0.0400970629818526,
+   "v_p99_violazioni": 0.20091711990131053,
+   "v_max_violazioni": 0.3306790123167602,
+   "coppie_finite": 497500,
+   "coppie_totali": 499500,
+   "asimmetria_max_rel": 0.0,
+   "min_d": 2.4239325293849445,
+   "post_hoc": "POST HOC / descriptive"
+  },
+  {
+   "metodo": "ULRSSM pairwise, size-normalized (pair_sr)",
+   "lettura": "pair_sr (each mesh x CS_ref / CS_i), saved symmetric; secondary reading, outside the column",
+   "n_terne": 164175000,
+   "copertura": 0.9880120601563487,
+   "n_violazioni": 712240,
+   "quota": 0.0043382975483478,
+   "v_max": 0.3857823511079083,
+   "v_mediana_violazioni": 0.05029664781479565,
+   "v_p99_violazioni": 0.2416411235859538,
+   "v_max_violazioni": 0.3857823511079083,
+   "coppie_finite": 497500,
+   "coppie_totali": 499500,
+   "asimmetria_max_rel": 0.0,
+   "min_d": 2.331466793165487,
+   "post_hoc": "POST HOC / descriptive"
+  },
+  {
+   "metodo": "LPIPS (depth)",
+   "lettura": "fr reading (render in mm), mean of the two directions",
+   "n_terne": 166167000,
+   "copertura": 1.0,
+   "n_violazioni": 60090,
+   "quota": 0.0003616241491992995,
+   "v_max": 0.13314706667427936,
+   "v_mediana_violazioni": 0.0012952877545202217,
+   "v_p99_violazioni": 0.008620097229004068,
+   "v_max_violazioni": 0.13314706667427936,
+   "coppie_finite": 499500,
+   "coppie_totali": 499500,
+   "asimmetria_max_rel": 0.0,
+   "min_d": 0.00047834488312019363,
+   "post_hoc": "POST HOC / descriptive",
+   "triples_of_3_distinct_subjects": {
+    "n_terne": 164175000,
+    "n_violazioni": 0,
+    "quota": 0.0,
+    "v_max": -0.02148551447933818
+   },
+   "triples_with_a_pair_of_the_same_subject": {
+    "n_terne": 1992000,
+    "n_violazioni": 60090
+   },
+   "note_violazioni": "violations in triples with a pair of the same subject: 60090 of 60090; in triples of 3 distinct subjects: 0 of 164175000"
+  },
+  {
+   "metodo": "GNM fit + composition",
+   "lettura": "canonical, k_can",
+   "n_terne": 166167000,
+   "copertura": 1.0,
+   "n_violazioni": 0,
+   "quota": 0.0,
+   "v_max": -0.004205496772781942,
+   "v_mediana_violazioni": NaN,
+   "v_p99_violazioni": NaN,
+   "v_max_violazioni": NaN,
+   "coppie_finite": 499500,
+   "coppie_totali": 499500,
+   "asimmetria_max_rel": 0.0,
+   "min_d": 0.1081197046077047,
+   "post_hoc": "POST HOC / descriptive"
+  },
+  {
+   "metodo": "FLAME fit + composition",
+   "lettura": "canonical, k_can",
+   "n_terne": 166167000,
+   "copertura": 1.0,
+   "n_violazioni": 0,
+   "quota": 0.0,
+   "v_max": -0.0057098122712403825,
+   "v_mediana_violazioni": NaN,
+   "v_p99_violazioni": NaN,
+   "v_max_violazioni": NaN,
+   "coppie_finite": 499500,
+   "coppie_totali": 499500,
+   "asimmetria_max_rel": 0.0,
+   "min_d": 0.13690027513480227,
+   "post_hoc": "POST HOC / descriptive"
+  },
+  {
+   "metodo": "FORMA-Open d_F",
+   "lettura": "calibrated c of the spec",
+   "n_terne": 166167000,
+   "copertura": 1.0,
+   "n_violazioni": 0,
+   "quota": 0.0,
+   "v_max": -0.016041595652228485,
+   "v_mediana_violazioni": NaN,
+   "v_p99_violazioni": NaN,
+   "v_max_violazioni": NaN,
+   "coppie_finite": 499500,
+   "coppie_totali": 499500,
+   "asimmetria_max_rel": 0.0,
+   "min_d": 0.7048225127538033,
+   "post_hoc": "POST HOC / descriptive"
+  },
+  {
+   "metodo": "FORMA-Open d_P",
+   "lettura": "Euclidean norm of the codes",
+   "n_terne": 166167000,
+   "copertura": 1.0,
+   "n_violazioni": 0,
+   "quota": 0.0,
+   "v_max": -0.04037840682438679,
+   "v_mediana_violazioni": NaN,
+   "v_p99_violazioni": NaN,
+   "v_max_violazioni": NaN,
+   "coppie_finite": 499500,
+   "coppie_totali": 499500,
+   "asimmetria_max_rel": 0.0,
+   "min_d": 0.04276449610989615,
+   "post_hoc": "POST HOC / descriptive"
+  },
+  {
+   "metodo": "FORMA-DGCNN-Open d_F s1234",
+   "lettura": "s1234, c of the run (calib_e230)",
+   "n_terne": 166167000,
+   "copertura": 1.0,
+   "n_violazioni": 0,
+   "quota": 0.0,
+   "v_max": -0.015763787824457448,
+   "v_mediana_violazioni": NaN,
+   "v_p99_violazioni": NaN,
+   "v_max_violazioni": NaN,
+   "coppie_finite": 499500,
+   "coppie_totali": 499500,
+   "asimmetria_max_rel": 0.0,
+   "min_d": 0.5371736760740963,
+   "post_hoc": "POST HOC / descriptive"
+  },
+  {
+   "metodo": "FORMA-DGCNN-Open d_F s2345",
+   "lettura": "s2345, c of the run (calib_e230)",
+   "n_terne": 166167000,
+   "copertura": 1.0,
+   "n_violazioni": 0,
+   "quota": 0.0,
+   "v_max": -0.0186206464868855,
+   "v_mediana_violazioni": NaN,
+   "v_p99_violazioni": NaN,
+   "v_max_violazioni": NaN,
+   "coppie_finite": 499500,
+   "coppie_totali": 499500,
+   "asimmetria_max_rel": 0.0,
+   "min_d": 0.5632790129139069,
+   "post_hoc": "POST HOC / descriptive"
+  }
+ ],
+ "controlli": {
+  "stamp": {
+   "data": "2026-11-02",
+   "commit": "<commit>"
+  },
+  "mesh": 1200,
+  "mesh_nocrop": 1000,
+  "view": "ava256",
+  "k_icp_cs": 1.7075912151418042,
+  "cs_ref": 66.4436597136125,
+  "gnm|k_canonica": 1.5687833970360294,
+  "flame2023|k_canonica": 1.5126420390560622,
+  "open_c": 0.2685675847166179,
+  "dgcnnopen_s1234|c": 0.31014362273537033,
+  "dgcnnopen_s1234|c_embed_json": 0.31014362273537033,
+  "dgcnnopen_s2345|c": 0.3070350178651497,
+  "dgcnnopen_s2345|c_embed_json": 0.3070350178651497,
+  "spearman_vs_fonti": {
+   "Rigid ICP + composition": {
+    "gt": "fr",
+    "rho": 0.7115385275391117,
+    "fonte": 0.7115385275391117,
+    "fonte_dove": "icp_vs_fit.csv:2 rho_a",
+    "abs": 0.0,
+    "righe": 398000,
+    "non_finite": 0
+   },
+   "FORMA-DGCNN-Open d_F s1234": {
+    "gt": "fr",
+    "rho": 0.7347028492631988,
+    "fonte": 0.7347028492631987,
+    "fonte_dove": "dgcnn_open/ava/s1234/deltas.csv:2 rho_a",
+    "abs": 1.1102230246251565e-16,
+    "righe": 398000,
+    "non_finite": 0
+   },
+   "FORMA-DGCNN-Open d_F s2345": {
+    "gt": "fr",
+    "rho": 0.7380041061749618,
+    "fonte": 0.7380041061749618,
+    "fonte_dove": "dgcnn_open/ava/s1234_s2345/deltas.csv:9 rho_a",
+    "abs": 0.0,
+    "righe": 398000,
+    "non_finite": 0
+   },
+   "NoW metrical": {
+    "gt": "fr",
+    "rho": 0.6244772283318587,
+    "fonte": 0.6244772283318587,
+    "fonte_dove": "massive_eval/ava256/desc/spearman.csv colonna now_metrical, gt fr",
+    "abs": 0.0,
+    "righe": 398000,
+    "non_finite": 0
+   },
+   "ULRSSM pairwise (pair_fr)": {
+    "gt": "fr",
+    "rho": 0.47862462085841817,
+    "fonte": 0.4786246208584182,
+    "fonte_dove": "massive_eval/ava256/desc/spearman.csv colonna plugin:ulrssm/faces_xyz|pair_fr, gt fr",
+    "abs": 5.551115123125783e-17,
+    "righe": 398000,
+    "non_finite": 0
+   },
+   "ULRSSM pairwise, size-normalized (pair_sr)": {
+    "gt": "sr",
+    "rho": 0.353566417736696,
+    "fonte": 0.353566417736696,
+    "fonte_dove": "massive_eval/ava256/desc/spearman.csv colonna plugin:ulrssm/faces_xyz|pair_sr, gt sr",
+    "abs": 0.0,
+    "righe": 398000,
+    "non_finite": 0
+   },
+   "LPIPS (depth)": {
+    "gt": "fr",
+    "rho": 0.5956923384126713,
+    "fonte": 0.5956923384126714,
+    "fonte_dove": "massive_eval/ava256/desc/spearman.csv colonna plugin:lpips/depth|fr, gt fr",
+    "abs": 1.1102230246251565e-16,
+    "righe": 398000,
+    "non_finite": 0
+   }
+  },
+  "reproduction_g_axioms_ext": {
+   "Rigid ICP, mm": {
+    "riga": "ICP rigid, mm, symmetrized mean",
+    "n_violazioni": [
+     909998,
+     909998
+    ],
+    "v_max": [
+     0.5447929396389113,
+     0.5447929396389113
+    ],
+    "n_terne": [
+     166167000,
+     166167000
+    ],
+    "ok": true
+   },
+   "GNM fit + composition": {
+    "riga": "GNM Head fit, canonical S + k d_P",
+    "n_violazioni": [
+     0,
+     0
+    ],
+    "v_max": [
+     -0.004205496772781942,
+     -0.0042054967727819
+    ],
+    "n_terne": [
+     166167000,
+     166167000
+    ],
+    "ok": true
+   },
+   "FLAME fit + composition": {
+    "riga": "FLAME 2023 fit, canonical S + k d_P",
+    "n_violazioni": [
+     0,
+     0
+    ],
+    "v_max": [
+     -0.0057098122712403825,
+     -0.0057098122712403
+    ],
+    "n_terne": [
+     166167000,
+     166167000
+    ],
+    "ok": true
+   },
+   "FORMA-Open d_F": {
+    "riga": "d_F Open",
+    "n_violazioni": [
+     0,
+     0
+    ],
+    "v_max": [
+     -0.016041595652228485,
+     -0.0160415956522284
+    ],
+    "n_terne": [
+     166167000,
+     166167000
+    ],
+    "ok": true
+   },
+   "FORMA-Open d_P": {
+    "riga": "d_P Open",
+    "n_violazioni": [
+     0,
+     0
+    ],
+    "v_max": [
+     -0.04037840682438679,
+     -0.0403784068243867
+    ],
+    "n_terne": [
+     166167000,
+     166167000
+    ],
+    "ok": true
+   }
+  },
+  "exhaustive_nan_vs_axioms_ext": {
+   "n_violazioni": [
+    909998,
+    909998
+   ],
+   "v_max": [
+    0.5447929396389113,
+    0.5447929396389113
+   ],
+   "ok": true
+  },
+  "sensibilita_icp_composto_cs_simmetrizzata_prima": {
+   "n_terne": 166167000,
+   "copertura": 1.0,
+   "n_violazioni": 196,
+   "quota": 1.1795362496765303e-06,
+   "v_max": 0.04967228477844502,
+   "v_mediana_violazioni": 0.011342436929419594,
+   "v_p99_violazioni": 0.04756350130422115,
+   "v_max_violazioni": 0.04967228477844502
+  },
+  "tol": 1e-09,
+  "terne_totali": 166167000,
+  "simmetrizzazione": "mean of the two directions (as ICP in axioms_ext)",
+  "campionamento": "none (exhaustive)"
+ }
+}

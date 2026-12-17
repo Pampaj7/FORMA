@@ -1,0 +1,423 @@
+source,variant,exclusions,method,gt,declared,set,vs,delta,lo,hi,p_le_0
+facescape,common,True,icp,fr,True,cross,same_native,-0.06284919785751064,-0.0982084945385179,-0.025921821828455746,0.998
+facescape,common,True,icp,fr,True,cross,same_transfer,-0.09721589479880566,-0.11952196650793025,-0.0773073795853471,1.0
+facescape,common,True,icp,fr,True,cross_native,same_native,-0.0928279231519199,-0.12301812964823322,-0.06593600635306218,1.0
+facescape,common,True,icp,fr,True,same_transfer,same_native,0.034366696941295016,0.0007038232272894408,0.07160082229204737,0.021
+facescape,common,True,icp,fr,True,S3_cross,S3_same_transfer,-0.12148412779614581,-0.14493467911545865,-0.1000475843264577,1.0
+facescape,common,True,icp,fr,True,cross_unseen:dgcnnopen_s1234,same_transfer_unseen:dgcnnopen_s1234,-0.12148412779614581,-0.14493467911545865,-0.1000475843264577,1.0
+facescape,common,True,icp,fr,True,cross_unseen_transf:dgcnnopen_s1234,same_transfer_unseen:dgcnnopen_s1234,-0.1077153023139309,-0.131246896875135,-0.08552440724318222,1.0
+facescape,common,True,icp,fr,True,pair:bfm|bfm2019,mean of the two same-template,-0.008626156644746197,-0.06909370894540692,0.03975353163279437,0.531
+facescape,common,True,icp,fr,True,pair:bfm|facescape,mean of the two same-template,0.04062089523390833,0.02784725203603869,0.05459811140115753,0.0
+facescape,common,True,icp,fr,True,pair:bfm|facescape_nicp,mean of the two same-template,0.04222230285192807,0.029718749588487057,0.056679189357380366,0.0
+facescape,common,True,icp,fr,True,pair:bfm|faceverse,mean of the two same-template,0.013648696393842363,0.007946217906687179,0.020238266198683817,0.0
+facescape,common,True,icp,fr,True,pair:bfm|flame2023,mean of the two same-template,-0.04014326355811837,-0.06534621308473985,-0.01931503433011737,1.0
+facescape,common,True,icp,fr,True,pair:bfm|gnm,mean of the two same-template,0.023728584472726633,0.015680476856852834,0.03404682758575582,0.0
+facescape,common,True,icp,fr,True,pair:bfm|hifi3d,mean of the two same-template,0.02391726221199142,0.015403970191330673,0.03497797908716976,0.0
+facescape,common,True,icp,fr,True,pair:bfm|ict,mean of the two same-template,-0.0031768986135420896,-0.04513064838772287,0.042097504210604784,0.495
+facescape,common,True,icp,fr,True,pair:bfm|multiface,mean of the two same-template,-0.019028858021221562,-0.034023419580299696,-0.006835757036841207,1.0
+facescape,common,True,icp,fr,True,pair:bfm2019|facescape,mean of the two same-template,-0.0049925696832555655,-0.08155256287418572,0.05552184171945358,0.473
+facescape,common,True,icp,fr,True,pair:bfm2019|facescape_nicp,mean of the two same-template,-0.003847986987434937,-0.08187045261819098,0.05933747300165287,0.447
+facescape,common,True,icp,fr,True,pair:bfm2019|faceverse,mean of the two same-template,-0.003791680662176722,-0.03752432138310308,0.029069391256986148,0.537
+facescape,common,True,icp,fr,True,pair:bfm2019|flame2023,mean of the two same-template,-0.07085598800106896,-0.15261562799489073,-0.009199817656024746,0.989
+facescape,common,True,icp,fr,True,pair:bfm2019|gnm,mean of the two same-template,-0.011202241138451585,-0.0749554456627947,0.03916691387694654,0.577
+facescape,common,True,icp,fr,True,pair:bfm2019|hifi3d,mean of the two same-template,-0.017712393461040477,-0.08926401917555339,0.037326396410191975,0.663
+facescape,common,True,icp,fr,True,pair:bfm2019|ict,mean of the two same-template,-0.02892402988296816,-0.1235907537416384,0.048145478842493365,0.734
+facescape,common,True,icp,fr,True,pair:bfm2019|multiface,mean of the two same-template,-0.06762387011347182,-0.14553527462995253,-0.008811035234092018,0.991
+facescape,common,True,icp,fr,True,pair:facescape|facescape_nicp,mean of the two same-template,-2.980449293854548e-05,-0.001627444782189924,0.0016747841297586551,0.503
+facescape,common,True,icp,fr,True,pair:facescape|faceverse,mean of the two same-template,0.04337515391704694,0.03033359749577093,0.0575411751333403,0.0
+facescape,common,True,icp,fr,True,pair:facescape|flame2023,mean of the two same-template,-0.0635092313930622,-0.08479886031132074,-0.04430750983747176,1.0
+facescape,common,True,icp,fr,True,pair:facescape|gnm,mean of the two same-template,0.005909055120704609,0.0013051528782747706,0.010820791250127986,0.008
+facescape,common,True,icp,fr,True,pair:facescape|hifi3d,mean of the two same-template,0.002118391083177351,-0.002490381920399362,0.0064594263132155775,0.147
+facescape,common,True,icp,fr,True,pair:facescape|ict,mean of the two same-template,-0.013124244002318708,-0.06041675429526453,0.038780885009703746,0.679
+facescape,common,True,icp,fr,True,pair:facescape|multiface,mean of the two same-template,-0.03800688839687505,-0.05356774379176342,-0.023858305592235923,1.0
+facescape,common,True,icp,fr,True,pair:facescape_nicp|faceverse,mean of the two same-template,0.04531329736221923,0.032681107981314454,0.05819168263049733,0.0
+facescape,common,True,icp,fr,True,pair:facescape_nicp|flame2023,mean of the two same-template,-0.06276987573364201,-0.08458693558967799,-0.04403156088190688,1.0
+facescape,common,True,icp,fr,True,pair:facescape_nicp|gnm,mean of the two same-template,0.006598459710157045,0.0012683449961541028,0.011722521672549092,0.007
+facescape,common,True,icp,fr,True,pair:facescape_nicp|hifi3d,mean of the two same-template,0.0022028817986581295,-0.0025124572489324095,0.006789487053595311,0.161
+facescape,common,True,icp,fr,True,pair:facescape_nicp|ict,mean of the two same-template,-0.012857893553364086,-0.06012468269997742,0.03927956880527252,0.675
+facescape,common,True,icp,fr,True,pair:facescape_nicp|multiface,mean of the two same-template,-0.036737349990541235,-0.05221480532077293,-0.02370768527986486,1.0
+facescape,common,True,icp,fr,True,pair:faceverse|flame2023,mean of the two same-template,-0.08038322311303903,-0.11081058911878572,-0.05573275934109704,1.0
+facescape,common,True,icp,fr,True,pair:faceverse|gnm,mean of the two same-template,0.030706366627223036,0.02036155479743904,0.04126774689913523,0.0
+facescape,common,True,icp,fr,True,pair:faceverse|hifi3d,mean of the two same-template,0.023862217319979395,0.014488353055683625,0.03385976062012009,0.0
+facescape,common,True,icp,fr,True,pair:faceverse|ict,mean of the two same-template,0.011892259125351079,-0.035236998149937915,0.0777371595577597,0.324
+facescape,common,True,icp,fr,True,pair:faceverse|multiface,mean of the two same-template,-0.026704429399372343,-0.03974343170348788,-0.014758483607546941,1.0
+facescape,common,True,icp,fr,True,pair:flame2023|gnm,mean of the two same-template,-0.060443950019336556,-0.08179701244726682,-0.04303376673150971,1.0
+facescape,common,True,icp,fr,True,pair:flame2023|hifi3d,mean of the two same-template,-0.05975464874401282,-0.08084486602059762,-0.04172986238439227,1.0
+facescape,common,True,icp,fr,True,pair:flame2023|ict,mean of the two same-template,-0.08255431681283654,-0.13875043905824755,-0.031606177211313806,0.996
+facescape,common,True,icp,fr,True,pair:flame2023|multiface,mean of the two same-template,-0.09135947715559012,-0.1237264935861576,-0.06330594011146873,1.0
+facescape,common,True,icp,fr,True,pair:gnm|hifi3d,mean of the two same-template,-0.0015609705070223079,-0.0038053076824406534,0.0003572726627237088,0.941
+facescape,common,True,icp,fr,True,pair:gnm|ict,mean of the two same-template,-0.015528432680672166,-0.05796742754068513,0.031832933014592384,0.74
+facescape,common,True,icp,fr,True,pair:gnm|multiface,mean of the two same-template,-0.04164764185395553,-0.05611102029530716,-0.02970793051459183,1.0
+facescape,common,True,icp,fr,True,pair:hifi3d|ict,mean of the two same-template,-0.019254087177525414,-0.06277898786704082,0.02933664403245803,0.786
+facescape,common,True,icp,fr,True,pair:hifi3d|multiface,mean of the two same-template,-0.04317778847153675,-0.057808846949434355,-0.030874318986122105,1.0
+facescape,common,True,icp,fr,True,pair:ict|multiface,mean of the two same-template,-0.05834649167958961,-0.10483180121571248,-0.011804505459689975,0.983
+facescape,common,True,nicp_template,fr,True,cross,same_native,-0.024995077622703588,-0.0848791479904312,0.03153936984454897,0.798
+facescape,common,True,nicp_template,fr,True,cross,same_transfer,-0.05913839878580196,-0.07647929032477034,-0.04185270847217235,1.0
+facescape,common,True,nicp_template,fr,True,cross_native,same_native,-0.03823441985983439,-0.07931293657900373,0.0014860355982860723,0.974
+facescape,common,True,nicp_template,fr,True,same_transfer,same_native,0.03414332116309837,-0.026217218960455438,0.09569729802317523,0.151
+facescape,common,True,nicp_template,fr,True,S3_cross,S3_same_transfer,-0.05996713901567552,-0.08019539642799726,-0.041183324808503056,1.0
+facescape,common,True,nicp_template,fr,True,cross_unseen:dgcnnopen_s1234,same_transfer_unseen:dgcnnopen_s1234,-0.05996713901567552,-0.08019539642799726,-0.041183324808503056,1.0
+facescape,common,True,nicp_template,fr,True,cross_unseen_transf:dgcnnopen_s1234,same_transfer_unseen:dgcnnopen_s1234,-0.06236844371150835,-0.08693606045817644,-0.040567989668373876,1.0
+facescape,common,True,nicp_template,fr,True,pair:bfm|bfm2019,mean of the two same-template,-0.01579506690530519,-0.06316535653038144,0.042461087565378086,0.689
+facescape,common,True,nicp_template,fr,True,pair:bfm|facescape,mean of the two same-template,-0.12417054099303709,-0.16746502931436075,-0.08399205570685345,1.0
+facescape,common,True,nicp_template,fr,True,pair:bfm|facescape_nicp,mean of the two same-template,-0.11447868435257424,-0.15085143687186017,-0.07883592512887272,1.0
+facescape,common,True,nicp_template,fr,True,pair:bfm|faceverse,mean of the two same-template,-0.022648892095422757,-0.05575925546602138,0.0018745533303881896,0.966
+facescape,common,True,nicp_template,fr,True,pair:bfm|flame2023,mean of the two same-template,-0.17340816847477208,-0.2440268428510075,-0.11319742204913494,1.0
+facescape,common,True,nicp_template,fr,True,pair:bfm|gnm,mean of the two same-template,-0.050205310986647156,-0.08713298120587094,-0.024356081921074326,1.0
+facescape,common,True,nicp_template,fr,True,pair:bfm|hifi3d,mean of the two same-template,-0.029051756794950312,-0.04923406144874288,-0.014043395985627118,1.0
+facescape,common,True,nicp_template,fr,True,pair:bfm|ict,mean of the two same-template,-0.022689307116113056,-0.12493628991469626,0.07015622860015314,0.635
+facescape,common,True,nicp_template,fr,True,pair:bfm|multiface,mean of the two same-template,-0.07961597149661714,-0.10503615473187115,-0.05653731226614081,1.0
+facescape,common,True,nicp_template,fr,True,pair:bfm2019|facescape,mean of the two same-template,-0.1103988478282577,-0.2023628230349654,-0.0006378322150619788,0.976
+facescape,common,True,nicp_template,fr,True,pair:bfm2019|facescape_nicp,mean of the two same-template,-0.09415281507679168,-0.17958955223415138,0.011823470215595698,0.963
+facescape,common,True,nicp_template,fr,True,pair:bfm2019|faceverse,mean of the two same-template,-0.04106531549710335,-0.1133340876300684,0.032351198897038115,0.867
+facescape,common,True,nicp_template,fr,True,pair:bfm2019|flame2023,mean of the two same-template,-0.21489486853038028,-0.3355644711657838,-0.09833952305665272,0.999
+facescape,common,True,nicp_template,fr,True,pair:bfm2019|gnm,mean of the two same-template,-0.05389331550198717,-0.1302287847691269,0.024730255190975776,0.915
+facescape,common,True,nicp_template,fr,True,pair:bfm2019|hifi3d,mean of the two same-template,-0.027470979688594133,-0.08882100810894254,0.04656413264183836,0.786
+facescape,common,True,nicp_template,fr,True,pair:bfm2019|ict,mean of the two same-template,-0.042045640062503,-0.2115167526516594,0.1002947456572127,0.625
+facescape,common,True,nicp_template,fr,True,pair:bfm2019|multiface,mean of the two same-template,-0.0766977768236865,-0.1516800028315384,0.012960795826062268,0.957
+facescape,common,True,nicp_template,fr,True,pair:facescape|facescape_nicp,mean of the two same-template,0.0003873309007825232,-0.0025108658597015193,0.0030752378797419553,0.377
+facescape,common,True,nicp_template,fr,True,pair:facescape|faceverse,mean of the two same-template,-0.1439921396955961,-0.18840045271191008,-0.09979259886374019,1.0
+facescape,common,True,nicp_template,fr,True,pair:facescape|flame2023,mean of the two same-template,-0.06990950775222252,-0.12281697223943384,-0.034294831263973924,1.0
+facescape,common,True,nicp_template,fr,True,pair:facescape|gnm,mean of the two same-template,-0.03481674054034645,-0.06063170258440902,-0.01514239628343455,0.998
+facescape,common,True,nicp_template,fr,True,pair:facescape|hifi3d,mean of the two same-template,-0.04681814715369714,-0.07257350939433105,-0.02388901096204432,1.0
+facescape,common,True,nicp_template,fr,True,pair:facescape|ict,mean of the two same-template,-0.011253377445888557,-0.10096740713010441,0.08100883285180874,0.518
+facescape,common,True,nicp_template,fr,True,pair:facescape|multiface,mean of the two same-template,-0.02322692413265509,-0.03783884908730316,-0.011851353914771406,1.0
+facescape,common,True,nicp_template,fr,True,pair:facescape_nicp|faceverse,mean of the two same-template,-0.14209141607001274,-0.18467935663703508,-0.10030702980255603,1.0
+facescape,common,True,nicp_template,fr,True,pair:facescape_nicp|flame2023,mean of the two same-template,-0.07726791189818982,-0.13501149694570924,-0.03938060428823888,1.0
+facescape,common,True,nicp_template,fr,True,pair:facescape_nicp|gnm,mean of the two same-template,-0.032892111177879046,-0.059073227854492566,-0.012059755036176446,0.997
+facescape,common,True,nicp_template,fr,True,pair:facescape_nicp|hifi3d,mean of the two same-template,-0.04047126153242386,-0.06724841006806483,-0.02088792978246303,0.999
+facescape,common,True,nicp_template,fr,True,pair:facescape_nicp|ict,mean of the two same-template,-0.012070540348948111,-0.10083854935813492,0.08404259178757248,0.513
+facescape,common,True,nicp_template,fr,True,pair:facescape_nicp|multiface,mean of the two same-template,-0.021149957546530207,-0.034456084236033475,-0.01095788700682602,1.0
+facescape,common,True,nicp_template,fr,True,pair:faceverse|flame2023,mean of the two same-template,-0.16136033420223977,-0.2310048486175727,-0.0990264930549919,1.0
+facescape,common,True,nicp_template,fr,True,pair:faceverse|gnm,mean of the two same-template,-0.07994970289219355,-0.12090508245293691,-0.03987561117844832,1.0
+facescape,common,True,nicp_template,fr,True,pair:faceverse|hifi3d,mean of the two same-template,-0.059064473955551144,-0.09366312342589328,-0.03000694935213131,1.0
+facescape,common,True,nicp_template,fr,True,pair:faceverse|ict,mean of the two same-template,-0.0450620196037162,-0.15427257611390974,0.06247405652779182,0.784
+facescape,common,True,nicp_template,fr,True,pair:faceverse|multiface,mean of the two same-template,-0.10834343936409102,-0.14621396781363885,-0.0691611851249156,1.0
+facescape,common,True,nicp_template,fr,True,pair:flame2023|gnm,mean of the two same-template,-0.05213207035959894,-0.09458980783886575,-0.022820682464875418,1.0
+facescape,common,True,nicp_template,fr,True,pair:flame2023|hifi3d,mean of the two same-template,-0.10181541552430001,-0.16741494756886677,-0.050285697758068786,1.0
+facescape,common,True,nicp_template,fr,True,pair:flame2023|ict,mean of the two same-template,-0.022564266620477835,-0.11377483092798853,0.08012901167661561,0.631
+facescape,common,True,nicp_template,fr,True,pair:flame2023|multiface,mean of the two same-template,-0.11073984967112402,-0.16999004724987404,-0.06419885464536508,1.0
+facescape,common,True,nicp_template,fr,True,pair:gnm|hifi3d,mean of the two same-template,-0.008833680908015007,-0.024505295227696778,-0.00012634149356567043,0.975
+facescape,common,True,nicp_template,fr,True,pair:gnm|ict,mean of the two same-template,0.039020713450794275,-0.012403823080747618,0.10489008676101122,0.06
+facescape,common,True,nicp_template,fr,True,pair:gnm|multiface,mean of the two same-template,-0.03264752721462444,-0.05367229938163942,-0.015905626738121792,1.0
+facescape,common,True,nicp_template,fr,True,pair:hifi3d|ict,mean of the two same-template,0.02109692486479836,-0.04449688608978739,0.0914870988034261,0.182
+facescape,common,True,nicp_template,fr,True,pair:hifi3d|multiface,mean of the two same-template,-0.020819652211773843,-0.03485759025897594,-0.00862939857801959,1.0
+facescape,common,True,nicp_template,fr,True,pair:ict|multiface,mean of the two same-template,-0.0010942714562119926,-0.06910786184049193,0.07104842475875786,0.422
+facescape,common,True,dgcnnopen_s1234|dP,fr,False,cross,same_native,-0.010784128411025828,-0.02567309376097057,0.00368994992215028,0.928
+facescape,common,True,dgcnnopen_s1234|dP,fr,False,cross,same_transfer,-0.009334824205978198,-0.015165225685099305,-0.004187244633592581,0.999
+facescape,common,True,dgcnnopen_s1234|dP,fr,False,cross_native,same_native,-0.009441580633953062,-0.019716897754208876,-0.0007796949040988695,0.986
+facescape,common,True,dgcnnopen_s1234|dP,fr,False,same_transfer,same_native,-0.0014493042050476301,-0.016195299881116627,0.013265988223064101,0.572
+facescape,common,True,dgcnnopen_s1234|dP,fr,False,S3_cross,S3_same_transfer,-0.010696570452447096,-0.017046718110179174,-0.005126364925075281,0.999
+facescape,common,True,dgcnnopen_s1234|dP,fr,False,cross_unseen:dgcnnopen_s1234,same_transfer_unseen:dgcnnopen_s1234,-0.010696570452447096,-0.017046718110179174,-0.005126364925075281,0.999
+facescape,common,True,dgcnnopen_s1234|dP,fr,False,cross_unseen:dgcnnopen_s1234 - same_transfer_unseen:dgcnnopen_s1234,icp: same delta,0.11078755734369872,0.09016937225900884,0.13238010198452008,0.0
+facescape,common,True,dgcnnopen_s1234|dP,fr,False,cross_unseen_transf:dgcnnopen_s1234,same_transfer_unseen:dgcnnopen_s1234,-0.011224977590268637,-0.0189859579051764,-0.004353879936601091,0.999
+facescape,common,True,dgcnnopen_s1234|dP,fr,False,pair:bfm|bfm2019,mean of the two same-template,0.018586852052975056,-0.025739111631008456,0.0732406994086707,0.197
+facescape,common,True,dgcnnopen_s1234|dP,fr,False,pair:bfm|facescape,mean of the two same-template,-0.009570217949245508,-0.015737854321528667,-0.004505667335982261,1.0
+facescape,common,True,dgcnnopen_s1234|dP,fr,False,pair:bfm|facescape_nicp,mean of the two same-template,-0.01369572702967159,-0.01991378700134972,-0.007968316382793649,1.0
+facescape,common,True,dgcnnopen_s1234|dP,fr,False,pair:bfm|faceverse,mean of the two same-template,-0.005252690550408223,-0.009725652637001439,-0.0011381578647853359,0.998
+facescape,common,True,dgcnnopen_s1234|dP,fr,False,pair:bfm|flame2023,mean of the two same-template,-0.020534854206309405,-0.03439175271544294,-0.007587624316344478,1.0
+facescape,common,True,dgcnnopen_s1234|dP,fr,False,pair:bfm|gnm,mean of the two same-template,-0.0007898673199689954,-0.004107971187903445,0.0020979420360997254,0.726
+facescape,common,True,dgcnnopen_s1234|dP,fr,False,pair:bfm|hifi3d,mean of the two same-template,-0.0023788723651798627,-0.006517756499226046,0.001623915278965257,0.891
+facescape,common,True,dgcnnopen_s1234|dP,fr,False,pair:bfm|ict,mean of the two same-template,-0.002569674478256845,-0.03873617548446515,0.04084622758887421,0.545
+facescape,common,True,dgcnnopen_s1234|dP,fr,False,pair:bfm|multiface,mean of the two same-template,-0.02419863733522587,-0.034467435065443065,-0.014868048204091574,1.0
+facescape,common,True,dgcnnopen_s1234|dP,fr,False,pair:bfm2019|facescape,mean of the two same-template,0.004703833352476372,-0.03733285684490464,0.05732800709572615,0.398
+facescape,common,True,dgcnnopen_s1234|dP,fr,False,pair:bfm2019|facescape_nicp,mean of the two same-template,0.00524692289835238,-0.03631305645592132,0.056196349014310705,0.387
+facescape,common,True,dgcnnopen_s1234|dP,fr,False,pair:bfm2019|faceverse,mean of the two same-template,0.017117473318239207,-0.026026400334425628,0.07005957350501603,0.217
+facescape,common,True,dgcnnopen_s1234|dP,fr,False,pair:bfm2019|flame2023,mean of the two same-template,0.013701372447901705,-0.0367026039465964,0.0693706386229428,0.256
+facescape,common,True,dgcnnopen_s1234|dP,fr,False,pair:bfm2019|gnm,mean of the two same-template,0.020173913315818304,-0.020387715428225317,0.07120295676286313,0.175
+facescape,common,True,dgcnnopen_s1234|dP,fr,False,pair:bfm2019|hifi3d,mean of the two same-template,0.01876120360433242,-0.024132657712684087,0.07345648592040804,0.202
+facescape,common,True,dgcnnopen_s1234|dP,fr,False,pair:bfm2019|ict,mean of the two same-template,0.019166544499101157,-0.049059226991027244,0.09440498191235737,0.273
+facescape,common,True,dgcnnopen_s1234|dP,fr,False,pair:bfm2019|multiface,mean of the two same-template,-0.015448797674206483,-0.06778146603108477,0.03906135743839186,0.72
+facescape,common,True,dgcnnopen_s1234|dP,fr,False,pair:facescape|facescape_nicp,mean of the two same-template,-0.0009990465549493122,-0.003907075541614194,0.001387998149620406,0.801
+facescape,common,True,dgcnnopen_s1234|dP,fr,False,pair:facescape|faceverse,mean of the two same-template,-0.004523516776991809,-0.009865385348182593,-0.0007650598460069963,0.99
+facescape,common,True,dgcnnopen_s1234|dP,fr,False,pair:facescape|flame2023,mean of the two same-template,-0.015353498210294303,-0.027975267742732145,-0.00362137648318278,0.994
+facescape,common,True,dgcnnopen_s1234|dP,fr,False,pair:facescape|gnm,mean of the two same-template,-0.012383025509761003,-0.02053746745893225,-0.006234044857822992,1.0
+facescape,common,True,dgcnnopen_s1234|dP,fr,False,pair:facescape|hifi3d,mean of the two same-template,-0.0101570656765132,-0.01709031253592367,-0.004617395027020184,1.0
+facescape,common,True,dgcnnopen_s1234|dP,fr,False,pair:facescape|ict,mean of the two same-template,0.005049901849236815,-0.03310027651300805,0.056171490792807026,0.402
+facescape,common,True,dgcnnopen_s1234|dP,fr,False,pair:facescape|multiface,mean of the two same-template,-0.019198699949864784,-0.028716066007022253,-0.01113589489199733,1.0
+facescape,common,True,dgcnnopen_s1234|dP,fr,False,pair:facescape_nicp|faceverse,mean of the two same-template,-0.004865291299483432,-0.009878454175659346,-0.0005564092721031034,0.99
+facescape,common,True,dgcnnopen_s1234|dP,fr,False,pair:facescape_nicp|flame2023,mean of the two same-template,-0.008782002296111036,-0.02017419882909402,0.0011986912887760937,0.961
+facescape,common,True,dgcnnopen_s1234|dP,fr,False,pair:facescape_nicp|gnm,mean of the two same-template,-0.01357072971472928,-0.021182864694173853,-0.007660432493481107,1.0
+facescape,common,True,dgcnnopen_s1234|dP,fr,False,pair:facescape_nicp|hifi3d,mean of the two same-template,-0.011449744404389617,-0.018349610953622825,-0.005620542882852353,1.0
+facescape,common,True,dgcnnopen_s1234|dP,fr,False,pair:facescape_nicp|ict,mean of the two same-template,-0.002575304055346117,-0.038475379467020523,0.04916670177270207,0.524
+facescape,common,True,dgcnnopen_s1234|dP,fr,False,pair:facescape_nicp|multiface,mean of the two same-template,-0.0224249313331063,-0.03314956268639141,-0.013907129383400793,1.0
+facescape,common,True,dgcnnopen_s1234|dP,fr,False,pair:faceverse|flame2023,mean of the two same-template,-0.006432802977470287,-0.01666878715806486,0.0032345045641954443,0.905
+facescape,common,True,dgcnnopen_s1234|dP,fr,False,pair:faceverse|gnm,mean of the two same-template,-0.004157796199550812,-0.009039538748462953,-0.0002048072517459949,0.983
+facescape,common,True,dgcnnopen_s1234|dP,fr,False,pair:faceverse|hifi3d,mean of the two same-template,-0.0030903440559210127,-0.007598560233028198,0.000699952024150468,0.95
+facescape,common,True,dgcnnopen_s1234|dP,fr,False,pair:faceverse|ict,mean of the two same-template,-0.0069930692258262095,-0.04619163745907735,0.041442988232034565,0.617
+facescape,common,True,dgcnnopen_s1234|dP,fr,False,pair:faceverse|multiface,mean of the two same-template,-0.027405040046064366,-0.04014631923519031,-0.017148693246749957,1.0
+facescape,common,True,dgcnnopen_s1234|dP,fr,False,pair:flame2023|gnm,mean of the two same-template,-0.013140960631292553,-0.0248901490530045,-0.003158280476507447,0.994
+facescape,common,True,dgcnnopen_s1234|dP,fr,False,pair:flame2023|hifi3d,mean of the two same-template,-0.016510987460681137,-0.02811696384497,-0.005837863657840401,0.999
+facescape,common,True,dgcnnopen_s1234|dP,fr,False,pair:flame2023|ict,mean of the two same-template,-0.030837126092458367,-0.07799442954375464,0.01904692489561681,0.884
+facescape,common,True,dgcnnopen_s1234|dP,fr,False,pair:flame2023|multiface,mean of the two same-template,-0.03805246634891013,-0.05666734464520296,-0.02083856570303942,1.0
+facescape,common,True,dgcnnopen_s1234|dP,fr,False,pair:gnm|hifi3d,mean of the two same-template,-0.0023524833704000603,-0.00570330559862228,0.00045386468349698167,0.949
+facescape,common,True,dgcnnopen_s1234|dP,fr,False,pair:gnm|ict,mean of the two same-template,-0.005177184732842899,-0.04332898820520045,0.038256061103211135,0.579
+facescape,common,True,dgcnnopen_s1234|dP,fr,False,pair:gnm|multiface,mean of the two same-template,-0.03646090146359071,-0.050702602597193815,-0.024324026123866853,1.0
+facescape,common,True,dgcnnopen_s1234|dP,fr,False,pair:hifi3d|ict,mean of the two same-template,0.0009850313044886816,-0.03838427976324778,0.0465332649582171,0.466
+facescape,common,True,dgcnnopen_s1234|dP,fr,False,pair:hifi3d|multiface,mean of the two same-template,-0.024262590502191372,-0.03456187990095094,-0.015309569073905557,1.0
+facescape,common,True,dgcnnopen_s1234|dP,fr,False,pair:ict|multiface,mean of the two same-template,0.0019701374514287107,-0.033545088042887417,0.05437162803827776,0.469
+facescape,common,True,dgcnnopen_s1234|dF,fr,True,cross,same_native,-0.011162686814260914,-0.028558947129007056,0.005687449502229513,0.899
+facescape,common,True,dgcnnopen_s1234|dF,fr,True,cross,same_transfer,-0.016542202474745693,-0.022066595814035646,-0.011644988152522299,1.0
+facescape,common,True,dgcnnopen_s1234|dF,fr,True,cross_native,same_native,-0.016250556707957164,-0.02793248858620252,-0.005968342060414962,1.0
+facescape,common,True,dgcnnopen_s1234|dF,fr,True,same_transfer,same_native,0.005379515660484779,-0.011970034615255563,0.02229395835177629,0.285
+facescape,common,True,dgcnnopen_s1234|dF,fr,True,S3_cross,S3_same_transfer,-0.017623760150818568,-0.023543752897510546,-0.012203406260702324,1.0
+facescape,common,True,dgcnnopen_s1234|dF,fr,True,cross_unseen:dgcnnopen_s1234,same_transfer_unseen:dgcnnopen_s1234,-0.017623760150818568,-0.023543752897510546,-0.012203406260702324,1.0
+facescape,common,True,dgcnnopen_s1234|dF,fr,True,cross_unseen:dgcnnopen_s1234 - same_transfer_unseen:dgcnnopen_s1234,icp: same delta,0.10386036764532725,0.08334010562544115,0.1264604503649671,0.0
+facescape,common,True,dgcnnopen_s1234|dF,fr,True,cross_unseen_transf:dgcnnopen_s1234,same_transfer_unseen:dgcnnopen_s1234,-0.017407846859804454,-0.023596569478266806,-0.011373368861224776,1.0
+facescape,common,True,dgcnnopen_s1234|dF,fr,True,pair:bfm|bfm2019,mean of the two same-template,0.002637720261951193,-0.027273189281562058,0.037327708091563994,0.375
+facescape,common,True,dgcnnopen_s1234|dF,fr,True,pair:bfm|facescape,mean of the two same-template,-0.03326675432707282,-0.04716970064785978,-0.021723643398228798,1.0
+facescape,common,True,dgcnnopen_s1234|dF,fr,True,pair:bfm|facescape_nicp,mean of the two same-template,-0.036406778075697366,-0.05134546921269434,-0.025625091349527118,1.0
+facescape,common,True,dgcnnopen_s1234|dF,fr,True,pair:bfm|faceverse,mean of the two same-template,-0.003921704505865042,-0.00759764941410066,-0.0010643640728762451,0.995
+facescape,common,True,dgcnnopen_s1234|dF,fr,True,pair:bfm|flame2023,mean of the two same-template,-0.023203949099811383,-0.0364913513171081,-0.01228343882964713,1.0
+facescape,common,True,dgcnnopen_s1234|dF,fr,True,pair:bfm|gnm,mean of the two same-template,-0.002623181176938605,-0.006090478782189826,-1.3645782406002761e-05,0.975
+facescape,common,True,dgcnnopen_s1234|dF,fr,True,pair:bfm|hifi3d,mean of the two same-template,-0.0073632879154561515,-0.013296883331061604,-0.002959266243864189,1.0
+facescape,common,True,dgcnnopen_s1234|dF,fr,True,pair:bfm|ict,mean of the two same-template,-0.023655575859220956,-0.049535345167433666,-0.001178461464982663,0.982
+facescape,common,True,dgcnnopen_s1234|dF,fr,True,pair:bfm|multiface,mean of the two same-template,-0.04788070622983365,-0.06542804232610729,-0.03346754125787059,1.0
+facescape,common,True,dgcnnopen_s1234|dF,fr,True,pair:bfm2019|facescape,mean of the two same-template,-0.00884724356374289,-0.037006992386604376,0.02287297633820691,0.727
+facescape,common,True,dgcnnopen_s1234|dF,fr,True,pair:bfm2019|facescape_nicp,mean of the two same-template,-0.006593979959199969,-0.035947850621275576,0.026527980085051313,0.672
+facescape,common,True,dgcnnopen_s1234|dF,fr,True,pair:bfm2019|faceverse,mean of the two same-template,0.003289032686133342,-0.024910405470985834,0.03628452076057886,0.345
+facescape,common,True,dgcnnopen_s1234|dF,fr,True,pair:bfm2019|flame2023,mean of the two same-template,0.009691714749160862,-0.017676619404547043,0.042749871123459446,0.222
+facescape,common,True,dgcnnopen_s1234|dF,fr,True,pair:bfm2019|gnm,mean of the two same-template,0.009393190402831708,-0.015704419064739742,0.03850986103130967,0.187
+facescape,common,True,dgcnnopen_s1234|dF,fr,True,pair:bfm2019|hifi3d,mean of the two same-template,0.004597636797164073,-0.02039994361396071,0.03429137112138047,0.31
+facescape,common,True,dgcnnopen_s1234|dF,fr,True,pair:bfm2019|ict,mean of the two same-template,-0.0009353802570020164,-0.05003042739668489,0.0432925689725695,0.541
+facescape,common,True,dgcnnopen_s1234|dF,fr,True,pair:bfm2019|multiface,mean of the two same-template,-0.02516425463788774,-0.05815281100470965,0.010627777520709402,0.936
+facescape,common,True,dgcnnopen_s1234|dF,fr,True,pair:facescape|facescape_nicp,mean of the two same-template,-0.001164913280777058,-0.0034080736308773315,0.0006388534539962075,0.901
+facescape,common,True,dgcnnopen_s1234|dF,fr,True,pair:facescape|faceverse,mean of the two same-template,-0.02894397673513005,-0.040155039973079835,-0.019392884473857792,1.0
+facescape,common,True,dgcnnopen_s1234|dF,fr,True,pair:facescape|flame2023,mean of the two same-template,-0.01841509488737514,-0.031130676956877705,-0.0069092863578810015,0.999
+facescape,common,True,dgcnnopen_s1234|dF,fr,True,pair:facescape|gnm,mean of the two same-template,-0.025288194414433862,-0.03578713034721077,-0.016816199780477506,1.0
+facescape,common,True,dgcnnopen_s1234|dF,fr,True,pair:facescape|hifi3d,mean of the two same-template,-0.016456533806439966,-0.024133860566171388,-0.010402331252887248,1.0
+facescape,common,True,dgcnnopen_s1234|dF,fr,True,pair:facescape|ict,mean of the two same-template,-0.015159323112871714,-0.039375105796891734,0.008325104194650941,0.901
+facescape,common,True,dgcnnopen_s1234|dF,fr,True,pair:facescape|multiface,mean of the two same-template,-0.016175087882340233,-0.024320365129766826,-0.009807996055952211,1.0
+facescape,common,True,dgcnnopen_s1234|dF,fr,True,pair:facescape_nicp|faceverse,mean of the two same-template,-0.029412404864002206,-0.04084451285676473,-0.01924209485020383,1.0
+facescape,common,True,dgcnnopen_s1234|dF,fr,True,pair:facescape_nicp|flame2023,mean of the two same-template,-0.013196525304174811,-0.025248038655164003,-0.003165757220424123,0.995
+facescape,common,True,dgcnnopen_s1234|dF,fr,True,pair:facescape_nicp|gnm,mean of the two same-template,-0.026354572019527178,-0.03769369503445862,-0.017496428948700068,1.0
+facescape,common,True,dgcnnopen_s1234|dF,fr,True,pair:facescape_nicp|hifi3d,mean of the two same-template,-0.017269909182041077,-0.0259720990985654,-0.010758664662950806,1.0
+facescape,common,True,dgcnnopen_s1234|dF,fr,True,pair:facescape_nicp|ict,mean of the two same-template,-0.01387809027800646,-0.03649227417251396,0.008087142996513627,0.883
+facescape,common,True,dgcnnopen_s1234|dF,fr,True,pair:facescape_nicp|multiface,mean of the two same-template,-0.015044926265534109,-0.023233795010176937,-0.008940140741874261,1.0
+facescape,common,True,dgcnnopen_s1234|dF,fr,True,pair:faceverse|flame2023,mean of the two same-template,-0.013429149639146543,-0.023442040008577435,-0.004729023152074923,0.999
+facescape,common,True,dgcnnopen_s1234|dF,fr,True,pair:faceverse|gnm,mean of the two same-template,-0.0037404762707381467,-0.008233391298054213,-0.00029320816368356707,0.981
+facescape,common,True,dgcnnopen_s1234|dF,fr,True,pair:faceverse|hifi3d,mean of the two same-template,-0.008021951651938752,-0.013494754162631423,-0.003361300681896923,1.0
+facescape,common,True,dgcnnopen_s1234|dF,fr,True,pair:faceverse|ict,mean of the two same-template,-0.02616705762190341,-0.05205015061583849,-0.0011122091120265626,0.979
+facescape,common,True,dgcnnopen_s1234|dF,fr,True,pair:faceverse|multiface,mean of the two same-template,-0.0504840590366179,-0.06812018544868327,-0.03601801804888445,1.0
+facescape,common,True,dgcnnopen_s1234|dF,fr,True,pair:flame2023|gnm,mean of the two same-template,-0.012696407169553448,-0.021169152656747955,-0.005371742549324894,1.0
+facescape,common,True,dgcnnopen_s1234|dF,fr,True,pair:flame2023|hifi3d,mean of the two same-template,-0.011854228284330692,-0.02064618623649985,-0.0038587844821076378,0.998
+facescape,common,True,dgcnnopen_s1234|dF,fr,True,pair:flame2023|ict,mean of the two same-template,-0.028361367011082828,-0.055185434058138784,-0.0017645699443282128,0.982
+facescape,common,True,dgcnnopen_s1234|dF,fr,True,pair:flame2023|multiface,mean of the two same-template,-0.0358495273697742,-0.05251759144620444,-0.020996639744114632,1.0
+facescape,common,True,dgcnnopen_s1234|dF,fr,True,pair:gnm|hifi3d,mean of the two same-template,-0.0028830012183417297,-0.007275750267499157,0.00011022068602351203,0.972
+facescape,common,True,dgcnnopen_s1234|dF,fr,True,pair:gnm|ict,mean of the two same-template,-0.016922480265756268,-0.03835042966599306,0.0037465800370443058,0.954
+facescape,common,True,dgcnnopen_s1234|dF,fr,True,pair:gnm|multiface,mean of the two same-template,-0.04197587453027585,-0.05674071601681867,-0.030311035845682437,1.0
+facescape,common,True,dgcnnopen_s1234|dF,fr,True,pair:hifi3d|ict,mean of the two same-template,-0.011066956639987469,-0.03067460529025936,0.008911236225907247,0.886
+facescape,common,True,dgcnnopen_s1234|dF,fr,True,pair:hifi3d|multiface,mean of the two same-template,-0.027040680743998347,-0.03958212853397583,-0.01755499703631551,1.0
+facescape,common,True,dgcnnopen_s1234|dF,fr,True,pair:ict|multiface,mean of the two same-template,-0.016914195452567227,-0.05152585651944051,0.012184211831612711,0.878
+facescape,common,True,icp,sr,True,cross,same_native,-0.056234806428697715,-0.08852484404090444,-0.024017283993557743,0.999
+facescape,common,True,icp,sr,True,cross,same_transfer,-0.08684557015266392,-0.10780211209541982,-0.06845516818913698,1.0
+facescape,common,True,icp,sr,True,cross_native,same_native,-0.08942961663739324,-0.11625393895588128,-0.0645351048463248,1.0
+facescape,common,True,icp,sr,True,same_transfer,same_native,0.030610763723966206,0.002266264984495598,0.060695940212483465,0.017
+facescape,common,True,icp,sr,True,S3_cross,S3_same_transfer,-0.10666175013480961,-0.12925013520204293,-0.08715877175662089,1.0
+facescape,common,True,icp,sr,True,cross_unseen:dgcnnopen_s1234,same_transfer_unseen:dgcnnopen_s1234,-0.10666175013480961,-0.12925013520204293,-0.08715877175662089,1.0
+facescape,common,True,icp,sr,True,cross_unseen_transf:dgcnnopen_s1234,same_transfer_unseen:dgcnnopen_s1234,-0.09243092255695018,-0.11466930814213498,-0.07171699164739709,1.0
+facescape,common,True,icp,sr,True,pair:bfm|bfm2019,mean of the two same-template,0.008203577963293629,-0.03587669834198673,0.05233793470425757,0.276
+facescape,common,True,icp,sr,True,pair:bfm|facescape,mean of the two same-template,0.04406525782806758,0.030556370967771227,0.059116114865967184,0.0
+facescape,common,True,icp,sr,True,pair:bfm|facescape_nicp,mean of the two same-template,0.04273002511416335,0.029527601590555223,0.0570951279912269,0.0
+facescape,common,True,icp,sr,True,pair:bfm|faceverse,mean of the two same-template,0.012494944768888128,0.007632836498096563,0.01803608096159426,0.0
+facescape,common,True,icp,sr,True,pair:bfm|flame2023,mean of the two same-template,-0.008033050938150543,-0.02939098538117254,0.010672748245099627,0.798
+facescape,common,True,icp,sr,True,pair:bfm|gnm,mean of the two same-template,0.02524530645489853,0.016844666098768772,0.03578789209514514,0.0
+facescape,common,True,icp,sr,True,pair:bfm|hifi3d,mean of the two same-template,0.02655381032479409,0.01808037204981003,0.03773698547648608,0.0
+facescape,common,True,icp,sr,True,pair:bfm|ict,mean of the two same-template,0.002738440074423809,-0.03125150028695726,0.04289879420761078,0.307
+facescape,common,True,icp,sr,True,pair:bfm|multiface,mean of the two same-template,0.0018539769181147303,-0.009981537969008691,0.01402563930387711,0.373
+facescape,common,True,icp,sr,True,pair:bfm2019|facescape,mean of the two same-template,0.0289931089355161,-0.01613130768132689,0.07430266743116454,0.076
+facescape,common,True,icp,sr,True,pair:bfm2019|facescape_nicp,mean of the two same-template,0.029327851772266822,-0.017477498072734875,0.07311852422145264,0.079
+facescape,common,True,icp,sr,True,pair:bfm2019|faceverse,mean of the two same-template,0.006810536170199999,-0.019817272819979807,0.043997272909645405,0.288
+facescape,common,True,icp,sr,True,pair:bfm2019|flame2023,mean of the two same-template,-0.020492540576721785,-0.07196571115839424,0.026234870643497284,0.754
+facescape,common,True,icp,sr,True,pair:bfm2019|gnm,mean of the two same-template,0.012052794660089794,-0.030360081695312534,0.05350828497969867,0.214
+facescape,common,True,icp,sr,True,pair:bfm2019|hifi3d,mean of the two same-template,0.008863399664432392,-0.033541893152053096,0.05411689193334865,0.268
+facescape,common,True,icp,sr,True,pair:bfm2019|ict,mean of the two same-template,-0.001275656843950257,-0.062038910446557696,0.05858703328597074,0.4
+facescape,common,True,icp,sr,True,pair:bfm2019|multiface,mean of the two same-template,-0.024047114495735822,-0.07009229894306426,0.019147932343658906,0.823
+facescape,common,True,icp,sr,True,pair:facescape|facescape_nicp,mean of the two same-template,0.0004913124889296405,-0.00112827425923136,0.0021424056805559697,0.284
+facescape,common,True,icp,sr,True,pair:facescape|faceverse,mean of the two same-template,0.03863992987614473,0.026614656968115248,0.052755867731535615,0.0
+facescape,common,True,icp,sr,True,pair:facescape|flame2023,mean of the two same-template,-0.03302100314482226,-0.051976358139490496,-0.015500937106502117,1.0
+facescape,common,True,icp,sr,True,pair:facescape|gnm,mean of the two same-template,0.009385335126426808,0.004409837215482437,0.014495716058309557,0.0
+facescape,common,True,icp,sr,True,pair:facescape|hifi3d,mean of the two same-template,0.005220698193753592,0.0012754365707665332,0.009437644727770844,0.009
+facescape,common,True,icp,sr,True,pair:facescape|ict,mean of the two same-template,-0.0001038150010473915,-0.03925713335119359,0.03716500800770294,0.418
+facescape,common,True,icp,sr,True,pair:facescape|multiface,mean of the two same-template,-0.01743890724346009,-0.029688986307694523,-0.004896127852354336,0.998
+facescape,common,True,icp,sr,True,pair:facescape_nicp|faceverse,mean of the two same-template,0.039301956206597044,0.02677514550217826,0.053334414647089004,0.0
+facescape,common,True,icp,sr,True,pair:facescape_nicp|flame2023,mean of the two same-template,-0.03227399268256581,-0.05149442464863088,-0.015251770581766173,1.0
+facescape,common,True,icp,sr,True,pair:facescape_nicp|gnm,mean of the two same-template,0.008950788624003447,0.003997580183039709,0.014161578484149714,0.0
+facescape,common,True,icp,sr,True,pair:facescape_nicp|hifi3d,mean of the two same-template,0.004794842752761208,0.0004580557799097274,0.00918434148190369,0.013
+facescape,common,True,icp,sr,True,pair:facescape_nicp|ict,mean of the two same-template,-0.00047002238008442276,-0.039920637646125426,0.037966157486061206,0.421
+facescape,common,True,icp,sr,True,pair:facescape_nicp|multiface,mean of the two same-template,-0.017441165885430654,-0.029621281058860822,-0.005169821472843052,0.998
+facescape,common,True,icp,sr,True,pair:faceverse|flame2023,mean of the two same-template,-0.07406420518634782,-0.10324694076878854,-0.048132607237443496,1.0
+facescape,common,True,icp,sr,True,pair:faceverse|gnm,mean of the two same-template,0.015059436086733102,0.004901898823838932,0.026702563197321214,0.001
+facescape,common,True,icp,sr,True,pair:faceverse|hifi3d,mean of the two same-template,0.015028830010957228,0.006799737717103296,0.024365935125692864,0.001
+facescape,common,True,icp,sr,True,pair:faceverse|ict,mean of the two same-template,-0.003048144541978326,-0.03214039014694191,0.041348802607861175,0.496
+facescape,common,True,icp,sr,True,pair:faceverse|multiface,mean of the two same-template,-0.01020985186341039,-0.02154257032367243,0.001381936704186256,0.949
+facescape,common,True,icp,sr,True,pair:flame2023|gnm,mean of the two same-template,-0.030589156181095145,-0.04949479980300741,-0.013760312442693635,1.0
+facescape,common,True,icp,sr,True,pair:flame2023|hifi3d,mean of the two same-template,-0.02998463358031389,-0.04811648780554287,-0.013315670618819173,1.0
+facescape,common,True,icp,sr,True,pair:flame2023|ict,mean of the two same-template,-0.04165326605995512,-0.0898675337369223,0.00639057223170595,0.958
+facescape,common,True,icp,sr,True,pair:flame2023|multiface,mean of the two same-template,-0.044722356731493496,-0.07170470184286147,-0.02034614420746653,1.0
+facescape,common,True,icp,sr,True,pair:gnm|hifi3d,mean of the two same-template,0.00020664278670157188,-0.0016263179613322325,0.001910216771096257,0.411
+facescape,common,True,icp,sr,True,pair:gnm|ict,mean of the two same-template,-0.009809752140917172,-0.04411734351104346,0.028016332818211392,0.642
+facescape,common,True,icp,sr,True,pair:gnm|multiface,mean of the two same-template,-0.021547805169751744,-0.03195385969540662,-0.011096322029312787,1.0
+facescape,common,True,icp,sr,True,pair:hifi3d|ict,mean of the two same-template,-0.009300621163060074,-0.04805718355560268,0.029231234948753175,0.63
+facescape,common,True,icp,sr,True,pair:hifi3d|multiface,mean of the two same-template,-0.022765080898282886,-0.03319973740318079,-0.012187753167035086,1.0
+facescape,common,True,icp,sr,True,pair:ict|multiface,mean of the two same-template,-0.030492128875567404,-0.06683292642677313,0.008265829197612394,0.934
+facescape,common,True,nicp_template,sr,True,cross,same_native,-0.028100406548769274,-0.0803402976879752,0.018863415458792845,0.865
+facescape,common,True,nicp_template,sr,True,cross,same_transfer,-0.05087275337602165,-0.06806947277008313,-0.034490859312699504,1.0
+facescape,common,True,nicp_template,sr,True,cross_native,same_native,-0.03659798505468498,-0.06969420211937602,-0.00772499600937149,0.992
+facescape,common,True,nicp_template,sr,True,same_transfer,same_native,0.022772346827252377,-0.03243105954028362,0.07577180178369365,0.219
+facescape,common,True,nicp_template,sr,True,S3_cross,S3_same_transfer,-0.050730905409775984,-0.07118437614889485,-0.03412620671772209,1.0
+facescape,common,True,nicp_template,sr,True,cross_unseen:dgcnnopen_s1234,same_transfer_unseen:dgcnnopen_s1234,-0.050730905409775984,-0.07118437614889485,-0.03412620671772209,1.0
+facescape,common,True,nicp_template,sr,True,cross_unseen_transf:dgcnnopen_s1234,same_transfer_unseen:dgcnnopen_s1234,-0.05526248078985657,-0.07971670143906809,-0.03608928862495205,1.0
+facescape,common,True,nicp_template,sr,True,pair:bfm|bfm2019,mean of the two same-template,-0.0031455899392921483,-0.05942856990479523,0.06759359715732152,0.481
+facescape,common,True,nicp_template,sr,True,pair:bfm|facescape,mean of the two same-template,-0.11178967804778062,-0.1542858701683278,-0.07509263895351449,1.0
+facescape,common,True,nicp_template,sr,True,pair:bfm|facescape_nicp,mean of the two same-template,-0.10448281415093758,-0.14192035515235743,-0.07162396718617363,1.0
+facescape,common,True,nicp_template,sr,True,pair:bfm|faceverse,mean of the two same-template,-0.028299759807244418,-0.06049724064860522,-0.0025330361744805704,0.987
+facescape,common,True,nicp_template,sr,True,pair:bfm|flame2023,mean of the two same-template,-0.16077660895238308,-0.2258465110983573,-0.09832624344995176,1.0
+facescape,common,True,nicp_template,sr,True,pair:bfm|gnm,mean of the two same-template,-0.04076937022302368,-0.07545771253423118,-0.01542763609167035,1.0
+facescape,common,True,nicp_template,sr,True,pair:bfm|hifi3d,mean of the two same-template,-0.028374610227980324,-0.051814715317697345,-0.01258219659106244,1.0
+facescape,common,True,nicp_template,sr,True,pair:bfm|ict,mean of the two same-template,-0.03583693503367674,-0.1472624017895303,0.06260744594669056,0.709
+facescape,common,True,nicp_template,sr,True,pair:bfm|multiface,mean of the two same-template,-0.06496739493350001,-0.08956774594470807,-0.0420251271322125,1.0
+facescape,common,True,nicp_template,sr,True,pair:bfm2019|facescape,mean of the two same-template,-0.029310266505905347,-0.13180642577668814,0.10507374193194623,0.701
+facescape,common,True,nicp_template,sr,True,pair:bfm2019|facescape_nicp,mean of the two same-template,-0.015919805810946763,-0.10979028472074712,0.11535259692375664,0.615
+facescape,common,True,nicp_template,sr,True,pair:bfm2019|faceverse,mean of the two same-template,-0.04060170280924846,-0.11597773141540904,0.04049578629544556,0.822
+facescape,common,True,nicp_template,sr,True,pair:bfm2019|flame2023,mean of the two same-template,-0.1553944761880729,-0.2802692217716751,-0.025045071469495108,0.989
+facescape,common,True,nicp_template,sr,True,pair:bfm2019|gnm,mean of the two same-template,-0.006791882662328663,-0.09333675239592716,0.09634930387657868,0.514
+facescape,common,True,nicp_template,sr,True,pair:bfm2019|hifi3d,mean of the two same-template,0.011081479256516202,-0.055609238021277735,0.10140707370669745,0.314
+facescape,common,True,nicp_template,sr,True,pair:bfm2019|ict,mean of the two same-template,0.003323919994023372,-0.17319329683271906,0.17749660439524853,0.379
+facescape,common,True,nicp_template,sr,True,pair:bfm2019|multiface,mean of the two same-template,-0.0008303705887818258,-0.08731123978934485,0.11507968758966713,0.48
+facescape,common,True,nicp_template,sr,True,pair:facescape|facescape_nicp,mean of the two same-template,-8.739150239578386e-07,-0.0029726221125498413,0.002750102214668254,0.492
+facescape,common,True,nicp_template,sr,True,pair:facescape|faceverse,mean of the two same-template,-0.1229738163948777,-0.16906810551950016,-0.07809674845930539,1.0
+facescape,common,True,nicp_template,sr,True,pair:facescape|flame2023,mean of the two same-template,-0.06412731415673689,-0.11565343529769558,-0.02915409134645155,1.0
+facescape,common,True,nicp_template,sr,True,pair:facescape|gnm,mean of the two same-template,-0.032577586462065156,-0.05404190227612507,-0.013598720498352472,0.999
+facescape,common,True,nicp_template,sr,True,pair:facescape|hifi3d,mean of the two same-template,-0.041083217944067774,-0.06426836003279099,-0.02313393617403769,1.0
+facescape,common,True,nicp_template,sr,True,pair:facescape|ict,mean of the two same-template,0.0050294097906540824,-0.08326483426221143,0.09349732878192167,0.389
+facescape,common,True,nicp_template,sr,True,pair:facescape|multiface,mean of the two same-template,-0.021691001990025438,-0.037717164931116216,-0.010506931296583517,1.0
+facescape,common,True,nicp_template,sr,True,pair:facescape_nicp|faceverse,mean of the two same-template,-0.12426449876881884,-0.1704797621825693,-0.08227826006650368,1.0
+facescape,common,True,nicp_template,sr,True,pair:facescape_nicp|flame2023,mean of the two same-template,-0.0738074668484262,-0.1302685769891774,-0.03812971315511961,1.0
+facescape,common,True,nicp_template,sr,True,pair:facescape_nicp|gnm,mean of the two same-template,-0.031330672533354864,-0.05419259371510827,-0.0102512932159961,0.998
+facescape,common,True,nicp_template,sr,True,pair:facescape_nicp|hifi3d,mean of the two same-template,-0.037262741388005005,-0.06147268557128249,-0.019186524515994664,0.999
+facescape,common,True,nicp_template,sr,True,pair:facescape_nicp|ict,mean of the two same-template,-0.0007306092136856179,-0.09799015827340224,0.08959659320804152,0.442
+facescape,common,True,nicp_template,sr,True,pair:facescape_nicp|multiface,mean of the two same-template,-0.02068023460774082,-0.03395144432538388,-0.010502115798235944,1.0
+facescape,common,True,nicp_template,sr,True,pair:faceverse|flame2023,mean of the two same-template,-0.14114907526093498,-0.21116853735936253,-0.07942369566010941,1.0
+facescape,common,True,nicp_template,sr,True,pair:faceverse|gnm,mean of the two same-template,-0.0672321498039189,-0.11354823658106987,-0.02910080871721165,0.999
+facescape,common,True,nicp_template,sr,True,pair:faceverse|hifi3d,mean of the two same-template,-0.05846154707770185,-0.09406463066171054,-0.029771601946730595,1.0
+facescape,common,True,nicp_template,sr,True,pair:faceverse|ict,mean of the two same-template,-0.06130875373422523,-0.1737744114523261,0.06176164842299642,0.848
+facescape,common,True,nicp_template,sr,True,pair:faceverse|multiface,mean of the two same-template,-0.09060164963647005,-0.12679513087661692,-0.05633541156336235,1.0
+facescape,common,True,nicp_template,sr,True,pair:flame2023|gnm,mean of the two same-template,-0.05757649396122322,-0.10290507461474813,-0.025425945030073255,1.0
+facescape,common,True,nicp_template,sr,True,pair:flame2023|hifi3d,mean of the two same-template,-0.09485533220199555,-0.16061208521181367,-0.04353075578754079,1.0
+facescape,common,True,nicp_template,sr,True,pair:flame2023|ict,mean of the two same-template,-0.0155064547906969,-0.10462647040142525,0.08510092375450169,0.604
+facescape,common,True,nicp_template,sr,True,pair:flame2023|multiface,mean of the two same-template,-0.09805857717678018,-0.1575306780839609,-0.050759779167494044,1.0
+facescape,common,True,nicp_template,sr,True,pair:gnm|hifi3d,mean of the two same-template,-0.004363823085077989,-0.016613774677484414,0.002662709985358667,0.86
+facescape,common,True,nicp_template,sr,True,pair:gnm|ict,mean of the two same-template,0.03204325829357141,-0.02756059123083925,0.10258784446847466,0.112
+facescape,common,True,nicp_template,sr,True,pair:gnm|multiface,mean of the two same-template,-0.019043246516514567,-0.0344773193395315,-0.005991927110482598,0.998
+facescape,common,True,nicp_template,sr,True,pair:hifi3d|ict,mean of the two same-template,0.013027180534258942,-0.058316197950842724,0.08796655059807798,0.283
+facescape,common,True,nicp_template,sr,True,pair:hifi3d|multiface,mean of the two same-template,-0.013907589074227567,-0.026982307045341325,-0.0030127707661996416,0.995
+facescape,common,True,nicp_template,sr,True,pair:ict|multiface,mean of the two same-template,0.009160679963337581,-0.0643907500815228,0.08258121306182858,0.307
+facescape,common,True,dgcnnopen_s1234|dP,sr,True,cross,same_native,-0.017440717356335345,-0.029827859904894876,-0.0058941518355152015,0.999
+facescape,common,True,dgcnnopen_s1234|dP,sr,True,cross,same_transfer,-0.011318413828378615,-0.016743771985569027,-0.0069592253807049375,1.0
+facescape,common,True,dgcnnopen_s1234|dP,sr,True,cross_native,same_native,-0.015286735950882702,-0.024324038193816427,-0.007604662353559571,1.0
+facescape,common,True,dgcnnopen_s1234|dP,sr,True,same_transfer,same_native,-0.0061223035279567295,-0.01823787569017788,0.00502626889969492,0.849
+facescape,common,True,dgcnnopen_s1234|dP,sr,True,S3_cross,S3_same_transfer,-0.012494733623282683,-0.018530523798431973,-0.007394948779566097,1.0
+facescape,common,True,dgcnnopen_s1234|dP,sr,True,cross_unseen:dgcnnopen_s1234,same_transfer_unseen:dgcnnopen_s1234,-0.012494733623282683,-0.018530523798431973,-0.007394948779566097,1.0
+facescape,common,True,dgcnnopen_s1234|dP,sr,True,cross_unseen:dgcnnopen_s1234 - same_transfer_unseen:dgcnnopen_s1234,icp: same delta,0.09416701651152692,0.0752521237631654,0.11572231520743965,0.0
+facescape,common,True,dgcnnopen_s1234|dP,sr,True,cross_unseen_transf:dgcnnopen_s1234,same_transfer_unseen:dgcnnopen_s1234,-0.014073733111755415,-0.020665472817744605,-0.008060293183662314,1.0
+facescape,common,True,dgcnnopen_s1234|dP,sr,True,pair:bfm|bfm2019,mean of the two same-template,0.006946508314832678,-0.015808666933222776,0.03326528670250304,0.289
+facescape,common,True,dgcnnopen_s1234|dP,sr,True,pair:bfm|facescape,mean of the two same-template,-0.011346127742310919,-0.018079255790594967,-0.006234051323196582,1.0
+facescape,common,True,dgcnnopen_s1234|dP,sr,True,pair:bfm|facescape_nicp,mean of the two same-template,-0.013609867204639858,-0.01994008296631191,-0.008134801133600131,1.0
+facescape,common,True,dgcnnopen_s1234|dP,sr,True,pair:bfm|faceverse,mean of the two same-template,-0.005861007010340424,-0.010285284806980054,-0.002059163878895912,1.0
+facescape,common,True,dgcnnopen_s1234|dP,sr,True,pair:bfm|flame2023,mean of the two same-template,-0.019642129162494637,-0.03261723405990203,-0.0068233790601489154,0.998
+facescape,common,True,dgcnnopen_s1234|dP,sr,True,pair:bfm|gnm,mean of the two same-template,-0.0022911225149486736,-0.005784606372872847,0.00035403509312381903,0.949
+facescape,common,True,dgcnnopen_s1234|dP,sr,True,pair:bfm|hifi3d,mean of the two same-template,-0.003847429870167951,-0.007671881271019349,-0.0006737973202343851,0.99
+facescape,common,True,dgcnnopen_s1234|dP,sr,True,pair:bfm|ict,mean of the two same-template,-0.013522789144764014,-0.037027269333004986,0.008959042599836412,0.868
+facescape,common,True,dgcnnopen_s1234|dP,sr,True,pair:bfm|multiface,mean of the two same-template,-0.030475316558038146,-0.04165425637477834,-0.020925893606067485,1.0
+facescape,common,True,dgcnnopen_s1234|dP,sr,True,pair:bfm2019|facescape,mean of the two same-template,-0.009159539377749049,-0.03317727051270435,0.019209928198981437,0.747
+facescape,common,True,dgcnnopen_s1234|dP,sr,True,pair:bfm2019|facescape_nicp,mean of the two same-template,-0.004275387298020794,-0.026956308185918813,0.022589994765328553,0.639
+facescape,common,True,dgcnnopen_s1234|dP,sr,True,pair:bfm2019|faceverse,mean of the two same-template,0.007843847447176922,-0.01444968981823864,0.033034502377311065,0.228
+facescape,common,True,dgcnnopen_s1234|dP,sr,True,pair:bfm2019|flame2023,mean of the two same-template,0.007858401910736279,-0.019683496530192073,0.036189222796955675,0.281
+facescape,common,True,dgcnnopen_s1234|dP,sr,True,pair:bfm2019|gnm,mean of the two same-template,0.009053832648382665,-0.013413525670143086,0.03606600941919513,0.21
+facescape,common,True,dgcnnopen_s1234|dP,sr,True,pair:bfm2019|hifi3d,mean of the two same-template,0.0017500643079235711,-0.02334126238754999,0.029251051423217007,0.432
+facescape,common,True,dgcnnopen_s1234|dP,sr,True,pair:bfm2019|ict,mean of the two same-template,-0.00773017491507455,-0.05008005902055807,0.03166889484606578,0.614
+facescape,common,True,dgcnnopen_s1234|dP,sr,True,pair:bfm2019|multiface,mean of the two same-template,-0.028104880726928183,-0.059462911546382696,0.008210231091619809,0.939
+facescape,common,True,dgcnnopen_s1234|dP,sr,True,pair:facescape|facescape_nicp,mean of the two same-template,-0.00210185343886915,-0.004900603712503315,0.00018182679754494526,0.965
+facescape,common,True,dgcnnopen_s1234|dP,sr,True,pair:facescape|faceverse,mean of the two same-template,-0.007942127984126413,-0.013464140687073795,-0.00369332884212274,1.0
+facescape,common,True,dgcnnopen_s1234|dP,sr,True,pair:facescape|flame2023,mean of the two same-template,-0.01910774817575467,-0.03259548732099836,-0.007560585766420008,0.999
+facescape,common,True,dgcnnopen_s1234|dP,sr,True,pair:facescape|gnm,mean of the two same-template,-0.017940014198719934,-0.025567858854961767,-0.011855443063000662,1.0
+facescape,common,True,dgcnnopen_s1234|dP,sr,True,pair:facescape|hifi3d,mean of the two same-template,-0.013427015545831367,-0.02128988741805638,-0.007372088374251432,1.0
+facescape,common,True,dgcnnopen_s1234|dP,sr,True,pair:facescape|ict,mean of the two same-template,-0.012438427201093893,-0.03275312694189114,0.010865491406341916,0.843
+facescape,common,True,dgcnnopen_s1234|dP,sr,True,pair:facescape|multiface,mean of the two same-template,-0.024447297898684384,-0.03397086375720374,-0.016222922446976155,1.0
+facescape,common,True,dgcnnopen_s1234|dP,sr,True,pair:facescape_nicp|faceverse,mean of the two same-template,-0.005214997556201029,-0.010255379608941916,-0.0011263939377357823,0.995
+facescape,common,True,dgcnnopen_s1234|dP,sr,True,pair:facescape_nicp|flame2023,mean of the two same-template,-0.009943106741961083,-0.020754425609769023,-0.0011769731131337153,0.981
+facescape,common,True,dgcnnopen_s1234|dP,sr,True,pair:facescape_nicp|gnm,mean of the two same-template,-0.015913017293909704,-0.02358203749115731,-0.009897979676650912,1.0
+facescape,common,True,dgcnnopen_s1234|dP,sr,True,pair:facescape_nicp|hifi3d,mean of the two same-template,-0.0132421579379155,-0.02013073322888384,-0.007670337419170586,1.0
+facescape,common,True,dgcnnopen_s1234|dP,sr,True,pair:facescape_nicp|ict,mean of the two same-template,-0.012898471867679895,-0.03265040867068589,0.009779231832833649,0.857
+facescape,common,True,dgcnnopen_s1234|dP,sr,True,pair:facescape_nicp|multiface,mean of the two same-template,-0.026985780130825976,-0.03876710442506312,-0.01790154898768205,1.0
+facescape,common,True,dgcnnopen_s1234|dP,sr,True,pair:faceverse|flame2023,mean of the two same-template,-0.0080585877262912,-0.01909745122808499,0.0012119498166887662,0.949
+facescape,common,True,dgcnnopen_s1234|dP,sr,True,pair:faceverse|gnm,mean of the two same-template,-0.006095068227767952,-0.01193954620326303,-0.0018783179535153047,0.998
+facescape,common,True,dgcnnopen_s1234|dP,sr,True,pair:faceverse|hifi3d,mean of the two same-template,-0.00621222431553925,-0.010436657976443994,-0.0028994217239304643,0.999
+facescape,common,True,dgcnnopen_s1234|dP,sr,True,pair:faceverse|ict,mean of the two same-template,-0.020738053586725536,-0.04608978540599113,0.005340897585347072,0.94
+facescape,common,True,dgcnnopen_s1234|dP,sr,True,pair:faceverse|multiface,mean of the two same-template,-0.036504786748503104,-0.05089925873797135,-0.025358751826317773,1.0
+facescape,common,True,dgcnnopen_s1234|dP,sr,True,pair:flame2023|gnm,mean of the two same-template,-0.015021026781606883,-0.027298883654319112,-0.004112534134621334,0.997
+facescape,common,True,dgcnnopen_s1234|dP,sr,True,pair:flame2023|hifi3d,mean of the two same-template,-0.01924002704073058,-0.03208956737704995,-0.008069762399874768,1.0
+facescape,common,True,dgcnnopen_s1234|dP,sr,True,pair:flame2023|ict,mean of the two same-template,-0.036656788962319276,-0.07151716276886226,-0.004630034157107218,0.989
+facescape,common,True,dgcnnopen_s1234|dP,sr,True,pair:flame2023|multiface,mean of the two same-template,-0.047009979483892184,-0.06610937151934472,-0.029630296297954602,1.0
+facescape,common,True,dgcnnopen_s1234|dP,sr,True,pair:gnm|hifi3d,mean of the two same-template,-0.0040566084312015915,-0.007310103834443335,-0.0015268859522665102,0.997
+facescape,common,True,dgcnnopen_s1234|dP,sr,True,pair:gnm|ict,mean of the two same-template,-0.02071591234534742,-0.0471792419344282,0.002432142955540268,0.96
+facescape,common,True,dgcnnopen_s1234|dP,sr,True,pair:gnm|multiface,mean of the two same-template,-0.04099072958837102,-0.05430329338795905,-0.030217426784079092,1.0
+facescape,common,True,dgcnnopen_s1234|dP,sr,True,pair:hifi3d|ict,mean of the two same-template,-0.015267996190671429,-0.04062849591733859,0.007981310537461032,0.893
+facescape,common,True,dgcnnopen_s1234|dP,sr,True,pair:hifi3d|multiface,mean of the two same-template,-0.028524446299473705,-0.038900732438910283,-0.019675589712451102,1.0
+facescape,common,True,dgcnnopen_s1234|dP,sr,True,pair:ict|multiface,mean of the two same-template,-0.009402752125670322,-0.02876437939588102,0.014619736484811477,0.781
+facescape,common,True,dgcnnopen_s1234|dF,sr,False,cross,same_native,-0.02614820828008735,-0.04780862422114632,-0.005421790661043819,0.996
+facescape,common,True,dgcnnopen_s1234|dF,sr,False,cross,same_transfer,-0.011811904009024765,-0.01825251146705504,-0.005874020409041832,1.0
+facescape,common,True,dgcnnopen_s1234|dF,sr,False,cross_native,same_native,-0.023434635183126273,-0.0374300481818624,-0.01019270080185137,1.0
+facescape,common,True,dgcnnopen_s1234|dF,sr,False,same_transfer,same_native,-0.014336304271062583,-0.037197972926057775,0.00865219582125638,0.897
+facescape,common,True,dgcnnopen_s1234|dF,sr,False,S3_cross,S3_same_transfer,-0.012890511682010941,-0.020446693318018135,-0.006159800697584259,1.0
+facescape,common,True,dgcnnopen_s1234|dF,sr,False,cross_unseen:dgcnnopen_s1234,same_transfer_unseen:dgcnnopen_s1234,-0.012890511682010941,-0.020446693318018135,-0.006159800697584259,1.0
+facescape,common,True,dgcnnopen_s1234|dF,sr,False,cross_unseen:dgcnnopen_s1234 - same_transfer_unseen:dgcnnopen_s1234,icp: same delta,0.09377123845279867,0.07391455303766266,0.11470462789812509,0.0
+facescape,common,True,dgcnnopen_s1234|dF,sr,False,cross_unseen_transf:dgcnnopen_s1234,same_transfer_unseen:dgcnnopen_s1234,-0.015104802108268256,-0.022888009551709335,-0.00811435568415533,1.0
+facescape,common,True,dgcnnopen_s1234|dF,sr,False,pair:bfm|bfm2019,mean of the two same-template,-0.0014338132408593385,-0.05566285526315506,0.06229223168862242,0.486
+facescape,common,True,dgcnnopen_s1234|dF,sr,False,pair:bfm|facescape,mean of the two same-template,-0.02396222701679218,-0.03403044320993477,-0.01579539221856103,1.0
+facescape,common,True,dgcnnopen_s1234|dF,sr,False,pair:bfm|facescape_nicp,mean of the two same-template,-0.027586101289086784,-0.038346374918384725,-0.018756753796452984,1.0
+facescape,common,True,dgcnnopen_s1234|dF,sr,False,pair:bfm|faceverse,mean of the two same-template,-0.004280705674929219,-0.0075985030499471804,-0.0015069362820044634,0.998
+facescape,common,True,dgcnnopen_s1234|dF,sr,False,pair:bfm|flame2023,mean of the two same-template,-0.021839416131179012,-0.03426427423167959,-0.011206260647756691,1.0
+facescape,common,True,dgcnnopen_s1234|dF,sr,False,pair:bfm|gnm,mean of the two same-template,-0.0030491261859872942,-0.006560426354839002,-0.00011112069524466255,0.978
+facescape,common,True,dgcnnopen_s1234|dF,sr,False,pair:bfm|hifi3d,mean of the two same-template,-0.006534289985041464,-0.011199439963236317,-0.002737445631493435,1.0
+facescape,common,True,dgcnnopen_s1234|dF,sr,False,pair:bfm|ict,mean of the two same-template,-0.008445730102148441,-0.049517234477845375,0.036024842702754314,0.651
+facescape,common,True,dgcnnopen_s1234|dF,sr,False,pair:bfm|multiface,mean of the two same-template,-0.03543712419054079,-0.04867880290256649,-0.024173789049681135,1.0
+facescape,common,True,dgcnnopen_s1234|dF,sr,False,pair:bfm2019|facescape,mean of the two same-template,0.002104334190849544,-0.03797893992475267,0.05645656124884835,0.417
+facescape,common,True,dgcnnopen_s1234|dF,sr,False,pair:bfm2019|facescape_nicp,mean of the two same-template,0.003812860464718515,-0.03460845311079679,0.05899891118916577,0.385
+facescape,common,True,dgcnnopen_s1234|dF,sr,False,pair:bfm2019|faceverse,mean of the two same-template,0.004469125442870481,-0.05018610703948039,0.06957550859924036,0.375
+facescape,common,True,dgcnnopen_s1234|dF,sr,False,pair:bfm2019|flame2023,mean of the two same-template,0.016790493982711596,-0.026273993556164575,0.07257762040713897,0.19
+facescape,common,True,dgcnnopen_s1234|dF,sr,False,pair:bfm2019|gnm,mean of the two same-template,0.008140478588404054,-0.04102098629979769,0.06791910834596877,0.328
+facescape,common,True,dgcnnopen_s1234|dF,sr,False,pair:bfm2019|hifi3d,mean of the two same-template,0.0034076272457835843,-0.04336376601291954,0.06131660586953686,0.401
+facescape,common,True,dgcnnopen_s1234|dF,sr,False,pair:bfm2019|ict,mean of the two same-template,0.022422855342155157,-0.05387676333306477,0.10635392859634396,0.251
+facescape,common,True,dgcnnopen_s1234|dF,sr,False,pair:bfm2019|multiface,mean of the two same-template,-0.014306775492016088,-0.057425157506262835,0.039951841421002755,0.712
+facescape,common,True,dgcnnopen_s1234|dF,sr,False,pair:facescape|facescape_nicp,mean of the two same-template,-0.0015403215470920495,-0.003790089197790461,0.0005266967152744488,0.919
+facescape,common,True,dgcnnopen_s1234|dF,sr,False,pair:facescape|faceverse,mean of the two same-template,-0.021477375259676412,-0.03013624775941926,-0.014159946972491575,1.0
+facescape,common,True,dgcnnopen_s1234|dF,sr,False,pair:facescape|flame2023,mean of the two same-template,-0.019660847295602024,-0.031049229043386885,-0.009487024824375568,0.999
+facescape,common,True,dgcnnopen_s1234|dF,sr,False,pair:facescape|gnm,mean of the two same-template,-0.021842838352005955,-0.030902528679790396,-0.014796651001259487,1.0
+facescape,common,True,dgcnnopen_s1234|dF,sr,False,pair:facescape|hifi3d,mean of the two same-template,-0.013728850216082056,-0.020285185827485293,-0.008705687833419837,1.0
+facescape,common,True,dgcnnopen_s1234|dF,sr,False,pair:facescape|ict,mean of the two same-template,-0.01796023696687099,-0.055049096916145485,0.029537480010642977,0.815
+facescape,common,True,dgcnnopen_s1234|dF,sr,False,pair:facescape|multiface,mean of the two same-template,-0.017578695175315295,-0.025664511583442656,-0.010934214441562212,1.0
+facescape,common,True,dgcnnopen_s1234|dF,sr,False,pair:facescape_nicp|faceverse,mean of the two same-template,-0.021762655549384058,-0.0322556860514271,-0.01333749346665458,1.0
+facescape,common,True,dgcnnopen_s1234|dF,sr,False,pair:facescape_nicp|flame2023,mean of the two same-template,-0.0129613888923501,-0.024105544386608387,-0.0032725222886021274,0.997
+facescape,common,True,dgcnnopen_s1234|dF,sr,False,pair:facescape_nicp|gnm,mean of the two same-template,-0.023002410662688266,-0.03360638076235128,-0.015028505457385617,1.0
+facescape,common,True,dgcnnopen_s1234|dF,sr,False,pair:facescape_nicp|hifi3d,mean of the two same-template,-0.01479300231674241,-0.02208417127016129,-0.009443352270901975,1.0
+facescape,common,True,dgcnnopen_s1234|dF,sr,False,pair:facescape_nicp|ict,mean of the two same-template,-0.010921776209137035,-0.046530979678746726,0.03633788124180666,0.694
+facescape,common,True,dgcnnopen_s1234|dF,sr,False,pair:facescape_nicp|multiface,mean of the two same-template,-0.015221141969910978,-0.023054462178821778,-0.008800314480916836,1.0
+facescape,common,True,dgcnnopen_s1234|dF,sr,False,pair:faceverse|flame2023,mean of the two same-template,-0.013081300520948247,-0.02193312686285969,-0.004912373305700999,1.0
+facescape,common,True,dgcnnopen_s1234|dF,sr,False,pair:faceverse|gnm,mean of the two same-template,-0.0040269283837699454,-0.007969368000171017,-0.0006566630499033944,0.993
+facescape,common,True,dgcnnopen_s1234|dF,sr,False,pair:faceverse|hifi3d,mean of the two same-template,-0.00787905663923505,-0.012978347493376157,-0.003550755537132849,1.0
+facescape,common,True,dgcnnopen_s1234|dF,sr,False,pair:faceverse|ict,mean of the two same-template,-0.012683954578315837,-0.04778978810803988,0.03159109315304433,0.733
+facescape,common,True,dgcnnopen_s1234|dF,sr,False,pair:faceverse|multiface,mean of the two same-template,-0.038792557463799615,-0.05396972440213639,-0.02647430918548429,1.0
+facescape,common,True,dgcnnopen_s1234|dF,sr,False,pair:flame2023|gnm,mean of the two same-template,-0.014057662120989689,-0.023181876702165843,-0.005816270611677439,1.0
+facescape,common,True,dgcnnopen_s1234|dF,sr,False,pair:flame2023|hifi3d,mean of the two same-template,-0.014185470264544642,-0.023473416301561374,-0.005375677406669543,1.0
+facescape,common,True,dgcnnopen_s1234|dF,sr,False,pair:flame2023|ict,mean of the two same-template,-0.021437961283360285,-0.056987883194102605,0.02573394805022428,0.855
+facescape,common,True,dgcnnopen_s1234|dF,sr,False,pair:flame2023|multiface,mean of the two same-template,-0.03170446950574635,-0.046882786379695826,-0.01787555551977491,1.0
+facescape,common,True,dgcnnopen_s1234|dF,sr,False,pair:gnm|hifi3d,mean of the two same-template,-0.004076045400178252,-0.008853277513488935,-0.0005182485216713276,0.983
+facescape,common,True,dgcnnopen_s1234|dF,sr,False,pair:gnm|ict,mean of the two same-template,-0.009720560535149025,-0.04732048929858325,0.03412750839000563,0.681
+facescape,common,True,dgcnnopen_s1234|dF,sr,False,pair:gnm|multiface,mean of the two same-template,-0.033409882464258134,-0.04597938036178918,-0.0235497169063015,1.0
+facescape,common,True,dgcnnopen_s1234|dF,sr,False,pair:hifi3d|ict,mean of the two same-template,-0.009088351658156801,-0.04330159167841887,0.03728358529005149,0.674
+facescape,common,True,dgcnnopen_s1234|dF,sr,False,pair:hifi3d|multiface,mean of the two same-template,-0.021127740347693158,-0.0325286317556539,-0.012259895973403578,1.0
+facescape,common,True,dgcnnopen_s1234|dF,sr,False,pair:ict|multiface,mean of the two same-template,-0.012288792835444928,-0.05487838161794429,0.0393418596145333,0.695
+facescape,common,True,icp_ordered,fr,True,cross,same_native,-0.13277591909714237,-0.16982289776206794,-0.09644438622793737,1.0
+facescape,common,True,icp_ordered,sr,True,cross,same_native,-0.1306600513912225,-0.16333399004729887,-0.09747785629034485,1.0

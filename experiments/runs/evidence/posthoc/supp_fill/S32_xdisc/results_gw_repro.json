@@ -1,0 +1,37 @@
+{
+ "controlli": {
+  "hifi3d": {
+   "plugin:gw/euclid_128_cgw2|fr view_data = npz": 0.0,
+   "plugin:gw/euclid_128_cgw2|sr view_data = npz": 0.0,
+   "plugin:gw/euclid_128_cgw2|fr fr different (saved)": 5.551115123125783e-17,
+   "plugin:gw/euclid_128_cgw2|sr sr different (saved)": 8.326672684688674e-17,
+   "plugin:stirling|mm fr tutte": 7.632783294297951e-17,
+   "plugin:stirling|mm sr tutte": 9.020562075079397e-17
+  },
+  "facescape": {
+   "plugin:gw/euclid_128_cgw2|fr view_data = npz": 0.0,
+   "plugin:gw/euclid_128_cgw2|sr view_data = npz": 0.0,
+   "plugin:gw/euclid_128_cgw2|fr fr different (saved)": 2.7755575615628914e-17,
+   "plugin:gw/euclid_128_cgw2|sr sr different (saved)": 8.326672684688674e-17,
+   "plugin:stirling|mm fr tutte": 5.551115123125783e-17,
+   "plugin:stirling|mm sr tutte": 9.020562075079397e-17
+  },
+  "faceverse": {
+   "plugin:gw/euclid_128_cgw2|fr view_data = npz": 0.0,
+   "plugin:gw/euclid_128_cgw2|sr view_data = npz": 0.0,
+   "plugin:gw/euclid_128_cgw2|fr fr different (saved)": 5.551115123125783e-17,
+   "plugin:gw/euclid_128_cgw2|sr sr different (saved)": 5.551115123125783e-17,
+   "plugin:stirling|mm fr tutte": 9.194034422677078e-17,
+   "plugin:stirling|mm sr tutte": 8.326672684688674e-17
+  },
+  "faceverse_neutral": {
+   "plugin:gw/euclid_128_cgw2|fr view_data = npz": 0.0,
+   "plugin:gw/euclid_128_cgw2|sr view_data = npz": 0.0,
+   "plugin:gw/euclid_128_cgw2|fr fr different (saved)": 8.326672684688674e-17,
+   "plugin:gw/euclid_128_cgw2|sr sr different (saved)": 5.551115123125783e-17,
+   "plugin:stirling|mm fr tutte": 8.847089727481716e-17,
+   "plugin:stirling|mm sr tutte": 9.627715291671279e-17
+  }
+ },
+ "max_abs": 9.627715291671279e-17
+}

@@ -1,0 +1,233 @@
+{
+ "label": "POST HOC, descriptive",
+ "tolleranza": 0.1,
+ "forma_dn_a_muro_s": 2497.2559289759956,
+ "forma_dn_fonte": "experiments/runs/evidence/cost_comparison_ext/e2e_synth/dn.json:5",
+ "controlli": {
+  "flame2023_vb": {
+   "n_mesh_campione": 800,
+   "fallite_campione": 0,
+   "meta_campione": {
+    "host": "<host>",
+    "job": "<job>",
+    "set": "synth",
+    "model": "flame2023",
+    "variant": "vb",
+    "cpu": "Intel(R) Xeon(R) Platinum 8168 CPU @ 2.70GHz",
+    "cpu_fissate": [
+     11,
+     14,
+     19,
+     20,
+     21,
+     22,
+     23,
+     28,
+     29,
+     30,
+     31,
+     32,
+     33,
+     34,
+     35,
+     39
+    ],
+    "loadavg_inizio": [
+     31.55908203125,
+     38.2265625,
+     39.84716796875
+    ],
+    "inizio": "2026-11-04 15:41:57",
+    "loadavg_fine_misura": [
+     39.466796875,
+     38.734375,
+     39.77490234375
+    ],
+    "fine_misura": "2026-11-04 15:44:41"
+   },
+   "mediana_per_mesh_s": {
+    "campione": 1.264065241906792,
+    "salvato": 1.2570376209914684,
+    "rapporto": 1.0055906209949235,
+    "coincide": true
+   },
+   "media_per_mesh_s": {
+    "campione": 1.263723096707836,
+    "salvato": 1.2598560210566967,
+    "rapporto": 1.0030694584035846,
+    "coincide": true
+   },
+   "a_muro_10k_s (proiezione del campione / misura salvata)": {
+    "campione": 833.4760319192429,
+    "salvato": 829.0054116181564,
+    "rapporto": 1.0053927516496668,
+    "coincide": true
+   },
+   "fonte_mediana_salvata": "experiments/runs/evidence/posthoc/cost_e2e/synth/synth_flame2023_vb.json:95"
+  },
+  "gnm_std": {
+   "n_mesh_campione": 800,
+   "fallite_campione": 0,
+   "meta_campione": {
+    "host": "<host>",
+    "job": "<job>",
+    "set": "synth",
+    "model": "gnm",
+    "variant": "std",
+    "cpu": "Intel(R) Xeon(R) Platinum 8168 CPU @ 2.70GHz",
+    "cpu_fissate": [
+     11,
+     14,
+     19,
+     20,
+     21,
+     22,
+     23,
+     28,
+     29,
+     30,
+     31,
+     32,
+     33,
+     34,
+     35,
+     39
+    ],
+    "loadavg_inizio": [
+     27.3369140625,
+     35.15234375,
+     38.4345703125
+    ],
+    "inizio": "2026-11-04 15:45:57",
+    "loadavg_fine_misura": [
+     38.9794921875,
+     36.8720703125,
+     38.60009765625
+    ],
+    "fine_misura": "2026-11-04 15:48:27"
+   },
+   "mediana_per_mesh_s": {
+    "campione": 2.6526212547905743,
+    "salvato": 2.7064096790272743,
+    "rapporto": 0.9801255424655323,
+    "coincide": true
+   },
+   "media_per_mesh_s": {
+    "campione": 2.6645536214392633,
+    "salvato": 2.702041822343436,
+    "rapporto": 0.986125973108862,
+    "coincide": true
+   },
+   "a_muro_10k_s (proiezione del campione / misura salvata)": {
+    "campione": 1697.40376119758,
+    "salvato": 1731.9687278431375,
+    "rapporto": 0.9800429614635121,
+    "coincide": true
+   },
+   "fonte_mediana_salvata": "experiments/runs/evidence/posthoc/cost_e2e/synth/synth_gnm_std.json:95"
+  },
+  "flame2023_std": {
+   "n_mesh_campione": 800,
+   "fallite_campione": 0,
+   "meta_campione": {
+    "host": "<host>",
+    "job": "<job>",
+    "set": "synth",
+    "model": "flame2023",
+    "variant": "std",
+    "cpu": "Intel(R) Xeon(R) Platinum 8168 CPU @ 2.70GHz",
+    "cpu_fissate": [
+     11,
+     14,
+     19,
+     20,
+     21,
+     22,
+     23,
+     28,
+     29,
+     30,
+     31,
+     32,
+     33,
+     34,
+     35,
+     39
+    ],
+    "loadavg_inizio": [
+     27.94189453125,
+     33.94189453125,
+     37.43017578125
+    ],
+    "inizio": "2026-11-04 15:49:45",
+    "loadavg_fine_misura": [
+     40.28857421875,
+     40.708984375,
+     39.60791015625
+    ],
+    "fine_misura": "2026-11-04 16:00:02"
+   },
+   "mediana_per_mesh_s": {
+    "campione": 12.981848641298711,
+    "salvato": 12.424261090462096,
+    "rapporto": 1.0448789305679245,
+    "coincide": true
+   },
+   "media_per_mesh_s": {
+    "campione": 12.037030839577783,
+    "salvato": 11.876949402141618,
+    "rapporto": 1.013478329494887,
+    "coincide": true
+   },
+   "a_muro_10k_s (proiezione del campione / misura salvata)": {
+    "campione": 7551.514554834284,
+    "salvato": 7521.353390272008,
+    "rapporto": 1.004010071458853,
+    "coincide": true
+   },
+   "fonte_mediana_salvata": "experiments/runs/evidence/posthoc/cost_e2e/synth/synth_flame2023_std.json:95"
+  }
+ },
+ "righe_10k": {
+  "gnm": {
+   "job": "<job>",
+   "host": "<host>",
+   "cpu": "Intel(R) Xeon(R) Platinum 8168 CPU @ 2.70GHz",
+   "n_mesh": 10000,
+   "fallite": 0,
+   "a_muro_s": 1731.9687278431375,
+   "core_h": 7.514295619655361,
+   "per_mesh_mediana_s": 2.7064096790272743,
+   "per_mesh_media_s": 2.702041822343436,
+   "x_forma_dn": 0.6935487499486424,
+   "riga_tex": "10{,}000 & GNM fit, standard (measured) & 7.51 & 0 & 28.9\\,min & 0.69 \\\\",
+   "fonti": {
+    "a_muro_s": "experiments/runs/evidence/posthoc/cost_e2e/synth/synth_gnm_std.json:42",
+    "core_h": "experiments/runs/evidence/posthoc/cost_e2e/synth/synth_gnm_std.json:48",
+    "n_mesh": "experiments/runs/evidence/posthoc/cost_e2e/synth/synth_gnm_std.json:40",
+    "per_mesh_mediana_s": "experiments/runs/evidence/posthoc/cost_e2e/synth/synth_gnm_std.json:95",
+    "meta": "experiments/runs/evidence/posthoc/cost_e2e/synth/synth_gnm_std.json:2"
+   }
+  },
+  "flame2023": {
+   "job": "<job>",
+   "host": "<host>",
+   "cpu": "Intel(R) Xeon(R) Platinum 8168 CPU @ 2.70GHz",
+   "n_mesh": 10000,
+   "fallite": 0,
+   "a_muro_s": 7521.353390272008,
+   "core_h": 33.00185813363059,
+   "per_mesh_mediana_s": 12.424261090462096,
+   "per_mesh_media_s": 11.876949402141618,
+   "x_forma_dn": 3.011847245210527,
+   "riga_tex": "10{,}000 & FLAME 2023 fit, standard (measured) & 33 & 0 & 2.1\\,h & 3.01 \\\\",
+   "fonti": {
+    "a_muro_s": "experiments/runs/evidence/posthoc/cost_e2e/synth/synth_flame2023_std.json:42",
+    "core_h": "experiments/runs/evidence/posthoc/cost_e2e/synth/synth_flame2023_std.json:48",
+    "n_mesh": "experiments/runs/evidence/posthoc/cost_e2e/synth/synth_flame2023_std.json:40",
+    "per_mesh_mediana_s": "experiments/runs/evidence/posthoc/cost_e2e/synth/synth_flame2023_std.json:95",
+    "meta": "experiments/runs/evidence/posthoc/cost_e2e/synth/synth_flame2023_std.json:2"
+   }
+  }
+ }
+}

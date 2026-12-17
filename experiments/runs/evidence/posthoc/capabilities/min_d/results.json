@@ -1,0 +1,156 @@
+{
+ "label": "POST HOC / descriptive",
+ "dominio": "Ava-256, 1.000 mesh nocrop (200 soggetti x 5 topologies)",
+ "definition": "min d = minimum of d over the pairs of distinct meshes (same subject included) with a saved distance, matrix not symmetrized (ordered pairs for the non-symmetric methods), as the identity test of axioms_ext.py",
+ "methods": {
+  "FORMA-DGCNN-Open d_F s1234": {
+   "lettura": "mm, d_F with the c of the run (form_cal), as the FORMA-DGCNN rows",
+   "min_d": 0.5371736760740963,
+   "coppie_ordered_finite": 999000,
+   "coppie_non_ordered_salvate": 499500,
+   "copertura_coppie": 1.0,
+   "min_d_simmetrizzata": 0.5371736760740963,
+   "min_d_su_coppie_NoW": 2.0504691694509445,
+   "min_d_su_coppie_ULRSSM": 1.8925207684504637
+  },
+  "FORMA-DGCNN-Open d_F s2345": {
+   "lettura": "mm, d_F with the c of the run (form_cal), as the FORMA-DGCNN rows",
+   "min_d": 0.5632790129139069,
+   "coppie_ordered_finite": 999000,
+   "coppie_non_ordered_salvate": 499500,
+   "copertura_coppie": 1.0,
+   "min_d_simmetrizzata": 0.5632790129139069,
+   "min_d_su_coppie_NoW": 2.0212234735310926,
+   "min_d_su_coppie_ULRSSM": 2.0212234735310926
+  },
+  "Rigid ICP + composition": {
+   "lettura": "mm, mesh cs S + k 1.708 x ICP cs / CS_ref, per direction (ordered pairs, as ICP)",
+   "min_d": 1.5899118593300545,
+   "coppie_ordered_finite": 999000,
+   "coppie_non_ordered_salvate": 499500,
+   "copertura_coppie": 1.0,
+   "min_d_simmetrizzata": 1.8720761082936583,
+   "min_d_su_coppie_NoW": 2.7411339079068635,
+   "min_d_su_coppie_ULRSSM": 2.7411339079068635
+  },
+  "NoW metrical": {
+   "lettura": "mm, lmk_det (ordered pairs)",
+   "min_d": 0.8942602370185471,
+   "coppie_ordered_finite": 796000,
+   "coppie_non_ordered_salvate": 398000,
+   "copertura_coppie": 0.7967967967967968,
+   "min_d_simmetrizzata": 0.8942602370185471,
+   "min_d_su_coppie_NoW": 0.8942602370185471,
+   "min_d_su_coppie_ULRSSM": 0.8942602370185471
+  },
+  "ULRSSM pairwise (pair_fr)": {
+   "lettura": "mm, pair_fr",
+   "min_d": 2.4239325293849445,
+   "coppie_ordered_finite": 995000,
+   "coppie_non_ordered_salvate": 497500,
+   "copertura_coppie": 0.995995995995996,
+   "min_d_simmetrizzata": 2.4239325293849445,
+   "min_d_su_coppie_NoW": 2.4880876621797965,
+   "min_d_su_coppie_ULRSSM": 2.4239325293849445
+  },
+  "Rigid ICP, mm": {
+   "lettura": "row already in the table (check)",
+   "min_d": 0.9304202275938779,
+   "coppie_ordered_finite": 999000,
+   "coppie_non_ordered_salvate": 499500,
+   "copertura_coppie": 1.0,
+   "min_d_simmetrizzata": 1.097938591366496,
+   "min_d_su_coppie_NoW": 1.5769719924625443,
+   "min_d_su_coppie_ULRSSM": 1.5769719924625443
+  },
+  "FORMA-Open d_F": {
+   "lettura": "row already in the table (check)",
+   "min_d": 0.7048225127538033,
+   "coppie_ordered_finite": 999000,
+   "coppie_non_ordered_salvate": 499500,
+   "copertura_coppie": 1.0,
+   "min_d_simmetrizzata": 0.7048225127538033,
+   "min_d_su_coppie_NoW": 1.9169849639378675,
+   "min_d_su_coppie_ULRSSM": 1.8683670639524874
+  },
+  "FORMA-Open d_P": {
+   "lettura": "row already in the table (check)",
+   "min_d": 0.04276449610989615,
+   "coppie_ordered_finite": 999000,
+   "coppie_non_ordered_salvate": 499500,
+   "copertura_coppie": 1.0,
+   "min_d_simmetrizzata": 0.04276449610989615,
+   "min_d_su_coppie_NoW": 0.12909250068387262,
+   "min_d_su_coppie_ULRSSM": 0.12279671070108991
+  },
+  "GNM fit + composition": {
+   "lettura": "row already in the table (check)",
+   "min_d": 0.10811970459724855,
+   "coppie_ordered_finite": 999000,
+   "coppie_non_ordered_salvate": 499500,
+   "copertura_coppie": 1.0,
+   "min_d_simmetrizzata": 0.10811970459724855,
+   "min_d_su_coppie_NoW": 1.6520616785854292,
+   "min_d_su_coppie_ULRSSM": 1.6291454133360355
+  },
+  "FLAME fit + composition": {
+   "lettura": "row already in the table (check)",
+   "min_d": 0.1369002751499959,
+   "coppie_ordered_finite": 999000,
+   "coppie_non_ordered_salvate": 499500,
+   "copertura_coppie": 1.0,
+   "min_d_simmetrizzata": 0.1369002751499959,
+   "min_d_su_coppie_NoW": 1.6196096371808608,
+   "min_d_su_coppie_ULRSSM": 1.6196096371808608
+  }
+ },
+ "controlli": {
+  "reproduction_g_axioms_ext": {
+   "Rigid ICP, mm": {
+    "qui": 0.9304202275938779,
+    "g_axioms_ext": 0.930420227593878,
+    "riga": "ICP rigid, mm | distinct ordered pairs nocrop",
+    "cell_stampata": "0.93",
+    "abs": 1.1102230246251565e-16
+   },
+   "FORMA-Open d_F": {
+    "qui": 0.7048225127538033,
+    "g_axioms_ext": 0.7048225127538033,
+    "riga": "d_F Open | coppie distinte nocrop",
+    "cell_stampata": "0.70",
+    "abs": 0.0
+   },
+   "FORMA-Open d_P": {
+    "qui": 0.04276449610989615,
+    "g_axioms_ext": 0.0427644961098961,
+    "riga": "d_P Open | coppie distinte nocrop",
+    "cell_stampata": "0.04",
+    "abs": 4.85722573273506e-17
+   },
+   "GNM fit + composition": {
+    "qui": 0.10811970459724855,
+    "g_axioms_ext": 0.1081197046077047,
+    "riga": "GNM Head fit, canonical S + k d_P | coppie distinte nocrop",
+    "cell_stampata": "0.11",
+    "abs": 1.0456149834858763e-11
+   },
+   "FLAME fit + composition": {
+    "qui": 0.1369002751499959,
+    "g_axioms_ext": 0.1369002751348022,
+    "riga": "FLAME 2023 fit, canonical S + k d_P | coppie distinte nocrop",
+    "cell_stampata": "0.14",
+    "abs": 1.5193679647751424e-11
+   }
+  },
+  "stamp": {
+   "data": "2026-11-04",
+   "commit": "<commit>"
+  },
+  "c": {
+   "open_c": 0.2685675847166179,
+   "dgcnnopen_s1234|c": 0.31014362273537033,
+   "dgcnnopen_s2345|c": 0.3070350178651497
+  },
+  "k_icp_cs": 1.7075912151418042
+ }
+}

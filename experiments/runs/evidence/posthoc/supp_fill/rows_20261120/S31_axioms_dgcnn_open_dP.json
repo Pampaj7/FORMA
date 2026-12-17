@@ -1,0 +1,26 @@
+{
+ "label": "POST HOC / descriptive",
+ "dominio": "Ava-256, 1.000 mesh nocrop (200 soggetti x 5 topologies)",
+ "prova": "exhaustive triangle, unordered triple, v = (d_max - d_mid - d_min) / d_max, violation v > 1e-9; min d = minimum of d_P over the pairs of distinct meshes (same subject included)",
+ "unita": "d_P unitless",
+ "riga": "FORMA-DGCNN-Open, d_P",
+ "seeds": {
+  "s1234": {
+   "n_terne": 166167000,
+   "n_violazioni": 0,
+   "quota": 0.0,
+   "v_max": -0.040136766668246254,
+   "min_d": 0.029077436942900166,
+   "coppie": 499500
+  },
+  "s2345": {
+   "n_terne": 166167000,
+   "n_violazioni": 0,
+   "quota": 0.0,
+   "v_max": -0.03822634167864573,
+   "min_d": 0.029108579667998,
+   "coppie": 499500
+  }
+ },
+ "fonte": "computed (saved embeddings)"
+}

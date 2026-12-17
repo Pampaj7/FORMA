@@ -1,0 +1,103 @@
+diff --git a/experiments/full_matrix/fm_compute.py b/experiments/full_matrix/fm_compute.py
+--- a/experiments/full_matrix/fm_compute.py
++++ b/experiments/full_matrix/fm_compute.py
+@@ -3,7 +3,7 @@
+ 
+     experiments/outlineB/run_o3d.sh experiments/full_matrix/fm_compute.py fit-crop --workers 32          (venv open3d)
+     experiments/run.sh experiments/full_matrix/fm_compute.py spectral --workers 32                       (venv of the repo)
+-    experiments/outlineB/run_o3d.sh experiments/full_matrix/fm_compute.py famos-template --workers 32    (venv open3d)
++    experiments/outlineB/run_o3d.sh experiments/full_matrix/fm_compute.py famos-template --workers 32 [--mode cs]   (venv open3d)
+     experiments/outlineB/run_o3d.sh experiments/full_matrix/fm_compute.py icp-same --workers 64          (venv open3d)
+     (fm.sbatch, steps fit_crop, spectral, famos_tpl, icp_same)
+ 
+@@ -25,7 +25,12 @@ of the domain, i.e. the 80 FaMoS TRAIN persons: reference neutral on the mask
+ ``d3_famos.work_mesh`` (1,787 vertices are not enough for 4,096 points), vertex-wise mean, centred, 4,096 vertices
+ ``rng(0)``, in the working coordinates of the ``mm`` mode (/ L_famos). Enrolment ``blmm.enroll`` (similarity ICP +
+ NICP, back to the template with the rigid fit) with the seed ``blmm.mesh_seed(view_id, "scan_gallery")`` (that of the bp fits).
+-Output ``full_matrix/famos_template/mm_template.npz`` (format of blmm_template.py).
++Output ``full_matrix/famos_template/mm_template.npz`` (format of blmm_template.py). ``--mode cs`` (the FaMoS column
++"NICP to a template, cs", missing from the matrix): the same persons, views and seeds, in the coordinates of the ``cs``
++mode of ``blmm.build_template`` / ``blmm.work_coords``: each subdivided neutral centred, / L_famos and scaled to cs_ref / cs (cs of
++``blmm.mesh_scalars`` on the subdivided neutral, the definition of the scalars of the scans), centred mean, the
++same 4,096 vertices ``rng(0)``; the scans in ``blmm.work_coords("famos", "cs")``; ``blmm.enroll`` in mode ``cs``
++(back to the template with the rigid fit, as in mm). Output ``full_matrix/famos_template/cs_template.npz`` (R x L_famos).
+ 
+ ``icp-same``: pairwise ICP + Chamfer (``blmm.pair_metrics``, step ``fast``, modes ``mm`` and ``cs``) between DIFFERENT
+ subjects with the SAME topology, which blmm_pairs.py does not compute (only different topologies and same subject): for each
+@@ -161,7 +166,7 @@ def _enroll(task):
+     key, seed = task
+     t0 = time.perf_counter()
+     try:
+-        R = blmm.enroll(_T["X"][key], seed, _T["T"], "mm")
++        R = blmm.enroll(_T["X"][key], seed, _T["T"], _T["mode"])
+         sec = time.perf_counter() - t0
+         Xs = rfr.sample_pts(_T["X"][key], blmm.N_POINTS, seed)
+         Tn = np.asarray(fb.nonrigid_icp_align(ir_simicp.similarity_icp(_T["T"], Xs), Xs), dtype=np.float64)
+@@ -172,14 +177,14 @@ def _enroll(task):
+                 f"{type(exc).__name__}: {exc}", np.nan, np.nan)
+ 
+ 
+-def famos_template(workers: int) -> None:
++def famos_template(workers: int, mode: str = "mm") -> None:
+     import igl
+     sys.path.insert(0, str(EXPERIMENTS / "baselines_param"))
+     sys.path.insert(0, str(REPO / "v3_work" / "stream"))
+     import bp
+     import blmm
+     import sources as S
+-    out = OUT / "famos_template" / "mm_template.npz"
++    out = OUT / "famos_template" / f"{mode}_template.npz"
+     if out.exists():
+         print(f"[fm-tpl] {out}: already present, skipping", flush=True)
+         return
+@@ -190,18 +195,21 @@ def famos_template(workers: int) -> None:
+     test_ids = {r["subject"] for r in blmm.famos_manifest()}
+     if set(src.persons) & set(split["test"]) or set(src.persons) & test_ids:
+         raise SystemExit("FaMoS: TEST persons among those of the template")
++    dom = blmm.params()["domains"]["famos"]
++    L = float(dom["L"])
+     Vs = []
+     for p in src.persons:
+         V, F, tag = src.view_mesh(p, np.random.default_rng(0), expr=False)
+         if tag != "neutral":
+             raise SystemExit(f"{p}: view {tag}, the neutral one was expected")
+-        Vu, _ = igl.upsample(np.asarray(V, np.float64), np.asarray(F, np.int64), 1)
++        Vu, Fu = igl.upsample(np.asarray(V, np.float64), np.asarray(F, np.int64), 1)
++        if mode == "cs":                               # blmm.work_coords, cs mode: centre, / L, cs_ref / cs
++            Vu = (Vu - Vu.mean(0)) * (float(dom["cs_ref"]) / blmm.mesh_scalars(Vu, Fu)["cs"])
+         Vs.append(Vu)
+-    L = float(blmm.params()["domains"]["famos"]["L"])
+     mean = np.mean(np.stack(Vs), axis=0) / L
+     mean = mean - mean.mean(0)
+     T = mean[np.sort(np.random.default_rng(0).choice(len(mean), blmm.N_POINTS, replace=False))]
+-    _T.update(T=T, X={(s, t): blmm.work_coords("famos", "mm", q)[0] for s, t, q in items})
++    _T.update(T=T, mode=mode, X={(s, t): blmm.work_coords("famos", mode, q)[0] for s, t, q in items})
+     tasks = [((s, t), blmm.mesh_seed(s, t)) for s, t, _ in items]
+     with mp.get_context("fork").Pool(min(workers, len(tasks))) as pool:
+         res = pool.map(_enroll, tasks, chunksize=1)
+@@ -210,9 +218,9 @@ def famos_template(workers: int) -> None:
+     blmm.atomic_savez(out, R=np.stack([r[0] for r in res]) * np.float32(L), subjects=np.asarray([s for s, _, _ in items]),
+                       topologies=np.asarray([t for _, t, _ in items]), seeds=np.asarray([q for _, q in tasks]),
+                       seconds=np.asarray([r[1] for r in res]), failed=np.asarray(failed), T=T * L,
+-                      template_subjects=np.asarray(src.persons), n_template_vertices=len(mean), unit_mm=L, mode="mm",
++                      template_subjects=np.asarray(src.persons), n_template_vertices=len(mean), unit_mm=L, mode=mode,
+                       resid_to_mesh_mm=resid, rerun_max_abs=float(np.nanmax([r[4] for r in res])))
+-    print(f"[fm-tpl] FaMoS: template from {len(src.persons)} TRAIN persons ({len(mean)} vertices), {len(items)} "
++    print(f"[fm-tpl] FaMoS {mode}: template from {len(src.persons)} TRAIN persons ({len(mean)} vertices), {len(items)} "
+           f"enrolments in {time.time() - t0:.0f}s, failed {len(failed)}, median residual {np.nanmedian(resid):.2f} mm",
+           flush=True)
+ 
+@@ -264,8 +272,12 @@ def main() -> None:
+     p = argparse.ArgumentParser(description=__doc__.split("\n")[0])
+     p.add_argument("step", choices=("fit-crop", "spectral", "famos-template", "icp-same"))
+     p.add_argument("--workers", type=int, default=8)
++    p.add_argument("--mode", default="mm", choices=("mm", "cs"), help="famos-template only")
+     a = p.parse_args()
+-    {"fit-crop": fit_crop, "spectral": spectral, "famos-template": famos_template, "icp-same": icp_same}[a.step](a.workers)
++    if a.step == "famos-template":
++        famos_template(a.workers, a.mode)
++    else:
++        {"fit-crop": fit_crop, "spectral": spectral, "icp-same": icp_same}[a.step](a.workers)
+ 
+ 
+ if __name__ == "__main__":

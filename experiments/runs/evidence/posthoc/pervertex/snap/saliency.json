@@ -1,0 +1,28 @@
+{
+ "compact": {
+  "hifi3d_a_maxabs_dZ_vs_saved": 0.0007215440273284912,
+  "hifi3d_dF": 4.6352425863250195,
+  "hifi3d_b_maxabs_dZ_vs_saved": 0.0007468163967132568,
+  "facescape_a_maxabs_dZ_vs_saved": 0.0009020566940307617,
+  "facescape_dF": 2.286710420525121,
+  "facescape_b_maxabs_dZ_vs_saved": 0.0007489621639251709,
+  "faceverse_neutral_a_maxabs_dZ_vs_saved": 0.0009004771709442139,
+  "faceverse_neutral_dF": 6.549790032488655,
+  "faceverse_neutral_b_maxabs_dZ_vs_saved": 0.0006561279296875,
+  "device": "cuda",
+  "tf32": false
+ },
+ "open": {
+  "hifi3d_a_maxabs_dZ_vs_saved": 0.0021546147763729095,
+  "hifi3d_dF": 5.829059167589008,
+  "hifi3d_b_maxabs_dZ_vs_saved": 0.0024266839027404785,
+  "facescape_a_maxabs_dZ_vs_saved": 0.0019181370735168457,
+  "facescape_dF": 2.6449679256718666,
+  "facescape_b_maxabs_dZ_vs_saved": 0.0011965557932853699,
+  "faceverse_neutral_a_maxabs_dZ_vs_saved": 0.002952873706817627,
+  "faceverse_neutral_dF": 4.780769507685478,
+  "faceverse_neutral_b_maxabs_dZ_vs_saved": 0.0022429823875427246,
+  "device": "cuda",
+  "tf32": false
+ }
+}

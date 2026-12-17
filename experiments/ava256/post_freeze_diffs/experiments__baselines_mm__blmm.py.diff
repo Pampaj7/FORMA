@@ -1,0 +1,54 @@
+diff --git a/experiments/baselines_mm/blmm.py b/experiments/baselines_mm/blmm.py
+--- a/experiments/baselines_mm/blmm.py
++++ b/experiments/baselines_mm/blmm.py
+@@ -70,8 +70,10 @@ N_POINTS = 4096
+ SAME_SEED_OFFSET = 1_000_000          # zs_bl_same.SEED_OFFSET
+ N_TEMPLATE_SUBJECTS = 100             # ir_template.N_TEMPLATE_SUBJECTS
+ SMOOTH_K = 64                         # area_v3.CFG["k"]: eigenfunctions of the low-pass filter of the robust areas
+-# metrics per step: ``fast`` (Chamfer and ICP), ``nicp`` (pairwise NICP)
+-METRICS = {"fast": ("chamfer", "chamfer_pure", "rigid_icp_chamfer"), "nicp": ("nicp_p2tri",)}
++# metrics per step: ``fast`` (Chamfer and ICP), ``nicp`` (pairwise NICP); ``nicp_corr`` (optional, outside the
++# matrix: experiments/runs/evidence/nicp_corr/RULES.md) = ``nicp`` plus the readings of the NICP used for correspondences
++METRICS = {"fast": ("chamfer", "chamfer_pure", "rigid_icp_chamfer"), "nicp": ("nicp_p2tri",),
++           "nicp_corr": ("nicp_p2tri", "nicp_corr", "nicp_corr_xy", "nicp_corr_yx", "nicp_p2tri_yx")}
+ 
+ # views: mesh folder, frame domain, GT set, neutral view for the template, published baselines
+ VIEWS = {
+@@ -313,10 +315,16 @@ def pair_metrics(X: tuple, Y: tuple, seed: int, mode: str, step: str) -> dict:
+ 
+     Same steps as ``run_facebench_remesh.run_geometry_pipeline``: samples with seeds ``seed`` and ``seed + 1``,
+     symmetric Chamfer, ICP of the sample of X onto that of Y and mean p2p (``rigid_p2p``), NICP on the result
+-    of the ICP and mean p2tri. A pair that fails stays NaN, with the error."""
++    of the ICP and mean p2tri. A pair that fails stays NaN, with the error.
++
++    ``nicp_corr``: the steps of ``nicp`` (same calls, same order: ``nicp_p2tri`` identical), then NICP as a
++    CORRESPONDENCE (the reading of REALY, ``utils/eval.py:70-116``): ``nicp_corr_xy`` = mean ||X_rig[i] - Ys[corr[i]]||,
++    the rigid, NOT deformed mesh against the corresponding point; ``nicp_corr_yx`` = the same with roles swapped on the
++    same samples (ICP and NICP of Ys onto Xs), ``nicp_p2tri_yx`` its residual; ``nicp_corr`` = mean of the two directions."""
+     import facebench as fb
+     import run_facebench_remesh as rfr
+     out = {m: np.nan for m in METRICS[step]}
++    err_yx = ""
+     try:
+         Xs = rfr.sample_pts(X[0], N_POINTS, seed)
+         Ys = rfr.sample_pts(Y[0], N_POINTS, seed + 1)
+@@ -331,7 +339,18 @@ def pair_metrics(X: tuple, Y: tuple, seed: int, mode: str, step: str) -> dict:
+             X_nicp = fb.nonrigid_icp_align(X_rig, Ys)
+             corr = fb.chamfer_correspondence(X_nicp, Ys)
+             out["nicp_p2tri"] = float(np.mean(fb.p2tri_distance(X_nicp, Ys, corr)))
+-        out["error"] = ""
++            if step == "nicp_corr":
++                out["nicp_corr_xy"] = float(np.mean(fb.p2p_distance(X_rig, Ys, corr)))
++                try:                                       # a failed reverse direction leaves only its own readings NaN
++                    Y_rig = icp(Ys, Xs, mode)
++                    Y_nicp = fb.nonrigid_icp_align(Y_rig, Xs)
++                    corr = fb.chamfer_correspondence(Y_nicp, Xs)
++                    out["nicp_p2tri_yx"] = float(np.mean(fb.p2tri_distance(Y_nicp, Xs, corr)))
++                    out["nicp_corr_yx"] = float(np.mean(fb.p2p_distance(Y_rig, Xs, corr)))
++                    out["nicp_corr"] = 0.5 * (out["nicp_corr_xy"] + out["nicp_corr_yx"])
++                except Exception as exc:  # noqa: BLE001
++                    err_yx = f"yx {type(exc).__name__}: {exc}"
++        out["error"] = err_yx
+     except Exception as exc:  # noqa: BLE001  (as in run_geometry_pipeline: the pair stays NaN)
+         out = {m: np.nan for m in METRICS[step]}
+         out["error"] = f"{type(exc).__name__}: {exc}"

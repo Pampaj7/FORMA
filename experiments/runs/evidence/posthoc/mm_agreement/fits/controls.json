@@ -1,0 +1,210 @@
+{
+ "stamp": {
+  "data": "2026-10-28",
+  "commit": "<commit>"
+ },
+ "hifi3d": {
+  "k_modello": {
+   "gnm": 1.6980957571420483,
+   "flame2023": 1.6095664203411926
+  },
+  "k_canonica": {
+   "gnm": 1.5687833970360294,
+   "flame2023": 1.5126420390560622
+  },
+  "fr_mm_per_unit": 18.149439151189252,
+  "gnm": {
+   "identita_FR2_max_abs": 1.070876720632441e-11,
+   "copertura_area": 0.9581220076811616,
+   "points_inside": 1373,
+   "mesh": 500,
+   "S_mediana_mm": 56.10685966816182,
+   "loader_check": 0.0,
+   "regione_fit_vertici": 7700,
+   "modello_fr_vs_colonna_max_abs": 0.0
+  },
+  "flame2023": {
+   "identita_FR2_max_abs": 1.1212364370294381e-11,
+   "copertura_area": 0.96185814652226,
+   "points_inside": 1332,
+   "mesh": 500,
+   "S_mediana_mm": 55.546198257191165,
+   "loader_check": 0.0,
+   "regione_fit_vertici": 1517,
+   "modello_fr_vs_colonna_max_abs": 0.0
+  },
+  "n_righe_nocrop": 98224,
+  "n_righe": 98224,
+  "secondi": 135.14851880073547
+ },
+ "facescape": {
+  "k_modello": {
+   "gnm": 1.6980957571420483,
+   "flame2023": 1.6095664203411926
+  },
+  "k_canonica": {
+   "gnm": 1.5687833970360294,
+   "flame2023": 1.5126420390560622
+  },
+  "fr_mm_per_unit": 8.398201597353665,
+  "gnm": {
+   "identita_FR2_max_abs": 1.0222933610748441e-11,
+   "copertura_area": 0.9941398699218007,
+   "points_inside": 1374,
+   "mesh": 500,
+   "S_mediana_mm": 54.97741479170199,
+   "loader_check": 0.0,
+   "regione_fit_vertici": 8061,
+   "modello_fr_vs_colonna_max_abs": 0.0
+  },
+  "flame2023": {
+   "identita_FR2_max_abs": 1.042455011202037e-11,
+   "copertura_area": 0.989749458843534,
+   "points_inside": 1334,
+   "mesh": 500,
+   "S_mediana_mm": 54.09349550780246,
+   "loader_check": 0.0,
+   "regione_fit_vertici": 1544,
+   "modello_fr_vs_colonna_max_abs": 0.0
+  },
+  "n_righe_nocrop": 88724,
+  "n_righe": 88724,
+  "secondi": 123.46801710128784
+ },
+ "faceverse": {
+  "k_modello": {
+   "gnm": 1.6980957571420483,
+   "flame2023": 1.6095664203411926
+  },
+  "k_canonica": {
+   "gnm": 1.5687833970360294,
+   "flame2023": 1.5126420390560622
+  },
+  "fr_mm_per_unit": 11.627267235692193,
+  "gnm": {
+   "identita_FR2_max_abs": 1.0480505352461478e-11,
+   "copertura_area": 0.9867061569042226,
+   "points_inside": 1460,
+   "mesh": 500,
+   "S_mediana_mm": 53.7909232360219,
+   "loader_check": 0.0,
+   "regione_fit_vertici": 8654,
+   "modello_fr_vs_colonna_max_abs": 0.0
+  },
+  "flame2023": {
+   "identita_FR2_max_abs": 1.1034728686354356e-11,
+   "copertura_area": 0.9994137644070555,
+   "points_inside": 1476,
+   "mesh": 500,
+   "S_mediana_mm": 52.51967200158777,
+   "loader_check": 0.0,
+   "regione_fit_vertici": 1674,
+   "modello_fr_vs_colonna_max_abs": 0.0
+  },
+  "n_righe_nocrop": 99000,
+  "n_righe": 99000,
+  "secondi": 121.36360621452332
+ },
+ "faceverse_neutral": {
+  "k_modello": {
+   "gnm": 1.6980957571420483,
+   "flame2023": 1.6095664203411926
+  },
+  "k_canonica": {
+   "gnm": 1.5687833970360294,
+   "flame2023": 1.5126420390560622
+  },
+  "fr_mm_per_unit": 11.627267235692193,
+  "gnm": {
+   "identita_FR2_max_abs": 1.0160761121369433e-11,
+   "copertura_area": 0.9867061569042226,
+   "points_inside": 1460,
+   "mesh": 500,
+   "S_mediana_mm": 53.58636044586008,
+   "loader_check": 0.0,
+   "regione_fit_vertici": 8654,
+   "modello_fr_vs_colonna_max_abs": 0.0
+  },
+  "flame2023": {
+   "identita_FR2_max_abs": 9.50706180447014e-12,
+   "copertura_area": 0.9994137644070555,
+   "points_inside": 1476,
+   "mesh": 500,
+   "S_mediana_mm": 52.64549575843358,
+   "loader_check": 0.0,
+   "regione_fit_vertici": 1674,
+   "modello_fr_vs_colonna_max_abs": 0.0
+  },
+  "n_righe_nocrop": 99000,
+  "n_righe": 99000,
+  "secondi": 118.8076639175415
+ },
+ "famos": {
+  "k_modello": {
+   "gnm": 1.6980957571420483,
+   "flame2023": 1.6095664203411926
+  },
+  "k_canonica": {
+   "gnm": 1.5687833970360294,
+   "flame2023": 1.5126420390560622
+  },
+  "fr_mm_per_unit": 12.289516843878015,
+  "gnm": {
+   "identita_FR2_max_abs": 7.439382443408249e-12,
+   "copertura_area": 0.9981035271403299,
+   "points_inside": 1476,
+   "mesh": 15,
+   "S_mediana_mm": 57.98529553265657,
+   "loader_check": 0.0,
+   "regione_fit_vertici": 8631,
+   "modello_fr_vs_colonna_max_abs": 3.0532021355611505e-11
+  },
+  "flame2023": {
+   "identita_FR2_max_abs": 5.842437644787424e-12,
+   "copertura_area": 1.0,
+   "points_inside": 1478,
+   "mesh": 15,
+   "S_mediana_mm": 57.20374678028836,
+   "loader_check": 0.0,
+   "regione_fit_vertici": 1697,
+   "modello_fr_vs_colonna_max_abs": 2.0836665726164938e-12
+  },
+  "n_righe_nocrop": 105,
+  "n_righe": 105,
+  "secondi": 2.1912600994110107
+ },
+ "ava256": {
+  "k_modello": {
+   "gnm": 1.6980957571420483,
+   "flame2023": 1.6095664203411926
+  },
+  "k_canonica": {
+   "gnm": 1.5687833970360294,
+   "flame2023": 1.5126420390560622
+  },
+  "fr_mm_per_unit": 18.24481933598073,
+  "gnm": {
+   "identita_FR2_max_abs": 1.1397105481592007e-11,
+   "copertura_area": 0.9789102322391011,
+   "points_inside": 1272,
+   "mesh": 1000,
+   "S_mediana_mm": 56.22020310083841,
+   "loader_check": 0.0,
+   "regione_fit_vertici": 7635,
+   "modello_fr_vs_colonna_max_abs": 0.0
+  },
+  "flame2023": {
+   "identita_FR2_max_abs": 1.2093437362636905e-11,
+   "copertura_area": 0.989698632780931,
+   "points_inside": 1302,
+   "mesh": 1000,
+   "S_mediana_mm": 55.46544186449097,
+   "loader_check": 0.0,
+   "regione_fit_vertici": 1433,
+   "modello_fr_vs_colonna_max_abs": 0.0
+  },
+  "n_righe_nocrop": 398000,
+  "n_righe": 398000,
+  "secondi": 563.2277686595917
+ }
+}

@@ -1,0 +1,281 @@
+colonna,metodo,insieme,metrica,valore,ic_lo,ic_hi,replicates_excluded,coppie_non_finite
+icp|mm,"ICP + Chamfer in mm, default (uncalibrated)",all,rank1,0.9466666666666667,0.9133333333333333,0.98,0,0
+icp|mm,"ICP + Chamfer in mm, default (uncalibrated)",all,mAP,0.8223721683327821,0.7725185313105895,0.8731409562255388,0,0
+icp|mm,"ICP + Chamfer in mm, default (uncalibrated)",all,AUC,0.8949853968253968,0.8582193784820474,0.9319186208265573,0,0
+icp|mm,"ICP + Chamfer in mm, default (uncalibrated)",all,EER,0.17333333333333334,0.12148148148148152,0.22495437189767087,0,0
+icp|mm,"ICP + Chamfer in mm, default (uncalibrated)",expr:L,rank1,1.0,1.0,1.0,0,0
+icp|mm,"ICP + Chamfer in mm, default (uncalibrated)",expr:L,AUC,1.0,1.0,1.0,0,0
+icp|mm,"ICP + Chamfer in mm, default (uncalibrated)",expr:M,rank1,0.98,0.94,1.0,0,0
+icp|mm,"ICP + Chamfer in mm, default (uncalibrated)",expr:M,AUC,0.9801667724867725,0.9517284642542239,0.9990081929388517,0,0
+icp|mm,"ICP + Chamfer in mm, default (uncalibrated)",expr:H,rank1,0.86,0.7441860465116279,0.9523809523809523,0,0
+icp|mm,"ICP + Chamfer in mm, default (uncalibrated)",expr:H,AUC,0.8204800514800514,0.7521638995576733,0.8853005184866154,0,0
+icp@cal,"ICP + Chamfer in mm, configurazione scelta su FaMoS TRAIN (rej_pulli)",all,rank1,0.9533333333333334,0.9266666666666666,0.98,0,0
+icp@cal,"ICP + Chamfer in mm, configurazione scelta su FaMoS TRAIN (rej_pulli)",all,mAP,0.83065304961887,0.7814157631860217,0.8818954822329637,0,0
+icp@cal,"ICP + Chamfer in mm, configurazione scelta su FaMoS TRAIN (rej_pulli)",all,AUC,0.9012228571428571,0.8657557523148148,0.9376850817335145,0,0
+icp@cal,"ICP + Chamfer in mm, configurazione scelta su FaMoS TRAIN (rej_pulli)",all,EER,0.1703703703703704,0.11703703703703705,0.21781481481481474,0,0
+icp@cal,"ICP + Chamfer in mm, configurazione scelta su FaMoS TRAIN (rej_pulli)",expr:L,rank1,1.0,1.0,1.0,0,0
+icp@cal,"ICP + Chamfer in mm, configurazione scelta su FaMoS TRAIN (rej_pulli)",expr:L,AUC,1.0,1.0,1.0,0,0
+icp@cal,"ICP + Chamfer in mm, configurazione scelta su FaMoS TRAIN (rej_pulli)",expr:M,rank1,0.98,0.94,1.0,0,0
+icp@cal,"ICP + Chamfer in mm, configurazione scelta su FaMoS TRAIN (rej_pulli)",expr:M,AUC,0.983109417989418,0.9582498255115448,0.9991140374417528,0,0
+icp@cal,"ICP + Chamfer in mm, configurazione scelta su FaMoS TRAIN (rej_pulli)",expr:H,rank1,0.88,0.7872340425531915,0.9534973166368516,0,0
+icp@cal,"ICP + Chamfer in mm, configurazione scelta su FaMoS TRAIN (rej_pulli)",expr:H,AUC,0.8300697554697555,0.7627839022384917,0.8951314876707032,0,0
+now_metrical|mm,"NoW metrical (detector), default (uncalibrated)",all,rank1,0.9666666666666667,0.94,0.9933333333333333,0,0
+now_metrical|mm,"NoW metrical (detector), default (uncalibrated)",all,mAP,0.8646791781837552,0.8121080410568876,0.9141486836346309,0,0
+now_metrical|mm,"NoW metrical (detector), default (uncalibrated)",all,AUC,0.9180198941798942,0.8794520013055727,0.9545477768355775,0,0
+now_metrical|mm,"NoW metrical (detector), default (uncalibrated)",all,EER,0.15703703703703709,0.10074074074074069,0.20594883040935674,0,0
+now_metrical|mm,"NoW metrical (detector), default (uncalibrated)",expr:L,rank1,1.0,1.0,1.0,0,0
+now_metrical|mm,"NoW metrical (detector), default (uncalibrated)",expr:L,AUC,1.0,1.0,1.0,0,0
+now_metrical|mm,"NoW metrical (detector), default (uncalibrated)",expr:M,rank1,1.0,1.0,1.0,0,0
+now_metrical|mm,"NoW metrical (detector), default (uncalibrated)",expr:M,AUC,0.9973032804232804,0.9935832890929958,0.9997018758142766,0,0
+now_metrical|mm,"NoW metrical (detector), default (uncalibrated)",expr:H,rank1,0.9,0.8181818181818182,0.9772727272727273,0,0
+now_metrical|mm,"NoW metrical (detector), default (uncalibrated)",expr:H,AUC,0.8520815958815959,0.777548678659663,0.9190394533208498,0,0
+now@cal,"NoW metrical (detector), configurazione scelta su FaMoS TRAIN (lmk68)",all,rank1,0.9666666666666667,0.94,0.9933333333333333,0,0
+now@cal,"NoW metrical (detector), configurazione scelta su FaMoS TRAIN (lmk68)",all,mAP,0.8645786732221694,0.8119249630726262,0.9141138912839676,0,0
+now@cal,"NoW metrical (detector), configurazione scelta su FaMoS TRAIN (lmk68)",all,AUC,0.9179892768959436,0.8794155636867542,0.954496009610443,0,0
+now@cal,"NoW metrical (detector), configurazione scelta su FaMoS TRAIN (lmk68)",all,EER,0.15703703703703709,0.10074074074074069,0.20594093567251465,0,0
+now@cal,"NoW metrical (detector), configurazione scelta su FaMoS TRAIN (lmk68)",expr:L,rank1,1.0,1.0,1.0,0,0
+now@cal,"NoW metrical (detector), configurazione scelta su FaMoS TRAIN (lmk68)",expr:L,AUC,1.0,1.0,1.0,0,0
+now@cal,"NoW metrical (detector), configurazione scelta su FaMoS TRAIN (lmk68)",expr:M,rank1,1.0,1.0,1.0,0,0
+now@cal,"NoW metrical (detector), configurazione scelta su FaMoS TRAIN (lmk68)",expr:M,AUC,0.997304126984127,0.9935923529502722,0.999701925904439,0,0
+now@cal,"NoW metrical (detector), configurazione scelta su FaMoS TRAIN (lmk68)",expr:H,rank1,0.9,0.8181818181818182,0.9772727272727273,0,0
+now@cal,"NoW metrical (detector), configurazione scelta su FaMoS TRAIN (lmk68)",expr:H,AUC,0.8520252252252253,0.7774732966338352,0.9190113654323325,0,0
+factorized_s1234|form,"nostro s1234, d_F uncalibrated (uncalibrated)",all,rank1,0.8533333333333334,0.8133333333333334,0.9,0,0
+factorized_s1234|form,"nostro s1234, d_F uncalibrated (uncalibrated)",all,mAP,0.6644953376932153,0.5995352867483583,0.7391392175579424,0,0
+factorized_s1234|form,"nostro s1234, d_F uncalibrated (uncalibrated)",all,AUC,0.8297003174603175,0.7829919999196158,0.8834741107760401,0,0
+factorized_s1234|form,"nostro s1234, d_F uncalibrated (uncalibrated)",all,EER,0.2418095238095238,0.1843783068783069,0.29360984405458085,0,0
+factorized_s1234|form,"nostro s1234, d_F uncalibrated (uncalibrated)",expr:L,rank1,1.0,1.0,1.0,0,0
+factorized_s1234|form,"nostro s1234, d_F uncalibrated (uncalibrated)",expr:L,AUC,1.0,1.0,1.0,0,0
+factorized_s1234|form,"nostro s1234, d_F uncalibrated (uncalibrated)",expr:M,rank1,0.92,0.8541666666666666,0.980787037037037,0,0
+factorized_s1234|form,"nostro s1234, d_F uncalibrated (uncalibrated)",expr:M,AUC,0.9615961904761905,0.9222352660562005,0.9900845402266091,0,0
+factorized_s1234|form,"nostro s1234, d_F uncalibrated (uncalibrated)",expr:H,rank1,0.64,0.46511627906976744,0.7647288602941176,0,0
+factorized_s1234|form,"nostro s1234, d_F uncalibrated (uncalibrated)",expr:H,AUC,0.7126718146718146,0.6359433422823597,0.7962152173480587,0,0
+factorized_s1234|form_cal,"nostro s1234, d_F cal. (uncalibrated)",all,rank1,0.8733333333333333,0.8266666666666667,0.9266666666666666,0,0
+factorized_s1234|form_cal,"nostro s1234, d_F cal. (uncalibrated)",all,mAP,0.6506689533518215,0.585417985733754,0.7255037657382999,0,0
+factorized_s1234|form_cal,"nostro s1234, d_F cal. (uncalibrated)",all,AUC,0.8158519929453263,0.7602865201534301,0.870116704849179,0,0
+factorized_s1234|form_cal,"nostro s1234, d_F cal. (uncalibrated)",all,EER,0.26485714285714285,0.2103379152348224,0.322962962962963,0,0
+factorized_s1234|form_cal,"nostro s1234, d_F cal. (uncalibrated)",expr:L,rank1,1.0,1.0,1.0,0,0
+factorized_s1234|form_cal,"nostro s1234, d_F cal. (uncalibrated)",expr:L,AUC,1.0,1.0,1.0,0,0
+factorized_s1234|form_cal,"nostro s1234, d_F cal. (uncalibrated)",expr:M,rank1,0.92,0.8490258408531584,0.9803921568627451,0,0
+factorized_s1234|form_cal,"nostro s1234, d_F cal. (uncalibrated)",expr:M,AUC,0.9456575661375661,0.8989575972434428,0.9822038409450833,0,0
+factorized_s1234|form_cal,"nostro s1234, d_F cal. (uncalibrated)",expr:H,rank1,0.7,0.5365428247305729,0.8135907093534213,0,0
+factorized_s1234|form_cal,"nostro s1234, d_F cal. (uncalibrated)",expr:H,AUC,0.697100386100386,0.5936259421115876,0.7880844066192108,0,0
+factorized_s1234|shape,"nostro s1234, d_P (uncalibrated)",all,rank1,0.8133333333333334,0.7533333333333333,0.8733333333333333,0,0
+factorized_s1234|shape,"nostro s1234, d_P (uncalibrated)",all,mAP,0.635565721200287,0.5619752503016351,0.7157975566688978,0,0
+factorized_s1234|shape,"nostro s1234, d_P (uncalibrated)",all,AUC,0.8299839153439154,0.7812332690854119,0.8847182916666667,0,0
+factorized_s1234|shape,"nostro s1234, d_P (uncalibrated)",all,EER,0.24148148148148152,0.18709421717171715,0.29430332474226806,0,0
+factorized_s1234|shape,"nostro s1234, d_P (uncalibrated)",expr:L,rank1,1.0,1.0,1.0,0,0
+factorized_s1234|shape,"nostro s1234, d_P (uncalibrated)",expr:L,AUC,1.0,1.0,1.0,0,0
+factorized_s1234|shape,"nostro s1234, d_P (uncalibrated)",expr:M,rank1,0.9,0.7948113207547169,0.9796020408163265,0,0
+factorized_s1234|shape,"nostro s1234, d_P (uncalibrated)",expr:M,AUC,0.9570742857142858,0.9125018956920272,0.9880041189343968,0,0
+factorized_s1234|shape,"nostro s1234, d_P (uncalibrated)",expr:H,rank1,0.54,0.38235294117647056,0.6666666666666666,0,0
+factorized_s1234|shape,"nostro s1234, d_P (uncalibrated)",expr:H,AUC,0.7159389961389961,0.6393184008195916,0.7971504814208081,0,0
+factorized_s1234|wccn,"nostro s1234, WCCN (u sbiancata), d'",all,rank1,1.0,1.0,1.0,0,0
+factorized_s1234|wccn,"nostro s1234, WCCN (u sbiancata), d'",all,mAP,0.9288723817076565,0.8929140608707999,0.9560319043688817,0,0
+factorized_s1234|wccn,"nostro s1234, WCCN (u sbiancata), d'",all,AUC,0.9635252204585538,0.9412649136757647,0.9848170179043839,0,0
+factorized_s1234|wccn,"nostro s1234, WCCN (u sbiancata), d'",all,EER,0.10447619047619047,0.06502425393380358,0.13900648148148148,0,0
+factorized_s1234|wccn,"nostro s1234, WCCN (u sbiancata), d'",expr:L,rank1,1.0,1.0,1.0,0,0
+factorized_s1234|wccn,"nostro s1234, WCCN (u sbiancata), d'",expr:L,AUC,0.9999988095238095,0.9999889869421725,1.0,0,0
+factorized_s1234|wccn,"nostro s1234, WCCN (u sbiancata), d'",expr:M,rank1,1.0,1.0,1.0,0,0
+factorized_s1234|wccn,"nostro s1234, WCCN (u sbiancata), d'",expr:M,AUC,0.9964431746031746,0.9910618697756913,0.9997758118845297,0,0
+factorized_s1234|wccn,"nostro s1234, WCCN (u sbiancata), d'",expr:H,rank1,1.0,1.0,1.0,0,0
+factorized_s1234|wccn,"nostro s1234, WCCN (u sbiancata), d'",expr:H,AUC,0.9356213642213642,0.8931454672761663,0.9743302949301876,0,0
+factorized_s1234|lda,"nostro s1234, LDA, d'",all,rank1,1.0,1.0,1.0,0,0
+factorized_s1234|lda,"nostro s1234, LDA, d'",all,mAP,0.9815470109410465,0.9657933348725933,0.9926963930359762,0,0
+factorized_s1234|lda,"nostro s1234, LDA, d'",all,AUC,0.9928609523809524,0.9830739478965818,0.9993346101605626,0,0
+factorized_s1234|lda,"nostro s1234, LDA, d'",all,EER,0.043904761904761905,0.011933393070489847,0.07378973684210527,0,0
+factorized_s1234|lda,"nostro s1234, LDA, d'",expr:L,rank1,1.0,1.0,1.0,0,0
+factorized_s1234|lda,"nostro s1234, LDA, d'",expr:L,AUC,1.0,1.0,1.0,0,0
+factorized_s1234|lda,"nostro s1234, LDA, d'",expr:M,rank1,1.0,1.0,1.0,0,0
+factorized_s1234|lda,"nostro s1234, LDA, d'",expr:M,AUC,0.9990700529100529,0.9966809185343364,1.0,0,0
+factorized_s1234|lda,"nostro s1234, LDA, d'",expr:H,rank1,1.0,1.0,1.0,0,0
+factorized_s1234|lda,"nostro s1234, LDA, d'",expr:H,AUC,0.9875415701415702,0.9684323991263242,0.9988473732500766,0,0
+factorized_s1234|wccn_taglia,"nostro s1234, d_F ricomposta: taglia + u WCCN",all,rank1,1.0,1.0,1.0,0,0
+factorized_s1234|wccn_taglia,"nostro s1234, d_F ricomposta: taglia + u WCCN",all,mAP,0.914248089486503,0.8733517021394852,0.9486358895130549,0,0
+factorized_s1234|wccn_taglia,"nostro s1234, d_F ricomposta: taglia + u WCCN",all,AUC,0.949264761904762,0.9199102075764596,0.9782284471403094,0,0
+factorized_s1234|wccn_taglia,"nostro s1234, d_F ricomposta: taglia + u WCCN",all,EER,0.12148148148148152,0.07850453514739232,0.16296296296296298,0,0
+factorized_s1234|wccn_taglia,"nostro s1234, d_F ricomposta: taglia + u WCCN",expr:L,rank1,1.0,1.0,1.0,0,0
+factorized_s1234|wccn_taglia,"nostro s1234, d_F ricomposta: taglia + u WCCN",expr:L,AUC,0.9999976190476191,0.999977973884345,1.0,0,0
+factorized_s1234|wccn_taglia,"nostro s1234, d_F ricomposta: taglia + u WCCN",expr:M,rank1,1.0,1.0,1.0,0,0
+factorized_s1234|wccn_taglia,"nostro s1234, d_F ricomposta: taglia + u WCCN",expr:M,AUC,0.996202328042328,0.9899512971976637,0.9997876502017939,0,0
+factorized_s1234|wccn_taglia,"nostro s1234, d_F ricomposta: taglia + u WCCN",expr:H,rank1,1.0,1.0,1.0,0,0
+factorized_s1234|wccn_taglia,"nostro s1234, d_F ricomposta: taglia + u WCCN",expr:H,AUC,0.909752380952381,0.8584743972696007,0.9605425852070018,0,0
+factorized_s1234|lda_taglia,"nostro s1234, d_F ricomposta: taglia + u LDA",all,rank1,1.0,1.0,1.0,0,0
+factorized_s1234|lda_taglia,"nostro s1234, d_F ricomposta: taglia + u LDA",all,mAP,0.9783462671718997,0.9602797712488425,0.9916766407748024,0,0
+factorized_s1234|lda_taglia,"nostro s1234, d_F ricomposta: taglia + u LDA",all,AUC,0.9908936860670194,0.9795160040936066,0.9988948122952885,0,0
+factorized_s1234|lda_taglia,"nostro s1234, d_F ricomposta: taglia + u LDA",all,EER,0.05481481481481476,0.016622081320450885,0.08444444444444443,0,0
+factorized_s1234|lda_taglia,"nostro s1234, d_F ricomposta: taglia + u LDA",expr:L,rank1,1.0,1.0,1.0,0,0
+factorized_s1234|lda_taglia,"nostro s1234, d_F ricomposta: taglia + u LDA",expr:L,AUC,1.0,1.0,1.0,0,0
+factorized_s1234|lda_taglia,"nostro s1234, d_F ricomposta: taglia + u LDA",expr:M,rank1,1.0,1.0,1.0,0,0
+factorized_s1234|lda_taglia,"nostro s1234, d_F ricomposta: taglia + u LDA",expr:M,AUC,0.9988220105820106,0.9958244023323615,1.0,0,0
+factorized_s1234|lda_taglia,"nostro s1234, d_F ricomposta: taglia + u LDA",expr:H,rank1,1.0,1.0,1.0,0,0
+factorized_s1234|lda_taglia,"nostro s1234, d_F ricomposta: taglia + u LDA",expr:H,AUC,0.9841034749034749,0.9612046337146409,0.9980437763916816,0,0
+factorized_s1234|form_c,"nostro s1234, controllo: d_F con u uncalibrated, c scelto su FaMoS TRAIN",all,rank1,0.8733333333333333,0.8333333333333334,0.9134999999999999,0,0
+factorized_s1234|form_c,"nostro s1234, controllo: d_F con u uncalibrated, c scelto su FaMoS TRAIN",all,mAP,0.6727434087615642,0.6082881683629336,0.7463228829718357,0,0
+factorized_s1234|form_c,"nostro s1234, controllo: d_F con u uncalibrated, c scelto su FaMoS TRAIN",all,AUC,0.8300577072310406,0.7815496395928091,0.8824525690235691,0,0
+factorized_s1234|form_c,"nostro s1234, controllo: d_F con u uncalibrated, c scelto su FaMoS TRAIN",all,EER,0.24444444444444446,0.1837037037037037,0.2933826953748006,0,0
+factorized_s1234|form_c,"nostro s1234, controllo: d_F con u uncalibrated, c scelto su FaMoS TRAIN",expr:L,rank1,1.0,1.0,1.0,0,0
+factorized_s1234|form_c,"nostro s1234, controllo: d_F con u uncalibrated, c scelto su FaMoS TRAIN",expr:L,AUC,1.0,1.0,1.0,0,0
+factorized_s1234|form_c,"nostro s1234, controllo: d_F con u uncalibrated, c scelto su FaMoS TRAIN",expr:M,rank1,0.92,0.8541666666666666,0.980787037037037,0,0
+factorized_s1234|form_c,"nostro s1234, controllo: d_F con u uncalibrated, c scelto su FaMoS TRAIN",expr:M,AUC,0.9595847619047619,0.9195650129329194,0.9896200447978736,0,0
+factorized_s1234|form_c,"nostro s1234, controllo: d_F con u uncalibrated, c scelto su FaMoS TRAIN",expr:H,rank1,0.7,0.5581395348837209,0.8052262253875158,0,0
+factorized_s1234|form_c,"nostro s1234, controllo: d_F con u uncalibrated, c scelto su FaMoS TRAIN",expr:H,AUC,0.7145469755469755,0.6308110119808404,0.7970601598624051,0,0
+massive_main|form,"nostro main, d_F uncalibrated (uncalibrated)",all,rank1,0.8933333333333333,0.84,0.94,0,0
+massive_main|form,"nostro main, d_F uncalibrated (uncalibrated)",all,mAP,0.7203448879899479,0.6459882689396345,0.7872745422592429,0,0
+massive_main|form,"nostro main, d_F uncalibrated (uncalibrated)",all,AUC,0.8551377777777778,0.8059445973303411,0.9080302151467688,0,0
+massive_main|form,"nostro main, d_F uncalibrated (uncalibrated)",all,EER,0.21629629629629632,0.163359693877551,0.2711111111111111,0,0
+massive_main|form,"nostro main, d_F uncalibrated (uncalibrated)",expr:L,rank1,1.0,1.0,1.0,0,0
+massive_main|form,"nostro main, d_F uncalibrated (uncalibrated)",expr:L,AUC,0.9999404761904762,0.9997926842105264,1.0,0,0
+massive_main|form,"nostro main, d_F uncalibrated (uncalibrated)",expr:M,rank1,0.98,0.9399848484848484,1.0,0,0
+massive_main|form,"nostro main, d_F uncalibrated (uncalibrated)",expr:M,AUC,0.9688698412698412,0.9358549509610321,0.9926134061692629,0,0
+massive_main|form,"nostro main, d_F uncalibrated (uncalibrated)",expr:H,rank1,0.7,0.5348837209302325,0.8235933503836316,0,0
+massive_main|form,"nostro main, d_F uncalibrated (uncalibrated)",expr:H,AUC,0.7546676962676963,0.6630078726284504,0.848272048070049,0,0
+massive_main|form_cal,"nostro main, d_F cal. (uncalibrated)",all,rank1,0.88,0.82,0.9333333333333333,0,0
+massive_main|form_cal,"nostro main, d_F cal. (uncalibrated)",all,mAP,0.7221440420074556,0.6419064492545065,0.7979752837785035,0,0
+massive_main|form_cal,"nostro main, d_F cal. (uncalibrated)",all,AUC,0.8655499118165785,0.8066964566628484,0.9199761498780498,0,0
+massive_main|form_cal,"nostro main, d_F cal. (uncalibrated)",all,EER,0.21723809523809523,0.15555555555555556,0.2740894097222222,0,0
+massive_main|form_cal,"nostro main, d_F cal. (uncalibrated)",expr:L,rank1,1.0,1.0,1.0,0,0
+massive_main|form_cal,"nostro main, d_F cal. (uncalibrated)",expr:L,AUC,0.999975,0.9998873122461297,1.0,0,0
+massive_main|form_cal,"nostro main, d_F cal. (uncalibrated)",expr:M,rank1,0.92,0.8260597826086956,1.0,0,0
+massive_main|form_cal,"nostro main, d_F cal. (uncalibrated)",expr:M,AUC,0.9539301587301587,0.9126144726391083,0.9850854491196936,0,0
+massive_main|form_cal,"nostro main, d_F cal. (uncalibrated)",expr:H,rank1,0.72,0.5714285714285714,0.8360823017731683,0,0
+massive_main|form_cal,"nostro main, d_F cal. (uncalibrated)",expr:H,AUC,0.7827402831402831,0.6714609061696903,0.8762237816754949,0,0
+massive_main|shape,"nostro main, d_P (uncalibrated)",all,rank1,0.9066666666666666,0.86,0.9533333333333334,0,0
+massive_main|shape,"nostro main, d_P (uncalibrated)",all,mAP,0.6835262383141011,0.6105871116476105,0.7525762858028087,0,0
+massive_main|shape,"nostro main, d_P (uncalibrated)",all,AUC,0.8419322751322751,0.7916547264309765,0.8953534622196226,0,0
+massive_main|shape,"nostro main, d_P (uncalibrated)",all,EER,0.22518518518518515,0.17629629629629628,0.27899265726179456,0,0
+massive_main|shape,"nostro main, d_P (uncalibrated)",expr:L,rank1,1.0,1.0,1.0,0,0
+massive_main|shape,"nostro main, d_P (uncalibrated)",expr:L,AUC,0.9999297619047619,0.9997511468970934,1.0,0,0
+massive_main|shape,"nostro main, d_P (uncalibrated)",expr:M,rank1,0.98,0.9399848484848484,1.0,0,0
+massive_main|shape,"nostro main, d_P (uncalibrated)",expr:M,AUC,0.9641942857142857,0.9286035542244081,0.9904979649982963,0,0
+massive_main|shape,"nostro main, d_P (uncalibrated)",expr:H,rank1,0.74,0.6041666666666666,0.8448275862068966,0,0
+massive_main|shape,"nostro main, d_P (uncalibrated)",expr:H,AUC,0.7334221364221364,0.6430468241647906,0.8272922398833935,0,0
+massive_main|wccn,"nostro main, WCCN (u sbiancata), d'",all,rank1,0.9733333333333334,0.9533333333333334,0.9933333333333333,0,0
+massive_main|wccn,"nostro main, WCCN (u sbiancata), d'",all,mAP,0.7753783377557213,0.7195926557648643,0.8247417726155597,0,0
+massive_main|wccn,"nostro main, WCCN (u sbiancata), d'",all,AUC,0.8831966137566137,0.8475162343159486,0.9208466757040981,0,0
+massive_main|wccn,"nostro main, WCCN (u sbiancata), d'",all,EER,0.19057142857142856,0.15292087542087543,0.22222594501718212,0,0
+massive_main|wccn,"nostro main, WCCN (u sbiancata), d'",expr:L,rank1,1.0,1.0,1.0,0,0
+massive_main|wccn,"nostro main, WCCN (u sbiancata), d'",expr:L,AUC,0.9995035714285714,0.9980601495687508,1.0,0,0
+massive_main|wccn,"nostro main, WCCN (u sbiancata), d'",expr:M,rank1,1.0,1.0,1.0,0,0
+massive_main|wccn,"nostro main, WCCN (u sbiancata), d'",expr:M,AUC,0.9782772486772486,0.961394672469187,0.9932052291528531,0,0
+massive_main|wccn,"nostro main, WCCN (u sbiancata), d'",expr:H,rank1,0.92,0.8461538461538461,0.9811408106219427,0,0
+massive_main|wccn,"nostro main, WCCN (u sbiancata), d'",expr:H,AUC,0.8002298584298584,0.7199661454135624,0.8727514314632536,0,0
+massive_main|lda,"nostro main, LDA, d'",all,rank1,0.98,0.96,1.0,0,0
+massive_main|lda,"nostro main, LDA, d'",all,mAP,0.8940549174753009,0.8429104771999725,0.934914749775899,0,0
+massive_main|lda,"nostro main, LDA, d'",all,AUC,0.9689441975308642,0.9384938175277828,0.988908500805153,0,0
+massive_main|lda,"nostro main, LDA, d'",all,EER,0.09333333333333338,0.053333333333333344,0.14076388888888886,0,0
+massive_main|lda,"nostro main, LDA, d'",expr:L,rank1,1.0,1.0,1.0,0,0
+massive_main|lda,"nostro main, LDA, d'",expr:L,AUC,0.9997857142857143,0.9990449587250196,1.0,0,0
+massive_main|lda,"nostro main, LDA, d'",expr:M,rank1,1.0,1.0,1.0,0,0
+massive_main|lda,"nostro main, LDA, d'",expr:M,AUC,0.9939551322751323,0.9825782098782564,0.9996843785070165,0,0
+massive_main|lda,"nostro main, LDA, d'",expr:H,rank1,0.94,0.8666101694915255,1.0,0,0
+massive_main|lda,"nostro main, LDA, d'",expr:H,AUC,0.9470664092664093,0.8892107175312981,0.9815386769630332,0,0
+massive_main|wccn_taglia,"nostro main, d_F ricomposta: taglia + u WCCN",all,rank1,0.98,0.96,1.0,0,0
+massive_main|wccn_taglia,"nostro main, d_F ricomposta: taglia + u WCCN",all,mAP,0.7847058068248072,0.7294505083860995,0.8302222164947416,0,0
+massive_main|wccn_taglia,"nostro main, d_F ricomposta: taglia + u WCCN",all,AUC,0.8801724162257496,0.8468978441727214,0.9166914764700267,0,0
+massive_main|wccn_taglia,"nostro main, d_F ricomposta: taglia + u WCCN",all,EER,0.19666666666666666,0.1585185185185185,0.229646783625731,0,0
+massive_main|wccn_taglia,"nostro main, d_F ricomposta: taglia + u WCCN",expr:L,rank1,1.0,1.0,1.0,0,0
+massive_main|wccn_taglia,"nostro main, d_F ricomposta: taglia + u WCCN",expr:L,AUC,0.9994357142857143,0.9977041313271752,1.0,0,0
+massive_main|wccn_taglia,"nostro main, d_F ricomposta: taglia + u WCCN",expr:M,rank1,1.0,1.0,1.0,0,0
+massive_main|wccn_taglia,"nostro main, d_F ricomposta: taglia + u WCCN",expr:M,AUC,0.9777815873015873,0.9624127282170328,0.993572186369101,0,0
+massive_main|wccn_taglia,"nostro main, d_F ricomposta: taglia + u WCCN",expr:H,rank1,0.94,0.8717948717948718,1.0,0,0
+massive_main|wccn_taglia,"nostro main, d_F ricomposta: taglia + u WCCN",expr:H,AUC,0.7950288288288289,0.7157073094884234,0.8682976893904415,0,0
+massive_main|lda_taglia,"nostro main, d_F ricomposta: taglia + u LDA",all,rank1,0.98,0.96,1.0,0,0
+massive_main|lda_taglia,"nostro main, d_F ricomposta: taglia + u LDA",all,mAP,0.8961250577101153,0.8411655863925297,0.9367685296892319,0,0
+massive_main|lda_taglia,"nostro main, d_F ricomposta: taglia + u LDA",all,AUC,0.9672527689594356,0.93665391277244,0.9884447693464556,0,0
+massive_main|lda_taglia,"nostro main, d_F ricomposta: taglia + u LDA",all,EER,0.0948148148148148,0.05481481481481476,0.14505791079318325,0,0
+massive_main|lda_taglia,"nostro main, d_F ricomposta: taglia + u LDA",expr:L,rank1,1.0,1.0,1.0,0,0
+massive_main|lda_taglia,"nostro main, d_F ricomposta: taglia + u LDA",expr:L,AUC,0.9997857142857143,0.9990314481220233,1.0,0,0
+massive_main|lda_taglia,"nostro main, d_F ricomposta: taglia + u LDA",expr:M,rank1,1.0,1.0,1.0,0,0
+massive_main|lda_taglia,"nostro main, d_F ricomposta: taglia + u LDA",expr:M,AUC,0.9938336507936508,0.9822205694812097,0.9997940584109566,0,0
+massive_main|lda_taglia,"nostro main, d_F ricomposta: taglia + u LDA",expr:H,rank1,0.94,0.8666101694915255,1.0,0,0
+massive_main|lda_taglia,"nostro main, d_F ricomposta: taglia + u LDA",expr:H,AUC,0.9440545688545688,0.8837584872266762,0.9806191669987359,0,0
+massive_main|form_c,"nostro main, controllo: d_F con u uncalibrated, c scelto su FaMoS TRAIN",all,rank1,0.8866666666666667,0.8266666666666667,0.94,0,0
+massive_main|form_c,"nostro main, controllo: d_F con u uncalibrated, c scelto su FaMoS TRAIN",all,mAP,0.7331712940568603,0.6569851665358089,0.8032899154606492,0,0
+massive_main|form_c,"nostro main, controllo: d_F con u uncalibrated, c scelto su FaMoS TRAIN",all,AUC,0.8625563315696649,0.8101110994152048,0.9153516454688732,0,0
+massive_main|form_c,"nostro main, controllo: d_F con u uncalibrated, c scelto su FaMoS TRAIN",all,EER,0.21185185185185185,0.15407407407407403,0.26886179337231964,0,0
+massive_main|form_c,"nostro main, controllo: d_F con u uncalibrated, c scelto su FaMoS TRAIN",expr:L,rank1,1.0,1.0,1.0,0,0
+massive_main|form_c,"nostro main, controllo: d_F con u uncalibrated, c scelto su FaMoS TRAIN",expr:L,AUC,0.9999583333333333,0.9998474473365575,1.0,0,0
+massive_main|form_c,"nostro main, controllo: d_F con u uncalibrated, c scelto su FaMoS TRAIN",expr:M,rank1,0.94,0.8510136491368928,1.0,0,0
+massive_main|form_c,"nostro main, controllo: d_F con u uncalibrated, c scelto su FaMoS TRAIN",expr:M,AUC,0.9675492063492064,0.9334957317360003,0.9921985283858622,0,0
+massive_main|form_c,"nostro main, controllo: d_F con u uncalibrated, c scelto su FaMoS TRAIN",expr:H,rank1,0.72,0.5714285714285714,0.8360823017731683,0,0
+massive_main|form_c,"nostro main, controllo: d_F con u uncalibrated, c scelto su FaMoS TRAIN",expr:H,AUC,0.7690007722007722,0.6714446190673774,0.8605026142533826,0,0
+massive_open|form,"nostro open, d_F uncalibrated (uncalibrated)",all,rank1,0.8666666666666667,0.8,0.92,0,0
+massive_open|form,"nostro open, d_F uncalibrated (uncalibrated)",all,mAP,0.668990927978183,0.5848449749294876,0.7452396840919474,0,0
+massive_open|form,"nostro open, d_F uncalibrated (uncalibrated)",all,AUC,0.831810229276896,0.7822862862181911,0.8799186199294532,0,0
+massive_open|form,"nostro open, d_F uncalibrated (uncalibrated)",all,EER,0.23703703703703705,0.18222222222222217,0.28740740740740744,0,0
+massive_open|form,"nostro open, d_F uncalibrated (uncalibrated)",expr:L,rank1,1.0,1.0,1.0,0,0
+massive_open|form,"nostro open, d_F uncalibrated (uncalibrated)",expr:L,AUC,0.999995238095238,0.9999682501887822,1.0,0,0
+massive_open|form,"nostro open, d_F uncalibrated (uncalibrated)",expr:M,rank1,0.94,0.875,1.0,0,0
+massive_open|form,"nostro open, d_F uncalibrated (uncalibrated)",expr:M,AUC,0.9677307936507936,0.9391062000210438,0.9888353729726665,0,0
+massive_open|form,"nostro open, d_F uncalibrated (uncalibrated)",expr:H,rank1,0.66,0.48634355509355515,0.8,0,0
+massive_open|form,"nostro open, d_F uncalibrated (uncalibrated)",expr:H,AUC,0.7127915057915057,0.6308845021936755,0.7901109880056684,0,0
+massive_open|form_cal,"nostro open, d_F cal. (uncalibrated)",all,rank1,0.8866666666666667,0.84,0.9333333333333333,0,0
+massive_open|form_cal,"nostro open, d_F cal. (uncalibrated)",all,mAP,0.6919581121895547,0.6102733484297233,0.7708324886602296,0,0
+massive_open|form_cal,"nostro open, d_F cal. (uncalibrated)",all,AUC,0.8603960493827161,0.8058089868776834,0.9091580381021281,0,0
+massive_open|form_cal,"nostro open, d_F cal. (uncalibrated)",all,EER,0.2222222222222222,0.17163689325601375,0.274074074074074,0,0
+massive_open|form_cal,"nostro open, d_F cal. (uncalibrated)",expr:L,rank1,1.0,1.0,1.0,0,0
+massive_open|form_cal,"nostro open, d_F cal. (uncalibrated)",expr:L,AUC,0.9999833333333333,0.9999384032163101,1.0,0,0
+massive_open|form_cal,"nostro open, d_F cal. (uncalibrated)",expr:M,rank1,0.94,0.8780363364858138,1.0,0,0
+massive_open|form_cal,"nostro open, d_F cal. (uncalibrated)",expr:M,AUC,0.9564262433862434,0.9203000947228003,0.9852415329812096,0,0
+massive_open|form_cal,"nostro open, d_F cal. (uncalibrated)",expr:H,rank1,0.72,0.5365428247305729,0.8551242236024844,0,0
+massive_open|form_cal,"nostro open, d_F cal. (uncalibrated)",expr:H,AUC,0.7718182754182754,0.6703620269425938,0.8535656458188917,0,0
+massive_open|shape,"nostro open, d_P (uncalibrated)",all,rank1,0.8666666666666667,0.8,0.92,0,0
+massive_open|shape,"nostro open, d_P (uncalibrated)",all,mAP,0.6468283524590841,0.5600014148768659,0.7257782656812827,0,0
+massive_open|shape,"nostro open, d_P (uncalibrated)",all,AUC,0.8280876190476191,0.7766957364045034,0.8781351988265492,0,0
+massive_open|shape,"nostro open, d_P (uncalibrated)",all,EER,0.24148148148148152,0.1896296296296296,0.29210818713450293,0,0
+massive_open|shape,"nostro open, d_P (uncalibrated)",expr:L,rank1,1.0,1.0,1.0,0,0
+massive_open|shape,"nostro open, d_P (uncalibrated)",expr:L,AUC,0.999995238095238,0.9999682501887822,1.0,0,0
+massive_open|shape,"nostro open, d_P (uncalibrated)",expr:M,rank1,0.94,0.8666346153846154,1.0,0,0
+massive_open|shape,"nostro open, d_P (uncalibrated)",expr:M,AUC,0.9640681481481481,0.9359786970805084,0.9867089235311781,0,0
+massive_open|shape,"nostro open, d_P (uncalibrated)",expr:H,rank1,0.66,0.5,0.78,0,0
+massive_open|shape,"nostro open, d_P (uncalibrated)",expr:H,AUC,0.7082275418275418,0.6250835381203549,0.785742458086622,0,0
+massive_open|wccn,"nostro open, WCCN (u sbiancata), d'",all,rank1,0.9666666666666667,0.9333333333333333,0.9933333333333333,0,0
+massive_open|wccn,"nostro open, WCCN (u sbiancata), d'",all,mAP,0.8169374977661028,0.7577397370474497,0.8659840892307298,0,0
+massive_open|wccn,"nostro open, WCCN (u sbiancata), d'",all,AUC,0.8970007760141093,0.8536597930695847,0.9350969042830208,0,0
+massive_open|wccn,"nostro open, WCCN (u sbiancata), d'",all,EER,0.1718518518518518,0.12474477447744775,0.21777777777777774,0,0
+massive_open|wccn,"nostro open, WCCN (u sbiancata), d'",expr:L,rank1,1.0,1.0,1.0,0,0
+massive_open|wccn,"nostro open, WCCN (u sbiancata), d'",expr:L,AUC,0.9999928571428571,0.9999339216530349,1.0,0,0
+massive_open|wccn,"nostro open, WCCN (u sbiancata), d'",expr:M,rank1,1.0,1.0,1.0,0,0
+massive_open|wccn,"nostro open, WCCN (u sbiancata), d'",expr:M,AUC,0.9843259259259259,0.973416320537571,0.9948885307646272,0,0
+massive_open|wccn,"nostro open, WCCN (u sbiancata), d'",expr:H,rank1,0.9,0.7804200542005421,0.9811320754716981,0,0
+massive_open|wccn,"nostro open, WCCN (u sbiancata), d'",expr:H,AUC,0.8216290862290863,0.7373224636713325,0.8960445234374889,0,0
+massive_open|lda,"nostro open, LDA, d'",all,rank1,0.9666666666666667,0.9333333333333333,0.9933333333333333,0,0
+massive_open|lda,"nostro open, LDA, d'",all,mAP,0.9029822508797353,0.8399307378526574,0.9477342565101187,0,0
+massive_open|lda,"nostro open, LDA, d'",all,AUC,0.9696608112874779,0.9458075782627865,0.9864240549338015,0,0
+massive_open|lda,"nostro open, LDA, d'",all,EER,0.08740740740740738,0.057036641876430205,0.12325954861111109,0,0
+massive_open|lda,"nostro open, LDA, d'",expr:L,rank1,1.0,1.0,1.0,0,0
+massive_open|lda,"nostro open, LDA, d'",expr:L,AUC,0.9999011904761905,0.9995611766088306,1.0,0,0
+massive_open|lda,"nostro open, LDA, d'",expr:M,rank1,1.0,1.0,1.0,0,0
+massive_open|lda,"nostro open, LDA, d'",expr:M,AUC,0.9951403174603175,0.9891362048827645,0.9993832919917337,0,0
+massive_open|lda,"nostro open, LDA, d'",expr:H,rank1,0.9,0.799921875,0.9800098039215686,0,0
+massive_open|lda,"nostro open, LDA, d'",expr:H,AUC,0.9476280566280566,0.8989270154398858,0.9785761088125767,0,0
+massive_open|wccn_taglia,"nostro open, d_F ricomposta: taglia + u WCCN",all,rank1,0.9666666666666667,0.9333333333333333,0.9933333333333333,0,0
+massive_open|wccn_taglia,"nostro open, d_F ricomposta: taglia + u WCCN",all,mAP,0.8183454449468619,0.7567373404744707,0.8716996538257678,0,0
+massive_open|wccn_taglia,"nostro open, d_F ricomposta: taglia + u WCCN",all,AUC,0.8927683950617284,0.8505090347923682,0.9340331840155945,0,0
+massive_open|wccn_taglia,"nostro open, d_F ricomposta: taglia + u WCCN",all,EER,0.17629629629629628,0.1274074074074074,0.22266919191919188,0,0
+massive_open|wccn_taglia,"nostro open, d_F ricomposta: taglia + u WCCN",expr:L,rank1,1.0,1.0,1.0,0,0
+massive_open|wccn_taglia,"nostro open, d_F ricomposta: taglia + u WCCN",expr:L,AUC,0.9999785714285714,0.9998769940408498,1.0,0,0
+massive_open|wccn_taglia,"nostro open, d_F ricomposta: taglia + u WCCN",expr:M,rank1,1.0,1.0,1.0,0,0
+massive_open|wccn_taglia,"nostro open, d_F ricomposta: taglia + u WCCN",expr:M,AUC,0.9841108994708995,0.972929784996076,0.9952183402750814,0,0
+massive_open|wccn_taglia,"nostro open, d_F ricomposta: taglia + u WCCN",expr:H,rank1,0.9,0.7804200542005421,0.9811320754716981,0,0
+massive_open|wccn_taglia,"nostro open, d_F ricomposta: taglia + u WCCN",expr:H,AUC,0.8140416988416989,0.7325383089599476,0.8913310467936529,0,0
+massive_open|lda_taglia,"nostro open, d_F ricomposta: taglia + u LDA",all,rank1,0.9666666666666667,0.9333333333333333,0.9933333333333333,0,0
+massive_open|lda_taglia,"nostro open, d_F ricomposta: taglia + u LDA",all,mAP,0.8980639462303721,0.8336476693223261,0.9445274779913017,0,0
+massive_open|lda_taglia,"nostro open, d_F ricomposta: taglia + u LDA",all,AUC,0.9683216931216931,0.9439727005385488,0.9860743372634324,0,0
+massive_open|lda_taglia,"nostro open, d_F ricomposta: taglia + u LDA",all,EER,0.09185185185185185,0.060406023699802504,0.1274074074074074,0,0
+massive_open|lda_taglia,"nostro open, d_F ricomposta: taglia + u LDA",expr:L,rank1,1.0,1.0,1.0,0,0
+massive_open|lda_taglia,"nostro open, d_F ricomposta: taglia + u LDA",expr:L,AUC,0.9998547619047619,0.9993769305973768,1.0,0,0
+massive_open|lda_taglia,"nostro open, d_F ricomposta: taglia + u LDA",expr:M,rank1,1.0,1.0,1.0,0,0
+massive_open|lda_taglia,"nostro open, d_F ricomposta: taglia + u LDA",expr:M,AUC,0.9944308994708995,0.9873568833174229,0.9993415604536828,0,0
+massive_open|lda_taglia,"nostro open, d_F ricomposta: taglia + u LDA",expr:H,rank1,0.9,0.799921875,0.9800098039215686,0,0
+massive_open|lda_taglia,"nostro open, d_F ricomposta: taglia + u LDA",expr:H,AUC,0.9456265122265122,0.8954777089443428,0.9776202323310562,0,0
+massive_open|form_c,"nostro open, controllo: d_F con u uncalibrated, c scelto su FaMoS TRAIN",all,rank1,0.8933333333333333,0.8466666666666667,0.94,0,0
+massive_open|form_c,"nostro open, controllo: d_F con u uncalibrated, c scelto su FaMoS TRAIN",all,mAP,0.687912686985997,0.6038923173832003,0.7700892897566523,0,0
+massive_open|form_c,"nostro open, controllo: d_F con u uncalibrated, c scelto su FaMoS TRAIN",all,AUC,0.8602659611992945,0.804817411111111,0.909689350519155,0,0
+massive_open|form_c,"nostro open, controllo: d_F con u uncalibrated, c scelto su FaMoS TRAIN",all,EER,0.22518518518518515,0.1705016835016835,0.27555555555555555,0,0
+massive_open|form_c,"nostro open, controllo: d_F con u uncalibrated, c scelto su FaMoS TRAIN",expr:L,rank1,1.0,1.0,1.0,0,0
+massive_open|form_c,"nostro open, controllo: d_F con u uncalibrated, c scelto su FaMoS TRAIN",expr:L,AUC,0.9999666666666667,0.999876516443956,1.0,0,0
+massive_open|form_c,"nostro open, controllo: d_F con u uncalibrated, c scelto su FaMoS TRAIN",expr:M,rank1,0.94,0.8780363364858138,1.0,0,0
+massive_open|form_c,"nostro open, controllo: d_F con u uncalibrated, c scelto su FaMoS TRAIN",expr:M,AUC,0.9532461375661375,0.9132352107122728,0.9841296963345681,0,0
+massive_open|form_c,"nostro open, controllo: d_F con u uncalibrated, c scelto su FaMoS TRAIN",expr:H,rank1,0.74,0.5777777777777777,0.8666666666666667,0,0
+massive_open|form_c,"nostro open, controllo: d_F con u uncalibrated, c scelto su FaMoS TRAIN",expr:H,AUC,0.7735184041184041,0.6699790023670376,0.855132091178025,0,0

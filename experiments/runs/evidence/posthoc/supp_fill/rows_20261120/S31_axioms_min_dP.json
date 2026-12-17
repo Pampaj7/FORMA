@@ -1,0 +1,102 @@
+{
+ "label": "POST HOC / descriptive",
+ "dominio": "Ava-256, 1.000 mesh nocrop (200 soggetti x 5 topologies)",
+ "prova": "exhaustive triangle, unordered triple, v = (d_max - d_mid - d_min) / d_max, violation v > 1e-9; min d = minimum of d_P over the pairs of distinct meshes (same subject included)",
+ "unita": "d_P unitless",
+ "righe": {
+  "FORMA-Compact, d_P": {
+   "per_seed": {
+    "Compact s1": {
+     "n_terne": 166167000,
+     "n_violazioni": 0,
+     "quota": 0.0,
+     "v_max": -0.0162523045494943,
+     "min_d": 0.0116022772691816,
+     "coppie": 499500
+    }
+   },
+   "min_d_cell": 0.0116022772691816
+  },
+  "FORMA-Full, d_P": {
+   "per_seed": {
+    "Full": {
+     "n_terne": 166167000,
+     "n_violazioni": 0,
+     "quota": 0.0,
+     "v_max": -0.0626190517737777,
+     "min_d": 0.0331852483313228,
+     "coppie": 499500
+    }
+   },
+   "min_d_cell": 0.0331852483313228
+  },
+  "FORMA-Open, d_P": {
+   "per_seed": {
+    "Open": {
+     "n_terne": 166167000,
+     "n_violazioni": 0,
+     "quota": 0.0,
+     "v_max": -0.0403784068243867,
+     "min_d": 0.0427644961098961,
+     "coppie": 499500
+    }
+   },
+   "min_d_cell": 0.0427644961098961
+  },
+  "FORMA-DGCNN, d_P": {
+   "per_seed": {
+    "DGCNN-Compact s1": {
+     "n_terne": 166167000,
+     "n_violazioni": 0,
+     "quota": 0.0,
+     "v_max": -0.0282204364629481,
+     "min_d": 0.0150755667522805,
+     "coppie": 499500
+    },
+    "DGCNN-Compact s2": {
+     "n_terne": 166167000,
+     "n_violazioni": 0,
+     "quota": 0.0,
+     "v_max": -0.0238061353337839,
+     "min_d": 0.0139542564052891,
+     "coppie": 499500
+    },
+    "DGCNN-Compact s3": {
+     "n_terne": 166167000,
+     "n_violazioni": 0,
+     "quota": 0.0,
+     "v_max": -0.0270795672420265,
+     "min_d": 0.0141219272847771,
+     "coppie": 499500
+    }
+   },
+   "min_d_cell": 0.0139542564052891
+  },
+  "FORMA-DGCNN-Open, d_P": {
+   "per_seed": {
+    "s1234": {
+     "n_terne": 166167000,
+     "n_violazioni": 0,
+     "quota": 0.0,
+     "v_max": -0.040136766668246254,
+     "min_d": 0.029077436942900166,
+     "coppie": 499500
+    },
+    "s2345": {
+     "n_terne": 166167000,
+     "n_violazioni": 0,
+     "quota": 0.0,
+     "v_max": -0.03822634167864573,
+     "min_d": 0.029108579667998,
+     "coppie": 499500
+    }
+   },
+   "min_d_cell": [
+    0.029077436942900166,
+    0.029108579667998
+   ]
+  }
+ },
+ "seme_FORMA-Compact": "s1234 (factorized_s1234, 'Compact s1')",
+ "fonte": "rows identita' of g_axioms_ext.csv (FORMA, FORMA-DGCNN); computed (FORMA-DGCNN-Open)"
+}

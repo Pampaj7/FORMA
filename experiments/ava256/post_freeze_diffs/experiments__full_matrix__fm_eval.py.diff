@@ -1,0 +1,46 @@
+diff --git a/experiments/full_matrix/fm_eval.py b/experiments/full_matrix/fm_eval.py
+--- a/experiments/full_matrix/fm_eval.py
++++ b/experiments/full_matrix/fm_eval.py
+@@ -143,10 +143,10 @@ REF = {"fr": ("factorized_s1234|form_cal", "factorized_s2345|form_cal", "factori
+ 
+ def post_hoc(col: str, view: str = "") -> bool:
+     """POST HOC readings: calibrated d_F (amendment 4), variants A and B of the fits and the composition (amendments 1 and 2
+-    of the parametric competitors), the FaMoS template built here; C3M is preregistered as descriptive (its uncalibrated
+-    d_F and d_P are not post hoc, the calibrated d_F is)."""
++    of the parametric competitors), the FaMoS templates built here (mm and cs); C3M is preregistered as descriptive (its
++    uncalibrated d_F and d_P are not post hoc, the calibrated d_F is)."""
+     return ("|form_cal" in col or "_va_" in col or "_vb_" in col or
+-            (view == "famos" and col == "mm_nicp_template"))
++            (view == "famos" and col in ("mm_nicp_template", "cs_nicp_template")))
+ 
+ 
+ # alignment scale: (gt, a, b, step, role, more aligned side); delta = a - b. Role: main or secondary
+@@ -347,7 +347,8 @@ def view_columns(view: str, idx) -> tuple[dict, dict]:
+ 
+ def famos_extra(view: str, keys: list) -> dict:
+     """``bp_paired.EXTRA`` for FaMoS (15 x 15 on the keys of fit.npz): pairwise NICP in mm (blmm shards), NICP to a
+-    template in mm, spectral, ArcFace (fm_compute / fm_arcface)."""
++    template in mm and, if computed, in cs (``fm_compute.py famos-template --mode cs``), spectral, ArcFace (fm_compute /
++    fm_arcface)."""
+     if view != "famos":
+         return {}
+     rows = blmm.famos_manifest()
+@@ -373,10 +374,14 @@ def famos_extra(view: str, keys: list) -> dict:
+         # cs: already in fact_paired.famos_frame; here only as a check (``fmchk_``)
+         out[("" if mode == "mm" else "fmchk_") + f"{mode}_nicp_p2tri"] = \
+             np.asarray([[M[row_of[a], col_of[b]] for b in vid] for a in vid])
+-    with np.load(OUT / "famos_template" / "mm_template.npz") as z:
+-        pos = {k: i for i, k in enumerate(keys_of(z))}
+-        R = np.asarray(z["R"], np.float64)[[pos[k] for k in keys]]
+-    out["mm_nicp_template"] = be.irt.template_distances(R, R)
++    for mode in ("mm", "cs"):
++        p = OUT / "famos_template" / f"{mode}_template.npz"
++        if mode == "cs" and not p.exists():
++            continue
++        with np.load(p) as z:
++            pos = {k: i for i, k in enumerate(keys_of(z))}
++            R = np.asarray(z["R"], np.float64)[[pos[k] for k in keys]]
++        out[f"{mode}_nicp_template"] = be.irt.template_distances(R, R)
+     with np.load(OUT / "spectral" / "famos.npz") as z:
+         pos = {k: i for i, k in enumerate(keys_of(z))}
+     out.update(spectral_columns(OUT / "spectral" / "famos.npz", np.asarray([pos[k] for k in keys])))

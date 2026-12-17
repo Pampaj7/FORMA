@@ -1,0 +1,149 @@
+{
+ "b0": {
+  "rho_fr": 0.7381022600679438,
+  "rho_fr_in": 0.7373419796497415,
+  "r_shape": 0.5548754774658693,
+  "err_id_median_mm": 2.901706384416168,
+  "err_id_median_in_mm": 2.9168376761111032
+ },
+ "c_unbiased_win": {
+  "1478": {
+   "lam_scelto": 1.0,
+   "rho": "rho_fr",
+   "rho_fr": 0.7733031220528734,
+   "r_shape": 0.7094449722845653,
+   "err_id_rel_b0": 1.018834642196263,
+   "lam_ammessi": [
+    0.03,
+    0.1,
+    0.3,
+    1.0
+   ]
+  },
+  "coperti": {
+   "lam_scelto": 3.0,
+   "rho": "rho_fr_in",
+   "rho_fr": 0.7921980097322265,
+   "r_shape": 0.8081855584933472,
+   "err_id_rel_b0": 1.0451912587340377,
+   "lam_ammessi": [
+    0.03,
+    0.1,
+    0.3,
+    1.0,
+    3.0
+   ]
+  }
+ },
+ "c_forma_fr_win": {
+  "1478": {
+   "lam_scelto": 3.0,
+   "rho": "rho_fr",
+   "rho_fr": 0.8012090243915082,
+   "r_shape": 0.6797552842488672,
+   "err_id_rel_b0": 1.0183753088463239,
+   "lam_ammessi": [
+    0.03,
+    0.1,
+    0.3,
+    1.0,
+    3.0
+   ]
+  },
+  "coperti": {
+   "lam_scelto": 3.0,
+   "rho": "rho_fr_in",
+   "rho_fr": 0.7937977948934575,
+   "r_shape": 0.6797552842488672,
+   "err_id_rel_b0": 1.0107729117579725,
+   "lam_ammessi": [
+    0.03,
+    0.1,
+    0.3,
+    1.0,
+    3.0
+   ]
+  }
+ },
+ "c_self_win": {
+  "1478": {
+   "lam_scelto": 3.0,
+   "rho": "rho_fr",
+   "rho_fr": 0.754032923990797,
+   "r_shape": 0.7428586173917162,
+   "err_id_rel_b0": 1.010031074221127,
+   "lam_ammessi": [
+    0.03,
+    0.1,
+    0.3,
+    1.0,
+    3.0
+   ]
+  },
+  "coperti": {
+   "lam_scelto": 3.0,
+   "rho": "rho_fr_in",
+   "rho_fr": 0.7534479586839962,
+   "r_shape": 0.7428586173917162,
+   "err_id_rel_b0": 1.0037006113256366,
+   "lam_ammessi": [
+    0.03,
+    0.1,
+    0.3,
+    1.0,
+    3.0
+   ]
+  }
+ },
+ "c_oracle_win": {
+  "1478": {
+   "lam_scelto": 3.0,
+   "rho": "rho_fr",
+   "rho_fr": 0.940600671092996,
+   "r_shape": 0.8505793818044052,
+   "err_id_rel_b0": 1.0069843644498546,
+   "lam_ammessi": [
+    0.03,
+    0.1,
+    0.3,
+    1.0,
+    3.0
+   ]
+  },
+  "coperti": {
+   "lam_scelto": 3.0,
+   "rho": "rho_fr_in",
+   "rho_fr": 0.938112830054467,
+   "r_shape": 0.8505793818044052,
+   "err_id_rel_b0": 1.0044329882905498,
+   "lam_ammessi": [
+    0.03,
+    0.1,
+    0.3,
+    1.0,
+    3.0
+   ]
+  }
+ },
+ "stop_A7": {
+  "best_guadagno_r_shape_sotto_vincolo": 0.15456949481869597,
+  "soglia": 0.05,
+  "stop": false
+ },
+ "stamp": {
+  "data": "2026-10-30 20:37",
+  "commit": "<commit>",
+  "pulito": true,
+  "sha256": {
+   "gf_common.py": "c0eab954284550f2aa43669ac3783ee1ecd18fc968707910ca6040cc2e00e97b",
+   "gf_embed.sbatch": "912f2b065d33cab74c099bfb89fb077b2027ad836969a647afdece16dd60ef3a",
+   "gf_g0.py": "131456930401c761e10553a066e9082493f65f0b2e949ab31a00c9b4f3fd4a38",
+   "gf_g0.sbatch": "4f869977644118762eececab79b7020189935a65a883cd50fb271db63180f774",
+   "gf_g1.py": "4e9b26a1c08122827e59926232400e27377c4a9c0a060bf44032c6a4d38ee111",
+   "gf_g1.sbatch": "ad3089e36f92209a97304835f6cf347f6787716400ef10a7d11b8e9749903be4",
+   "gf_opt.py": "c904bfa1e3a8777f41e0453056bd88f447cf7980b8cdb559ba3cbde8fb25a69f",
+   "gf_vb.py": "231c2e5978e32b6361369a26743fbc7c529cdaa2ce67783592992f715d670032",
+   "gf_vb.sbatch": "462a62af97604ffbb82e2c4697feab00a2b6ae4f51e8721f038b3518d611b839"
+  }
+ }
+}

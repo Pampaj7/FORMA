@@ -1,0 +1,19 @@
+section,item,value,ci_lo,ci_hi,df,p,note
+preregistered_test,F_vs_S,0.227,0.189,0.266,85,1e-23,H0 rejected towards q < 0.5: S preferred
+preregistered_test,F_vs_size,0.910,0.859,0.960,53,2e-22,H0 rejected towards q > 0.5: F preferred over size alone
+preregistered_test,S_vs_maxabs,0.586,0.490,0.682,63,0.0795,H0 not rejected
+agreement,S (unified),0.764,,,,,
+agreement,EDM_s,0.759,,,,,
+agreement,maxabs,0.720,,,,,
+agreement,F,0.401,,,,,
+agreement,size_only,0.256,,,,,
+paired_difference,F - S,-0.363,-0.413,-0.316,,,
+paired_difference,S - maxabs,0.044,0.017,0.071,,,
+other,majority per triplet: S,0.847,,,,,222 triplets
+other,majority per triplet: maxabs,0.797,,,,,222 triplets
+other,majority per triplet: F,0.351,,,,,222 triplets
+other,Fleiss kappa,0.471,,,,,
+other,participant-only test S_vs_maxabs,,0.514,0.657,,0.022,not valid for decisions under the protocol
+sample,retained participants,70,,,,,target 60; 4 excluded by attention checks
+sample,test responses,1260,,,,,
+sample,triplets covered,347,,,,,of 360

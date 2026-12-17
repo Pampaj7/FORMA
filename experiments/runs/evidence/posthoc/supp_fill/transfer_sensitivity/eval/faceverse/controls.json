@@ -1,0 +1,96 @@
+{
+ "label": "POST HOC / descriptive",
+ "enc": [
+  "compact_s1234",
+  "compact_s2345",
+  "full",
+  "open",
+  "bbc_factorizeddgcnnpurenative_s1234",
+  "bbc_factorizeddgcnnpurenative_s2345",
+  "bbc_factorizeddgcnnpurenative_s3456",
+  "dgcnnopen_s1234",
+  "dgcnnopen_s2345",
+  "dgcnnopenown_s1234",
+  "dgcnnopenown_s2345"
+ ],
+ "seen": {
+  "compact_s1234": [
+   "bfm",
+   "gnm",
+   "ict"
+  ],
+  "compact_s2345": [
+   "bfm",
+   "gnm",
+   "ict"
+  ],
+  "full": [
+   "bfm2019",
+   "flame2023",
+   "gnm",
+   "hifi3d",
+   "ict"
+  ],
+  "open": [
+   "flame2023",
+   "gnm",
+   "ict"
+  ],
+  "bbc_factorizeddgcnnpurenative_s1234": [
+   "bfm",
+   "gnm",
+   "ict"
+  ],
+  "bbc_factorizeddgcnnpurenative_s2345": [
+   "bfm",
+   "gnm",
+   "ict"
+  ],
+  "bbc_factorizeddgcnnpurenative_s3456": [
+   "bfm",
+   "gnm",
+   "ict"
+  ],
+  "dgcnnopen_s1234": [
+   "bfm",
+   "gnm",
+   "ict"
+  ],
+  "dgcnnopen_s2345": [
+   "bfm",
+   "gnm",
+   "ict"
+  ],
+  "dgcnnopenown_s1234": [
+   "flame2023",
+   "gnm",
+   "ict"
+  ],
+  "dgcnnopenown_s2345": [
+   "flame2023",
+   "gnm",
+   "ict"
+  ]
+ },
+ "source": "faceverse",
+ "variant": "common",
+ "exclusions": false,
+ "meshes": {
+  "variant": "common",
+  "n_meshes": 1000,
+  "n_excluded": 230,
+  "excluded_by_template": {
+   "bfm2019": 92,
+   "flame2023": 41,
+   "ict": 96,
+   "multiface": 1
+  },
+  "n_failed": 0,
+  "n_without_embedding": 0
+ },
+ "n_subjects": 100,
+ "missing_methods": [],
+ "n_rows_main": 499500,
+ "rows_dropped_nonfinite": 0,
+ "seconds": 2041.8385360240936
+}

@@ -1,0 +1,45 @@
+{
+ "label": "POST HOC, descriptive",
+ "frase": "supp, Composed rigid ICP: 'FORMA-Full and FORMA-Open remain higher in point estimate, by 0.023 and 0.024'",
+ "fonte": "fit_audit/fa.py ava (point 7, request of 27/10), no recomputation",
+ "dominio": "ava256",
+ "insieme_righe": "nocrop",
+ "lettura": "confirmatory (+inf)",
+ "n_righe": 398000,
+ "n_soggetti": 200,
+ "replicates": 1000,
+ "seme_bootstrap": 20261011,
+ "ic": "percentile 2.5 / 97.5, bootstrap over subjects, paired (same replicates)",
+ "icp_composto": "estimated size of the mesh + k ICP cs 1.708 (comp_icp_cs_est)",
+ "controlli": {
+  "spearman_vs_corsa_congelata_max_abs": {
+   "n": 32,
+   "rho": 5.551115123125783e-17,
+   "ic_lo": 6.938893903907228e-17,
+   "ic_hi": 0.0
+  },
+  "R1_s1234_riprodotto": true,
+  "rho_forma_vs_massive_eval": "equal within 1e-12",
+  "delta_uguale_rho_a_meno_rho_b": true
+ },
+ "values": {
+  "FORMA-Full": {
+   "rho_forma": 0.7348387356884973,
+   "rho_icp_composto": 0.7115385275391117,
+   "delta": 0.0233002081493856,
+   "ic_lo": -0.0108154707996643,
+   "ic_hi": 0.0582879330283669,
+   "quota_replicates_le0": 0.093,
+   "pd": "\\pd{+0.023}{-0.011}{+0.058}"
+  },
+  "FORMA-Open": {
+   "rho_forma": 0.7353680942268643,
+   "rho_icp_composto": 0.7115385275391117,
+   "delta": 0.0238295666877526,
+   "ic_lo": -0.0113135832056845,
+   "ic_hi": 0.0593508934148678,
+   "quota_replicates_le0": 0.112,
+   "pd": "\\pd{+0.024}{-0.011}{+0.059}"
+  }
+ }
+}

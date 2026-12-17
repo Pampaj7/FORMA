@@ -1,0 +1,123 @@
+{
+ "gnm": {
+  "alpha": 1.3776824257133702,
+  "mediana_FR_gt_mm": 4.872722990344393,
+  "mediana_diretta_mm": 3.5368985619608777,
+  "n_coppie": 297000,
+  "n_coppie_k": 297000,
+  "k_canonica": 1.5687833970360294,
+  "tutti": {
+   "n": 297000,
+   "alpha": 1.3776824257133702,
+   "k": 1.5687833970357783,
+   "uno_su_k": 0.6374366288485099,
+   "pendenza_LS_dP_su_dPgt": 0.6535453220861636,
+   "rapporto_mediana": 0.66305536075582
+  },
+  "bfm": {
+   "n": 99000,
+   "alpha": 1.5568500190475332,
+   "k": 1.7913974454771866,
+   "uno_su_k": 0.5582234152028855,
+   "pendenza_LS_dP_su_dPgt": 0.5591251538731178,
+   "rapporto_mediana": 0.5618366306035556
+  },
+  "ict": {
+   "n": 99000,
+   "alpha": 1.1848352747802293,
+   "k": 1.3266986764882331,
+   "uno_su_k": 0.7537506577205584,
+   "pendenza_LS_dP_su_dPgt": 0.7746904954009782,
+   "rapporto_mediana": 0.7736143321130424
+  },
+  "gnm": {
+   "n": 99000,
+   "alpha": 1.3406953324212096,
+   "k": 1.6008770063660638,
+   "uno_su_k": 0.6246576070637468,
+   "pendenza_LS_dP_su_dPgt": 0.6488341715808399,
+   "rapporto_mediana": 0.639939254141568
+  }
+ },
+ "flame2023": {
+  "alpha": 1.363101267626195,
+  "mediana_FR_gt_mm": 4.872722990344393,
+  "mediana_diretta_mm": 3.5747329314938656,
+  "n_coppie": 297000,
+  "n_coppie_k": 297000,
+  "k_canonica": 1.5126420390560622,
+  "tutti": {
+   "n": 297000,
+   "alpha": 1.363101267626195,
+   "k": 1.5126420390560604,
+   "uno_su_k": 0.6610949412883128,
+   "pendenza_LS_dP_su_dPgt": 0.6827363448454464,
+   "rapporto_mediana": 0.6828640371263481
+  },
+  "bfm": {
+   "n": 99000,
+   "alpha": 1.5391556721945037,
+   "k": 1.7461464794622412,
+   "uno_su_k": 0.5726896407384843,
+   "pendenza_LS_dP_su_dPgt": 0.5725358465441598,
+   "rapporto_mediana": 0.5802448355639584
+  },
+  "ict": {
+   "n": 99000,
+   "alpha": 1.1735278546598773,
+   "k": 1.2627521866507512,
+   "uno_su_k": 0.7919210202694961,
+   "pendenza_LS_dP_su_dPgt": 0.807766999302573,
+   "rapporto_mediana": 0.801536587399059
+  },
+  "gnm": {
+   "n": 99000,
+   "alpha": 1.3534633465751018,
+   "k": 1.5317189463007947,
+   "uno_su_k": 0.6528612852998051,
+   "pendenza_LS_dP_su_dPgt": 0.6897291701341556,
+   "rapporto_mediana": 0.6687020894477985
+  }
+ },
+ "icp": {
+  "alpha": 1.6211450470953284,
+  "mediana_FR_gt_mm": 4.872722990344393,
+  "mediana_diretta_mm": 3.0057291906575845,
+  "n_coppie": 297000,
+  "n_fallite": 0,
+  "k_icp": 1.7075912151418042,
+  "tutti": {
+   "n": 297000,
+   "alpha": 1.6211450470953284,
+   "k": 1.7075912151418042,
+   "uno_su_k": 0.5856202533326786,
+   "pendenza_LS_dP_su_dPgt": 0.5612397914701575,
+   "rapporto_mediana": 0.5896265391939414
+  },
+  "bfm": {
+   "n": 99000,
+   "alpha": 1.8664982072069454,
+   "k": 1.7647883439767795,
+   "uno_su_k": 0.5666401885602875,
+   "pendenza_LS_dP_su_dPgt": 0.5476374043878556,
+   "rapporto_mediana": 0.5823150618368669
+  },
+  "ict": {
+   "n": 99000,
+   "alpha": 1.1576314170679751,
+   "k": 1.4757249710559377,
+   "uno_su_k": 0.6776330411245002,
+   "pendenza_LS_dP_su_dPgt": 0.6311583162487342,
+   "rapporto_mediana": 0.6748863958945707
+  },
+  "gnm": {
+   "n": 99000,
+   "alpha": 1.9202152493579532,
+   "k": 1.9075275371699578,
+   "uno_su_k": 0.5242388277569078,
+   "pendenza_LS_dP_su_dPgt": 0.5205050391986111,
+   "rapporto_mediana": 0.5410178163309697
+  }
+ },
+ "definition": "alpha = median(FR GT, mm) / median(direct reading, mm) over the synthetic held-out pairs of k (fact_calib.heldout_pairs: same domain, different subjects and labels); FR GT = c3f/gt_frcal.npz x mm_per_unit_by_domain; fit: FR between the canonical identity meshes of the vb_beta of calib_e2/<modello>.npz (cgt: to_F, rigid_robust, weights W); ICP: rigid_icp_chamfer mode mm (cm.py icp)"
+}

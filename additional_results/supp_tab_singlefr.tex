@@ -1,0 +1,21 @@
+% Omitted from the paper: table supp:tab:singlefr ("Diagnosis of the gap to a single FR code") of an earlier version of the
+% supplementary, kept as written there. Sources: experiments/runs/evidence/posthoc/decomp_diag/ and posthoc/single_fr/ (README.md).
+\begin{table*}[tp]
+  \centering
+  \scriptsize
+  \caption{\textbf{Diagnosis of the gap to a single FR code} (Ava-256; post hoc, diagnostic). Spearman correlation with FR and median $|d-\mathrm{FR}|$ in mm of $d_F$ with the synthetic $c$ and the predicted size (as reported), with $c$ recalibrated on Ava-256 by the same rule (oracle), with the true centroid size (oracle), and with both; last columns: the single FR code with the same seed. Oracle columns use evaluation data and are not results. 95\% subject-bootstrap intervals. The single FR code was trained with the Compact recipe only, so the Open models have no counterpart. DGCNN-O: FORMA-DGCNN-Open.}
+  \label{supp:tab:singlefr}
+  \setlength{\tabcolsep}{2pt}
+  \begin{tabular*}{\textwidth}{@{}l@{\extracolsep{\fill}}cccccccccc@{}}
+  \toprule
+  & \multicolumn{2}{c}{as reported} & \multicolumn{2}{c}{oracle $c$} & \multicolumn{2}{c}{true size} & \multicolumn{2}{c}{both} & \multicolumn{2}{c}{single FR code} \\
+  \cmidrule(lr){2-3}\cmidrule(lr){4-5}\cmidrule(lr){6-7}\cmidrule(lr){8-9}\cmidrule(l){10-11}
+  Model & FR & mm & FR & mm & FR & mm & FR & mm & FR & mm \\
+  \midrule
+  \ours{Compact} s1 & \ci{0.641}{0.580}{0.702} & \ci{1.06}{0.94}{1.19} & \ci{0.643}{0.582}{0.704} & \ci{0.99}{0.88}{1.12} & \ci{0.826}{0.783}{0.863} & \ci{0.66}{0.59}{0.75} & \ci{0.816}{0.772}{0.854} & \ci{0.59}{0.52}{0.68} & \ci{0.722}{0.670}{0.767} & \ci{0.87}{0.78}{0.98} \\
+  \ours{Compact} s2 & \ci{0.647}{0.586}{0.706} & \ci{1.07}{0.96}{1.20} & \ci{0.648}{0.587}{0.707} & \ci{1.01}{0.90}{1.15} & \ci{0.816}{0.772}{0.852} & \ci{0.67}{0.59}{0.76} & \ci{0.807}{0.761}{0.845} & \ci{0.62}{0.54}{0.72} & \ci{0.733}{0.680}{0.778} & \ci{0.86}{0.78}{0.97} \\
+  \ours{Open} & \ci{0.735}{0.687}{0.775} & \ci{0.86}{0.78}{0.95} & \ci{0.735}{0.686}{0.776} & \ci{0.80}{0.73}{0.89} & \ci{0.850}{0.809}{0.880} & \ci{0.63}{0.56}{0.70} & \ci{0.838}{0.797}{0.871} & \ci{0.54}{0.49}{0.61} & \multicolumn{2}{c}{\textit{not trained}} \\
+  \ours{DGCNN-O} & \ci{0.735}{0.686}{0.775} & \ci{1.08}{0.98}{1.19} & \ci{0.738}{0.686}{0.779} & \ci{0.76}{0.69}{0.85} & \ci{0.867}{0.832}{0.895} & \ci{0.84}{0.76}{0.94} & \ci{0.851}{0.812}{0.882} & \ci{0.50}{0.45}{0.56} & \multicolumn{2}{c}{\textit{not trained}} \\
+  \bottomrule
+  \end{tabular*}
+\end{table*}

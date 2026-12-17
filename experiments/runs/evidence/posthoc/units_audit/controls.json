@@ -1,0 +1,224 @@
+{
+ "label": "POST HOC, DESCRIPTIVE",
+ "embed_dg": {
+  "codice": "<local-path>",
+  "checkpoint": "<local-path>",
+  "c_recomputed": 0.31014362273537033,
+  "c_calib_e230": 0.31014362273537033,
+  "abs_diff": 0.0,
+  "n_viste": 576
+ },
+ "anthro": {
+  "landmark": {
+   "36": "esatto",
+   "39": "esatto",
+   "42": "esatto",
+   "45": "esatto"
+  },
+  "sostituti_distanza_su_flame_mm": [
+   0.1940236650002275,
+   1.7448754664967812,
+   0.3066568623171251,
+   0.3434845299606902,
+   1.0354925145594072,
+   0.2077991066303999,
+   0.3451560866272044,
+   0.33739611304338285,
+   1.7930723896619252,
+   0.20925620414616491,
+   0.2032110280474106,
+   1.0345178415023426
+  ],
+  "flame2023_media": {
+   "cs_w": 56.480749606950134,
+   "cs_u": 46.972762282684556,
+   "exex": 90.48387886172945,
+   "enen": 38.18774737074439,
+   "exex_proxy": 90.02628842843508,
+   "enen_proxy": 39.21404779651227,
+   "ipd_proxy": 64.47037178531049
+  },
+  "hifi3d": {
+   "n": 500,
+   "unita": "IPD: 63 mm / IPD of the mean",
+   "u": 9.335964456683786,
+   "cs_vs_gt_max_rel": 1.1102230246251565e-15,
+   "fr_med_vs_json": 1.41381235607696e-08
+  },
+  "facescape": {
+   "n": 500,
+   "unita": "declared (domains.py)",
+   "u": 1.0,
+   "cs_vs_gt_max_rel": 1.6653345369377348e-15,
+   "facescape_z": {
+    "k": 300,
+    "sd_tutti": 1.0028917524744219,
+    "rms_per_identita_med": 1.0022638808964177,
+    "media_tutti": -0.00044669809986482175
+   },
+   "fr_med_vs_json": 5.551042514539972e-08
+  },
+  "faceverse": {
+   "n": 500,
+   "unita": "IPD: 63 mm / IPD of the mean",
+   "u": 161.8146394877962,
+   "cs_vs_gt_max_rel": 1.3322676295501878e-15,
+   "fr_med_vs_json": 3.297735418072989e-08
+  },
+  "ava256": {
+   "n": 200,
+   "unita": "mm (captures)",
+   "u": 1.0,
+   "cs_vs_gt_max_rel": 1.3322676295501878e-15,
+   "fr_med_vs_json": -1.213560096857691e-08
+  },
+  "famos": {
+   "n": 95,
+   "unita": "mm (captures)",
+   "u": 1.0,
+   "cs_vs_gt_test_max_rel": 1.1102230246251565e-15,
+   "fr_med_test_vs_json": -7.0845000976760275e-09
+  },
+  "bfm": {
+   "n": 500,
+   "unita": "declared (domains.py)",
+   "u": 0.001,
+   "cs_vs_file_max_rel": 3.871843068381509e-09,
+   "n_dominio_pool_gt": 500
+  },
+  "ict": {
+   "n": 1000,
+   "unita": "declared (domains.py)",
+   "u": 10.0,
+   "cs_vs_file_max_rel": 3.699069717200132e-09,
+   "n_dominio_pool_gt": 55000
+  },
+  "gnm": {
+   "n": 1000,
+   "unita": "declared (domains.py)",
+   "u": 1000.0,
+   "cs_vs_file_max_rel": 3.691027705698957e-09,
+   "n_dominio_pool_gt": 10100
+  },
+  "flame2023": {
+   "n": 1000,
+   "unita": "declared (domains.py)",
+   "u": 1000.0
+  },
+  "bfm2019": {
+   "n": 1000,
+   "unita": "declared (v3_work/mm, frame.mm_per_unit)",
+   "u": 1.0
+  }
+ },
+ "lit": {
+  "NAW": "Farkas, Katic & Forrest 2007, Ann Plast Surg 59(6):692-698 (NAW norms, M n=109, F n=200), values as reported in Virdi et al. 2019, Maxillofac Plast Reconstr Surg 41:9 (PMC6384287), Tab. 2-3",
+  "HK_Han": "Jayaratne, Deutsch & Zwahlen 2013, Biomed Res Int 2013:821428 (PMC3730197), Tab. 2 (3dMDface, Han Chinese of Hong Kong, 51 M + 52 F, 18-35 years)"
+ },
+ "size": {
+  "compact": {
+   "checkpoint": "<local-path>",
+   "size_table": "<local-path>",
+   "size_mask_domains": "bfm",
+   "scale_aug": "0.8,1.25",
+   "lambda_size": 1.0,
+   "labels": [
+    "down8k",
+    "noisy",
+    "original",
+    "remesh",
+    "up60k"
+   ]
+  },
+  "taglia_pool_gt": {
+   "mediana_mm": {
+    "bfm": 54.16741150222847,
+    "ict": 58.18167957535856,
+    "gnm": 56.929331595971796
+   },
+   "n": {
+    "bfm": 500,
+    "ict": 55000,
+    "gnm": 10100
+   },
+   "sd_mm": {
+    "bfm": 1.0090156609074252,
+    "ict": 2.749677186249543,
+    "gnm": 3.000392331635206
+   },
+   "bfm_su_ict": 0.9310046031254444,
+   "bfm_su_gnm": 0.9514851129230761
+  },
+  "FORMA-Open": {
+   "embedding": "<local-path>",
+   "c_recomputed": 0.2685675847166179,
+   "c_json": 0.2685675847166179,
+   "abs_diff": 0.0
+  },
+  "FORMA-DGCNN-Open s1": {
+   "embedding": "<local-path>",
+   "c_recomputed": 0.31014362273537033,
+   "c_json": 0.31014362273537033,
+   "abs_diff": 0.0
+  }
+ },
+ "extra": {
+  "flame_medie": {
+   "flame2020": {
+    "cs_w": 56.08196157069036,
+    "cs_u": 46.725876576281365,
+    "exex": 91.4661808165469,
+    "enen": 36.199540613767084,
+    "exex_proxy": 91.14364132066599,
+    "enen_proxy": 36.609970655681146,
+    "ipd_proxy": 64.21669390218389
+   },
+   "flame2023": {
+    "cs_w": 56.480749606950134,
+    "cs_u": 46.972762282684556,
+    "exex": 90.48387886172945,
+    "enen": 38.18774737074439,
+    "exex_proxy": 90.02628842843508,
+    "enen_proxy": 39.21404779651227,
+    "ipd_proxy": 64.47037178531049
+   }
+  },
+  "scala_3dmm": {
+   "facescape": {
+    "k": 300,
+    "quota_varianza_scala": 0.1367554256193495,
+    "cv_S_primo_ordine": 0.015928314409898895
+   },
+   "hifi3d": {
+    "k": 500,
+    "quota_varianza_scala": 0.34779538512838276,
+    "cv_S_primo_ordine": 0.04682103506409059
+   },
+   "faceverse": {
+    "k": 150,
+    "quota_varianza_scala": 0.036343918694007854,
+    "cv_S_primo_ordine": 0.018283464522265255
+   },
+   "gnm": {
+    "k": 170,
+    "quota_varianza_scala": 0.44879558385527585,
+    "cv_S_primo_ordine": 0.05255770889047759
+   },
+   "ict": {
+    "k": 100,
+    "quota_varianza_scala": 0.4221803600488658,
+    "cv_S_primo_ordine": 0.047347967503332644
+   },
+   "flame2023": {
+    "k": 300,
+    "quota_varianza_scala": 0.2966789544011528,
+    "cv_S_primo_ordine": 0.04372782226786794
+   },
+   "bfm2019": {
+    "k": 199,
+    "quota_varianza_scala": 0.3508796493199777,
+    "cv_S_primo_ordine": 0.044181999402328115
+   }
+  }
+ }
+}

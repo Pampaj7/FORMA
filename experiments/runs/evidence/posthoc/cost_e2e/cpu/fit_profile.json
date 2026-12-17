@@ -1,0 +1,232 @@
+{
+ "host": "<host>",
+ "inizio": "2026-10-30 16:00:13",
+ "open3d": "0.18.0",
+ "open3d_cuda": false,
+ "configurazioni": {
+  "gnm_vb": {
+   "mesh": 16,
+   "fallite": 0,
+   "a_muro_profilato_s": 97.30483033321798,
+   "fasi_s_sotto_il_profilatore": {
+    "caricamento": 0.20677519403398037,
+    "registrazione": 67.25984019879252,
+    "coefficients": 5.710988966282457,
+    "vB": 23.78144090855494,
+    "mappa_allineamento": 0.34398118080571294
+   },
+   "cumulativo_s": {
+    "icp_similarity (open3d)": 2.1491215990000003,
+    "nicp": 64.930643081,
+    "nicp: sparse system (splu + spsolve)": 62.401552201,
+    "nicp: neighbours (scipy KDTree)": 0.274530485,
+    "nicp: adjacency (Python)": 0.8877644170000001,
+    "nicp: splu (SuperLU factorization)": 52.600820131000006,
+    "nicp: spsolve (triangular solves with a sparse right-hand side)": 45.003792244,
+    "std coefficients (fit_points)": 0.0,
+    "std: jaw_system": 0.0,
+    "std: solve_coef": 0.0,
+    "vB coefficients (fit_registered)": 5.710343445,
+    "vB (fit_loop)": 23.763678423,
+    "vB: correspondences": 3.4669723340000003,
+    "vB: closest point (open3d RaycastingScene)": 3.040765183,
+    "vB: RaycastingScene construction": 0.05860407,
+    "fit_corr (vB and vB coefficients)": 23.249643354,
+    "scalar search of the jaw (scipy)": 0.0,
+    "total per mesh (_one)": 97.30432749500001
+   },
+   "chiamate": {
+    "icp_similarity (open3d)": 16,
+    "nicp": 16,
+    "nicp: sparse system (splu + spsolve)": 32,
+    "nicp: neighbours (scipy KDTree)": 32,
+    "nicp: adjacency (Python)": 16,
+    "nicp: splu (SuperLU factorization)": 96,
+    "nicp: spsolve (triangular solves with a sparse right-hand side)": 64,
+    "std coefficients (fit_points)": 0,
+    "std: jaw_system": 0,
+    "std: solve_coef": 0,
+    "vB coefficients (fit_registered)": 16,
+    "vB (fit_loop)": 16,
+    "vB: correspondences": 80,
+    "vB: closest point (open3d RaycastingScene)": 160,
+    "vB: RaycastingScene construction": 96,
+    "fit_corr (vB and vB coefficients)": 96,
+    "scalar search of the jaw (scipy)": 0,
+    "total per mesh (_one)": 16
+   },
+   "vertici_template_nicp": {
+    "gnm": 4096,
+    "ict": 4096
+   }
+  },
+  "flame2023_vb": {
+   "mesh": 16,
+   "fallite": 0,
+   "a_muro_profilato_s": 34.23459881125018,
+   "fasi_s_sotto_il_profilatore": {
+    "caricamento": 0.2055040905252099,
+    "registrazione": 18.418681217823178,
+    "coefficients": 3.733559291344136,
+    "vB": 11.429023239761591,
+    "mappa_allineamento": 0.44544041715562344
+   },
+   "cumulativo_s": {
+    "icp_similarity (open3d)": 0.8976548700000001,
+    "nicp": 17.413926372000002,
+    "nicp: sparse system (splu + spsolve)": 16.501266755,
+    "nicp: neighbours (scipy KDTree)": 0.154744238,
+    "nicp: adjacency (Python)": 0.37034311200000003,
+    "nicp: splu (SuperLU factorization)": 13.51586621,
+    "nicp: spsolve (triangular solves with a sparse right-hand side)": 11.853231827,
+    "std coefficients (fit_points)": 0.0,
+    "std: jaw_system": 0.0,
+    "std: solve_coef": 0.0,
+    "vB coefficients (fit_registered)": 3.733154997,
+    "vB (fit_loop)": 11.423114632,
+    "vB: correspondences": 1.752983701,
+    "vB: closest point (open3d RaycastingScene)": 1.410265871,
+    "vB: RaycastingScene construction": 0.049566693,
+    "fit_corr (vB and vB coefficients)": 11.371409309,
+    "scalar search of the jaw (scipy)": 0.0,
+    "total per mesh (_one)": 34.233671822000005
+   },
+   "chiamate": {
+    "icp_similarity (open3d)": 16,
+    "nicp": 16,
+    "nicp: sparse system (splu + spsolve)": 32,
+    "nicp: neighbours (scipy KDTree)": 32,
+    "nicp: adjacency (Python)": 16,
+    "nicp: splu (SuperLU factorization)": 96,
+    "nicp: spsolve (triangular solves with a sparse right-hand side)": 64,
+    "std coefficients (fit_points)": 0,
+    "std: jaw_system": 0,
+    "std: solve_coef": 0,
+    "vB coefficients (fit_registered)": 16,
+    "vB (fit_loop)": 16,
+    "vB: correspondences": 80,
+    "vB: closest point (open3d RaycastingScene)": 160,
+    "vB: RaycastingScene construction": 96,
+    "fit_corr (vB and vB coefficients)": 96,
+    "scalar search of the jaw (scipy)": 0,
+    "total per mesh (_one)": 16
+   },
+   "vertici_template_nicp": {
+    "gnm": 1549,
+    "ict": 1736
+   }
+  },
+  "gnm_std": {
+   "mesh": 16,
+   "fallite": 0,
+   "a_muro_profilato_s": 73.49414323689416,
+   "fasi_s_sotto_il_profilatore": {
+    "caricamento": 0.12464162427932024,
+    "registrazione": 63.608859978150576,
+    "coefficients": 9.242986511439085,
+    "vB": 0.0022934614680707455,
+    "mappa_allineamento": 0.5123410345986485
+   },
+   "cumulativo_s": {
+    "icp_similarity (open3d)": 2.148529046,
+    "nicp": 61.31113533800001,
+    "nicp: sparse system (splu + spsolve)": 59.252990068,
+    "nicp: neighbours (scipy KDTree)": 0.275693982,
+    "nicp: adjacency (Python)": 0.8942771660000001,
+    "nicp: splu (SuperLU factorization)": 49.767248839000004,
+    "nicp: spsolve (triangular solves with a sparse right-hand side)": 43.239989935000004,
+    "std coefficients (fit_points)": 9.242509451,
+    "std: jaw_system": 0.0,
+    "std: solve_coef": 6.905982913000001,
+    "vB coefficients (fit_registered)": 0.0,
+    "vB (fit_loop)": 0.0,
+    "vB: correspondences": 0.0,
+    "vB: closest point (open3d RaycastingScene)": 0.0,
+    "vB: RaycastingScene construction": 0.0,
+    "fit_corr (vB and vB coefficients)": 0.0,
+    "scalar search of the jaw (scipy)": 0.0,
+    "total per mesh (_one)": 73.492594024
+   },
+   "chiamate": {
+    "icp_similarity (open3d)": 16,
+    "nicp": 16,
+    "nicp: sparse system (splu + spsolve)": 32,
+    "nicp: neighbours (scipy KDTree)": 32,
+    "nicp: adjacency (Python)": 16,
+    "nicp: splu (SuperLU factorization)": 96,
+    "nicp: spsolve (triangular solves with a sparse right-hand side)": 64,
+    "std coefficients (fit_points)": 16,
+    "std: jaw_system": 0,
+    "std: solve_coef": 350,
+    "vB coefficients (fit_registered)": 0,
+    "vB (fit_loop)": 0,
+    "vB: correspondences": 0,
+    "vB: closest point (open3d RaycastingScene)": 0,
+    "vB: RaycastingScene construction": 0,
+    "fit_corr (vB and vB coefficients)": 0,
+    "scalar search of the jaw (scipy)": 0,
+    "total per mesh (_one)": 16
+   },
+   "vertici_template_nicp": {
+    "gnm": 4096,
+    "ict": 4096
+   }
+  },
+  "flame2023_std": {
+   "mesh": 16,
+   "fallite": 0,
+   "a_muro_profilato_s": 277.0864543658681,
+   "fasi_s_sotto_il_profilatore": {
+    "caricamento": 0.15763844409957528,
+    "registrazione": 18.12558466475457,
+    "coefficients": 258.38391549000517,
+    "vB": 0.002799155656248331,
+    "mappa_allineamento": 0.41275149397552013
+   },
+   "cumulativo_s": {
+    "icp_similarity (open3d)": 0.902809018,
+    "nicp": 17.130356680000002,
+    "nicp: sparse system (splu + spsolve)": 16.195472771000002,
+    "nicp: neighbours (scipy KDTree)": 0.15448161900000001,
+    "nicp: adjacency (Python)": 0.385057494,
+    "nicp: splu (SuperLU factorization)": 13.301079152000002,
+    "nicp: spsolve (triangular solves with a sparse right-hand side)": 11.601734335000002,
+    "std coefficients (fit_points)": 258.38280913700004,
+    "std: jaw_system": 68.470241554,
+    "std: solve_coef": 188.83178894800002,
+    "vB coefficients (fit_registered)": 0.0,
+    "vB (fit_loop)": 0.0,
+    "vB: correspondences": 0.0,
+    "vB: closest point (open3d RaycastingScene)": 0.0,
+    "vB: RaycastingScene construction": 0.0,
+    "fit_corr (vB and vB coefficients)": 0.0,
+    "scalar search of the jaw (scipy)": 229.00792926800003,
+    "total per mesh (_one)": 277.084708809
+   },
+   "chiamate": {
+    "icp_similarity (open3d)": 16,
+    "nicp": 16,
+    "nicp: sparse system (splu + spsolve)": 32,
+    "nicp: neighbours (scipy KDTree)": 32,
+    "nicp: adjacency (Python)": 16,
+    "nicp: splu (SuperLU factorization)": 96,
+    "nicp: spsolve (triangular solves with a sparse right-hand side)": 64,
+    "std coefficients (fit_points)": 16,
+    "std: jaw_system": 3240,
+    "std: solve_coef": 3240,
+    "vB coefficients (fit_registered)": 0,
+    "vB (fit_loop)": 0,
+    "vB: correspondences": 0,
+    "vB: closest point (open3d RaycastingScene)": 0,
+    "vB: RaycastingScene construction": 0,
+    "fit_corr (vB and vB coefficients)": 0,
+    "scalar search of the jaw (scipy)": 360,
+    "total per mesh (_one)": 16
+   },
+   "vertici_template_nicp": {
+    "gnm": 1549,
+    "ict": 1736
+   }
+  }
+ }
+}

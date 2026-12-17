@@ -1,0 +1,43 @@
+{
+ "passo": "dgcnn",
+ "n_mesh": 10000,
+ "coppie_ordered": 100000000,
+ "a_muro_s": 74.9984217621386,
+ "avvio_s": 5.746777951018885,
+ "coppie_s": 0.594242051942274,
+ "fasi_s": {
+  "caricamento": 26.047937682364136,
+  "cornice": 3.0940541182644665,
+  "trasferimento": 2.4784159201662987,
+  "centratura": 4.67009710543789,
+  "campionamento": 6.6477858738508075,
+  "forward": 25.648412165464833
+ },
+ "per_mesh_mediana_ms": {
+  "caricamento": 2.459645038470626,
+  "cornice": 0.28213043697178364,
+  "trasferimento": 0.23707211948931217,
+  "centratura": 0.4271924262866378,
+  "campionamento": 0.6390329217538238,
+  "forward": 2.5078074540942907
+ },
+ "checkpoint": "experiments/runs/evidence/trainer_v3/ablations/c3f_runs/factorizeddgcnnpure/v3_mixed_xtopo_xyz_dn_rank0.50_id0.25_z256_w428_b4_bs5_poolmeanmax_noise60_sampler-balanced_pooling-area_meanmax_inputnorm-global_areaweights-smooth_emadecay-0.999_head-factorized_seed1234__cc90c418/checkpoints/epoch072_ema.pth",
+ "c": 0.46432653768751175,
+ "Z_non_finiti": 0,
+ "controllo_coppie": {
+  "dF_cal_max_rel": 5.879001280916457e-08,
+  "dP_max_rel": 5.943469792417216e-08,
+  "dF_cal_max_abs": 9.225975823312638e-07,
+  "n": 19999
+ },
+ "ingresso": "vertices and faces; mass and evecs None (point_v3.sample_points, pure branch)",
+ "env": {
+  "host": "<host>",
+  "job": "<job>",
+  "gpu": "Tesla V100-SXM3-32GB",
+  "torch": "2.5.0a0+e000cf0ad9.nv24.10",
+  "cpu": "Intel(R) Xeon(R) Platinum 8168 CPU @ 2.70GHz",
+  "cores_job": 32,
+  "date": "2026-10-28 14:36:11"
+ }
+}

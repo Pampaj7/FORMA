@@ -1,0 +1,79 @@
+{
+ "compact": {
+  "spearman_vs_canonical_appendix": {
+   "rows": 108,
+   "rows_ref": 108,
+   "tol": 1e-12,
+   "max_abs": 0.0,
+   "ok": true
+  },
+  "deltas_vs_canonical_appendix": {
+   "rows": 144,
+   "rows_ref": 144,
+   "tol": 1e-12,
+   "max_abs": 0.0,
+   "ok": true
+  },
+  "fr_canonica_vs_supp_mm_mdae": {
+   "righe_compared": 12,
+   "max_abs": 1.1086687123906813e-12,
+   "tol": 1e-09,
+   "ok": true
+  },
+  "dae_med_vs_fits_deltas": {
+   "rows": 24,
+   "rows_ref": 24,
+   "tol": 1e-09,
+   "max_abs": 4.3045594866342185e-11,
+   "ok": true
+  },
+  "mean_vs_gapfill": {
+   "rows": 48,
+   "rows_ref": 48,
+   "tol": 1e-12,
+   "max_abs": 0.0,
+   "ok": true
+  },
+  "dae_mean_vs_f_dae_med": {
+   "rows": 8,
+   "rows_ref": 8,
+   "tol": 1e-09,
+   "max_abs": 1.4587692165335397e-11,
+   "ok": true
+  }
+ },
+ "open": {
+  "spearman_vs_canonical_appendix": {
+   "rows": 108,
+   "rows_ref": 108,
+   "tol": 1e-12,
+   "max_abs": 0.0,
+   "ok": true
+  },
+  "deltas_vs_canonical_appendix": {
+   "rows": 144,
+   "rows_ref": 144,
+   "tol": 1e-12,
+   "max_abs": 0.0,
+   "ok": true
+  },
+  "fr_canonica_vs_supp_mm_mdae": {
+   "righe_compared": 12,
+   "max_abs": 1.1086687123906813e-12,
+   "tol": 1e-09,
+   "ok": true
+  },
+  "dae_med_vs_fits_deltas": {
+   "rows": 24,
+   "rows_ref": 24,
+   "tol": 1e-09,
+   "max_abs": 4.3045594866342185e-11,
+   "ok": true
+  }
+ },
+ "paper": {
+  "righe_esistenti": 36,
+  "different": [],
+  "ok": true
+ }
+}

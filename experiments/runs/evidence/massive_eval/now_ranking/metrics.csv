@@ -1,0 +1,25 @@
+modello,analisi,grandezza,insieme,rif,valore,ic_lo,ic_hi,n_immagini,fonte,p_le0
+massive_main,now_ranking,"tau per immagine, dP",tutti,now,0.3289772727272728,0.2515730826588917,0.41118022638117036,352,experiments/runs/evidence/massive_eval/now_ranking/concordance.csv:5,
+massive_main,now_ranking,"tau per immagine, dF",tutti,now,0.31079545454545454,0.23496123375682332,0.3872645625544404,352,experiments/runs/evidence/massive_eval/now_ranking/concordance.csv:6,
+massive_main,now_ranking,"tau per immagine, dP",tutti,metrical,0.2806818181818182,0.21187955132722575,0.3558692737430168,352,experiments/runs/evidence/massive_eval/now_ranking/concordance.csv:12,
+massive_main,now_ranking,"tau per immagine, dF",tutti,metrical,0.32272727272727275,0.2713300205300485,0.3766281524926686,352,experiments/runs/evidence/massive_eval/now_ranking/concordance.csv:13,
+massive_main,now_ranking,"tau per immagine, dP",three_oct7,now,0.19318181818181818,0.046733658877813174,0.3260073347304248,352,experiments/runs/evidence/massive_eval/now_ranking/concordance.csv:19,
+massive_main,now_ranking,"tau per immagine, dF",three_oct7,now,0.22537878787878787,0.0688997854424743,0.36823256488328254,352,experiments/runs/evidence/massive_eval/now_ranking/concordance.csv:20,
+massive_main,now_ranking,delta tau d_P - chamfer_raw,tutti,chamfer_raw,0.1232954545454546,-0.022620401337792667,0.2674989570296204,352,experiments/runs/evidence/massive_eval/now_ranking/deltas.csv:2,0.058
+massive_main,now_ranking,delta tau d_P - icp_chamfer_mm,tutti,icp_chamfer_mm,-0.2664772727272727,-0.3768777924392898,-0.1619853790815566,352,experiments/runs/evidence/massive_eval/now_ranking/deltas.csv:3,1.0
+massive_main,now_ranking,delta tau d_P - chamfer_raw,three_oct7,chamfer_raw,-0.05303030303030304,-0.2259255895619532,0.11857068936490484,352,experiments/runs/evidence/massive_eval/now_ranking/deltas.csv:6,0.738
+massive_main,now_ranking,esito (RULES Sec. 4),tutti,now,INFORMATIVE POSITIVE,,,352,experiments/runs/evidence/massive_eval/now_ranking/verdict.json (per_seed.full.verdict),
+massive_open,now_ranking,"tau per immagine, dP",tutti,now,0.38693181818181815,0.3145798083278255,0.46286147186147186,352,experiments/runs/evidence/massive_eval/now_ranking/concordance.csv:7,
+massive_open,now_ranking,"tau per immagine, dF",tutti,now,0.3079545454545455,0.19942226937681487,0.40164343735390373,352,experiments/runs/evidence/massive_eval/now_ranking/concordance.csv:8,
+massive_open,now_ranking,"tau per immagine, dP",tutti,metrical,0.19886363636363635,0.08569908814589666,0.3272192566704965,352,experiments/runs/evidence/massive_eval/now_ranking/concordance.csv:14,
+massive_open,now_ranking,"tau per immagine, dF",tutti,metrical,0.11534090909090909,-0.009579177431953372,0.25553120465694745,352,experiments/runs/evidence/massive_eval/now_ranking/concordance.csv:15,
+massive_open,now_ranking,"tau per immagine, dP",three_oct7,now,0.30113636363636365,0.1784279525763794,0.4303064256005432,352,experiments/runs/evidence/massive_eval/now_ranking/concordance.csv:21,
+massive_open,now_ranking,"tau per immagine, dF",three_oct7,now,0.24810606060606058,0.11997140303842715,0.3737399309551208,352,experiments/runs/evidence/massive_eval/now_ranking/concordance.csv:22,
+massive_open,now_ranking,delta tau d_P - chamfer_raw,tutti,chamfer_raw,0.18124999999999997,0.044308565190061926,0.32120306048093267,352,experiments/runs/evidence/massive_eval/now_ranking/deltas.csv:4,0.002
+massive_open,now_ranking,delta tau d_P - icp_chamfer_mm,tutti,icp_chamfer_mm,-0.2085227272727273,-0.29888535171687003,-0.11694422755158945,352,experiments/runs/evidence/massive_eval/now_ranking/deltas.csv:5,1.0
+massive_open,now_ranking,delta tau d_P - chamfer_raw,three_oct7,chamfer_raw,0.05492424242424243,-0.08168311578053698,0.18505062944718106,352,experiments/runs/evidence/massive_eval/now_ranking/deltas.csv:7,0.219
+massive_open,now_ranking,esito (RULES Sec. 4),tutti,now,INFORMATIVE POSITIVE,,,352,experiments/runs/evidence/massive_eval/now_ranking/verdict.json (per_seed.open.verdict),
+riferimento: paper s1234,now_ranking,"tau per immagine, dP",tutti,now,0.4301136363636363,0.342541640522503,0.5169140828443457,352,experiments/runs/evidence/now_ranking/concordance.csv:5,
+riferimento: metrical,now_ranking,tau per immagine,tutti,now,0.3880681818181818,0.2576625,0.5138787878787879,352,experiments/runs/evidence/massive_eval/now_ranking/concordance.csv:2,
+riferimento: chamfer_raw,now_ranking,tau per immagine,tutti,now,0.2056818181818182,0.06888057633693545,0.3184991629552418,352,experiments/runs/evidence/massive_eval/now_ranking/concordance.csv:3,
+riferimento: icp_chamfer_mm,now_ranking,tau per immagine,tutti,now,0.5954545454545455,0.52,0.6746150741338703,352,experiments/runs/evidence/massive_eval/now_ranking/concordance.csv:4,

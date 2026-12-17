@@ -1,0 +1,69 @@
+{
+ "embed": {
+  "dgcnnopen_s1234": {
+   "names_equal_eval_items": true,
+   "n": 150,
+   "gallery_ok": true,
+   "gallery_max_abs": 0.0,
+   "tol_Z": 0.005,
+   "sha256_equal_calib": true,
+   "checkpoint_equal_calib": true
+  },
+  "dgcnnopen_s2345": {
+   "names_equal_eval_items": true,
+   "n": 150,
+   "gallery_ok": true,
+   "gallery_max_abs": 0.0,
+   "tol_Z": 0.005,
+   "sha256_equal_calib": true,
+   "checkpoint_equal_calib": true
+  }
+ },
+ "c": {
+  "dgcnnopen_s1234": 0.31014362273537033,
+  "dgcnnopen_s2345": 0.3070350178651497
+ },
+ "paper": {
+  "c=1 \\ours{FORMA-Compact} s1": true,
+  "c=1 \\ours{FORMA-Compact} s2": true,
+  "c=1 \\ours{FORMA-Full}$^{\\mathrm{in}}$": true,
+  "c=1 \\ours{FORMA-Open}": true,
+  "c=1 \\ours{FORMA-DGCNN} s1": true,
+  "c=1 \\ours{FORMA-DGCNN} s2": true,
+  "c=1 \\ours{FORMA-DGCNN} s3": true,
+  "c=1 \\quad DGCNN mean": true,
+  "c cal. \\ours{FORMA-Compact} s1": true,
+  "c cal. \\ours{FORMA-Compact} s2": true,
+  "c cal. \\ours{FORMA-Full}$^{\\mathrm{in}}$": true,
+  "c cal. \\ours{FORMA-Open}": true,
+  "c cal. \\ours{FORMA-DGCNN} s1": true,
+  "c cal. \\ours{FORMA-DGCNN} s2": true,
+  "c cal. \\ours{FORMA-DGCNN} s3": true,
+  "c cal. \\quad DGCNN mean": true
+ },
+ "open_vs_size_csv": {
+  "n_rows": 16,
+  "max_abs": 0.0
+ },
+ "famos_size_dgcnn_open_s1": {
+  "rank1": "0.920",
+  "AUC": "0.895",
+  "paper": [
+   "0.920",
+   "0.895"
+  ]
+ },
+ "failed": {},
+ "n_scans": 150,
+ "n_subjects": 15,
+ "n_pairs": 11175,
+ "n_genuine": 675,
+ "replicates": 1000,
+ "boot_seed": 1234,
+ "seconds": 37.89876890182495,
+ "host": "<host>",
+ "job": "<job>",
+ "date": "2026-11-18 14:27:04",
+ "ok": true,
+ "failures": []
+}

@@ -1,0 +1,1084 @@
+{
+ "jobs": 34,
+ "modules": 134,
+ "modules_equal_to_frozen_code": 134,
+ "modules_equal_to_sec_11_1": 133,
+ "modules_not_in_sec_11_1": [
+  "experiments/ava256/ava_common.py"
+ ],
+ "per_module": {
+  "experiments/ava256/ava_calib.py": {
+   "equal_to_frozen_code": true,
+   "equal_to_sec_11_1": true,
+   "in_sec_11_1": true,
+   "sha256_seen": [
+    "a56bf34b4eaeb37f899bbbfa4e4fd2680af82be5522d92deb66da9dbfa215897"
+   ]
+  },
+  "experiments/ava256/ava_common.py": {
+   "equal_to_frozen_code": true,
+   "equal_to_sec_11_1": false,
+   "in_sec_11_1": false,
+   "sha256_seen": [
+    "dfd6067bad6282c80fbda9186249ee2f7ca9d9a28d7408ebc0541f9a25a1f7fa"
+   ]
+  },
+  "experiments/ava256/ava_freeze.py": {
+   "equal_to_frozen_code": true,
+   "equal_to_sec_11_1": true,
+   "in_sec_11_1": true,
+   "sha256_seen": [
+    "520c002858619f2be5a2bb735c33a4663555230fc87e7b1ac34bc0c9c2c590ca"
+   ]
+  },
+  "experiments/ava256/conf_common.py": {
+   "equal_to_frozen_code": true,
+   "equal_to_sec_11_1": true,
+   "in_sec_11_1": true,
+   "sha256_seen": [
+    "c2b5c2e4f58470543708f2b14fc34a65303df9b9a4ae739f77ee46a67d97e13d"
+   ]
+  },
+  "experiments/ava256/conf_desc.py": {
+   "equal_to_frozen_code": true,
+   "equal_to_sec_11_1": true,
+   "in_sec_11_1": true,
+   "sha256_seen": [
+    "5e310928d277cdeff484a7f7a8b704b538adb660711c89295b2bf05efc2a51ef"
+   ]
+  },
+  "experiments/ava256/conf_embed.py": {
+   "equal_to_frozen_code": true,
+   "equal_to_sec_11_1": true,
+   "in_sec_11_1": true,
+   "sha256_seen": [
+    "3173402793193dd244ddca0771b5baeae8788e64a15ab1095d50807898f922e2"
+   ]
+  },
+  "experiments/ava256/conf_eval.py": {
+   "equal_to_frozen_code": true,
+   "equal_to_sec_11_1": true,
+   "in_sec_11_1": true,
+   "sha256_seen": [
+    "fd5be2e4d6d943b51b64188391ffdb821e9571c8313b22dfcb8aee26aba4e3f1"
+   ]
+  },
+  "experiments/ava256/conf_head.py": {
+   "equal_to_frozen_code": true,
+   "equal_to_sec_11_1": true,
+   "in_sec_11_1": true,
+   "sha256_seen": [
+    "4937a7e3ae44d5eabf7e438d7558c22d3218f05467a0e11a4277509e667facfb"
+   ]
+  },
+  "experiments/ava256/conf_protocols.py": {
+   "equal_to_frozen_code": true,
+   "equal_to_sec_11_1": true,
+   "in_sec_11_1": true,
+   "sha256_seen": [
+    "7f4db409cdf1f8f7486f1ac7de12908fa24c54ab25529b93839ca91e8c257e79"
+   ]
+  },
+  "experiments/ava256/conf_run.py": {
+   "equal_to_frozen_code": true,
+   "equal_to_sec_11_1": true,
+   "in_sec_11_1": true,
+   "sha256_seen": [
+    "53d416b7c9a328a71a6efa25748f233f6a46fbbc8a1db4181f8176f7d707184c"
+   ]
+  },
+  "experiments/baselines/arcface_fixed.py": {
+   "equal_to_frozen_code": true,
+   "equal_to_sec_11_1": true,
+   "in_sec_11_1": true,
+   "sha256_seen": [
+    "834e8e21ac8e213eff70695875e7f7e12bfdb08d013a3b592a935670f23d21a3"
+   ]
+  },
+  "experiments/baselines/common.py": {
+   "equal_to_frozen_code": true,
+   "equal_to_sec_11_1": true,
+   "in_sec_11_1": true,
+   "sha256_seen": [
+    "725ebe31c86746ade6921547cd4536f823c3f9ecea54828f9cba94c9d4dc8c78"
+   ]
+  },
+  "experiments/baselines/geometric_kernel.py": {
+   "equal_to_frozen_code": true,
+   "equal_to_sec_11_1": true,
+   "in_sec_11_1": true,
+   "sha256_seen": [
+    "8b1c81fe831d1a9fca8af5f96adf5f0f2ebebca629e7c3bedc511a95104550bd"
+   ]
+  },
+  "experiments/baselines/geometric_matrix.py": {
+   "equal_to_frozen_code": true,
+   "equal_to_sec_11_1": true,
+   "in_sec_11_1": true,
+   "sha256_seen": [
+    "6fffb91758430e518246562ff7016746eb5a09168e43749d1047d704e1ea4955"
+   ]
+  },
+  "experiments/baselines_mm/blmm.py": {
+   "equal_to_frozen_code": true,
+   "equal_to_sec_11_1": true,
+   "in_sec_11_1": true,
+   "sha256_seen": [
+    "9c893b2cb3ca150d92cd21844dfeafae105c204ec559e635fb5c8e2800949446"
+   ]
+  },
+  "experiments/baselines_mm/blmm_eval.py": {
+   "equal_to_frozen_code": true,
+   "equal_to_sec_11_1": true,
+   "in_sec_11_1": true,
+   "sha256_seen": [
+    "7d439122deadd5c1502492c15ca463681984a2ca24fb8e2863d372c7fd12cda8"
+   ]
+  },
+  "experiments/baselines_mm/blmm_pairs.py": {
+   "equal_to_frozen_code": true,
+   "equal_to_sec_11_1": true,
+   "in_sec_11_1": true,
+   "sha256_seen": [
+    "34bde06d2b454090891700591d0b78a0ea1960bdff67a14c423d06db90c26788"
+   ]
+  },
+  "experiments/baselines_mm/blmm_scalars.py": {
+   "equal_to_frozen_code": true,
+   "equal_to_sec_11_1": true,
+   "in_sec_11_1": true,
+   "sha256_seen": [
+    "b34b8cfbf3bdf562bf698f274d5a8ebd2ffcb786d7bc7e088fb59536f41ae37d"
+   ]
+  },
+  "experiments/baselines_mm/blmm_template.py": {
+   "equal_to_frozen_code": true,
+   "equal_to_sec_11_1": true,
+   "in_sec_11_1": true,
+   "sha256_seen": [
+    "870a422674597ddb2a9adebceed13dd0fb791728ef94a806ba3a385aaed19496"
+   ]
+  },
+  "experiments/baselines_param/bp.py": {
+   "equal_to_frozen_code": true,
+   "equal_to_sec_11_1": true,
+   "in_sec_11_1": true,
+   "sha256_seen": [
+    "0f8dd0571593c512a002463736a1e6cca244395cc78d7f6694793f13d572177c"
+   ]
+  },
+  "experiments/baselines_param/bp_e2.py": {
+   "equal_to_frozen_code": true,
+   "equal_to_sec_11_1": true,
+   "in_sec_11_1": true,
+   "sha256_seen": [
+    "3d4ce9d209e95637e9d4c8368bc76da551fb64f81fc1a7715a7070c80a2c67e8"
+   ]
+  },
+  "experiments/baselines_param/bp_fit.py": {
+   "equal_to_frozen_code": true,
+   "equal_to_sec_11_1": true,
+   "in_sec_11_1": true,
+   "sha256_seen": [
+    "33f99c2582f88f8215ca9ee654109410a3cc2f91c245f72e0f5c9fb17af95588"
+   ]
+  },
+  "experiments/baselines_param/bp_fit_e1.py": {
+   "equal_to_frozen_code": true,
+   "equal_to_sec_11_1": true,
+   "in_sec_11_1": true,
+   "sha256_seen": [
+    "d0cf991687cafeb65e6e8fc629120608bdb97b6cd0de93529007345945db7755"
+   ]
+  },
+  "experiments/baselines_param/bp_paired.py": {
+   "equal_to_frozen_code": true,
+   "equal_to_sec_11_1": true,
+   "in_sec_11_1": true,
+   "sha256_seen": [
+    "a0bffb67b4de77a7e17933c9ab7a1dd6ec79c3943944998a0f31b4c0fbcb4432"
+   ]
+  },
+  "experiments/baselines_param/bp_paired_e2.py": {
+   "equal_to_frozen_code": true,
+   "equal_to_sec_11_1": true,
+   "in_sec_11_1": true,
+   "sha256_seen": [
+    "be9c190fa0c22ff7aa09fab8fb5c1c1be9ba4dda17f9cc370e59742579d2b8b4"
+   ]
+  },
+  "experiments/competitors/comp_spectral.py": {
+   "equal_to_frozen_code": true,
+   "equal_to_sec_11_1": true,
+   "in_sec_11_1": true,
+   "sha256_seen": [
+    "a485eebe9081c295ce4d91cf5e2300a287c0aa99741170188d8d6aaba81a68b1"
+   ]
+  },
+  "experiments/competitors/comp_summarize.py": {
+   "equal_to_frozen_code": true,
+   "equal_to_sec_11_1": true,
+   "in_sec_11_1": true,
+   "sha256_seen": [
+    "3296bfe723d697e0aa996e9e99187e461eceb741ff866aec27717f22ee5d3e4a"
+   ]
+  },
+  "experiments/competitors/gw_percettivi/gp_common.py": {
+   "equal_to_frozen_code": true,
+   "equal_to_sec_11_1": true,
+   "in_sec_11_1": true,
+   "sha256_seen": [
+    "3f58957396ec135dce1c85aca0d5954edf8814d4e3ad5a9c2d6f5a83630f018a"
+   ]
+  },
+  "experiments/competitors/gw_percettivi/gp_gw.py": {
+   "equal_to_frozen_code": true,
+   "equal_to_sec_11_1": true,
+   "in_sec_11_1": true,
+   "sha256_seen": [
+    "d64f04401d25f176dc927894f960e81e936b523c0da581813e0fd90dce2895c4"
+   ]
+  },
+  "experiments/competitors/gw_percettivi/gp_percettivi.py": {
+   "equal_to_frozen_code": true,
+   "equal_to_sec_11_1": true,
+   "in_sec_11_1": true,
+   "sha256_seen": [
+    "dad7542ae75a3babffc6f8166ae59dd4834394123ba90f8abb90d0b3a4933b24"
+   ]
+  },
+  "experiments/competitors/protocols/pr_common.py": {
+   "equal_to_frozen_code": true,
+   "equal_to_sec_11_1": true,
+   "in_sec_11_1": true,
+   "sha256_seen": [
+    "deeb13ed5e755ff3f591518f26e08577d3172b873744504711ba858120df84ab"
+   ]
+  },
+  "experiments/competitors/protocols/pr_landmarks.py": {
+   "equal_to_frozen_code": true,
+   "equal_to_sec_11_1": true,
+   "in_sec_11_1": true,
+   "sha256_seen": [
+    "da5096451e981325c9c7049d09098b5f21523e6117f33a5e46a7491d84b62301"
+   ]
+  },
+  "experiments/competitors/protocols/pr_metrics.py": {
+   "equal_to_frozen_code": true,
+   "equal_to_sec_11_1": true,
+   "in_sec_11_1": true,
+   "sha256_seen": [
+    "75293276c3a07f7b70b324859527a32f19f43623e64f7d1fd68ab6eb59981eda"
+   ]
+  },
+  "experiments/competitors/protocols/pr_noise.py": {
+   "equal_to_frozen_code": true,
+   "equal_to_sec_11_1": true,
+   "in_sec_11_1": true,
+   "sha256_seen": [
+    "6f16ac05c8cc71298508988062de5ddac85d14ad2d3caad2d127247010fac4c0"
+   ]
+  },
+  "experiments/competitors/protocols/pr_noise_detect.py": {
+   "equal_to_frozen_code": true,
+   "equal_to_sec_11_1": true,
+   "in_sec_11_1": true,
+   "sha256_seen": [
+    "063ca84b315c44925fa2357ead410a10be2e199702f44427f31968d6585bebb9"
+   ]
+  },
+  "experiments/competitors/protocols/pr_run.py": {
+   "equal_to_frozen_code": true,
+   "equal_to_sec_11_1": true,
+   "in_sec_11_1": true,
+   "sha256_seen": [
+    "dffbae45ada9f2a26628f4e0b4761ea6563fa3b26c9a3ad485993f9530377238"
+   ]
+  },
+  "experiments/competitors/ulrssm/ulr_common.py": {
+   "equal_to_frozen_code": true,
+   "equal_to_sec_11_1": true,
+   "in_sec_11_1": true,
+   "sha256_seen": [
+    "16ac87192ef08ad8a37939b4140acc8338db0385d9bc963a7239240cb476295b"
+   ]
+  },
+  "experiments/competitors/ulrssm/ulr_eval.py": {
+   "equal_to_frozen_code": true,
+   "equal_to_sec_11_1": true,
+   "in_sec_11_1": true,
+   "sha256_seen": [
+    "7544cca6ab53b8d1b967b03a110bb2813fa6352e58b6d8da470750e48b18e499"
+   ]
+  },
+  "experiments/diagnostics/d3_e2.py": {
+   "equal_to_frozen_code": true,
+   "equal_to_sec_11_1": true,
+   "in_sec_11_1": true,
+   "sha256_seen": [
+    "42b962a432fa9f219cbe754f44c41da11a3b2a3143cb4a5262ff68a4d9c23542"
+   ]
+  },
+  "experiments/diagnostics/d3_head.py": {
+   "equal_to_frozen_code": true,
+   "equal_to_sec_11_1": true,
+   "in_sec_11_1": true,
+   "sha256_seen": [
+    "a3161d56513fc5dba6b4cd10e8884ac1f5788f6eb6884bf020b0d7707410754d"
+   ]
+  },
+  "experiments/diagnostics/d3_pools.py": {
+   "equal_to_frozen_code": true,
+   "equal_to_sec_11_1": true,
+   "in_sec_11_1": true,
+   "sha256_seen": [
+    "9dc12cb1297e0bc2dabd5cf82fe1f9725853f41e33a8f10acbd595f55337303b"
+   ]
+  },
+  "experiments/diagnostics/d3_stats.py": {
+   "equal_to_frozen_code": true,
+   "equal_to_sec_11_1": true,
+   "in_sec_11_1": true,
+   "sha256_seen": [
+    "573aef82d60feb7722dafa031c2ea268bf64f35dd20efe5b2124d8e322a6fcc9"
+   ]
+  },
+  "experiments/diagnostics/diag.py": {
+   "equal_to_frozen_code": true,
+   "equal_to_sec_11_1": true,
+   "in_sec_11_1": true,
+   "sha256_seen": [
+    "399882d0e81b4f1e7458bb0e8bd77777cf42ad8b8847b716d667a2a11f43af4d"
+   ]
+  },
+  "experiments/diagnostics/g0_teacher.py": {
+   "equal_to_frozen_code": true,
+   "equal_to_sec_11_1": true,
+   "in_sec_11_1": true,
+   "sha256_seen": [
+    "d50e76ca6452cd38b92d9a0f547da2e7edcb9a678900d02bfb42b5b029144832"
+   ]
+  },
+  "experiments/distill/teacher_labels.py": {
+   "equal_to_frozen_code": true,
+   "equal_to_sec_11_1": true,
+   "in_sec_11_1": true,
+   "sha256_seen": [
+    "6b338d5de7d50987ddd08ab5ad3c8a91df0ba6957be64d4c3506f11a8499844d"
+   ]
+  },
+  "experiments/evidence/e1_factorial/e1_calib_ugt.py": {
+   "equal_to_frozen_code": true,
+   "equal_to_sec_11_1": true,
+   "in_sec_11_1": true,
+   "sha256_seen": [
+    "cc53db872a1ecc47f751e58677fd489d5684525bbe9598dbf6c19e11cd17aa72"
+   ]
+  },
+  "experiments/famos/famos_common.py": {
+   "equal_to_frozen_code": true,
+   "equal_to_sec_11_1": true,
+   "in_sec_11_1": true,
+   "sha256_seen": [
+    "6c7b95c2ed19e4f9259f828b120a7fadfa8017727b66d4525505531ca3c88430"
+   ]
+  },
+  "experiments/full_matrix/fm_compute.py": {
+   "equal_to_frozen_code": true,
+   "equal_to_sec_11_1": true,
+   "in_sec_11_1": true,
+   "sha256_seen": [
+    "b0dad61c47ceb9328df018a77893410b9dbc0e5f4e24e87fb167f959f441c0af"
+   ]
+  },
+  "experiments/full_matrix/fm_eval.py": {
+   "equal_to_frozen_code": true,
+   "equal_to_sec_11_1": true,
+   "in_sec_11_1": true,
+   "sha256_seen": [
+    "9101b3f9585dc337fd3d67cc5a8bb08146b4d32bd0409c50f52f2ccd21981770"
+   ]
+  },
+  "experiments/ict/ict_summarize.py": {
+   "equal_to_frozen_code": true,
+   "equal_to_sec_11_1": true,
+   "in_sec_11_1": true,
+   "sha256_seen": [
+    "9d1d7cf783361e9568ddc621a698b239f3ecffc093ccc52d2b9a848d50ba7776"
+   ]
+  },
+  "experiments/indomain/ir_simicp.py": {
+   "equal_to_frozen_code": true,
+   "equal_to_sec_11_1": true,
+   "in_sec_11_1": true,
+   "sha256_seen": [
+    "c853ffbdec5469cff5a677facce6c1a443cda00e1906bb82c556932a85197ffa"
+   ]
+  },
+  "experiments/indomain/ir_template.py": {
+   "equal_to_frozen_code": true,
+   "equal_to_sec_11_1": true,
+   "in_sec_11_1": true,
+   "sha256_seen": [
+    "4f9060820f9f4da48ac1bbbeacb5d3d64bd8e6ee06201fca6de561a76f110416"
+   ]
+  },
+  "experiments/multiface/ws3a_common.py": {
+   "equal_to_frozen_code": true,
+   "equal_to_sec_11_1": true,
+   "in_sec_11_1": true,
+   "sha256_seen": [
+    "f85f284010088abf803cf408eaee611a9a5ba3d5e1c8fb3b8958b22b4c733568"
+   ]
+  },
+  "experiments/multiface/ws3a_perceptual.py": {
+   "equal_to_frozen_code": true,
+   "equal_to_sec_11_1": true,
+   "in_sec_11_1": true,
+   "sha256_seen": [
+    "99632c31a6b80f654a93c5ce329da069cde6ce36c42e3eabf5904e054e53767f"
+   ]
+  },
+  "experiments/multiface/ws3a_render.py": {
+   "equal_to_frozen_code": true,
+   "equal_to_sec_11_1": true,
+   "in_sec_11_1": true,
+   "sha256_seen": [
+    "ea499a94184913b8d7d76648b6f9d4b0e870e56e1eff8907e520834a96b338b6"
+   ]
+  },
+  "experiments/zs3dmm/dev_fs_summarize.py": {
+   "equal_to_frozen_code": true,
+   "equal_to_sec_11_1": true,
+   "in_sec_11_1": true,
+   "sha256_seen": [
+    "3fbd8e9f419180ced32fcf1762a88e4d5c7829e4e71fff7910c4220bbb25fef1"
+   ]
+  },
+  "experiments/zs3dmm/gnm_model.py": {
+   "equal_to_frozen_code": true,
+   "equal_to_sec_11_1": true,
+   "in_sec_11_1": true,
+   "sha256_seen": [
+    "3e678f7a4c1cb80f85c76bb8d6444b4e5da10b541deeafa11f32cd7e685b187b"
+   ]
+  },
+  "experiments/zs3dmm/hifi_model.py": {
+   "equal_to_frozen_code": true,
+   "equal_to_sec_11_1": true,
+   "in_sec_11_1": true,
+   "sha256_seen": [
+    "a6e71c53d65eee56d5941c75b7f62a71b287fe04ac28229f9629fa38fe5a5802"
+   ]
+  },
+  "experiments/zs3dmm/zs_arcface_render.py": {
+   "equal_to_frozen_code": true,
+   "equal_to_sec_11_1": true,
+   "in_sec_11_1": true,
+   "sha256_seen": [
+    "9c59232044085fd4f8e2fae3ee71cdee2ab6f0b335781bd81409348bf90b9857"
+   ]
+  },
+  "experiments/zs3dmm/zs_arcface_summarize.py": {
+   "equal_to_frozen_code": true,
+   "equal_to_sec_11_1": true,
+   "in_sec_11_1": true,
+   "sha256_seen": [
+    "6d1b90749696c660a94306e10d31b8c4159cfd2edf1668a31e30041c5e60a191"
+   ]
+  },
+  "experiments/zs3dmm/zs_arcface_vs_scale.py": {
+   "equal_to_frozen_code": true,
+   "equal_to_sec_11_1": true,
+   "in_sec_11_1": true,
+   "sha256_seen": [
+    "0a9a680b6d348ef89b5cd57b64668e5316035123ced6662ec7350fa364b8bf78"
+   ]
+  },
+  "experiments/zs3dmm/zs_expr_summarize.py": {
+   "equal_to_frozen_code": true,
+   "equal_to_sec_11_1": true,
+   "in_sec_11_1": true,
+   "sha256_seen": [
+    "b543d01b4c8c4c720459cf94b45c65ef13f929884e167cb5974ada4a445325ac"
+   ]
+  },
+  "experiments/zs3dmm/zs_stage.py": {
+   "equal_to_frozen_code": true,
+   "equal_to_sec_11_1": true,
+   "in_sec_11_1": true,
+   "sha256_seen": [
+    "6cac25ee537ee9169e5b64fc03c1ee8795d616604d6226b56c8d53524ecfc21c"
+   ]
+  },
+  "experiments/zs3dmm/zs_summarize.py": {
+   "equal_to_frozen_code": true,
+   "equal_to_sec_11_1": true,
+   "in_sec_11_1": true,
+   "sha256_seen": [
+    "f19456ad9abea0ba2095cd43a14c341bb9db67e5fd33931ddf060bff344517cd"
+   ]
+  },
+  "diffusion-net/src/diffusion_net/__init__.py": {
+   "equal_to_frozen_code": true,
+   "equal_to_sec_11_1": true,
+   "in_sec_11_1": true,
+   "sha256_seen": [
+    "5849f836a4a95db7a36d432fbea8c35203521249d77af134f8792ff674ac2be4"
+   ]
+  },
+  "diffusion-net/src/diffusion_net/geometry.py": {
+   "equal_to_frozen_code": true,
+   "equal_to_sec_11_1": true,
+   "in_sec_11_1": true,
+   "sha256_seen": [
+    "2663a9665e6d57f49fd56b6ae8075e43b7c5aa74c3b825ac7f28f114c71cf090"
+   ]
+  },
+  "diffusion-net/src/diffusion_net/layers.py": {
+   "equal_to_frozen_code": true,
+   "equal_to_sec_11_1": true,
+   "in_sec_11_1": true,
+   "sha256_seen": [
+    "e593676dc7732ec9aca5adb5a1f1fed5301a901c3ef0e498e74333118ba79f17"
+   ]
+  },
+  "diffusion-net/src/diffusion_net/utils.py": {
+   "equal_to_frozen_code": true,
+   "equal_to_sec_11_1": true,
+   "in_sec_11_1": true,
+   "sha256_seen": [
+    "4d22ce294f67f6dac71aaaa3c3a8da0093728903f71ee0bc416dfa47e43d1099"
+   ]
+  },
+  "faceBench/facebench/__init__.py": {
+   "equal_to_frozen_code": true,
+   "equal_to_sec_11_1": true,
+   "in_sec_11_1": true,
+   "sha256_seen": [
+    "cde107bb77aebf02d40f890d76d6b096e0b33392c89e8bd8ac1ff639595669e8"
+   ]
+  },
+  "faceBench/facebench/config.py": {
+   "equal_to_frozen_code": true,
+   "equal_to_sec_11_1": true,
+   "in_sec_11_1": true,
+   "sha256_seen": [
+    "520fd812731a9ba49379ba5d4d67b4e369e506f35811cfb939fa6fdd1ec0f592"
+   ]
+  },
+  "faceBench/facebench/corrector/topology_consistency.py": {
+   "equal_to_frozen_code": true,
+   "equal_to_sec_11_1": true,
+   "in_sec_11_1": true,
+   "sha256_seen": [
+    "d84476f2764659b5827568cc6f4e746c02b946fc8006c04799027ffeea27c976"
+   ]
+  },
+  "faceBench/facebench/corrector/topology_utils.py": {
+   "equal_to_frozen_code": true,
+   "equal_to_sec_11_1": true,
+   "in_sec_11_1": true,
+   "sha256_seen": [
+    "5217023cd53f7d2b04422a5c490d2f16661ebf69b3302f755ee89c3612bf2fd7"
+   ]
+  },
+  "faceBench/facebench/correspondences/chamfer.py": {
+   "equal_to_frozen_code": true,
+   "equal_to_sec_11_1": true,
+   "in_sec_11_1": true,
+   "sha256_seen": [
+    "2cbe0ab0a70e8f497941e1fd52af8ce254a655c025f37aed1f27bdc860abbea1"
+   ]
+  },
+  "faceBench/facebench/correspondences/identity.py": {
+   "equal_to_frozen_code": true,
+   "equal_to_sec_11_1": true,
+   "in_sec_11_1": true,
+   "sha256_seen": [
+    "67187265334856b131a31b1555836880fef4cf56cb3dcfc0bf0970901433591c"
+   ]
+  },
+  "faceBench/facebench/distances/landmarks.py": {
+   "equal_to_frozen_code": true,
+   "equal_to_sec_11_1": true,
+   "in_sec_11_1": true,
+   "sha256_seen": [
+    "d3333cb9002940d7e6377302746a71554539371fb9713b3803031c9c897e344a"
+   ]
+  },
+  "faceBench/facebench/distances/p2p.py": {
+   "equal_to_frozen_code": true,
+   "equal_to_sec_11_1": true,
+   "in_sec_11_1": true,
+   "sha256_seen": [
+    "d8717476b9658d39ffd87a7b905701b754196c490a2b2de8696927517d7753da"
+   ]
+  },
+  "faceBench/facebench/distances/p2tri.py": {
+   "equal_to_frozen_code": true,
+   "equal_to_sec_11_1": true,
+   "in_sec_11_1": true,
+   "sha256_seen": [
+    "9ee6da144e1b9914c6aae39410720c87c3dce2d5a448ebc62d998fec57ccb9b2"
+   ]
+  },
+  "faceBench/facebench/mesh_croppers/point_based_cropper.py": {
+   "equal_to_frozen_code": true,
+   "equal_to_sec_11_1": true,
+   "in_sec_11_1": true,
+   "sha256_seen": [
+    "c0d2cfeb768e5116c7d8ac1a85adc5a2eaeb47788d5844d3de3d725305e584d0"
+   ]
+  },
+  "faceBench/facebench/nonrigid_aligners/landmark_elastic.py": {
+   "equal_to_frozen_code": true,
+   "equal_to_sec_11_1": true,
+   "in_sec_11_1": true,
+   "sha256_seen": [
+    "e38207afbbba21ae9676381eccf58eaa7d3cfc46f2cd93a258ce716340a704bc"
+   ]
+  },
+  "faceBench/facebench/nonrigid_aligners/nonrigid_icp.py": {
+   "equal_to_frozen_code": true,
+   "equal_to_sec_11_1": true,
+   "in_sec_11_1": true,
+   "sha256_seen": [
+    "1ee2d391a9da17970dde2d48373ebdd2d63c61454db2379ff6e33ea463351682"
+   ]
+  },
+  "faceBench/facebench/rigid_aligners/icp.py": {
+   "equal_to_frozen_code": true,
+   "equal_to_sec_11_1": true,
+   "in_sec_11_1": true,
+   "sha256_seen": [
+    "1b0a429633d496a11d444a45bb243ac9e6c077d37f35694c19d37ad9bc242454"
+   ]
+  },
+  "faceBench/facebench/rigid_aligners/landmark_based.py": {
+   "equal_to_frozen_code": true,
+   "equal_to_sec_11_1": true,
+   "in_sec_11_1": true,
+   "sha256_seen": [
+    "fd2a9141415489cfcd58e7cbd7dc5a7cfc129e8905324a3e482914574f81ae25"
+   ]
+  },
+  "faceBench/facebench/utils/pipeline.py": {
+   "equal_to_frozen_code": true,
+   "equal_to_sec_11_1": true,
+   "in_sec_11_1": true,
+   "sha256_seen": [
+    "985212baaed7763c51fcf261b16e95d565a26e9b2eeea8e802c024e1287b4bfb"
+   ]
+  },
+  "faceBench/facebench/utils/utils.py": {
+   "equal_to_frozen_code": true,
+   "equal_to_sec_11_1": true,
+   "in_sec_11_1": true,
+   "sha256_seen": [
+    "a981a9e871cd671a530abfda330888c9567535b1d3cd5f8b3c09d919b7b4c373"
+   ]
+  },
+  "faceBench/facebench/utils/warnings.py": {
+   "equal_to_frozen_code": true,
+   "equal_to_sec_11_1": true,
+   "in_sec_11_1": true,
+   "sha256_seen": [
+    "6deeb01f2c9d6de66fdfc5e84e6c73a78105bba0d2bf1a22fc3911279237edd5"
+   ]
+  },
+  "faceBench/facebench/visualization/correlation.py": {
+   "equal_to_frozen_code": true,
+   "equal_to_sec_11_1": true,
+   "in_sec_11_1": true,
+   "sha256_seen": [
+    "e8c24f75ef28418e6a1183f51962eda4f964b8b4632f8c5202c6610de04f4544"
+   ]
+  },
+  "faceBench/facebench/visualization/heatmap_plain.py": {
+   "equal_to_frozen_code": true,
+   "equal_to_sec_11_1": true,
+   "in_sec_11_1": true,
+   "sha256_seen": [
+    "9101f316176f9a42125162a5c988941f2cc9558e902f9f9695ae2e8829a39acc"
+   ]
+  },
+  "faceBench/facebench/visualization/results_table.py": {
+   "equal_to_frozen_code": true,
+   "equal_to_sec_11_1": true,
+   "in_sec_11_1": true,
+   "sha256_seen": [
+    "79a253b07e7688356c947c670dce8e21aa94074fc30ec8dc9ac1c2809fb59a0e"
+   ]
+  },
+  "faceBench/facebench/visualization/space_heatmap.py": {
+   "equal_to_frozen_code": true,
+   "equal_to_sec_11_1": true,
+   "in_sec_11_1": true,
+   "sha256_seen": [
+    "f1c10d95d3d3cb33aad8ebb5d96e8f751d27c2295e9b7729645436ad3b5cc398"
+   ]
+  },
+  "faceBench/latentVSpipeline/mesh_npz_utils.py": {
+   "equal_to_frozen_code": true,
+   "equal_to_sec_11_1": true,
+   "in_sec_11_1": true,
+   "sha256_seen": [
+    "abaf9cba9a129d4d4526e98c5a4b7b67dfe4479a73dd079bf07826e9cd4063d8"
+   ]
+  },
+  "faceBench/latentVSpipeline/run_facebench_remesh.py": {
+   "equal_to_frozen_code": true,
+   "equal_to_sec_11_1": true,
+   "in_sec_11_1": true,
+   "sha256_seen": [
+    "c9bca1ae48703b12892064167e0103817b98edf4752bb934b46175626848eaca"
+   ]
+  },
+  "face_embedding/gt_encdec/autoencoder/dataset_gtready.py": {
+   "equal_to_frozen_code": true,
+   "equal_to_sec_11_1": true,
+   "in_sec_11_1": true,
+   "sha256_seen": [
+    "fd271dcf8a649f5a2c99c88bf9da50ebab443b8028d4ebb6c7ac258622480638"
+   ]
+  },
+  "face_embedding/gt_encdec/autoencoder/diffusion_autoencoder.py": {
+   "equal_to_frozen_code": true,
+   "equal_to_sec_11_1": true,
+   "in_sec_11_1": true,
+   "sha256_seen": [
+    "7dfb5dce2b75634b2b0a8c7eacfd2069b24de1d079757145f3d12269bb938ad4"
+   ]
+  },
+  "face_embedding/gt_encdec/autoencoder/latent_loss.py": {
+   "equal_to_frozen_code": true,
+   "equal_to_sec_11_1": true,
+   "in_sec_11_1": true,
+   "sha256_seen": [
+    "78568fd16956449fb0839b564b2d55ab82b934de24b8689f5d336fbeed67dc71"
+   ]
+  },
+  "face_embedding/gt_encdec/autoencoder/path_setup.py": {
+   "equal_to_frozen_code": true,
+   "equal_to_sec_11_1": true,
+   "in_sec_11_1": true,
+   "sha256_seen": [
+    "7c67b6b36edc3e5e3ee8d8e102a59b580e2b38d9f704aa5f397e783117677811"
+   ]
+  },
+  "face_embedding/gt_encdec/remeshing/intrinsic/intrinsic_utils.py": {
+   "equal_to_frozen_code": true,
+   "equal_to_sec_11_1": true,
+   "in_sec_11_1": true,
+   "sha256_seen": [
+    "c1b9254dbd84cc40dac6f141fceb62a7a56644b85bb79d0da7c34a014c630c34"
+   ]
+  },
+  "face_embedding/gt_encdec/remeshing/intrinsic/perturbated/compare_model_vs_chamfer_rankings.py": {
+   "equal_to_frozen_code": true,
+   "equal_to_sec_11_1": true,
+   "in_sec_11_1": true,
+   "sha256_seen": [
+    "51a87d6e78c3ea63eb69d35b3e547558b17d1bf87c3ec377df6bffc045a9fcc3"
+   ]
+  },
+  "face_embedding/gt_encdec/remeshing/intrinsic/perturbated/compare_model_vs_chamfer_topology_breakdown.py": {
+   "equal_to_frozen_code": true,
+   "equal_to_sec_11_1": true,
+   "in_sec_11_1": true,
+   "sha256_seen": [
+    "71047c56f613bd1257b60758f0f81f32ac40b4fabd297adc97394f3a8c8fab75"
+   ]
+  },
+  "face_embedding/gt_encdec/remeshing/intrinsic/robustness/__init__.py": {
+   "equal_to_frozen_code": true,
+   "equal_to_sec_11_1": true,
+   "in_sec_11_1": true,
+   "sha256_seen": [
+    "9c7ced11ac713b9a9642ae563e3ad74d4e697c82f241b7881e0fd055b393cad5"
+   ]
+  },
+  "face_embedding/gt_encdec/remeshing/intrinsic/robustness/data_utils.py": {
+   "equal_to_frozen_code": true,
+   "equal_to_sec_11_1": true,
+   "in_sec_11_1": true,
+   "sha256_seen": [
+    "02fb657182568536d834ee7fef2cea862aca38582debc00d5200a14063d56b61"
+   ]
+  },
+  "face_embedding/gt_encdec/remeshing/intrinsic/robustness/eval_utils.py": {
+   "equal_to_frozen_code": true,
+   "equal_to_sec_11_1": true,
+   "in_sec_11_1": true,
+   "sha256_seen": [
+    "a26133f7160934be1e8e2a65dfd9b255912632b2f9a107dd9983298e2eaeb4db"
+   ]
+  },
+  "face_embedding/gt_encdec/remeshing/intrinsic/robustness/model_helpers.py": {
+   "equal_to_frozen_code": true,
+   "equal_to_sec_11_1": true,
+   "in_sec_11_1": true,
+   "sha256_seen": [
+    "497e9c6796e27259c1921ab6ed018a2dba09a4f29bddfe9ed31100db31943c53"
+   ]
+  },
+  "face_embedding/gt_encdec/remeshing/intrinsic/robustness/noise.py": {
+   "equal_to_frozen_code": true,
+   "equal_to_sec_11_1": true,
+   "in_sec_11_1": true,
+   "sha256_seen": [
+    "7a788155cfd6de5855a7c65d8becec3d61b5eddc19d9872162e25e5d0b70e646"
+   ]
+  },
+  "face_embedding/gt_encdec/remeshing/intrinsic/robustness/paths.py": {
+   "equal_to_frozen_code": true,
+   "equal_to_sec_11_1": true,
+   "in_sec_11_1": true,
+   "sha256_seen": [
+    "a84e2757c2e91a60cea795e70fbebe445e78accc1c13c809067bf17b0d78da7a"
+   ]
+  },
+  "face_embedding/gt_encdec/remeshing/intrinsic/robustness/posthoc_runner.py": {
+   "equal_to_frozen_code": true,
+   "equal_to_sec_11_1": true,
+   "in_sec_11_1": true,
+   "sha256_seen": [
+    "31bb97966774610d79e5b829681bcc1f87aa098ae1f33a35d408a05c07a96c31"
+   ]
+  },
+  "face_embedding/gt_encdec/remeshing/intrinsic/robustness/train_runner.py": {
+   "equal_to_frozen_code": true,
+   "equal_to_sec_11_1": true,
+   "in_sec_11_1": true,
+   "sha256_seen": [
+    "7623c0b35a65279e99cfcad04a2e6ffd5969a789afaeb0bd4e00364e644de6a8"
+   ]
+  },
+  "v2_work/genflame/flame_model.py": {
+   "equal_to_frozen_code": true,
+   "equal_to_sec_11_1": true,
+   "in_sec_11_1": true,
+   "sha256_seen": [
+    "226e5d98a00884aa4f47ed930a76f6524d32c2b13dcaef96a1afdfe22de35486"
+   ]
+  },
+  "v2_work/genict/mesh_ops.py": {
+   "equal_to_frozen_code": true,
+   "equal_to_sec_11_1": true,
+   "in_sec_11_1": true,
+   "sha256_seen": [
+    "c5efce43e2c6c2993d946ad18606ee4ecdb590697f4315bbbb91e6881d02c572"
+   ]
+  },
+  "v2_work/phase0/measure_distances.py": {
+   "equal_to_frozen_code": true,
+   "equal_to_sec_11_1": true,
+   "in_sec_11_1": true,
+   "sha256_seen": [
+    "8f448fa335a15e32cd157034bb14232985d966053d8caced6c967167ee5c994f"
+   ]
+  },
+  "v2_work/phase0/perceptual_embed.py": {
+   "equal_to_frozen_code": true,
+   "equal_to_sec_11_1": true,
+   "in_sec_11_1": true,
+   "sha256_seen": [
+    "d91b048631b4c77a919e1471842b0d6dc5db77471e4b74f5f5211e592b36dd4e"
+   ]
+  },
+  "v2_work/phase0/render_mesh.py": {
+   "equal_to_frozen_code": true,
+   "equal_to_sec_11_1": true,
+   "in_sec_11_1": true,
+   "sha256_seen": [
+    "be1c643a67be190193d3453a610bba4375097aa86f7c68ebbc50202d34272fce"
+   ]
+  },
+  "v2_work/potential/areanorm_operators.py": {
+   "equal_to_frozen_code": true,
+   "equal_to_sec_11_1": true,
+   "in_sec_11_1": true,
+   "sha256_seen": [
+    "511d0a52758b91c4948cfbdb7c53ad68854b4e1cec5351f23c779ee15c96008f"
+   ]
+  },
+  "v2_work/potential/potential_operators.py": {
+   "equal_to_frozen_code": true,
+   "equal_to_sec_11_1": true,
+   "in_sec_11_1": true,
+   "sha256_seen": [
+    "caddf7bc244e3f6b2c28145017e8ed2f7e82e351e55372d62834400a92110c87"
+   ]
+  },
+  "v3_work/canonical_gt/cgt.py": {
+   "equal_to_frozen_code": true,
+   "equal_to_sec_11_1": true,
+   "in_sec_11_1": true,
+   "sha256_seen": [
+    "2739f59aaf7954055efcbb39df104c9c4f99ca89af898a63026a7aeec5d3b20e"
+   ]
+  },
+  "v3_work/canonical_gt/methods.py": {
+   "equal_to_frozen_code": true,
+   "equal_to_sec_11_1": true,
+   "in_sec_11_1": true,
+   "sha256_seen": [
+    "dd9fc773ed4ccd4bf1344995ebb12e3351bb3a38552f94cad7ce468692dd91ff"
+   ]
+  },
+  "v3_work/canonical_gt/train_fr_sr.py": {
+   "equal_to_frozen_code": true,
+   "equal_to_sec_11_1": true,
+   "in_sec_11_1": true,
+   "sha256_seen": [
+    "7b488063e3f07bedc3678ccf86f8d36d8d186a29cffb89cd084e4e476531c811"
+   ]
+  },
+  "v3_work/mm/__init__.py": {
+   "equal_to_frozen_code": true,
+   "equal_to_sec_11_1": true,
+   "in_sec_11_1": true,
+   "sha256_seen": [
+    "cd66ae62e1baeaa19a4efef44a93b4daa20301de673409562fc6edd5c05c5bd3"
+   ]
+  },
+  "v3_work/mm/loaders.py": {
+   "equal_to_frozen_code": true,
+   "equal_to_sec_11_1": true,
+   "in_sec_11_1": true,
+   "sha256_seen": [
+    "2c25c0b97573bb7bb9c7773a4652cb8f0c71d793ce89d66a37c4c599a3d330cd"
+   ]
+  },
+  "v3_work/mm/model.py": {
+   "equal_to_frozen_code": true,
+   "equal_to_sec_11_1": true,
+   "in_sec_11_1": true,
+   "sha256_seen": [
+    "b0bb23301914ae8d1c33126d76c801b868e4d7c831489a902175fc0e5cd0c157"
+   ]
+  },
+  "v3_work/stream/sources.py": {
+   "equal_to_frozen_code": true,
+   "equal_to_sec_11_1": true,
+   "in_sec_11_1": true,
+   "sha256_seen": [
+    "9fe85112f7ded28d64d12bfe773a67943b43d4b9288bccdf2fcd955ef809290c"
+   ]
+  },
+  "v3_work/trainer/area_v3.py": {
+   "equal_to_frozen_code": true,
+   "equal_to_sec_11_1": true,
+   "in_sec_11_1": true,
+   "sha256_seen": [
+    "8d50f9b98ba2013f6261a169c6e3e09d2fb399baec59380bb569b69421b9f63e"
+   ]
+  },
+  "v3_work/trainer/common.py": {
+   "equal_to_frozen_code": true,
+   "equal_to_sec_11_1": true,
+   "in_sec_11_1": true,
+   "sha256_seen": [
+    "03b9e5c5dc8a1b47eb883f86b812772314d3443f6f22cc6a5eee301b91ed3d42"
+   ]
+  },
+  "v3_work/trainer/data_v3.py": {
+   "equal_to_frozen_code": true,
+   "equal_to_sec_11_1": true,
+   "in_sec_11_1": true,
+   "sha256_seen": [
+    "2953a2fc34ee6299dd0b21b58ba95cd63be7535c74b174e96f939943707e7ca0"
+   ]
+  },
+  "v3_work/trainer/eval_v3.py": {
+   "equal_to_frozen_code": true,
+   "equal_to_sec_11_1": true,
+   "in_sec_11_1": true,
+   "sha256_seen": [
+    "cf9f9d240bc0105ac94b29209037f5a626c537ed462d0ce3a76a448ac04a6613"
+   ]
+  },
+  "v3_work/trainer/factorized_v3.py": {
+   "equal_to_frozen_code": true,
+   "equal_to_sec_11_1": true,
+   "in_sec_11_1": true,
+   "sha256_seen": [
+    "c072057606889d744e171264c6c722ba7f1fdf61bc633bc938987061201776cd"
+   ]
+  },
+  "v3_work/trainer/global_v3.py": {
+   "equal_to_frozen_code": true,
+   "equal_to_sec_11_1": true,
+   "in_sec_11_1": true,
+   "sha256_seen": [
+    "408ac38d549784469c463215c27ed6253534f2b09e402fbbc50873f7306edfdb"
+   ]
+  },
+  "v3_work/trainer/losses_v3.py": {
+   "equal_to_frozen_code": true,
+   "equal_to_sec_11_1": true,
+   "in_sec_11_1": true,
+   "sha256_seen": [
+    "6598e5e5098b9d1a24d1bb143e1fcaa2008e1b778b952ae60a0341470f14f387"
+   ]
+  },
+  "v3_work/trainer/model_v3.py": {
+   "equal_to_frozen_code": true,
+   "equal_to_sec_11_1": true,
+   "in_sec_11_1": true,
+   "sha256_seen": [
+    "468024b48f58a8df14612d1d3a6be0871e39135ad693cc2e9c3dd53c02e30248"
+   ]
+  },
+  "v3_work/trainer/tools/fact_paired.py": {
+   "equal_to_frozen_code": true,
+   "equal_to_sec_11_1": true,
+   "in_sec_11_1": true,
+   "sha256_seen": [
+    "cb37bf32916237077069157d8c3ac79c2838b6a85fcbebdb639b8419b2fe709a"
+   ]
+  },
+  "v3_work/unified_gt/domains.py": {
+   "equal_to_frozen_code": true,
+   "equal_to_sec_11_1": true,
+   "in_sec_11_1": true,
+   "sha256_seen": [
+    "1447b777f48d6df428ddc031336628e7a377fe40399c571325ebb7d8b54b7383"
+   ]
+  },
+  "v3_work/unified_gt/eval_methods.py": {
+   "equal_to_frozen_code": true,
+   "equal_to_sec_11_1": true,
+   "in_sec_11_1": true,
+   "sha256_seen": [
+    "9d27233ec18a0dca758429105d4092d6d543e0f3d6c7579420a9c1272214432e"
+   ]
+  },
+  "v3_work/unified_gt/shapes.py": {
+   "equal_to_frozen_code": true,
+   "equal_to_sec_11_1": true,
+   "in_sec_11_1": true,
+   "sha256_seen": [
+    "3db8dca67eab92510c5a197a9db0a938b6d955effc56df87f5a4c44e11f63aa4"
+   ]
+  },
+  "v3_work/unified_gt/train_gt.py": {
+   "equal_to_frozen_code": true,
+   "equal_to_sec_11_1": true,
+   "in_sec_11_1": true,
+   "sha256_seen": [
+    "c8290adcc639fdf5596f1476f1ce30c65576b807b86906c65b78a2db0d153850"
+   ]
+  },
+  "v3_work/unified_gt/ugt.py": {
+   "equal_to_frozen_code": true,
+   "equal_to_sec_11_1": true,
+   "in_sec_11_1": true,
+   "sha256_seen": [
+    "2cfbad40a815c8fc81ce4b46b4a13686d0e7f0024e1a86fe335431f946bbb340"
+   ]
+  }
+ },
+ "records": 230
+}

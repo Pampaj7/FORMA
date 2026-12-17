@@ -1,0 +1,36 @@
+% Omitted from the paper: table supp:tab:xtemplate_strict of an earlier version of the supplementary (App. "Cross-template
+% comparison"), kept as written there. Sources: experiments/runs/evidence/cross_template/*.csv,
+% experiments/runs/evidence/posthoc/xdisc_dgcnn/ and experiments/runs/evidence/posthoc/gapfill/xtemplate/ (README.md).
+\begin{table}[tp]
+  \centering
+  \scriptsize
+  \caption{\textbf{Stricter comparison sets within the common facial region}. $\Delta$: cross-template minus same-template Spearman correlation with FR, with paired 95\% interval. S1: both sides transferred, no native meshes. S3: only connectivities unseen by all four encoders, identical pairs for every model. Darker red: larger change, on the scale of Tab.~\ref{tab:xdisc}; no shading when the interval includes zero.}
+  \label{supp:tab:xtemplate_strict}
+  \setlength{\tabcolsep}{1.5pt}
+\begin{adjustbox}{max width=\linewidth}
+\begin{tabular}{@{}lcc@{}}
+\toprule
+Distance & S1: both transferred & S3: unseen by all \\
+\midrule
+\multicolumn{3}{@{}l}{\textit{HIFI3D}} \\
+\ours{FORMA-Compact}, s1 & \cellcolor{accentred!3}\pd{-0.020}{-0.025}{-0.016} & \cellcolor{accentred!6}\pd{-0.041}{-0.050}{-0.034} \\  %
+\ours{FORMA-Compact}, s2 & \cellcolor{accentred!3}\pd{-0.021}{-0.026}{-0.016} & \cellcolor{accentred!6}\pd{-0.037}{-0.046}{-0.030} \\  %
+\ours{FORMA-Full}$^{\mathrm{in}}$ & \cellcolor{accentred!3}\pd{-0.020}{-0.028}{-0.015} & \cellcolor{accentred!3}\pd{-0.019}{-0.028}{-0.013} \\  %
+\ours{FORMA-Open} & \cellcolor{accentred!6}\pd{-0.038}{-0.048}{-0.030} & \cellcolor{accentred!8}\pd{-0.051}{-0.063}{-0.040} \\  %
+\ours{FORMA-DGCNN}$^{\mathrm{ind}}$ & \pd{-0.013}{-0.016}{-0.010} & \cellcolor{accentred!4}\pd{-0.028}{-0.034}{-0.023} \\
+\ours{FORMA-DGCNN-Open}$^\ast$ & \pd{-0.007}{-0.010}{-0.005} & \pd{-0.014}{-0.019}{-0.009} \\
+\ours{FORMA-DGCNN-Open} & \pd{-0.009}{-0.013}{-0.007} & \pd{-0.014}{-0.019}{-0.009} \\
+\midrule
+\multicolumn{3}{@{}l}{\textit{FaceScape}} \\
+\ours{FORMA-Compact}, s1 & \cellcolor{accentred!7}\pd{-0.043}{-0.054}{-0.033} & \cellcolor{accentred!7}\pd{-0.045}{-0.054}{-0.037} \\  %
+\ours{FORMA-Compact}, s2 & \cellcolor{accentred!6}\pd{-0.039}{-0.050}{-0.030} & \cellcolor{accentred!7}\pd{-0.047}{-0.057}{-0.039} \\  %
+\ours{FORMA-Full}$^{\mathrm{in}}$ & \cellcolor{accentred!17}\pd{-0.109}{-0.131}{-0.089} & \cellcolor{accentred!15}\pd{-0.096}{-0.117}{-0.078} \\  %
+\ours{FORMA-Open} & \cellcolor{accentred!20}\pd{-0.127}{-0.150}{-0.106} & \cellcolor{accentred!25}\pd{-0.159}{-0.184}{-0.138} \\  %
+\ours{FORMA-DGCNN}$^{\mathrm{ind}}$ & \cellcolor{accentred!4}\pd{-0.023}{-0.032}{-0.017} & \cellcolor{accentred!6}\pd{-0.037}{-0.047}{-0.029} \\
+\ours{FORMA-DGCNN-Open}$^\ast$ & \cellcolor{accentred!3}\pd{-0.017}{-0.024}{-0.011} & \cellcolor{accentred!3}\pd{-0.022}{-0.030}{-0.015} \\
+\ours{FORMA-DGCNN-Open} & \cellcolor{accentred!3}\pd{-0.019}{-0.026}{-0.013} & \cellcolor{accentred!3}\pd{-0.022}{-0.030}{-0.015} \\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+  \par\smallskip{\footnotesize\raggedright $^{\mathrm{in}}$In-domain: generators of all three sources seen in training. Seed 2 S1 lower bound $-0.0505$ before rounding. $^{\mathrm{ind}}$FORMA-DGCNN: Compact recipe with a DGCNN encoder, mean of three seeds with the interval of the mean. FORMA-DGCNN-Open: seed 1 ($^\ast$: S1 on the pairs of FORMA-Compact s1); seed 2 gives S1 $-$0.009 ($^\ast$) / $-$0.013 and $-$0.021 ($^\ast$) / $-$0.021, and S3 $-$0.023 and $-$0.026, on HIFI3D and FaceScape.\par}
+\end{table}

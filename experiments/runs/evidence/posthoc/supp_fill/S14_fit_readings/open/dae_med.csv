@@ -1,0 +1,41 @@
+dominio,seme,n_soggetti,nostro,colonna_nostro,fit,colonna_fit,regione,lettura,stat,delta,lo,hi,p_le0,n_righe,n_seeds
+ava256,20261011,200,FORMA-Compact s1,factorized_s1234|form_cal,GNM Head fit,gnm|modello|fr,model region,fr,dae_med,-0.7841495784779919,-0.9146040889948438,-0.6660700674666808,1.0,398000,
+ava256,20261011,200,FORMA-Compact s1,factorized_s1234|form_cal,GNM Head fit,gnm|modello|comp,model region,comp,dae_med,-0.00014725902272338942,-0.088672039247587,0.09646231904014405,0.492,398000,
+ava256,20261011,200,FORMA-Compact s1,factorized_s1234|form_cal,GNM Head fit,gnm|canonica|fr,canonical region,fr,dae_med,-0.9055834451196358,-1.0320631725331588,-0.785078913333936,1.0,398000,
+ava256,20261011,200,FORMA-Compact s1,factorized_s1234|form_cal,GNM Head fit,gnm|canonica|comp,canonical region,comp,dae_med,-0.020722893577591606,-0.09762295314718487,0.0668269958175018,0.696,398000,
+ava256,20261011,200,FORMA-Compact s1,factorized_s1234|form_cal,FLAME 2023 fit,flame2023|modello|fr,model region,fr,dae_med,-0.9780729617250357,-1.1041479532420706,-0.8512400432620006,1.0,398000,
+ava256,20261011,200,FORMA-Compact s1,factorized_s1234|form_cal,FLAME 2023 fit,flame2023|modello|comp,model region,comp,dae_med,0.008265667612993965,-0.07807671145394032,0.0954104207916418,0.393,398000,
+ava256,20261011,200,FORMA-Compact s1,factorized_s1234|form_cal,FLAME 2023 fit,flame2023|canonica|fr,canonical region,fr,dae_med,-1.0029439447579365,-1.1426887359023716,-0.875519185202609,1.0,398000,
+ava256,20261011,200,FORMA-Compact s1,factorized_s1234|form_cal,FLAME 2023 fit,flame2023|canonica|comp,canonical region,comp,dae_med,-0.06924080390087539,-0.1491818575246664,0.018459046130328425,0.951,398000,
+ava256,20261011,200,FORMA-Full,massive_main|form_cal,GNM Head fit,gnm|modello|fr,model region,fr,dae_med,-1.004055739078792,-1.1097012569962594,-0.8999739864986346,1.0,398000,
+ava256,20261011,200,FORMA-Full,massive_main|form_cal,GNM Head fit,gnm|modello|comp,model region,comp,dae_med,-0.17117799492302055,-0.26485945336726724,-0.08929491260979039,1.0,398000,
+ava256,20261011,200,FORMA-Full,massive_main|form_cal,GNM Head fit,gnm|canonica|fr,canonical region,fr,dae_med,-1.1291850450646486,-1.2378090253894047,-1.0173632637607364,1.0,398000,
+ava256,20261011,200,FORMA-Full,massive_main|form_cal,GNM Head fit,gnm|canonica|comp,canonical region,comp,dae_med,-0.1988101525751036,-0.2675947378876464,-0.13133621162735937,1.0,398000,
+ava256,20261011,200,FORMA-Full,massive_main|form_cal,FLAME 2023 fit,flame2023|modello|fr,model region,fr,dae_med,-1.2128984319571492,-1.331882925961124,-1.0980618963342912,1.0,398000,
+ava256,20261011,200,FORMA-Full,massive_main|form_cal,FLAME 2023 fit,flame2023|modello|comp,model region,comp,dae_med,-0.18078764971360073,-0.25311238078175774,-0.11466026674231723,1.0,398000,
+ava256,20261011,200,FORMA-Full,massive_main|form_cal,FLAME 2023 fit,flame2023|canonica|fr,canonical region,fr,dae_med,-1.2388144083717512,-1.3606223705725329,-1.1175814556590224,1.0,398000,
+ava256,20261011,200,FORMA-Full,massive_main|form_cal,FLAME 2023 fit,flame2023|canonica|comp,canonical region,comp,dae_med,-0.2595372760022707,-0.3336727066550581,-0.18717033328405558,1.0,398000,
+ava256,20261011,200,FORMA-Open,massive_open|form_cal,GNM Head fit,gnm|modello|fr,model region,fr,dae_med,-0.9928140190397587,-1.116729140246838,-0.8836204165912923,1.0,398000,
+ava256,20261011,200,FORMA-Open,massive_open|form_cal,GNM Head fit,gnm|modello|comp,model region,comp,dae_med,-0.20017276117404492,-0.28905635655933215,-0.11514258145362619,1.0,398000,
+ava256,20261011,200,FORMA-Open,massive_open|form_cal,GNM Head fit,gnm|canonica|fr,canonical region,fr,dae_med,-1.1210025293093273,-1.2481931603647969,-1.0034043610048224,1.0,398000,
+ava256,20261011,200,FORMA-Open,massive_open|form_cal,GNM Head fit,gnm|canonica|comp,canonical region,comp,dae_med,-0.20488788787996093,-0.28882297666728984,-0.12303979641267546,1.0,398000,
+ava256,20261011,200,FORMA-Open,massive_open|form_cal,FLAME 2023 fit,flame2023|modello|fr,model region,fr,dae_med,-1.1919700366383532,-1.31965578326717,-1.0656138739834309,1.0,398000,
+ava256,20261011,200,FORMA-Open,massive_open|form_cal,FLAME 2023 fit,flame2023|modello|comp,model region,comp,dae_med,-0.18951270770088602,-0.2751131537346482,-0.10604586684144793,1.0,398000,
+ava256,20261011,200,FORMA-Open,massive_open|form_cal,FLAME 2023 fit,flame2023|canonica|fr,canonical region,fr,dae_med,-1.220184256058694,-1.3512767060263138,-1.0861495645173374,1.0,398000,
+ava256,20261011,200,FORMA-Open,massive_open|form_cal,FLAME 2023 fit,flame2023|canonica|comp,canonical region,comp,dae_med,-0.25860590043554765,-0.34707730176167273,-0.17097728587116484,1.0,398000,
+ava256,20261011,200,FORMA-DGCNN-Open s1,dgcnnopen_s1234|form_cal,GNM Head fit,gnm|modello|fr,model region,fr,dae_med,-0.7900064261495996,-0.8893922077800943,-0.695455654282039,1.0,398000,
+ava256,20261011,200,FORMA-DGCNN-Open s1,dgcnnopen_s1234|form_cal,GNM Head fit,gnm|modello|comp,model region,comp,dae_med,0.010988677029756033,-0.10031932623570396,0.1117159578189162,0.431,398000,
+ava256,20261011,200,FORMA-DGCNN-Open s1,dgcnnopen_s1234|form_cal,GNM Head fit,gnm|canonica|fr,canonical region,fr,dae_med,-0.90301441692836,-1.0134158507740123,-0.7961254483463002,1.0,398000,
+ava256,20261011,200,FORMA-DGCNN-Open s1,dgcnnopen_s1234|form_cal,GNM Head fit,gnm|canonica|comp,canonical region,comp,dae_med,-0.016072162656118216,-0.09665450928678074,0.06208039355840635,0.662,398000,
+ava256,20261011,200,FORMA-DGCNN-Open s1,dgcnnopen_s1234|form_cal,FLAME 2023 fit,flame2023|modello|fr,model region,fr,dae_med,-0.9718923508241843,-1.0823416010542541,-0.8699571575531326,1.0,398000,
+ava256,20261011,200,FORMA-DGCNN-Open s1,dgcnnopen_s1234|form_cal,FLAME 2023 fit,flame2023|modello|comp,model region,comp,dae_med,0.003376172458430915,-0.07923082203361757,0.08070058168269653,0.473,398000,
+ava256,20261011,200,FORMA-DGCNN-Open s1,dgcnnopen_s1234|form_cal,FLAME 2023 fit,flame2023|canonica|fr,canonical region,fr,dae_med,-0.9951140304477746,-1.115103823301869,-0.8879248900924934,1.0,398000,
+ava256,20261011,200,FORMA-DGCNN-Open s1,dgcnnopen_s1234|form_cal,FLAME 2023 fit,flame2023|canonica|comp,canonical region,comp,dae_med,-0.0703478306674965,-0.1541314513492897,0.009317976996411086,0.955,398000,
+ava256,20261011,200,FORMA-DGCNN-Open mean,dgcnnopen_media2|form_cal,GNM Head fit,gnm|modello|fr,model region,fr,dae_med,-0.7900064261495996,-0.8893922077800943,-0.695455654282039,1.0,398000,1.0
+ava256,20261011,200,FORMA-DGCNN-Open mean,dgcnnopen_media2|form_cal,GNM Head fit,gnm|modello|comp,model region,comp,dae_med,0.010988677029756033,-0.10031932623570396,0.1117159578189162,0.431,398000,1.0
+ava256,20261011,200,FORMA-DGCNN-Open mean,dgcnnopen_media2|form_cal,GNM Head fit,gnm|canonica|fr,canonical region,fr,dae_med,-0.90301441692836,-1.0134158507740123,-0.7961254483463002,1.0,398000,1.0
+ava256,20261011,200,FORMA-DGCNN-Open mean,dgcnnopen_media2|form_cal,GNM Head fit,gnm|canonica|comp,canonical region,comp,dae_med,-0.016072162656118216,-0.09665450928678074,0.06208039355840635,0.662,398000,1.0
+ava256,20261011,200,FORMA-DGCNN-Open mean,dgcnnopen_media2|form_cal,FLAME 2023 fit,flame2023|modello|fr,model region,fr,dae_med,-0.9718923508241843,-1.0823416010542541,-0.8699571575531326,1.0,398000,1.0
+ava256,20261011,200,FORMA-DGCNN-Open mean,dgcnnopen_media2|form_cal,FLAME 2023 fit,flame2023|modello|comp,model region,comp,dae_med,0.003376172458430915,-0.07923082203361757,0.08070058168269653,0.473,398000,1.0
+ava256,20261011,200,FORMA-DGCNN-Open mean,dgcnnopen_media2|form_cal,FLAME 2023 fit,flame2023|canonica|fr,canonical region,fr,dae_med,-0.9951140304477746,-1.115103823301869,-0.8879248900924934,1.0,398000,1.0
+ava256,20261011,200,FORMA-DGCNN-Open mean,dgcnnopen_media2|form_cal,FLAME 2023 fit,flame2023|canonica|comp,canonical region,comp,dae_med,-0.0703478306674965,-0.1541314513492897,0.009317976996411086,0.955,398000,1.0

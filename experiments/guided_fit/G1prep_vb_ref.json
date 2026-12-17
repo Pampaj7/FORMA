@@ -1,0 +1,54 @@
+{
+ "braccio": "b_kappa",
+ "lam": 1.0,
+ "lotto": "pilot",
+ "steps": 800,
+ "schedule": "const",
+ "calcolo": {
+  "secondi": 9.775161743164062e-06
+ },
+ "metrics": {
+  "rho_fr": 0.7380714351550924,
+  "rho_fr_comp": 0.762962033898048,
+  "rho_sr": 0.5746847305544805,
+  "mdae_mm": 1.356216215411737,
+  "bias_mm": -1.2958636783645041,
+  "mdae_comp_mm": 0.7213538379614581,
+  "r_shape": 0.554822575803515,
+  "slope_shape": 0.546733686288411,
+  "r_size": 0.987443213518785,
+  "slope_size": 0.9873325992092714,
+  "err_id_median_mm": 2.9017120331403463,
+  "n_id": 40,
+  "n_pairs": 780,
+  "rho_fr_in": 0.7373587955373921,
+  "mdae_in_mm": 1.359422180811317,
+  "err_id_median_in_mm": 2.9166909257079348,
+  "n_points": 1373,
+  "estrapolazione": {
+   "quota_insieme": 0.0,
+   "quota_mediana_identita": 0.0,
+   "frac_identita_oltre_soglia": 0.0,
+   "quota_area": 0.04187799231883846,
+   "soglia": 0.084,
+   "flag": false
+  },
+  "dz_rel_da_vb_mediana": 0.0
+ },
+ "stamp": {
+  "data": "2026-10-30 18:03",
+  "commit": "<commit>",
+  "pulito": true,
+  "sha256": {
+   "gf_common.py": "e3dd61c7e17571e61b9e5491b3d0567d2f996fe366330afb8c5159f3ae090ccd",
+   "gf_embed.sbatch": "912f2b065d33cab74c099bfb89fb077b2027ad836969a647afdece16dd60ef3a",
+   "gf_g0.py": "131456930401c761e10553a066e9082493f65f0b2e949ab31a00c9b4f3fd4a38",
+   "gf_g0.sbatch": "4f869977644118762eececab79b7020189935a65a883cd50fb271db63180f774",
+   "gf_g1.py": "dcf8f841513168e3f73c45dd0103f01228b7ad462b73752c8f37a46111dd40e0",
+   "gf_g1.sbatch": "ad3089e36f92209a97304835f6cf347f6787716400ef10a7d11b8e9749903be4",
+   "gf_opt.py": "c904bfa1e3a8777f41e0453056bd88f447cf7980b8cdb559ba3cbde8fb25a69f",
+   "gf_vb.py": "231c2e5978e32b6361369a26743fbc7c529cdaa2ce67783592992f715d670032",
+   "gf_vb.sbatch": "462a62af97604ffbb82e2c4697feab00a2b6ae4f51e8721f038b3518d611b839"
+  }
+ }
+}

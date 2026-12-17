@@ -1,0 +1,9 @@
+metodo,insieme,N,coppie,a_muro_s,protocol,job,host,proiezione_scala_ext_s,scarto_pct
+forma_dgcnn,synthetic GNM/ICT,10000,49995000,74.9984217621386,"1 process, 1 V100, meshes in sequence, serial CPU phases; startup included",<job>,<host>,,
+forma_dn_gpu_bk32,synthetic GNM/ICT,10000,49995000,2497.2559289759956,"1 process, 1 V100, meshes in sequence, serial CPU phases; startup included",<job>,<host>,,
+icp_rigid_chamfer,synthetic GNM/ICT,50,1225,4.638258966850117,"16 processes on distinct physical cores, meshes + pairs (imports excluded)",<job>,<host>,5.096517691633679,-8.991604709541745
+icp_rigid_chamfer,synthetic GNM/ICT,100,4950,18.67015702300705,"16 processes on distinct physical cores, meshes + pairs (imports excluded)",<job>,<host>,20.554093746948627,-9.165749398322454
+icp_rigid_chamfer,synthetic GNM/ICT,150,11175,41.73903000005521,"16 processes on distinct physical cores, meshes + pairs (imports excluded)",<job>,<host>,46.37272816594485,-9.992291480690863
+icp_rigid_chamfer,HIFI3D (cost_comparison sample),50,1225,7.443832386052236,"16 processes on distinct physical cores, meshes + pairs (imports excluded)",<job>,<host>,5.096517691633679,46.05722645232553
+icp_rigid_chamfer,HIFI3D (cost_comparison sample),100,4950,21.23886978882365,"16 processes on distinct physical cores, meshes + pairs (imports excluded)",<job>,<host>,20.554093746948627,3.3315798317631096
+icp_rigid_chamfer,HIFI3D (cost_comparison sample),150,11175,45.16284233308397,"16 processes on distinct physical cores, meshes + pairs (imports excluded)",<job>,<host>,46.37272816594485,-2.609046050798003

@@ -1,0 +1,388 @@
+{
+ "label": "POST HOC, DESCRIPTIVE",
+ "esito": "OK",
+ "falliti": [],
+ "definizioni": "supp:tab:fit_ladder: the step \"d_F, c = 1 -> d_F, calibrated c\" also for FORMA-Open, FORMA-Full (in-domain on the\nvalidation domains) and FORMA-DGCNN-Open (s1234, seed 1 of the paper), Spearman with FR (POST HOC, descriptive; requested\non 19/11/2026). No new experiment: embeddings and c already saved, constants unchanged.\n\n    v3_work/unified_gt/run.sh experiments/runs/evidence/posthoc/supp_fill/fit_ladder/fl_fill.py run --workers 32   (fl_fill.sbatch; READS THE development GT)\n    v3_work/unified_gt/run.sh experiments/runs/evidence/posthoc/supp_fill/fit_ladder/fl_fill.py tex                (rows.tex, design notes (not included))\n\nHIFI3D, FaceScape, FaceVerse: ``ma.load`` (``cd_eval.view_data``: nocrop rows of the common mask, seeds and 1,000 replicates\nper subject of the matrix; Full and Open as ``me_matrix``, FaceVerse without flip) with DGCNN-Open registered as in\n``dg_ma.py --set open --seeds 1234`` (``dg_ma.register_open``: dev embeddings of the run, c of ``calib_e230.json``). Spearman\nwith FR (``fm.replicas``, nocrop set) of the columns ``form`` (c = 1) and ``form_cal`` of Compact s1, Full, Open and\nDGCNN-Open s1234. Gate: every cell except DGCNN-Open c = 1 against its source (Compact: ``full_matrix``; Full and Open:\n``massive_eval/matrix``, FaceVerse ``matrix_fv_noflip``; DGCNN-Open c cal.: ``dgcnn_open/mm/s1234/spearman_dev.csv``),\npoint and CI, deviation <= 1e-12; otherwise stop without writing.\nAva-256: the cells already exist (``ava256_conf/desc``, ``massive_eval/ava256/desc``, ``dgcnn_open/ava/s1234``, confirmatory\nreading) and are read from there; in ``tex`` check against the recomputation of ``S6_compmech/cm_forma.py`` (same rows and\nreplicates, <= 1e-9).\n``tex``: the two existing rows of FORMA-Compact regenerated = paper (colors removed); new cells = supp:tab:full_fr at 3\ndecimals where they exist (all except DGCNN-Open c = 1 on the three development domains). Outputs here: ``results.json``,\n``rows.tex``, ``design notes (not included)``.\n",
+ "ctrl": {
+  "stamp": {
+   "data": "2026-11-19",
+   "commit": "<commit>"
+  },
+  "c": {
+   "factorized_s1234": 0.4052667604991996,
+   "massive_open": 0.2685675847166179,
+   "massive_main": 0.4258494827801095,
+   "dgcnnopen_s1234": 0.31014362273537033
+  },
+  "c_dgcnn_open": 0.31014362273537033,
+  "secondi": 375.7321455478668
+ },
+ "celle": {
+  "hifi3d|factorized_s1234|form": {
+   "rho": 0.6423440057123969,
+   "ic_lo": 0.5702603933372002,
+   "ic_hi": 0.7059013663754163,
+   "n_righe": 98224,
+   "n_soggetti": 100,
+   "seme": 990708,
+   "fonte": [
+    0.6423440057123969,
+    0.5702603933372002,
+    0.7059013663754163
+   ],
+   "scarto": 0.0
+  },
+  "hifi3d|factorized_s1234|form_cal": {
+   "rho": 0.7485436246975689,
+   "ic_lo": 0.67298135412304,
+   "ic_hi": 0.8061102491647224,
+   "n_righe": 98224,
+   "n_soggetti": 100,
+   "seme": 990708,
+   "fonte": [
+    0.7485436246975689,
+    0.67298135412304,
+    0.8061102491647224
+   ],
+   "scarto": 0.0
+  },
+  "hifi3d|massive_open|form": {
+   "rho": 0.5458726151030827,
+   "ic_lo": 0.4587031213311197,
+   "ic_hi": 0.6257199900788654,
+   "n_righe": 98224,
+   "n_soggetti": 100,
+   "seme": 990708,
+   "fonte": [
+    0.5458726151030827,
+    0.4587031213311197,
+    0.6257199900788654
+   ],
+   "scarto": 0.0
+  },
+  "hifi3d|massive_open|form_cal": {
+   "rho": 0.7591434647803318,
+   "ic_lo": 0.6764652191674774,
+   "ic_hi": 0.8222609541355128,
+   "n_righe": 98224,
+   "n_soggetti": 100,
+   "seme": 990708,
+   "fonte": [
+    0.7591434647803318,
+    0.6764652191674774,
+    0.8222609541355128
+   ],
+   "scarto": 0.0
+  },
+  "hifi3d|massive_main|form": {
+   "rho": 0.8271740271425119,
+   "ic_lo": 0.7882743772318995,
+   "ic_hi": 0.862251969556207,
+   "n_righe": 98224,
+   "n_soggetti": 100,
+   "seme": 990708,
+   "fonte": [
+    0.8271740271425119,
+    0.7882743772318995,
+    0.862251969556207
+   ],
+   "scarto": 0.0
+  },
+  "hifi3d|massive_main|form_cal": {
+   "rho": 0.9017743823823509,
+   "ic_lo": 0.8639749564825234,
+   "ic_hi": 0.9308372215925254,
+   "n_righe": 98224,
+   "n_soggetti": 100,
+   "seme": 990708,
+   "fonte": [
+    0.9017743823823507,
+    0.8639749564825234,
+    0.9308372215925254
+   ],
+   "scarto": 1.1102230246251565e-16
+  },
+  "hifi3d|dgcnnopen_s1234|form": {
+   "rho": 0.5891315663400938,
+   "ic_lo": 0.5214884405838484,
+   "ic_hi": 0.6527485534758372,
+   "n_righe": 98224,
+   "n_soggetti": 100,
+   "seme": 990708
+  },
+  "hifi3d|dgcnnopen_s1234|form_cal": {
+   "rho": 0.8055188938984899,
+   "ic_lo": 0.7393876466008529,
+   "ic_hi": 0.8554052218567316,
+   "n_righe": 98224,
+   "n_soggetti": 100,
+   "seme": 990708,
+   "fonte": [
+    0.8055188938984899,
+    0.7393876466008529,
+    0.8554052218567316
+   ],
+   "scarto": 0.0
+  },
+  "facescape|factorized_s1234|form": {
+   "rho": 0.687448773613815,
+   "ic_lo": 0.6116635927522761,
+   "ic_hi": 0.7582300095561957,
+   "n_righe": 88724,
+   "n_soggetti": 100,
+   "seme": 796786,
+   "fonte": [
+    0.687448773613815,
+    0.6116635927522761,
+    0.7582300095561957
+   ],
+   "scarto": 0.0
+  },
+  "facescape|factorized_s1234|form_cal": {
+   "rho": 0.6606634892118366,
+   "ic_lo": 0.5863205638598726,
+   "ic_hi": 0.7271404245672117,
+   "n_righe": 88724,
+   "n_soggetti": 100,
+   "seme": 796786,
+   "fonte": [
+    0.6606634892118366,
+    0.5863205638598726,
+    0.7271404245672117
+   ],
+   "scarto": 0.0
+  },
+  "facescape|massive_open|form": {
+   "rho": 0.6625526785063621,
+   "ic_lo": 0.5972665319321022,
+   "ic_hi": 0.7206163948738904,
+   "n_righe": 88724,
+   "n_soggetti": 100,
+   "seme": 796786,
+   "fonte": [
+    0.6625526785063621,
+    0.5972665319321022,
+    0.7206163948738904
+   ],
+   "scarto": 0.0
+  },
+  "facescape|massive_open|form_cal": {
+   "rho": 0.6745947788165328,
+   "ic_lo": 0.6134777492314656,
+   "ic_hi": 0.7246736123624655,
+   "n_righe": 88724,
+   "n_soggetti": 100,
+   "seme": 796786,
+   "fonte": [
+    0.6745947788165328,
+    0.6134777492314656,
+    0.7246736123624655
+   ],
+   "scarto": 0.0
+  },
+  "facescape|massive_main|form": {
+   "rho": 0.8435889896438862,
+   "ic_lo": 0.8033477224764642,
+   "ic_hi": 0.8794441928195473,
+   "n_righe": 88724,
+   "n_soggetti": 100,
+   "seme": 796786,
+   "fonte": [
+    0.8435889896438862,
+    0.8033477224764642,
+    0.8794441928195473
+   ],
+   "scarto": 0.0
+  },
+  "facescape|massive_main|form_cal": {
+   "rho": 0.869516608280708,
+   "ic_lo": 0.8405757311354674,
+   "ic_hi": 0.8940327702719695,
+   "n_righe": 88724,
+   "n_soggetti": 100,
+   "seme": 796786,
+   "fonte": [
+    0.869516608280708,
+    0.8405757311354674,
+    0.8940327702719695
+   ],
+   "scarto": 0.0
+  },
+  "facescape|dgcnnopen_s1234|form": {
+   "rho": 0.7053038090601605,
+   "ic_lo": 0.6427091460246314,
+   "ic_hi": 0.7576212380916219,
+   "n_righe": 88724,
+   "n_soggetti": 100,
+   "seme": 796786
+  },
+  "facescape|dgcnnopen_s1234|form_cal": {
+   "rho": 0.7228678062225385,
+   "ic_lo": 0.6640788468745705,
+   "ic_hi": 0.7703810470014868,
+   "n_righe": 88724,
+   "n_soggetti": 100,
+   "seme": 796786,
+   "fonte": [
+    0.7228678062225385,
+    0.6640788468745705,
+    0.7703810470014868
+   ],
+   "scarto": 0.0
+  },
+  "faceverse|factorized_s1234|form": {
+   "rho": 0.29685244712900005,
+   "ic_lo": 0.22947640190013657,
+   "ic_hi": 0.36164132597827836,
+   "n_righe": 99000,
+   "n_soggetti": 100,
+   "seme": 271049,
+   "fonte": [
+    0.296852447129,
+    0.2294764019001365,
+    0.3616413259782783
+   ],
+   "scarto": 8.326672684688674e-17
+  },
+  "faceverse|factorized_s1234|form_cal": {
+   "rho": 0.3026711374695419,
+   "ic_lo": 0.2290974856058398,
+   "ic_hi": 0.37379177734610664,
+   "n_righe": 99000,
+   "n_soggetti": 100,
+   "seme": 271049,
+   "fonte": [
+    0.3026711374695419,
+    0.2290974856058398,
+    0.3737917773461066
+   ],
+   "scarto": 5.551115123125783e-17
+  },
+  "faceverse|massive_open|form": {
+   "rho": 0.3300911731960861,
+   "ic_lo": 0.26398989803051065,
+   "ic_hi": 0.39380012586120555,
+   "n_righe": 99000,
+   "n_soggetti": 100,
+   "seme": 271049,
+   "fonte": [
+    0.3300911731960861,
+    0.2639898980305106,
+    0.3938001258612055
+   ],
+   "scarto": 5.551115123125783e-17
+  },
+  "faceverse|massive_open|form_cal": {
+   "rho": 0.32331289103070115,
+   "ic_lo": 0.25515866577628904,
+   "ic_hi": 0.3886795247495934,
+   "n_righe": 99000,
+   "n_soggetti": 100,
+   "seme": 271049,
+   "fonte": [
+    0.3233128910307011,
+    0.255158665776289,
+    0.3886795247495934
+   ],
+   "scarto": 5.551115123125783e-17
+  },
+  "faceverse|massive_main|form": {
+   "rho": 0.42280245447940473,
+   "ic_lo": 0.3573820216586542,
+   "ic_hi": 0.484597229562983,
+   "n_righe": 99000,
+   "n_soggetti": 100,
+   "seme": 271049,
+   "fonte": [
+    0.4228024544794047,
+    0.3573820216586542,
+    0.484597229562983
+   ],
+   "scarto": 5.551115123125783e-17
+  },
+  "faceverse|massive_main|form_cal": {
+   "rho": 0.4048604716202648,
+   "ic_lo": 0.3439853262498944,
+   "ic_hi": 0.4628583984951558,
+   "n_righe": 99000,
+   "n_soggetti": 100,
+   "seme": 271049,
+   "fonte": [
+    0.4048604716202648,
+    0.3439853262498944,
+    0.4628583984951558
+   ],
+   "scarto": 0.0
+  },
+  "faceverse|dgcnnopen_s1234|form": {
+   "rho": 0.3805526583832062,
+   "ic_lo": 0.3156958574272922,
+   "ic_hi": 0.4407518658940605,
+   "n_righe": 99000,
+   "n_soggetti": 100,
+   "seme": 271049
+  },
+  "faceverse|dgcnnopen_s1234|form_cal": {
+   "rho": 0.370238810772707,
+   "ic_lo": 0.3089282394756495,
+   "ic_hi": 0.4270709737065892,
+   "n_righe": 99000,
+   "n_soggetti": 100,
+   "seme": 271049,
+   "fonte": [
+    0.370238810772707,
+    0.3089282394756495,
+    0.4270709737065892
+   ],
+   "scarto": 0.0
+  },
+  "ava256|factorized_s1234|form": {
+   "rho": 0.5824373891966635,
+   "ic_lo": 0.5157433239142087,
+   "ic_hi": 0.6444425459313543,
+   "fonte_file": "experiments/runs/evidence/ava256_conf/desc/spearman.csv"
+  },
+  "ava256|factorized_s1234|form_cal": {
+   "rho": 0.6410562430903471,
+   "ic_lo": 0.5798214930714286,
+   "ic_hi": 0.7017591322504262,
+   "fonte_file": "experiments/runs/evidence/ava256_conf/desc/spearman.csv"
+  },
+  "ava256|massive_open|form": {
+   "rho": 0.5709329695735064,
+   "ic_lo": 0.5052960273014502,
+   "ic_hi": 0.6301675085388464,
+   "fonte_file": "experiments/runs/evidence/massive_eval/ava256/desc/spearman.csv"
+  },
+  "ava256|massive_open|form_cal": {
+   "rho": 0.7353680942268643,
+   "ic_lo": 0.6870457949887875,
+   "ic_hi": 0.7752201470161075,
+   "fonte_file": "experiments/runs/evidence/massive_eval/ava256/desc/spearman.csv"
+  },
+  "ava256|massive_main|form": {
+   "rho": 0.6597740110596266,
+   "ic_lo": 0.6056534514825332,
+   "ic_hi": 0.7059410018845955,
+   "fonte_file": "experiments/runs/evidence/massive_eval/ava256/desc/spearman.csv"
+  },
+  "ava256|massive_main|form_cal": {
+   "rho": 0.7348387356884973,
+   "ic_lo": 0.6896032133396899,
+   "ic_hi": 0.7752578072222154,
+   "fonte_file": "experiments/runs/evidence/massive_eval/ava256/desc/spearman.csv"
+  },
+  "ava256|dgcnnopen_s1234|form": {
+   "rho": 0.6175593495067977,
+   "ic_lo": 0.5539329743968758,
+   "ic_hi": 0.671969161394637,
+   "fonte_file": "experiments/runs/evidence/dgcnn_open/ava/s1234/spearman.csv"
+  },
+  "ava256|dgcnnopen_s1234|form_cal": {
+   "rho": 0.7347028492631987,
+   "ic_lo": 0.6856885311420734,
+   "ic_hi": 0.7754955093753532,
+   "fonte_file": "experiments/runs/evidence/dgcnn_open/ava/s1234/spearman.csv"
+  }
+ }
+}

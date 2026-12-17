@@ -1,0 +1,3 @@
+ruolo,quantile,n_candidati,posizione,coppia,a_subject,a_variant,b_subject,b_variant,pari_in_r,r_open_snap,r_fit_gnm,r_fit_flame2023
+median,0.5,2000,999,1619,id900296,remesh,id900422,original,0,0.5740509015011402,0.2614822134856366,0.2319968170540912
+p25,0.25,2000,499,780,id900100,original,id900296,remesh,0,0.4477415512149968,0.5108614605154996,0.6292333954498053

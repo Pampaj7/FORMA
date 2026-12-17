@@ -1,0 +1,254 @@
+{
+ "righe_stampate_rilette": {
+  "FORMA-Compact d_F": {
+   "printed": [
+    "0",
+    "$-$0.0084",
+    "0.26"
+   ],
+   "reread": [
+    "0",
+    "$-$0.0084",
+    "0.26"
+   ]
+  },
+  "FORMA-Full d_F": {
+   "printed": [
+    "0",
+    "$-$0.0260",
+    "0.83"
+   ],
+   "reread": [
+    "0",
+    "$-$0.0260",
+    "0.83"
+   ]
+  },
+  "FORMA-Open d_F": {
+   "printed": [
+    "0",
+    "$-$0.0160",
+    "0.70"
+   ],
+   "reread": [
+    "0",
+    "$-$0.0160",
+    "0.70"
+   ]
+  },
+  "FORMA-DGCNN d_F": {
+   "printed": [
+    "0",
+    "$-$0.0078",
+    "0.36"
+   ],
+   "reread": [
+    "0",
+    "$-$0.0078",
+    "0.36"
+   ]
+  },
+  "FORMA-DGCNN-Open d_F": {
+   "printed": [
+    "0",
+    "$-$0.0158/$-$0.0186",
+    "0.54/0.56"
+   ],
+   "reread": [
+    "0",
+    "$-$0.0158/$-$0.0186",
+    "0.54/0.56"
+   ]
+  },
+  "FORMA-Compact d_P": {
+   "printed": [
+    "0",
+    "$-$0.0163",
+    "--"
+   ],
+   "reread": [
+    "0",
+    "$-$0.0163",
+    "--"
+   ]
+  },
+  "FORMA-Full d_P": {
+   "printed": [
+    "0",
+    "$-$0.0626",
+    "--"
+   ],
+   "reread": [
+    "0",
+    "$-$0.0626",
+    "--"
+   ]
+  },
+  "FORMA-Open d_P": {
+   "printed": [
+    "0",
+    "$-$0.0404",
+    "--"
+   ],
+   "reread": [
+    "0",
+    "$-$0.0404",
+    "--"
+   ]
+  },
+  "FORMA-DGCNN d_P": {
+   "printed": [
+    "0",
+    "$-$0.0238",
+    "--"
+   ],
+   "reread": [
+    "0",
+    "$-$0.0238",
+    "--"
+   ]
+  }
+ },
+ "calcolo_vs_fonti": {
+  "d_F Open": {
+   "n_violazioni": [
+    0,
+    0
+   ],
+   "n_terne": [
+    166167000,
+    166167000
+   ],
+   "v_max_abs": 2.7755575615628914e-17,
+   "min_d_abs": 0.0,
+   "ok": true
+  },
+  "d_P Open": {
+   "n_violazioni": [
+    0,
+    0
+   ],
+   "n_terne": [
+    166167000,
+    166167000
+   ],
+   "v_max_abs": 8.326672684688674e-17,
+   "min_d_abs": 4.85722573273506e-17,
+   "ok": true
+  },
+  "d_F DGCNN-Open s1234": {
+   "n_violazioni": [
+    0,
+    0
+   ],
+   "n_terne": [
+    166167000,
+    166167000
+   ],
+   "v_max_abs": 0.0,
+   "min_d_abs": 0.0,
+   "ok": true
+  },
+  "d_F DGCNN-Open s2345": {
+   "n_violazioni": [
+    0,
+    0
+   ],
+   "n_terne": [
+    166167000,
+    166167000
+   ],
+   "v_max_abs": 1.4224732503009818e-16,
+   "min_d_abs": 0.0,
+   "ok": true
+  }
+ },
+ "calcolato": {
+  "mesh_nocrop": 1000,
+  "d_F Open": {
+   "c": 0.2685675847166179,
+   "n_terne": 166167000,
+   "n_violazioni": 0,
+   "quota": 0.0,
+   "n_v_pos": 0,
+   "v_max": -0.01604159565222837,
+   "min_d": 0.7048225127538033,
+   "coppie": 499500,
+   "coppie_d0": 0,
+   "finite": true,
+   "asimmetria_max_abs": 0.0,
+   "max_abs_daa": 0.0
+  },
+  "d_P Open": {
+   "c": 0.2685675847166179,
+   "n_terne": 166167000,
+   "n_violazioni": 0,
+   "quota": 0.0,
+   "n_v_pos": 0,
+   "v_max": -0.04037840682438679,
+   "min_d": 0.04276449610989615,
+   "coppie": 499500,
+   "coppie_d0": 0,
+   "finite": true,
+   "asimmetria_max_abs": 0.0,
+   "max_abs_daa": 0.0
+  },
+  "d_F DGCNN-Open s1234": {
+   "c": 0.31014362273537033,
+   "n_terne": 166167000,
+   "n_violazioni": 0,
+   "quota": 0.0,
+   "n_v_pos": 0,
+   "v_max": -0.015763787824457448,
+   "min_d": 0.5371736760740963,
+   "coppie": 499500,
+   "coppie_d0": 0,
+   "finite": true,
+   "asimmetria_max_abs": 0.0,
+   "max_abs_daa": 0.0
+  },
+  "d_P DGCNN-Open s1234": {
+   "c": 0.31014362273537033,
+   "n_terne": 166167000,
+   "n_violazioni": 0,
+   "quota": 0.0,
+   "n_v_pos": 0,
+   "v_max": -0.040136766668246254,
+   "min_d": 0.029077436942900166,
+   "coppie": 499500,
+   "coppie_d0": 0,
+   "finite": true,
+   "asimmetria_max_abs": 0.0,
+   "max_abs_daa": 0.0
+  },
+  "d_F DGCNN-Open s2345": {
+   "c": 0.3070350178651497,
+   "n_terne": 166167000,
+   "n_violazioni": 0,
+   "quota": 0.0,
+   "n_v_pos": 0,
+   "v_max": -0.01862064648688564,
+   "min_d": 0.5632790129139069,
+   "coppie": 499500,
+   "coppie_d0": 0,
+   "finite": true,
+   "asimmetria_max_abs": 0.0,
+   "max_abs_daa": 0.0
+  },
+  "d_P DGCNN-Open s2345": {
+   "c": 0.3070350178651497,
+   "n_terne": 166167000,
+   "n_violazioni": 0,
+   "quota": 0.0,
+   "n_v_pos": 0,
+   "v_max": -0.03822634167864573,
+   "min_d": 0.029108579667998,
+   "coppie": 499500,
+   "coppie_d0": 0,
+   "finite": true,
+   "asimmetria_max_abs": 0.0,
+   "max_abs_daa": 0.0
+  }
+ },
+ "tol": 1e-09
+}

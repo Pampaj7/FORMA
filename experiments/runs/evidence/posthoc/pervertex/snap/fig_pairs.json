@@ -1,0 +1,92 @@
+{
+ "hifi3d": {
+  "pair": 642,
+  "a": [
+   "id900081",
+   "remesh"
+  ],
+  "b": [
+   "id900169",
+   "up60k"
+  ],
+  "r_compact_linear": 0.5167943106312125,
+  "median_r_domain": 0.5172847640477556,
+  "models": {
+   "compact": {
+    "ops": "<local-path>",
+    "embeddings": "<local-path>",
+    "c": 0.4052667604991996,
+    "dp_per_unit": 0.2441171020100382,
+    "checkpoint": "<local-path>"
+   },
+   "open": {
+    "ops": "<local-path>",
+    "embeddings": "<local-path>",
+    "c": 0.2685675847166179,
+    "dp_per_unit": 0.24411710201003828,
+    "checkpoint": "<local-path>"
+   }
+  },
+  "scale_table": "<local-path>"
+ },
+ "facescape": {
+  "pair": 165,
+  "a": [
+   "id930020",
+   "remesh"
+  ],
+  "b": [
+   "id930326",
+   "down8k"
+  ],
+  "r_compact_linear": 0.38135749786517326,
+  "median_r_domain": 0.38135773476133983,
+  "models": {
+   "compact": {
+    "ops": "<local-path>",
+    "embeddings": "<local-path>",
+    "c": 0.4052667604991996,
+    "dp_per_unit": 0.2441171020100382,
+    "checkpoint": "<local-path>"
+   },
+   "open": {
+    "ops": "<local-path>",
+    "embeddings": "<local-path>",
+    "c": 0.2685675847166179,
+    "dp_per_unit": 0.24411710201003828,
+    "checkpoint": "<local-path>"
+   }
+  },
+  "scale_table": "<local-path>"
+ },
+ "faceverse_neutral": {
+  "pair": 1557,
+  "a": [
+   "id910275",
+   "original"
+  ],
+  "b": [
+   "id910476",
+   "down8k"
+  ],
+  "r_compact_linear": 0.22956976368488732,
+  "median_r_domain": 0.22959717231319998,
+  "models": {
+   "compact": {
+    "ops": "<local-path>",
+    "embeddings": "<local-path>",
+    "c": 0.4052667604991996,
+    "dp_per_unit": 0.2441171020100382,
+    "checkpoint": "<local-path>"
+   },
+   "open": {
+    "ops": "<local-path>",
+    "embeddings": "<local-path>",
+    "c": 0.2685675847166179,
+    "dp_per_unit": 0.24411710201003828,
+    "checkpoint": "<local-path>"
+   }
+  },
+  "scale_table": "<local-path>"
+ }
+}

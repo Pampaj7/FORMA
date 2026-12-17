@@ -1,0 +1,863 @@
+{
+ "note": "POST HOC, descriptive. External identity criterion: AUC = P(d same person < d different people), ties 1/2, 95% percentile CI on 1000 replicates per identity (seed 20261011; weights c_s and c_a c_b). P = 418 near-neutral scans of FaMoS TEST (primary, saturation expected), E = 150 expressive (secondary); same session. FORMA-Full in-domain FaMoS.",
+ "protocol": {
+  "file": "PROTOCOL.md",
+  "commit": "<commit>",
+  "sha256": "345d447dafd26751078a796fab13d95c4227062f6b3df0af20d93fd94392ee9d",
+  "sha256_uguale_al_file": true
+ },
+ "insiemi": {
+  "P": {
+   "n_persone": 15,
+   "n_catture": 418,
+   "n_coppie": 87153,
+   "n_same_person": 5616,
+   "n_persone_different": 81537
+  },
+  "E": {
+   "n_persone": 15,
+   "n_catture": 150,
+   "n_coppie": 11175,
+   "n_same_person": 675,
+   "n_persone_different": 10500
+  }
+ },
+ "risultati": {
+  "P": {
+   "icp": {
+    "form": {
+     "valore": 0.9999901968019204,
+     "ic": [
+      0.9999340224915454,
+      1.0
+     ],
+     "replicates_excluded": 0,
+     "coppie_non_finite": 0
+    },
+    "shape": {
+     "valore": 0.9999900766914516,
+     "ic": [
+      0.9999284082303481,
+      1.0
+     ],
+     "replicates_excluded": 0,
+     "coppie_non_finite": 0
+    }
+   },
+   "icp_comp": {
+    "form": {
+     "valore": 0.9999949116837769,
+     "ic": [
+      0.9999670505839479,
+      1.0
+     ],
+     "replicates_excluded": 0,
+     "coppie_non_finite": 0
+    },
+    "shape": {
+     "valore": 0.9999900766914516,
+     "ic": [
+      0.9999284082303481,
+      1.0
+     ],
+     "replicates_excluded": 0,
+     "coppie_non_finite": 0
+    }
+   },
+   "gnm": {
+    "form": {
+     "valore": 0.999970745457457,
+     "ic": [
+      0.9998593006360462,
+      1.0
+     ],
+     "replicates_excluded": 0,
+     "coppie_non_finite": 0
+    },
+    "shape": {
+     "valore": 0.9999288793156914,
+     "ic": [
+      0.9997147671410551,
+      1.0
+     ],
+     "replicates_excluded": 0,
+     "coppie_non_finite": 0
+    }
+   },
+   "flame2023": {
+    "form": {
+     "valore": 0.9996855507927168,
+     "ic": [
+      0.9986758905516016,
+      0.9999999636004514
+     ],
+     "replicates_excluded": 0,
+     "coppie_non_finite": 0
+    },
+    "shape": {
+     "valore": 0.9994348038104247,
+     "ic": [
+      0.9979365092003322,
+      1.0
+     ],
+     "replicates_excluded": 0,
+     "coppie_non_finite": 0
+    }
+   },
+   "compact": {
+    "form": {
+     "valore": 0.9995254085965971,
+     "ic": [
+      0.9981161564067256,
+      0.9999909840800709
+     ],
+     "replicates_excluded": 0,
+     "coppie_non_finite": 0
+    },
+    "shape": {
+     "valore": 0.9998735127572342,
+     "ic": [
+      0.9996314492963335,
+      0.99999553555469
+     ],
+     "replicates_excluded": 0,
+     "coppie_non_finite": 0
+    }
+   },
+   "open": {
+    "form": {
+     "valore": 0.9990442285880247,
+     "ic": [
+      0.9969114654653318,
+      0.9999930601159834
+     ],
+     "replicates_excluded": 0,
+     "coppie_non_finite": 0
+    },
+    "shape": {
+     "valore": 0.9996260830077073,
+     "ic": [
+      0.9988054285248339,
+      0.9999903051076567
+     ],
+     "replicates_excluded": 0,
+     "coppie_non_finite": 0
+    }
+   },
+   "dgcnn_open": {
+    "form": {
+     "valore": 0.9997088107309541,
+     "ic": [
+      0.99878082726917,
+      0.999998972343453
+     ],
+     "replicates_excluded": 0,
+     "coppie_non_finite": 0
+    },
+    "shape": {
+     "valore": 0.9998951697666698,
+     "ic": [
+      0.9996267418433716,
+      0.9999991961768433
+     ],
+     "replicates_excluded": 0,
+     "coppie_non_finite": 0
+    }
+   },
+   "full": {
+    "form": {
+     "valore": 0.9990582640422591,
+     "ic": [
+      0.9967942443822476,
+      0.9999554437281416
+     ],
+     "replicates_excluded": 0,
+     "coppie_non_finite": 0
+    },
+    "shape": {
+     "valore": 0.9992420854713433,
+     "ic": [
+      0.9973326302414051,
+      0.9999712688907717
+     ],
+     "replicates_excluded": 0,
+     "coppie_non_finite": 0
+    }
+   },
+   "ref": {
+    "form": {
+     "valore": 0.999723724083524,
+     "ic": [
+      0.9990250477364024,
+      0.9999977865874183
+     ],
+     "replicates_excluded": 0,
+     "coppie_non_finite": 0
+    },
+    "shape": {
+     "valore": 0.9997510655938732,
+     "ic": [
+      0.9992612024487876,
+      0.9999952908004508
+     ],
+     "replicates_excluded": 0,
+     "coppie_non_finite": 0
+    }
+   }
+  },
+  "E": {
+   "icp": {
+    "form": {
+     "valore": 0.8949853968253968,
+     "ic": [
+      0.8618378615478959,
+      0.9296412992628353
+     ],
+     "replicates_excluded": 0,
+     "coppie_non_finite": 0
+    },
+    "shape": {
+     "valore": 0.860475061728395,
+     "ic": [
+      0.8208276798311918,
+      0.9043756325439684
+     ],
+     "replicates_excluded": 0,
+     "coppie_non_finite": 0
+    }
+   },
+   "icp_comp": {
+    "form": {
+     "valore": 0.8927184479717813,
+     "ic": [
+      0.845716149059853,
+      0.9352333606953893
+     ],
+     "replicates_excluded": 0,
+     "coppie_non_finite": 0
+    },
+    "shape": {
+     "valore": 0.860475061728395,
+     "ic": [
+      0.8208276798311918,
+      0.9043756325439684
+     ],
+     "replicates_excluded": 0,
+     "coppie_non_finite": 0
+    }
+   },
+   "gnm": {
+    "form": {
+     "valore": 0.9141480070546737,
+     "ic": [
+      0.8697472067901235,
+      0.9567274794170955
+     ],
+     "replicates_excluded": 0,
+     "coppie_non_finite": 0
+    },
+    "shape": {
+     "valore": 0.8799322751322751,
+     "ic": [
+      0.8375686118921171,
+      0.9283485188691742
+     ],
+     "replicates_excluded": 0,
+     "coppie_non_finite": 0
+    }
+   },
+   "flame2023": {
+    "form": {
+     "valore": 0.883193368606702,
+     "ic": [
+      0.8309214076278659,
+      0.936118554363326
+     ],
+     "replicates_excluded": 0,
+     "coppie_non_finite": 0
+    },
+    "shape": {
+     "valore": 0.8615233862433862,
+     "ic": [
+      0.8140270527119632,
+      0.9129486573215144
+     ],
+     "replicates_excluded": 0,
+     "coppie_non_finite": 0
+    }
+   },
+   "compact": {
+    "form": {
+     "valore": 0.8158519929453263,
+     "ic": [
+      0.7627718450014599,
+      0.8748808614315291
+     ],
+     "replicates_excluded": 0,
+     "coppie_non_finite": 0
+    },
+    "shape": {
+     "valore": 0.8299839153439154,
+     "ic": [
+      0.779491611186319,
+      0.8823085752452057
+     ],
+     "replicates_excluded": 0,
+     "coppie_non_finite": 0
+    }
+   },
+   "open": {
+    "form": {
+     "valore": 0.8603960493827161,
+     "ic": [
+      0.8096373647895526,
+      0.9098483399971942
+     ],
+     "replicates_excluded": 0,
+     "coppie_non_finite": 0
+    },
+    "shape": {
+     "valore": 0.8280876190476191,
+     "ic": [
+      0.776838905822356,
+      0.8786432811213991
+     ],
+     "replicates_excluded": 0,
+     "coppie_non_finite": 0
+    }
+   },
+   "dgcnn_open": {
+    "form": {
+     "valore": 0.8953549206349206,
+     "ic": [
+      0.8506206338624339,
+      0.9351545318656422
+     ],
+     "replicates_excluded": 0,
+     "coppie_non_finite": 0
+    },
+    "shape": {
+     "valore": 0.8788053615520283,
+     "ic": [
+      0.8362193485380117,
+      0.9228936518567316
+     ],
+     "replicates_excluded": 0,
+     "coppie_non_finite": 0
+    }
+   },
+   "full": {
+    "form": {
+     "valore": 0.8655499118165785,
+     "ic": [
+      0.8131684653726811,
+      0.9186759231001902
+     ],
+     "replicates_excluded": 0,
+     "coppie_non_finite": 0
+    },
+    "shape": {
+     "valore": 0.8419322751322751,
+     "ic": [
+      0.7912325207860922,
+      0.8928831470790378
+     ],
+     "replicates_excluded": 0,
+     "coppie_non_finite": 0
+    }
+   },
+   "ref": {
+    "form": {
+     "valore": 0.7914851499118166,
+     "ic": [
+      0.7450135876054272,
+      0.8419256995581738
+     ],
+     "replicates_excluded": 0,
+     "coppie_non_finite": 0
+    },
+    "shape": {
+     "valore": 0.7442361904761905,
+     "ic": [
+      0.6999193741816311,
+      0.7914867471819645
+     ],
+     "replicates_excluded": 0,
+     "coppie_non_finite": 0
+    }
+   }
+  }
+ },
+ "controlli_ok": {
+  "C1": true,
+  "C2": true,
+  "C5": true,
+  "C3": true,
+  "C4": {
+   "gnm": true,
+   "flame2023": true
+  }
+ },
+ "parametri": {
+  "seme": 20261011,
+  "replicates": 1000,
+  "k_icp_cs": 1.7075912151418042,
+  "k_canonica": {
+   "gnm": 1.5687833970360294,
+   "flame2023": 1.5126420390560622
+  },
+  "c": {
+   "compact": 0.4052667604991996,
+   "open": 0.2685675847166179,
+   "dgcnn_open": 0.31014362273537033,
+   "full": 0.4258494827801095
+  }
+ },
+ "controlli": {
+  "C2": {
+   "celle": {
+    "compact|form": {
+     "auc": 0.9999983647679442,
+     "rank1": 1.0,
+     "max_abs": 0.0
+    },
+    "compact|shape": {
+     "auc": 1.0,
+     "rank1": 1.0,
+     "max_abs": 0.0
+    },
+    "open|form": {
+     "auc": 0.9994611910376201,
+     "rank1": 1.0,
+     "max_abs": 0.0
+    },
+    "open|shape": {
+     "auc": 0.9997690234721209,
+     "rank1": 1.0,
+     "max_abs": 0.0
+    },
+    "dgcnn_open|form": {
+     "auc": 0.9999971383439024,
+     "rank1": 1.0,
+     "max_abs": 0.0
+    },
+    "dgcnn_open|shape": {
+     "auc": 0.9999971383439024,
+     "rank1": 1.0,
+     "max_abs": 0.0
+    },
+    "full|form": {
+     "auc": 0.9996283935153237,
+     "rank1": 1.0,
+     "max_abs": 0.0
+    },
+    "full|shape": {
+     "auc": 0.9996251230512122,
+     "rank1": 1.0,
+     "max_abs": 0.0
+    }
+   },
+   "tol": 1e-09,
+   "ok": true,
+   "checkpoint_latenti_uguale_calibration": {
+    "compact": true,
+    "open": true,
+    "dgcnn_open": true,
+    "full": true
+   }
+  },
+  "C5": {
+   "celle": {
+    "F": {
+     "rifatto": [
+      0.9957535926482539,
+      0.9893686239387453,
+      0.9993608677996314
+     ],
+     "expected": [
+      0.9957535926482539,
+      0.9893686239387453,
+      0.9993608677996314
+     ],
+     "max_abs": 0.0,
+     "catture": 418
+    },
+    "S": {
+     "rifatto": [
+      0.993939867790083,
+      0.9838907236995995,
+      0.9991229354104981
+     ],
+     "expected": [
+      0.993939867790083,
+      0.9838907236995995,
+      0.9991229354104981
+     ],
+     "max_abs": 0.0,
+     "catture": 418
+    }
+   },
+   "tol": 1e-12,
+   "ok": true
+  },
+  "controllo_icp": {
+   "n_meshes": 418,
+   "n_pairs": 87153,
+   "errors": {
+    "mm": {
+     "n": 0,
+     "first": [],
+     "s_per_pair_median": 0.04765796661376953,
+     "s_cpu_totale": 7472.937182664871,
+     "secondi": 131.34458994865417
+    },
+    "cs": {
+     "n": 0,
+     "first": [],
+     "s_per_pair_median": 0.03923296928405762,
+     "s_cpu_totale": 3349.490151166916,
+     "secondi": 54.96307134628296
+    }
+   },
+   "C3_mm": {
+    "n": 180,
+    "nan": 0,
+    "max_abs": 0.0,
+    "median_abs": 0.0,
+    "p95_abs": 0.0,
+    "equal": 180
+   },
+   "C3_cs": {
+    "n": 180,
+    "nan": 0,
+    "max_abs": 2.2648549702353193e-14,
+    "median_abs": 3.1086244689504383e-15,
+    "p95_abs": 1.2545520178264231e-14,
+    "equal": 9
+   },
+   "C3_tol_mm": 1e-06,
+   "C3_ok": true,
+   "host": "<host>",
+   "job": "<job>",
+   "date": "2026-11-11 02:22:16"
+  },
+  "controllo_fits_gnm": {
+   "modello": "gnm",
+   "mesh": 418,
+   "fallite": 0,
+   "motivi_indici": [],
+   "expression_libera": true,
+   "loop": {
+    "sigma": 2.0,
+    "tau": 10.0,
+    "iters": 5
+   },
+   "regione_vertici": 8631,
+   "rms_mm_mediana": 0.5538701822255665,
+   "s_per_mesh_mediana": 6.228553078137338,
+   "s_cpu_totale": 6619.503599227406,
+   "C4_vb_beta_E_prime3": {
+    "n": 510,
+    "nan": 0,
+    "max_abs": 0.0,
+    "median_abs": 0.0,
+    "p95_abs": 0.0,
+    "equal": 510
+   },
+   "C4_tol": 1e-06,
+   "C4_ok": true,
+   "secondi": 117.03947281837463,
+   "host": "<host>",
+   "job": "<job>",
+   "date": "2026-11-11 02:20:54"
+  },
+  "controllo_fits_flame2023": {
+   "modello": "flame2023",
+   "mesh": 418,
+   "fallite": 0,
+   "motivi_indici": [],
+   "expression_libera": true,
+   "loop": {
+    "sigma": 2.0,
+    "tau": 5.0,
+    "iters": 5
+   },
+   "regione_vertici": 1697,
+   "rms_mm_mediana": 0.614998805807617,
+   "s_per_mesh_mediana": 45.4698485955596,
+   "s_cpu_totale": 17899.082181490958,
+   "C4_vb_beta_E_prime3": {
+    "n": 900,
+    "nan": 0,
+    "max_abs": 0.0,
+    "median_abs": 0.0,
+    "p95_abs": 0.0,
+    "equal": 900
+   },
+   "C4_tol": 1e-06,
+   "C4_ok": true,
+   "secondi": 311.31744289398193,
+   "host": "<host>",
+   "job": "<job>",
+   "date": "2026-11-11 02:26:05"
+  },
+  "P|canonica|gnm": {
+   "identita_FR2_max_abs": 1.219735423774182e-11,
+   "copertura_area": 0.9981035271403299,
+   "points_inside": 1476,
+   "mesh": 418,
+   "S_mediana_mm": 58.15044867952104,
+   "mesh_senza_fit": 0
+  },
+  "P|canonica|flame2023": {
+   "identita_FR2_max_abs": 1.1901590823981678e-11,
+   "copertura_area": 1.0,
+   "points_inside": 1478,
+   "mesh": 418,
+   "S_mediana_mm": 56.90299251446023,
+   "mesh_senza_fit": 0
+  },
+  "P|compact|latenti": {
+   "dim": 257,
+   "finiti": true
+  },
+  "P|open|latenti": {
+   "dim": 257,
+   "finiti": true
+  },
+  "P|dgcnn_open|latenti": {
+   "dim": 257,
+   "finiti": true
+  },
+  "P|full|latenti": {
+   "dim": 257,
+   "finiti": true
+  },
+  "P|registrazioni": {
+   "n": 418,
+   "presenti": 418
+  },
+  "P|registrazioni_vs_salvate": {
+   "catture": 418,
+   "fra_le_salvate": 50,
+   "fra_i_primi_fotogrammi_E12": 15,
+   "max_abs_mm": 7.62939453125e-06,
+   "tol_mm": 0.001,
+   "ok": true
+  },
+  "E|canonica|gnm": {
+   "identita_FR2_max_abs": 1.014655026665423e-11,
+   "copertura_area": 0.9981035271403299,
+   "points_inside": 1476,
+   "mesh": 150,
+   "S_mediana_mm": 58.02555934114178,
+   "mesh_senza_fit": 0
+  },
+  "E|canonica|flame2023": {
+   "identita_FR2_max_abs": 9.757528118825576e-12,
+   "copertura_area": 1.0,
+   "points_inside": 1478,
+   "mesh": 150,
+   "S_mediana_mm": 56.71393604711385,
+   "mesh_senza_fit": 0
+  },
+  "E|registrazioni": {
+   "n": 150,
+   "presenti": 150
+  },
+  "C1": {
+   "celle": {
+    "compact|form": {
+     "fonte": "experiments/runs/evidence/external_famos_id/metrics.csv:8",
+     "expected": [
+      0.8158519929453263,
+      0.7602865201534301,
+      0.870116704849179
+     ],
+     "rifatto": [
+      0.8158519929453263,
+      0.7602865201534301,
+      0.870116704849179
+     ],
+     "max_abs": 0.0
+    },
+    "compact|shape": {
+     "fonte": "experiments/runs/evidence/external_famos_id/metrics.csv:12",
+     "expected": [
+      0.8299839153439154,
+      0.7812332690854119,
+      0.8847182916666667
+     ],
+     "rifatto": [
+      0.8299839153439154,
+      0.7812332690854119,
+      0.8847182916666667
+     ],
+     "max_abs": 0.0
+    },
+    "icp|form": {
+     "fonte": "experiments/runs/evidence/external_famos_id/metrics.csv:28",
+     "expected": [
+      0.8949853968253968,
+      0.8582193784820474,
+      0.9319186208265573
+     ],
+     "rifatto": [
+      0.8949853968253968,
+      0.8582193784820474,
+      0.9319186208265573
+     ],
+     "max_abs": 0.0
+    },
+    "icp|shape": {
+     "fonte": "experiments/runs/evidence/external_famos_id/metrics.csv:32",
+     "expected": [
+      0.860475061728395,
+      0.8183523578894616,
+      0.9066331918685603
+     ],
+     "rifatto": [
+      0.860475061728395,
+      0.8183523578894616,
+      0.9066331918685603
+     ],
+     "max_abs": 0.0
+    },
+    "full|form": {
+     "fonte": "experiments/runs/evidence/massive_eval/famos_id/metrics.csv:8",
+     "expected": [
+      0.8655499118165785,
+      0.8066964566628484,
+      0.9199761498780498
+     ],
+     "rifatto": [
+      0.8655499118165785,
+      0.8066964566628484,
+      0.9199761498780498
+     ],
+     "max_abs": 0.0
+    },
+    "full|shape": {
+     "fonte": "experiments/runs/evidence/massive_eval/famos_id/metrics.csv:12",
+     "expected": [
+      0.8419322751322751,
+      0.7916547264309765,
+      0.8953534622196226
+     ],
+     "rifatto": [
+      0.8419322751322751,
+      0.7916547264309765,
+      0.8953534622196226
+     ],
+     "max_abs": 0.0
+    },
+    "open|form": {
+     "fonte": "experiments/runs/evidence/massive_eval/famos_id/metrics.csv:20",
+     "expected": [
+      0.8603960493827161,
+      0.8058089868776834,
+      0.9091580381021281
+     ],
+     "rifatto": [
+      0.8603960493827161,
+      0.8058089868776834,
+      0.9091580381021281
+     ],
+     "max_abs": 0.0
+    },
+    "open|shape": {
+     "fonte": "experiments/runs/evidence/massive_eval/famos_id/metrics.csv:24",
+     "expected": [
+      0.8280876190476191,
+      0.7766957364045034,
+      0.8781351988265492
+     ],
+     "rifatto": [
+      0.8280876190476191,
+      0.7766957364045034,
+      0.8781351988265492
+     ],
+     "max_abs": 0.0
+    },
+    "dgcnn_open|form": {
+     "fonte": "experiments/runs/evidence/dgcnn_open/famos_id/size_s1234_s2345.csv:12",
+     "expected": [
+      0.8953549206349206,
+      0.8433224593229105,
+      0.9388497965404966
+     ],
+     "rifatto": [
+      0.8953549206349206,
+      0.8433224593229105,
+      0.9388497965404966
+     ],
+     "max_abs": 0.0
+    },
+    "dgcnn_open|shape": {
+     "fonte": "experiments/runs/evidence/dgcnn_open/famos_id/size_s1234_s2345.csv:12",
+     "expected": [
+      0.8788053615520283,
+      0.832145404213961,
+      0.9236931064201167
+     ],
+     "rifatto": [
+      0.8788053615520283,
+      0.832145404213961,
+      0.9236931064201167
+     ],
+     "max_abs": 0.0
+    },
+    "icp_comp|form": {
+     "fonte": "experiments/runs/evidence/posthoc/famos_composed/results.json",
+     "expected": [
+      0.8927184479717813,
+      0.8431419064327486,
+      0.9382353913707522
+     ],
+     "rifatto": [
+      0.8927184479717813,
+      0.8431419064327486,
+      0.9382353913707522
+     ],
+     "max_abs": 0.0
+    },
+    "gnm|form": {
+     "fonte": "experiments/runs/evidence/posthoc/famos_composed/results.json",
+     "expected": [
+      0.9141480070546737,
+      0.8657008410493827,
+      0.9568294704270597
+     ],
+     "rifatto": [
+      0.9141480070546737,
+      0.8657008410493827,
+      0.9568294704270597
+     ],
+     "max_abs": 0.0
+    },
+    "flame2023|form": {
+     "fonte": "experiments/runs/evidence/posthoc/famos_composed/results.json",
+     "expected": [
+      0.883193368606702,
+      0.8256226499690786,
+      0.9370131830654966
+     ],
+     "rifatto": [
+      0.883193368606702,
+      0.8256226499690786,
+      0.9370131830654966
+     ],
+     "max_abs": 0.0
+    }
+   },
+   "tol": 1e-12,
+   "attese": 13,
+   "trovate": 13,
+   "ok": true
+  }
+ },
+ "secondi": 327.05076360702515,
+ "host": "<host>",
+ "job": "<job>",
+ "date": "2026-11-11 02:43:26"
+}

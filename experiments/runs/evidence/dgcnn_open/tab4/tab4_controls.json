@@ -1,0 +1,71 @@
+{
+ "stamp": {
+  "data": "2026-10-30",
+  "commit": "<commit>"
+ },
+ "k_canonica": {
+  "gnm": 1.5687833970360294,
+  "flame2023": 1.5126420390560622
+ },
+ "hifi3d": {
+  "n_righe": 98224,
+  "n_righe_nocrop": 98224,
+  "secondi": 90.22382545471191
+ },
+ "facescape": {
+  "n_righe": 88724,
+  "n_righe_nocrop": 88724,
+  "secondi": 83.83367133140564
+ },
+ "faceverse": {
+  "n_righe": 99000,
+  "n_righe_nocrop": 99000,
+  "secondi": 82.11530542373657
+ },
+ "faceverse_neutral": {
+  "n_righe": 99000,
+  "n_righe_nocrop": 99000,
+  "secondi": 79.80830478668213
+ },
+ "famos": {
+  "n_righe": 105,
+  "n_righe_nocrop": 105,
+  "secondi": 1.3910119533538818
+ },
+ "ava256": {
+  "n_righe": 398000,
+  "n_righe_nocrop": 398000,
+  "secondi": 360.2865517139435,
+  "before_reading": {
+   "spearman": 0.0,
+   "mdae": 0.0
+  },
+  "dgcnnopen_s1234|non_finiti": {
+   "mesh": 0,
+   "righe_nocrop": 0
+  },
+  "dgcnnopen_s2345|non_finiti": {
+   "mesh": 0,
+   "righe_nocrop": 0
+  },
+  "dgcnnopen_s1234|c": 0.31014362273537033,
+  "dgcnnopen_s2345|c": 0.3070350178651497
+ },
+ "controlli": {
+  "open_vs_fits_deltas": {
+   "righe": 144,
+   "righe_vecchie": 144,
+   "max_abs": 6.00418048612994e-11
+  },
+  "dgcnn_s1234_ava_vs_fd": {
+   "righe": 24,
+   "righe_vecchie": 24,
+   "max_abs": 2.220446049250313e-16
+  },
+  "dgcnn_mdae_vs_dgcnn_open_mm": {
+   "righe": 12,
+   "max_abs": 4.440892098500626e-16
+  },
+  "righe_fit_equal_nocrop": true
+ }
+}

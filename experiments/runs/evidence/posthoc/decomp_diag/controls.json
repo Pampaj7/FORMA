@@ -1,0 +1,111 @@
+{
+ "label": "DIAGNOSI/ORACOLO",
+ "stamp": {
+  "data": "2026-10-30",
+  "commit": "<commit>"
+ },
+ "c_single_fr": {
+  "ctrlfr_s1234": 4.400576049178343,
+  "ctrlfr_s2345": 4.109536202385687
+ },
+ "sviluppo|hifi3d": {
+  "n_righe": 98224,
+  "seme": 990708,
+  "max_abs_vs_full_matrix": 5.551115123125783e-17
+ },
+ "sviluppo|facescape": {
+  "n_righe": 88724,
+  "seme": 796786,
+  "max_abs_vs_full_matrix": 0.0
+ },
+ "sviluppo|faceverse": {
+  "n_righe": 99000,
+  "seme": 271049,
+  "max_abs_vs_full_matrix": 8.326672684688674e-17
+ },
+ "sviluppo|faceverse_neutral": {
+  "n_righe": 99000,
+  "seme": 271049,
+  "max_abs_vs_full_matrix": 5.551115123125783e-17
+ },
+ "sviluppo|famos": {
+  "n_righe": 105,
+  "seme": 1234,
+  "max_abs_vs_full_matrix": 1.1102230246251565e-16
+ },
+ "ava_single_fr": {
+  "ctrlfr_s1234": {
+   "embeddings": "<local-path>",
+   "checkpoint": "<local-path>",
+   "gpu": "NVIDIA A10",
+   "mesh": 1200
+  },
+  "ctrlfr_s2345": {
+   "embeddings": "<local-path>",
+   "checkpoint": "<local-path>",
+   "gpu": "NVIDIA A10",
+   "mesh": 1200
+  },
+  "factorized_s1234": {
+   "embeddings": "<local-path>",
+   "checkpoint": "<local-path>",
+   "gpu": "NVIDIA A10",
+   "mesh": 1200
+  }
+ },
+ "ava_dgcnn": {
+  "embeddings": "<local-path>",
+  "checkpoint": "<local-path>",
+  "c": 0.31014362273537033
+ },
+ "ava_n_righe": 398000,
+ "ava_seme": 20261011,
+ "dP_per_unit_sr_ava": 0.20368680434792863,
+ "unita_sr_ava": "Procrustes distance (pre-shapes at centroid size 1)",
+ "factorized_s1234|dF_ricostruita_vs_form_cal": 0.0,
+ "factorized_s2345|dF_ricostruita_vs_form_cal": 0.0,
+ "massive_open|dF_ricostruita_vs_form_cal": 0.0,
+ "dgcnnopen_s1234|dF_ricostruita_vs_form_cal": 0.0,
+ "ridge|ctrlfr_s1234": {
+  "hifi3d": 500,
+  "facescape": 500,
+  "faceverse": 500
+ },
+ "ridge|ctrlfr_s2345": {
+  "hifi3d": 500,
+  "facescape": 500,
+  "faceverse": 500
+ },
+ "identita_taglia_e_SR_vere_spearman_fr": 0.9979365499435815,
+ "spearman_vs_fonti": {
+  "factorized_s1234|pred|g10|fr": 0.0,
+  "factorized_s1234|shape|sr": 0.0,
+  "factorized_s2345|pred|g10|fr": 0.0,
+  "factorized_s2345|shape|sr": 0.0,
+  "massive_open|pred|g10|fr": 0.0,
+  "massive_open|shape|sr": 0.0,
+  "dgcnnopen_s1234|pred|g10|fr": 0.0,
+  "ctrlfr_s1234|z|fr": 0.0,
+  "ctrlfr_s2345|z|fr": 0.0
+ },
+ "accordo_vs_fonti": {
+  "factorized_s1234|pred|g10": 8.881784197001252e-15,
+  "factorized_s2345|pred|g10": 7.771561172376096e-15,
+  "massive_open|pred|g10": 1.687538997430238e-14,
+  "ctrlfr_s1234|z": 2.0237674547202381e-16,
+  "ctrlfr_s2345|z": 1.1102230246251565e-16
+ },
+ "taglia_vs_fonti": {
+  "factorized_s1234": 2.979638049641575e-15,
+  "factorized_s2345": 2.1997264452402466e-15,
+  "massive_open": 9.313658601125717e-15
+ },
+ "c_oracolo_taglia_vera": "equal to the oracle c: median(d_SR) / median(d_P) does not use S (rule of calib_one)",
+ "heldout_json": {
+  "factorized_s1234": 2.467510532490303,
+  "factorized_s2345": 2.466424921949326,
+  "massive_open": 3.7234575462826656,
+  "dgcnnopen_s1234": 3.2243126303236895
+ },
+ "problemi": []
+}

@@ -1,0 +1,74 @@
+{
+ "label": "POST HOC / descriptive",
+ "tabella": "supp:tab:xtemplate",
+ "riga": "NoW metrical$^{\\S\\ast}$",
+ "lettura": "compact",
+ "insiemi": {
+  "same": "now|same_transfer_unseen:compact_s1234",
+  "cross": "now|cross_unseen:compact_s1234",
+  "delta": "now|cross_unseen - same_transfer_unseen (informative)"
+ },
+ "fonte": "S39_xtemplate/results.json (job <job>)",
+ "values": {
+  "hifi3d": {
+   "same": {
+    "rho": 0.694979171205211,
+    "lo": 0.6352486503134277,
+    "hi": 0.7446090109003557
+   },
+   "cross": {
+    "rho": 0.7109554118810224,
+    "lo": 0.650893205079679,
+    "hi": 0.7600508536168286
+   },
+   "delta": {
+    "rho": 0.015976240675811382,
+    "lo": 0.011119836375248122,
+    "hi": 0.021199324041376845
+   },
+   "n_rows_same": 29211,
+   "n_rows_cross": 204934,
+   "seed": 990708
+  },
+  "facescape": {
+   "same": {
+    "rho": 0.6953895768967796,
+    "lo": 0.6180248430877013,
+    "hi": 0.7614025299758003
+   },
+   "cross": {
+    "rho": 0.7121220350073901,
+    "lo": 0.6294182493960248,
+    "hi": 0.7813389686355512
+   },
+   "delta": {
+    "rho": 0.016732458110610526,
+    "lo": 0.008518666080222434,
+    "hi": 0.024554538676215463
+   },
+   "n_rows_same": 24981,
+   "n_rows_cross": 161568,
+   "seed": 796786
+  },
+  "faceverse": {
+   "same": {
+    "rho": 0.380209482873876,
+    "lo": 0.3006750653116583,
+    "hi": 0.4494222587383122
+   },
+   "cross": {
+    "rho": 0.411810157192088,
+    "lo": 0.3294187000470838,
+    "hi": 0.4835421153457128
+   },
+   "delta": {
+    "rho": 0.03160067431821201,
+    "lo": 0.020378052129829148,
+    "hi": 0.04310827958398551
+   },
+   "n_rows_same": 21440,
+   "n_rows_cross": 132171,
+   "seed": 271049
+  }
+ }
+}

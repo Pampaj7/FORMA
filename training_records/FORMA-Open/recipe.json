@@ -1,0 +1,1 @@
+{"views": 6, "p_expr": 0.6, "expr_frac": 0.5, "labels": ["original", "remesh", "down8k", "noisy", "crop", "up60k"], "label_p": [0.19047619047619047, 0.19047619047619047, 0.19047619047619047, 0.19047619047619047, 0.19047619047619047, 0.047619047619047616], "label_draw": "perm", "v_max": 12000, "v_work": 10000, "code": "", "mm_aug_probs": {}, "mm_aug_config": null}
