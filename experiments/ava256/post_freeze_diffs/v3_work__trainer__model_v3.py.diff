@@ -1,0 +1,154 @@
+diff --git a/v3_work/trainer/model_v3.py b/v3_work/trainer/model_v3.py
+--- a/v3_work/trainer/model_v3.py
++++ b/v3_work/trainer/model_v3.py
+@@ -47,6 +47,63 @@ from robustness.noise import apply_xyz_perturbation_with_params  # noqa: E402
+ import area_v3  # noqa: E402
+ 
+ POOLINGS = ("meanmax", "area_meanmax", "area_attn")
++# backbone ablation v2 (experiments/backbone_ablation/PLAN_v2.md): factorized DiffusionNet without one component
++DN_ABLATIONS = ("dn_nodiff", "dn_nograd", "dn_identity", "dn_logt")
++LOGT_INIT = (0.1, 20.0)     # dn_logt: log-uniform initial t, units of the forward pass (eigenvalues / lambda_128)
++
++
++class SpectralProjection(nn.Module):
++    """``dn_nodiff``: the spectral diffusion of LearnedTimeDiffusion with t = 0 FIXED, not learned. In spectral form
++    e^(-lambda t) = 1 on all K eigenvectors: x -> Phi Phi^T M x, the M-orthogonal projection onto the TRUNCATED
++    spectrum (K = 128), not the identity. No parameters (the learned time, clamped at 1e-8, disappears)."""
++
++    def forward(self, x, L, mass, evals, evecs):
++        from diffusion_net.geometry import from_basis, to_basis
++        return from_basis(to_basis(x, evecs, mass), evecs)
++
++
++class IdentityDiffusion(nn.Module):
++    """``dn_identity``: x_diffuse = x, no spectral projection (the gradients are computed on x). No parameters."""
++
++    def forward(self, x, L, mass, evals, evecs):
++        return x
++
++
++class LogTimeDiffusion(nn.Module):
++    """``dn_logt``: the spectral diffusion of LearnedTimeDiffusion with t = exp(log_time) per channel, in the graph (no
++    clamp of .data). With linear t from 0 and lr 1e-4 the times stay below 0.1 even after 330k steps, while halving
++    modes 128, 50 and 10 needs t 0.69, 1.8 and 11 (experiments/runs/evidence/dn_operator/summary.md): log_time starts
++    log-uniform in LOGT_INIT, so from the start the channels cover filters from almost none to mode 10."""
++
++    def __init__(self, C: int) -> None:
++        super().__init__()
++        lo, hi = math.log(LOGT_INIT[0]), math.log(LOGT_INIT[1])
++        self.log_time = nn.Parameter(torch.empty(C).uniform_(lo, hi))
++
++    def forward(self, x, L, mass, evals, evecs):
++        from diffusion_net.geometry import from_basis, to_basis
++        coefs = torch.exp(-evals.unsqueeze(-1) * torch.exp(self.log_time).unsqueeze(0))
++        return from_basis(coefs * to_basis(x, evecs, mass), evecs)
++
++
++def ablate_dn(model: nn.Module, args) -> nn.Module:
++    """``dn_nodiff``: diffusion -> SpectralProjection in every block (does the learned time matter?). ``dn_identity``: ->
++    IdentityDiffusion (does the spectral projection matter?). ``dn_logt``: -> LogTimeDiffusion (log-scale times, inside
++    fork_rng as dn_nograd). ``dn_nograd``: encoder rebuilt with with_gradient_features=False (rest identical;
++    inside fork_rng: after the build the generator is that of S)."""
++    if args.backbone in ("dn_nodiff", "dn_identity"):
++        for b in model.encoder.blocks:
++            b.diffusion = SpectralProjection() if args.backbone == "dn_nodiff" else IdentityDiffusion()
++    elif args.backbone == "dn_logt":
++        with torch.random.fork_rng(devices=[]):
++            for b in model.encoder.blocks:
++                b.diffusion = LogTimeDiffusion(b.C_width)
++    else:
++        from diffusion_net.layers import DiffusionNet
++        with torch.random.fork_rng(devices=[]):
++            model.encoder = DiffusionNet(C_in=3, C_out=args.latent_dim, C_width=args.width, N_block=args.n_blocks,
++                                         with_gradient_features=False, dropout=0.0)
++    return model
+ 
+ 
+ def _area_weights(mass: torch.Tensor) -> torch.Tensor:
+@@ -103,15 +160,25 @@ class EncoderV3(DiffusionEncoderOnly):
+ 
+ def build_model_v3(args, device: torch.device) -> nn.Module:
+     """``meanmax``: the v1 build (DiffusionEncoderOnly). Otherwise EncoderV3 with the same width.
+-    ``--head factorized``: factorized_v3.FactorizedEncoderV3 (EncoderV3 + size head)."""
++    ``--head factorized``: factorized_v3.FactorizedEncoderV3 (EncoderV3 + size head).
++    ``--backbone dgcnn|pointnet[_pure]``: point_v3.PointEncoderV3 (same factorized head, point encoder).
++    ``--backbone dn_nodiff|dn_identity|dn_nograd|dn_logt``: the factorized model with DiffusionNet at fixed t = 0, without
++    spectral projection, without gradients or with log-scale times (ablate_dn)."""
+     if str(args.model) != "xyz_dn":
+         raise SystemExit("the v3 trainer supports only --model xyz_dn")
++    backbone = str(getattr(args, "backbone", "diffusionnet"))
++    if backbone not in ("diffusionnet",) + DN_ABLATIONS:
++        import point_v3
++        return point_v3.build(args, device)
+     pooling = str(getattr(args, "pooling", "meanmax"))
+     if str(getattr(args, "head", "embed")) in ("factorized", "factorized2", "dual"):
+         if pooling == "meanmax":
+             raise SystemExit("--head factorized requires an area pooling (--area on|robust or --pooling area_*)")
+         import factorized_v3
+-        return factorized_v3.build(args, device)
++        m = factorized_v3.build(args, device)
++        return ablate_dn(m, args).to(device) if backbone in DN_ABLATIONS else m
++    if backbone != "diffusionnet":
++        raise SystemExit(f"--backbone {backbone}: only --head factorized")
+     if pooling == "meanmax":
+         if str(args.pool_mode) != "meanmax":
+             raise SystemExit("--pooling meanmax requires --pool_mode meanmax (the v2 check)")
+@@ -122,6 +189,20 @@ def build_model_v3(args, device: torch.device) -> nn.Module:
+     return m.to(device)
+ 
+ 
++def checkpoint_blocks(model: nn.Module) -> None:
++    """Gradient checkpointing per DiffusionNet block (train_v3 --grad-ckpt, training only): the activations of a
++    block are recomputed in the backward pass instead of staying in memory. Only the LIST ``blocks`` that
++    DiffusionNet.forward walks through is replaced (the modules stay registered as block_i: same parameters and state_dict);
++    with dropout 0 the gradients are the same. Without gradients (eval) the block is called directly."""
++    from functools import partial
++    from torch.utils.checkpoint import checkpoint
++
++    def call(blk, *a):
++        return checkpoint(blk, *a, use_reentrant=False) if torch.is_grad_enabled() else blk(*a)
++    enc = model.encoder
++    enc.blocks = [partial(call, b) for b in enc.blocks]
++
++
+ def model_from_checkpoint_args(args, device) -> nn.Module:
+     """For evaluation: rebuilds the model of a v3 (or v1) checkpoint from its ``args``."""
+     return build_model_v3(args, device)
+@@ -173,6 +254,19 @@ class StepEmbedder(nn.Module):
+     def forward(self, entries: List[tuple], sigma: float, add_noise: bool) -> torch.Tensor:
+         device = next(self.model.parameters()).device
+         log_a = self.__dict__.get("log_scales")
++        if hasattr(self.model, "embed_points"):     # point backbone (point_v3): N points per mesh, one forward pass
++            P = []
++            pure = getattr(self.model, "pure", False)       # _pure: mass and eigenvectors never read
++            for k, (_sid, idx, _topo, mode) in enumerate(entries):
++                s = self.dataset[int(idx)]
++                V = s["verts"].to(device) if log_a is None else s["verts"].to(device) * math.exp(float(log_a[k]))
++                F = s["faces"].to(device)
++                if pure:                                     # centre on the clean mesh, the noise stays
++                    V = V - self.model.surface_center(V, F)
++                P.append(self.model.sample_points(_perturb(V, sigma, mode, self.perturbation), F,
++                                                  None if pure else s["mass"].to(device),
++                                                  None if pure else s["evecs"].to(device), centered=pure))
++            return self.model.embed_points(torch.stack(P), add_noise)
+         if self.forward_mode == "sequential":
+             zs = []
+             for k, (_sid, idx, _topo, mode) in enumerate(entries):
+@@ -381,6 +475,8 @@ def _packed_block(blk, x_in: torch.Tensor, P: _Packed) -> torch.Tensor:
+     if x_in.shape[-1] != blk.C_width:
+         raise ValueError(f"channels {x_in.shape[-1]} != {blk.C_width}")
+     diff = blk.diffusion
++    if not hasattr(diff, "diffusion_time"):
++        raise ValueError("packed forward: diffusion at fixed t = 0 (dn_nodiff) not supported: sequential or groups")
+     if diff.method != "spectral":
+         raise ValueError("packed forward: 'spectral' diffusion only")
+     with torch.no_grad():
+@@ -429,6 +525,8 @@ def _packed_pool(model, x: torch.Tensor, P: _Packed) -> torch.Tensor:
+ 
+ def embed_packed(model, items: Sequence[Dict], device, add_noise: bool, bucket_ratio: float = 1.5) -> torch.Tensor:
+     """Embedding [M, latent] of M samples (verts already perturbed) in one forward pass, in input order."""
++    if hasattr(model, "size_head") or hasattr(model, "embed_points"):     # _packed_pool calls only pool_proj
++        raise ValueError("packed forward: no factorized head [s, u] and no point backbone (sequential or groups)")
+     enc = model.encoder
+     if enc.outputs_at != "vertices" or enc.last_activation is not None:
+         raise ValueError("packed forward: requires outputs_at='vertices' without last_activation")

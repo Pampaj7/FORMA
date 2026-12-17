@@ -1,0 +1,105 @@
+{
+ "checkpoints": {
+  "compact": "<local-path>",
+  "open": "<local-path>"
+ },
+ "hifi3d_fr_vs_saved_max_abs_mm": 6.868455741937396e-07,
+ "hifi3d_compact_c_dpu": [
+  0.4052667604991996,
+  0.2441171020100382
+ ],
+ "hifi3d_open_c_dpu": [
+  0.2685675847166179,
+  0.24411710201003828
+ ],
+ "hifi3d_fit_gnm_spearman_FR_E8_vs_bp_region": 0.9823700149882131,
+ "hifi3d_fit_gnm_finite": "500/600",
+ "hifi3d_fit_flame2023_spearman_FR_E8_vs_bp_region": 0.9714195261451873,
+ "hifi3d_fit_flame2023_finite": "500/600",
+ "hifi3d_icp_points_to_own_mesh_median_mm": 0.01331663227062059,
+ "facescape_fr_vs_saved_max_abs_mm": 4.2989482995636763e-07,
+ "facescape_compact_c_dpu": [
+  0.4052667604991996,
+  0.2441171020100382
+ ],
+ "facescape_open_c_dpu": [
+  0.2685675847166179,
+  0.24411710201003828
+ ],
+ "facescape_fit_gnm_spearman_FR_E8_vs_bp_region": 0.9645657091845967,
+ "facescape_fit_gnm_finite": "500/600",
+ "facescape_fit_flame2023_spearman_FR_E8_vs_bp_region": 0.9614581560002482,
+ "facescape_fit_flame2023_finite": "500/600",
+ "facescape_icp_points_to_own_mesh_median_mm": 0.009928498664250121,
+ "faceverse_neutral_fr_vs_saved_max_abs_mm": 4.969451374847722e-07,
+ "faceverse_neutral_compact_c_dpu": [
+  0.4052667604991996,
+  0.2441171020100382
+ ],
+ "faceverse_neutral_open_c_dpu": [
+  0.2685675847166179,
+  0.24411710201003828
+ ],
+ "faceverse_neutral_fit_gnm_spearman_FR_E8_vs_bp_region": 0.9498287833632937,
+ "faceverse_neutral_fit_gnm_finite": "500/600",
+ "faceverse_neutral_fit_flame2023_spearman_FR_E8_vs_bp_region": 0.9673337470768059,
+ "faceverse_neutral_fit_flame2023_finite": "500/600",
+ "faceverse_neutral_icp_points_to_own_mesh_median_mm": 0.006592306014003047,
+ "famos_fr_vs_saved_max_abs_mm": 4.7939430913857e-07,
+ "famos_compact_c_dpu": [
+  0.4052667604991996,
+  0.2441171020100382
+ ],
+ "famos_open_c_dpu": [
+  0.2685675847166179,
+  0.24411710201003828
+ ],
+ "famos_fit_gnm_spearman_FR_E8_vs_bp_region": 0.9908459465063238,
+ "famos_fit_gnm_finite": "15/15",
+ "famos_fit_flame2023_spearman_FR_E8_vs_bp_region": 0.9951586149699357,
+ "famos_fit_flame2023_finite": "15/15",
+ "famos_icp_points_to_own_mesh_median_mm": 59.19511595221427,
+ "faceverse_fr_vs_saved_max_abs_mm": 4.969451374847722e-07,
+ "faceverse_compact_c_dpu": [
+  0.4052667604991996,
+  0.2441171020100382
+ ],
+ "faceverse_open_c_dpu": [
+  0.2685675847166179,
+  0.24411710201003828
+ ],
+ "faceverse_fit_gnm_spearman_FR_E8_vs_bp_region": 0.938741119812427,
+ "faceverse_fit_gnm_finite": "500/600",
+ "faceverse_fit_flame2023_spearman_FR_E8_vs_bp_region": 0.9663683395149392,
+ "faceverse_fit_flame2023_finite": "500/600",
+ "faceverse_icp_points_to_own_mesh_median_mm": 0.23581432101727728,
+ "ava256_fr_vs_saved_max_abs_mm": 7.563364388118998e-07,
+ "ava256_compact_c_dpu": [
+  0.4052667604991996,
+  0.2441171020100382
+ ],
+ "ava256_open_c_dpu": [
+  0.2685675847166179,
+  0.24411710201003828
+ ],
+ "ava256_fit_gnm_spearman_FR_E8_vs_bp_region": 0.9894953483288716,
+ "ava256_fit_gnm_finite": "1000/1200",
+ "ava256_fit_flame2023_spearman_FR_E8_vs_bp_region": 0.986555311774724,
+ "ava256_fit_flame2023_finite": "1000/1200",
+ "ava256_icp_points_to_own_mesh_median_mm": 1.5348692626574848e-06,
+ "compact_overlap_maxabs_dZ": 0.0010484755039215088,
+ "compact_overlap_n": 20,
+ "decoder_cost_cpu_1thread": {
+  "compact_linear_ms": 0.21633063443005085,
+  "compact_mlp_ms": 1.329089980572462,
+  "open_linear_ms": 0.21782796829938889,
+  "open_mlp_ms": 1.4645536430180073
+ },
+ "encoder_cost_reference": "not re-measured: experiments/runs/evidence/cost_comparison(_ext), ours with GPU operators bk32 283 ms per mesh (Xeon 8168 + V100), commit <commit>",
+ "figures": [
+  "heatmaps.png",
+  "pair_hifi3d.png",
+  "pair_facescape.png",
+  "pair_faceverse_neutral.png"
+ ]
+}

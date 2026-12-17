@@ -1,0 +1,51 @@
+{
+ "label": "POST HOC / descriptive",
+ "table": "supp:tab:cost",
+ "reproduction": {
+  "printed_rows": 43,
+  "regenerated_equal": 43,
+  "diff": [],
+  "ok": true
+ },
+ "forma_dgcnn": {
+  "projection": {
+   "100": {
+    "cpu_core_s": 0.4555462044663727,
+    "gpu_s": 0.44040489825420087,
+    "wall_s_16core_1gpu": 0.46887653603334917,
+    "ratio_vs_nostro_gpu": 0.022896366157629886
+   },
+   "1000": {
+    "cpu_core_s": 5.851704922271892,
+    "gpu_s": 4.404048982542008,
+    "wall_s_16core_1gpu": 4.769780540184001,
+    "ratio_vs_nostro_gpu": 0.023282939897866742
+   },
+   "10000": {
+    "cpu_core_s": 194.76056997990236,
+    "gpu_s": 44.04048982542008,
+    "wall_s_16core_1gpu": 56.21302544916398,
+    "ratio_vs_nostro_gpu": 0.027331770658992182
+   }
+  },
+  "e2e_10000": {
+   "wall_s": 74.9984217621386,
+   "x_forma_projection": 0.03646556375519949,
+   "job": "<job>",
+   "env": {
+    "host": "<host>",
+    "job": "<job>",
+    "gpu": "Tesla V100-SXM3-32GB",
+    "torch": "2.5.0a0+e000cf0ad9.nv24.10",
+    "cpu": "Intel(R) Xeon(R) Platinum 8168 CPU @ 2.70GHz",
+    "cores_job": 32,
+    "date": "2026-10-28 14:36:11"
+   }
+  }
+ },
+ "reference_forma_gpu_projection_wall_s": {
+  "100": 20.47820745027275,
+  "1000": 204.86160944911532,
+  "10000": 2056.691684944672
+ }
+}

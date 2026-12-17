@@ -1,0 +1,157 @@
+{
+ "meta": {
+  "host": "<host>",
+  "job": "<job>",
+  "passo": "dn",
+  "cuda_disponibile": false,
+  "CUDA_VISIBLE_DEVICES": "",
+  "SLURM_JOB_GPUS": null,
+  "torch_thread": 1,
+  "cpu_fissate": [
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19,
+   20,
+   21,
+   22
+  ],
+  "loadavg_inizio": [
+   4.56201171875,
+   4.14208984375,
+   4.525390625
+  ],
+  "inizio": "2026-10-30 15:11:25 UTC",
+  "env": {
+   "host": "<host>",
+   "job": "<job>",
+   "gpu": "no GPU",
+   "torch": "2.5.0a0+e000cf0ad9.nv24.10",
+   "cpu": "AMD EPYC 7302 16-Core Processor",
+   "cores_job": 32,
+   "date": "2026-10-30 15:11:25 UTC"
+  },
+  "loadavg_fine_misura": [
+   13.34423828125,
+   17.744140625,
+   18.7109375
+  ],
+  "fine_misura": "2026-10-30 16:27:11 UTC"
+ },
+ "n_mesh": 10000,
+ "coppie_ordered": 100000000,
+ "a_muro_s": 4553.45612548897,
+ "passo1_a_muro_s": 15.744564503896981,
+ "tabella_scala_s": 0.026179678738117218,
+ "avvio_s": 10.821972213219851,
+ "mesh_a_muro_s": 4510.081839790102,
+ "coppie_s": 16.643117615953088,
+ "coppie_thread": 1,
+ "core_s_mesh": 71987.96852953546,
+ "core_h": 20.00429438862316,
+ "per_mesh_s": {
+  "n": 10000,
+  "somma": 71987.96852953546,
+  "media": 7.198796852953546,
+  "mediana": 6.650633472949266,
+  "p90": 17.719234364805743,
+  "max": 19.525783217977732
+ },
+ "fasi_s": {
+  "caricamento_area": {
+   "n": 10000,
+   "somma": 106.61396037368104,
+   "media": 0.010661396037368103,
+   "mediana": 0.008838957641273737,
+   "p90": 0.02892927718348802,
+   "max": 0.039248944725841284
+  },
+  "operatori_cpu_prep": {
+   "n": 10000,
+   "somma": 107.2087402176112,
+   "media": 0.010720874021761119,
+   "mediana": 0.009984695352613926,
+   "p90": 0.022109683929011227,
+   "max": 0.38435810897499323
+  },
+  "operatori_cpu": {
+   "n": 10000,
+   "somma": 61340.15598674677,
+   "media": 6.134015598674678,
+   "mediana": 5.662009765626863,
+   "p90": 15.058279543137179,
+   "max": 16.642196448054165
+  },
+  "scrittura_operatori": {
+   "n": 10000,
+   "somma": 333.2824048786424,
+   "media": 0.033328240487864244,
+   "mediana": 0.03050856338813901,
+   "p90": 0.07147795367054642,
+   "max": 0.09263165295124054
+  },
+  "lettura_operatori": {
+   "n": 10000,
+   "somma": 1171.796438342426,
+   "media": 0.11717964383424259,
+   "mediana": 0.10847074561752379,
+   "p90": 0.2472486131824553,
+   "max": 0.32057938631623983
+  },
+  "trasferimento": {
+   "n": 10000,
+   "somma": 0.2302709580399096,
+   "media": 2.302709580399096e-05,
+   "mediana": 2.227094955742359e-05,
+   "p90": 2.6399269700050354e-05,
+   "max": 0.00021958909928798676
+  },
+  "forward": {
+   "n": 10000,
+   "somma": 8928.680728018284,
+   "media": 0.8928680728018283,
+   "mediana": 0.813351227203384,
+   "p90": 2.23652265383862,
+   "max": 2.6835696659982204
+  }
+ },
+ "proiezione_N1e4": {
+  "a_muro_s": 4526.877754290937,
+  "coppie_s": 16.643117615953088,
+  "coppie_come": "MEASURED (N = 10,000)",
+  "mesh_s": 4499.248033095966,
+  "formula": "measured fixed parts + 10^4 x mean core-s per mesh / 16 + pairs at 10^4"
+ },
+ "checkpoint": "experiments/runs/evidence/trainer_v3/ablations/c3f_runs/factorized/v3_mixed_xtopo_xyz_dn_rank0.50_id0.25_z256_w128_b4_bs5_poolmeanmax_noise60_sampler-balanced_pooling-area_meanmax_inputnorm-global_areaweights-smooth_emadecay-0.999_head-factorized_seed1234__1f5d4a90/checkpoints/epoch072_ema.pth",
+ "c": 0.4052667604991996,
+ "Z_non_finiti": 0,
+ "controlli": {
+  "coppie": {
+   "dF_cal_max_rel": 5.915131119129851e-08,
+   "dP_max_rel": 5.950538764537521e-08,
+   "dF_cal_max_abs": 9.524852195852418e-07,
+   "n": 19999
+  },
+  "cpu_vs_gpu": {
+   "mesh": 10000,
+   "Z_max_abs": 1.2755393981933594e-05,
+   "Z_mediana_abs": 3.5762786865234375e-07,
+   "log_s_max_abs": 9.5367431640625e-07,
+   "u_max_abs": 1.2755393981933594e-05,
+   "dP_unita_u_max_abs": 1.7156474320545456e-05,
+   "dP_unita_u_max_rel": 2.730102464261521e-05,
+   "dP_unita_u_mediana_rif": 1.0478409858896893,
+   "coppie_dP": 19998
+  },
+  "Z_gpu": "cost_comparison_ext/e2e_synth/Z_dn.npz"
+ }
+}

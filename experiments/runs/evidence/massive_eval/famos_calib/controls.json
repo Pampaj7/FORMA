@@ -1,0 +1,413 @@
+{
+ "contaminazione_main": {
+  "persone_famos_training_main": 74,
+  "excluded_dal_training": [
+   "FaMoS_subject_<id>",
+   "FaMoS_subject_<id>",
+   "FaMoS_subject_<id>",
+   "FaMoS_subject_<id>",
+   "FaMoS_subject_<id>",
+   "FaMoS_subject_<id>"
+  ],
+  "soggetti_calibration": 73,
+  "calibration_viste_in_training": 69,
+  "calibration_non_viste": [
+   "FaMoS_subject_<id>",
+   "FaMoS_subject_<id>",
+   "FaMoS_subject_<id>",
+   "FaMoS_subject_<id>"
+  ],
+  "fonte": "experiments/runs/massive_release/main_a100/node0/producers.log:7"
+ },
+ "controlli_eval": {
+  "griglia_icp_default_vs_external": {
+   "n": 11175,
+   "nan": 0,
+   "max_abs": 9.414691248821327e-14,
+   "median_abs": 4.440892098500626e-15,
+   "p95_abs": 2.3092638912203256e-14,
+   "equal": 674
+  },
+  "griglia_now_default_vs_external": {
+   "n": 11175,
+   "nan": 0,
+   "max_abs": 0.0,
+   "median_abs": 0.0,
+   "p95_abs": 0.0,
+   "equal": 11175
+  },
+  "factorized_s1234_form_recomputed_vs_external": {
+   "n": 11175,
+   "nan": 0,
+   "max_abs": 0.0,
+   "median_abs": 0.0,
+   "p95_abs": 0.0,
+   "equal": 11175
+  },
+  "massive_main_form_recomputed_vs_external": {
+   "n": 11175,
+   "nan": 0,
+   "max_abs": 0.0,
+   "median_abs": 0.0,
+   "p95_abs": 0.0,
+   "equal": 11175
+  },
+  "massive_open_form_recomputed_vs_external": {
+   "n": 11175,
+   "nan": 0,
+   "max_abs": 0.0,
+   "median_abs": 0.0,
+   "p95_abs": 0.0,
+   "equal": 11175
+  },
+  "metrics_di_base_vs_external_max_abs": 0.0
+ },
+ "controlli_ok": {
+  "embed_factorized_s1234": true,
+  "embed_massive_main": true,
+  "embed_massive_open": true
+ },
+ "paper_s1234_e_competitors_vs_famos_calib": {
+  "righe": 120,
+  "max_abs_diff": 2.220446049250313e-16
+ },
+ "paper_s1234_sequences_disjoint_vs_famos_calib": 0.0,
+ "controlli_audit": {
+  "factorized_s1234": {
+   "lam_k": [
+    0.01,
+    16
+   ],
+   "sequences_disjoint": {
+    "LDA_disjoint_AUC": {
+     "mediana": 0.9745371428571428,
+     "min": 0.9261561904761905,
+     "max": 0.9945625396825397
+    },
+    "LDA_disjoint_rank1": {
+     "mediana": 0.96,
+     "min": 0.88,
+     "max": 1.0
+    },
+    "LDA_common_AUC": {
+     "mediana": 0.9884507936507936,
+     "min": 0.9694653968253968,
+     "max": 0.9969066666666667
+    },
+    "LDA_common_rank1": {
+     "mediana": 0.9866666666666667,
+     "min": 0.92,
+     "max": 1.0
+    },
+    "dF_AUC": {
+     "mediana": 0.8276533333333334,
+     "min": 0.7509180952380953,
+     "max": 0.9152253968253968
+    },
+    "dF_rank1": {
+     "mediana": 0.8266666666666667,
+     "min": 0.6533333333333333,
+     "max": 0.9466666666666667
+    },
+    "ICP_AUC": {
+     "mediana": 0.8922057142857143,
+     "min": 0.8222780952380953,
+     "max": 0.9795225396825397
+    },
+    "ICP_rank1": {
+     "mediana": 0.9333333333333333,
+     "min": 0.8266666666666667,
+     "max": 1.0
+    },
+    "NoW_AUC": {
+     "mediana": 0.9223923809523809,
+     "min": 0.8658819047619047,
+     "max": 0.9798577777777778
+    },
+    "NoW_rank1": {
+     "mediana": 0.9466666666666667,
+     "min": 0.8666666666666667,
+     "max": 1.0
+    },
+    "bonus_sequences_common_AUC": {
+     "mediana": 0.01351619047619046,
+     "min": -0.010240000000000027,
+     "max": 0.06199365079365082
+    },
+    "disjoint_meno_NoW_AUC": {
+     "mediana": 0.048200634920634866,
+     "min": -0.03419682539682545,
+     "max": 0.1092495238095238,
+     "quota_sopra_0": 0.9285714285714286
+    },
+    "disjoint_meno_ICP_AUC": {
+     "mediana": 0.07462476190476192,
+     "min": -0.03716063492063493,
+     "max": 0.15406984126984125,
+     "quota_sopra_0": 0.9563492063492064
+    },
+    "divisioni": 252
+   },
+   "bootstrap_calibration": {
+    "AUC_2.5_50_97.5": [
+     0.9847097566137567,
+     0.9889958377425044,
+     0.9925148818342151
+    ],
+    "rank1_2.5_50_97.5": [
+     0.9798333333333333,
+     0.9933333333333333,
+     1.0
+    ],
+    "quota_AUC_<=_NoW": 0.0,
+    "replicates": 200,
+    "seme": 1
+   },
+   "labels_permutate": [
+    [
+     0.8267600705467372,
+     0.82
+    ],
+    [
+     0.7492330158730158,
+     0.7866666666666666
+    ],
+    [
+     0.794602328042328,
+     0.7866666666666666
+    ]
+   ],
+   "near_piu_prossimo": {
+    "calib_calib_min": 8.733366100898913,
+    "calib_calib_mediana": 13.330395177218584,
+    "test_calib_min": 10.683259348293499,
+    "test_calib_mediana": 12.719070580679118
+   },
+   "fonte": "experiments/runs/evidence/massive_eval/famos_calib/fcal/controlli_audit_factorized_s1234.json"
+  },
+  "massive_main": {
+   "lam_k": [
+    0.01,
+    16
+   ],
+   "sequences_disjoint": {
+    "LDA_disjoint_AUC": {
+     "mediana": 0.9445726984126984,
+     "min": 0.8930996825396825,
+     "max": 0.9731860317460318
+    },
+    "LDA_disjoint_rank1": {
+     "mediana": 0.9333333333333333,
+     "min": 0.8266666666666667,
+     "max": 1.0
+    },
+    "LDA_common_AUC": {
+     "mediana": 0.9538069841269841,
+     "min": 0.8995073015873016,
+     "max": 0.9855415873015873
+    },
+    "LDA_common_rank1": {
+     "mediana": 0.9333333333333333,
+     "min": 0.8,
+     "max": 0.9866666666666667
+    },
+    "dF_AUC": {
+     "mediana": 0.8531631746031746,
+     "min": 0.7817447619047619,
+     "max": 0.9273396825396826
+    },
+    "dF_rank1": {
+     "mediana": 0.8666666666666667,
+     "min": 0.68,
+     "max": 0.9866666666666667
+    },
+    "ICP_AUC": {
+     "mediana": 0.8922057142857143,
+     "min": 0.8222780952380953,
+     "max": 0.9795225396825397
+    },
+    "ICP_rank1": {
+     "mediana": 0.9333333333333333,
+     "min": 0.8266666666666667,
+     "max": 1.0
+    },
+    "NoW_AUC": {
+     "mediana": 0.9223923809523809,
+     "min": 0.8658819047619047,
+     "max": 0.9798577777777778
+    },
+    "NoW_rank1": {
+     "mediana": 0.9466666666666667,
+     "min": 0.8666666666666667,
+     "max": 1.0
+    },
+    "bonus_sequences_common_AUC": {
+     "mediana": 0.00957460317460318,
+     "min": -0.04101079365079363,
+     "max": 0.049673650793650825
+    },
+    "disjoint_meno_NoW_AUC": {
+     "mediana": 0.02530920634920636,
+     "min": -0.03263238095238097,
+     "max": 0.07633777777777784,
+     "quota_sopra_0": 0.7976190476190477
+    },
+    "disjoint_meno_ICP_AUC": {
+     "mediana": 0.051462857142857144,
+     "min": -0.03559619047619045,
+     "max": 0.1244520634920635,
+     "quota_sopra_0": 0.8650793650793651
+    },
+    "divisioni": 252
+   },
+   "bootstrap_calibration": {
+    "AUC_2.5_50_97.5": [
+     0.9394600529100529,
+     0.9588675132275132,
+     0.9744256049382716
+    ],
+    "rank1_2.5_50_97.5": [
+     0.9333333333333333,
+     0.9666666666666667,
+     0.9866666666666667
+    ],
+    "quota_AUC_<=_NoW": 0.0,
+    "replicates": 200,
+    "seme": 1
+   },
+   "labels_permutate": [
+    [
+     0.6886888183421517,
+     0.6933333333333334
+    ],
+    [
+     0.7594519929453263,
+     0.76
+    ],
+    [
+     0.7226440917107584,
+     0.6933333333333334
+    ]
+   ],
+   "near_piu_prossimo": {
+    "calib_calib_min": 9.790045518745078,
+    "calib_calib_mediana": 14.654769170859442,
+    "test_calib_min": 13.911208398031272,
+    "test_calib_mediana": 16.382481987554108
+   },
+   "fonte": "experiments/runs/evidence/massive_eval/famos_calib/fcal/controlli_audit_massive_main.json"
+  },
+  "massive_open": {
+   "lam_k": [
+    0.001,
+    16
+   ],
+   "sequences_disjoint": {
+    "LDA_disjoint_AUC": {
+     "mediana": 0.940919365079365,
+     "min": 0.8856253968253969,
+     "max": 0.9882996825396826
+    },
+    "LDA_disjoint_rank1": {
+     "mediana": 0.9066666666666666,
+     "min": 0.8,
+     "max": 1.0
+    },
+    "LDA_common_AUC": {
+     "mediana": 0.9532088888888889,
+     "min": 0.8981587301587302,
+     "max": 0.9837028571428571
+    },
+    "LDA_common_rank1": {
+     "mediana": 0.9333333333333333,
+     "min": 0.8533333333333334,
+     "max": 1.0
+    },
+    "dF_AUC": {
+     "mediana": 0.8276736507936509,
+     "min": 0.7542755555555556,
+     "max": 0.9178615873015873
+    },
+    "dF_rank1": {
+     "mediana": 0.8266666666666667,
+     "min": 0.6933333333333334,
+     "max": 0.9333333333333333
+    },
+    "ICP_AUC": {
+     "mediana": 0.8922057142857143,
+     "min": 0.8222780952380953,
+     "max": 0.9795225396825397
+    },
+    "ICP_rank1": {
+     "mediana": 0.9333333333333333,
+     "min": 0.8266666666666667,
+     "max": 1.0
+    },
+    "NoW_AUC": {
+     "mediana": 0.9223923809523809,
+     "min": 0.8658819047619047,
+     "max": 0.9798577777777778
+    },
+    "NoW_rank1": {
+     "mediana": 0.9466666666666667,
+     "min": 0.8666666666666667,
+     "max": 1.0
+    },
+    "bonus_sequences_common_AUC": {
+     "mediana": 0.010712380952380918,
+     "min": -0.04189460317460314,
+     "max": 0.05421460317460325
+    },
+    "disjoint_meno_NoW_AUC": {
+     "mediana": 0.017404444444444445,
+     "min": -0.03492063492063502,
+     "max": 0.0819860317460317,
+     "quota_sopra_0": 0.7698412698412699
+    },
+    "disjoint_meno_ICP_AUC": {
+     "mediana": 0.045174603174603145,
+     "min": -0.03458539682539685,
+     "max": 0.1187961904761905,
+     "quota_sopra_0": 0.9087301587301587
+    },
+    "divisioni": 252
+   },
+   "bootstrap_calibration": {
+    "AUC_2.5_50_97.5": [
+     0.944080659611993,
+     0.9593632451499119,
+     0.9733867301587301
+    ],
+    "rank1_2.5_50_97.5": [
+     0.94,
+     0.9666666666666667,
+     0.9866666666666667
+    ],
+    "quota_AUC_<=_NoW": 0.0,
+    "replicates": 200,
+    "seme": 1
+   },
+   "labels_permutate": [
+    [
+     0.7601371428571428,
+     0.7333333333333333
+    ],
+    [
+     0.7542512874779541,
+     0.7066666666666667
+    ],
+    [
+     0.7690157319223986,
+     0.7066666666666667
+    ]
+   ],
+   "near_piu_prossimo": {
+    "calib_calib_min": 12.267209938069326,
+    "calib_calib_mediana": 17.61824509095893,
+    "test_calib_min": 23.342923396015834,
+    "test_calib_mediana": 28.006772974490314
+   },
+   "fonte": "experiments/runs/evidence/massive_eval/famos_calib/fcal/controlli_audit_massive_open.json"
+  }
+ }
+}

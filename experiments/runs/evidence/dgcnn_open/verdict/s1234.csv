@@ -1,0 +1,2 @@
+seme,ruolo,delta_spearman_fr,lo_spearman,hi_spearman,esito_spearman,stima_fuori_ic_spearman,delta_mdae_mm,lo_mdae,hi_mdae,esito_mdae,stima_fuori_ic_mdae,complessivo,n_replicates,fonte_spearman,fonte_mdae
+1234,primary (verdict),-0.000665244963665601,-0.02003320131336293,0.02026889188294197,pari,False,0.22584742542628478,0.15807219184526985,0.29619432059868384,diverso,False,diverso,1000,experiments/runs/evidence/dgcnn_open/ava/s1234/deltas.csv,experiments/runs/evidence/dgcnn_open/mm/s1234/deltas_models_ava.csv

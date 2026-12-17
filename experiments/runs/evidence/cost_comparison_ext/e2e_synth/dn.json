@@ -1,0 +1,66 @@
+{
+ "passo": "dn",
+ "n_mesh": 10000,
+ "coppie_ordered": 100000000,
+ "a_muro_s": 2497.2559289759956,
+ "avvio_s": 5.742352593224496,
+ "coppie_s": 0.6486357611138374,
+ "fasi_s": {
+  "caricamento_area": 53.50983581575565,
+  "tabella_scala": 0.00899446103721857,
+  "operatori_cpu_prep": 58.73407828854397,
+  "operatori_gpu": 1515.919240012765,
+  "scrittura_operatori": 151.52701166807674,
+  "lettura_operatori": 552.9407893733587,
+  "trasferimento": 27.658012359403074,
+  "forward": 113.58209630241618
+ },
+ "per_mesh_mediana_ms": {
+  "caricamento_area": 4.4715654803439975,
+  "tabella_scala": 8.99446103721857,
+  "operatori_cpu_prep": 5.508762085810304,
+  "operatori_gpu": 144.7729510255158,
+  "scrittura_operatori": 13.704929035156965,
+  "lettura_operatori": 51.030453061684966,
+  "trasferimento": 2.6445580879226327,
+  "forward": 10.780775570310652
+ },
+ "checkpoint": "experiments/runs/evidence/trainer_v3/ablations/c3f_runs/factorized/v3_mixed_xtopo_xyz_dn_rank0.50_id0.25_z256_w128_b4_bs5_poolmeanmax_noise60_sampler-balanced_pooling-area_meanmax_inputnorm-global_areaweights-smooth_emadecay-0.999_head-factorized_seed1234__1f5d4a90/checkpoints/epoch072_ema.pth",
+ "c": 0.4052667604991996,
+ "Z_non_finiti": 0,
+ "controllo_coppie": {
+  "dF_cal_max_rel": 5.930802953511766e-08,
+  "dP_max_rel": 5.915175515423803e-08,
+  "dF_cal_max_abs": 9.08908649677187e-07,
+  "n": 19999
+ },
+ "bk32_max_res_rel": 7.612978072681886e-06,
+ "bk32_ripieghi_fp64": 0,
+ "args": [
+  "--checkpoint_selector",
+  "best_by_clean",
+  "--subject_split",
+  "all",
+  "--eval_fraction",
+  "0.2",
+  "--max_subjects",
+  "0",
+  "--max_meshes_per_subject_eval",
+  "10",
+  "--preload_workers",
+  "8",
+  "--pair_mode",
+  "cross_topology",
+  "--seed",
+  "1234"
+ ],
+ "env": {
+  "host": "<host>",
+  "job": "<job>",
+  "gpu": "Tesla V100-SXM3-32GB",
+  "torch": "2.5.0a0+e000cf0ad9.nv24.10",
+  "cpu": "Intel(R) Xeon(R) Platinum 8168 CPU @ 2.70GHz",
+  "cores_job": 32,
+  "date": "2026-10-28 15:17:51"
+ }
+}

@@ -1,0 +1,200 @@
+{
+ "label": "POST HOC, DESCRIPTIVE",
+ "stamp": {
+  "data": "2026-10-30",
+  "commit": "<commit>"
+ },
+ "hifi3d": {
+  "n_righe": 98224,
+  "seme": 990708,
+  "n_soggetti": 100,
+  "models": {
+   "factorized_s1234": {
+    "embeddings": "<local-path>",
+    "checkpoint": "<local-path>",
+    "dim_u": 256,
+    "dP_vs_catena_max_abs": 0.0,
+    "dp_per_unit": 0.24411710201003828,
+    "dp_per_unit_spread_rel": 2.2739558504579975e-16,
+    "mesh_non_finite": 0
+   },
+   "massive_open": {
+    "embeddings": "<local-path>",
+    "checkpoint": "<local-path>",
+    "dim_u": 256,
+    "dP_vs_catena_max_abs": 0.0,
+    "dp_per_unit": 0.24411710201003828,
+    "dp_per_unit_spread_rel": 2.2739558504579975e-16,
+    "mesh_non_finite": 0
+   },
+   "dgcnnopen_s1234": {
+    "embeddings": "<local-path>",
+    "checkpoint": "<local-path>",
+    "dim_u": 256,
+    "dP_vs_catena_max_abs": 0.0,
+    "dp_per_unit": 0.24411710201003828,
+    "dp_per_unit_spread_rel": 2.2739558504579975e-16,
+    "mesh_non_finite": 0
+   }
+  }
+ },
+ "facescape": {
+  "n_righe": 88724,
+  "seme": 796786,
+  "n_soggetti": 100,
+  "models": {
+   "factorized_s1234": {
+    "embeddings": "<local-path>",
+    "checkpoint": "<local-path>",
+    "dim_u": 256,
+    "dP_vs_catena_max_abs": 0.0,
+    "dp_per_unit": 0.24411710201003828,
+    "dp_per_unit_spread_rel": 2.2739558504579975e-16,
+    "mesh_non_finite": 0
+   },
+   "massive_open": {
+    "embeddings": "<local-path>",
+    "checkpoint": "<local-path>",
+    "dim_u": 256,
+    "dP_vs_catena_max_abs": 0.0,
+    "dp_per_unit": 0.24411710201003828,
+    "dp_per_unit_spread_rel": 2.2739558504579975e-16,
+    "mesh_non_finite": 0
+   },
+   "dgcnnopen_s1234": {
+    "embeddings": "<local-path>",
+    "checkpoint": "<local-path>",
+    "dim_u": 256,
+    "dP_vs_catena_max_abs": 0.0,
+    "dp_per_unit": 0.24411710201003828,
+    "dp_per_unit_spread_rel": 2.2739558504579975e-16,
+    "mesh_non_finite": 0
+   }
+  }
+ },
+ "faceverse": {
+  "n_righe": 99000,
+  "seme": 271049,
+  "n_soggetti": 100,
+  "models": {
+   "factorized_s1234": {
+    "embeddings": "<local-path>",
+    "checkpoint": "<local-path>",
+    "dim_u": 256,
+    "dP_vs_catena_max_abs": 0.0,
+    "dp_per_unit": 0.24411710201003828,
+    "dp_per_unit_spread_rel": 2.2739558504579975e-16,
+    "mesh_non_finite": 0
+   },
+   "massive_open": {
+    "embeddings": "<local-path>",
+    "checkpoint": "<local-path>",
+    "dim_u": 256,
+    "dP_vs_catena_max_abs": 0.0,
+    "dp_per_unit": 0.24411710201003828,
+    "dp_per_unit_spread_rel": 2.2739558504579975e-16,
+    "mesh_non_finite": 0
+   },
+   "dgcnnopen_s1234": {
+    "embeddings": "<local-path>",
+    "checkpoint": "<local-path>",
+    "dim_u": 256,
+    "dP_vs_catena_max_abs": 0.0,
+    "dp_per_unit": 0.24411710201003828,
+    "dp_per_unit_spread_rel": 2.2739558504579975e-16,
+    "mesh_non_finite": 0
+   }
+  }
+ },
+ "famos": {
+  "n_righe": 105,
+  "seme": 1234,
+  "n_soggetti": 15,
+  "models": {
+   "factorized_s1234": {
+    "embeddings": "<local-path>",
+    "checkpoint": "<local-path>",
+    "dim_u": 256,
+    "dP_vs_catena_max_abs": 0.0,
+    "dp_per_unit": 0.24411710201003828,
+    "dp_per_unit_spread_rel": 2.2739558504579975e-16,
+    "mesh_non_finite": 0
+   },
+   "massive_open": {
+    "embeddings": "<local-path>",
+    "checkpoint": "<local-path>",
+    "dim_u": 256,
+    "dP_vs_catena_max_abs": 0.0,
+    "dp_per_unit": 0.24411710201003828,
+    "dp_per_unit_spread_rel": 2.2739558504579975e-16,
+    "mesh_non_finite": 0
+   },
+   "dgcnnopen_s1234": {
+    "embeddings": "<local-path>",
+    "checkpoint": "experiments/runs/massive_release/release_open_dgcnn_geom/runs/v3_mixed_xtopo_xyz_dn_rank0.50_id0.25_z256_w428_b4_bs5_poolmeanmax_noise60_forward-groups_pooling-area_meanmax_inputnorm-global_areaweights-smooth_emadecay-0.999_head-factorized_seed1234__d81dd183/checkpoints/epoch230_ema.pth",
+    "dim_u": 256,
+    "dP_vs_catena_max_abs": 0.0,
+    "dp_per_unit": 0.24411710201003828,
+    "dp_per_unit_spread_rel": 2.2739558504579975e-16,
+    "mesh_non_finite": 0
+   }
+  },
+  "scans_pca": {
+   "n": 851,
+   "ruoli": {
+    "gallery": 15,
+    "peak": 418,
+    "nearneutral": 418
+   }
+  }
+ },
+ "ava256": {
+  "n_righe": 398000,
+  "seme": 20261011,
+  "n_soggetti": 200,
+  "models": {
+   "factorized_s1234": {
+    "embeddings": "<local-path>",
+    "checkpoint": "<local-path>",
+    "dim_u": 256,
+    "dP_vs_catena_max_abs": 0.0,
+    "dp_per_unit": 0.24411710201003828,
+    "dp_per_unit_spread_rel": 2.2739558504579975e-16,
+    "mesh_non_finite": 0
+   },
+   "massive_open": {
+    "embeddings": "<local-path>",
+    "checkpoint": "<local-path>",
+    "dim_u": 256,
+    "dP_vs_catena_max_abs": 0.0,
+    "dp_per_unit": 0.24411710201003828,
+    "dp_per_unit_spread_rel": 2.2739558504579975e-16,
+    "mesh_non_finite": 0
+   },
+   "dgcnnopen_s1234": {
+    "embeddings": "<local-path>",
+    "checkpoint": "<local-path>",
+    "dim_u": 256,
+    "dP_vs_catena_max_abs": 0.0,
+    "dp_per_unit": 0.24411710201003828,
+    "dp_per_unit_spread_rel": 2.2739558504579975e-16,
+    "mesh_non_finite": 0
+   }
+  }
+ },
+ "heldout|factorized_s1234": {
+  "file": "experiments/runs/evidence/trainer_v3/factorized/calib_heldout/factorized_s1234/embeddings.npz",
+  "checkpoint": "<local-path>",
+  "n_viste": 1500,
+  "n_identita": 300,
+  "filtro": "without crop"
+ },
+ "heldout|massive_open": {
+  "file": "experiments/runs/massive_eval/calib/open.npz",
+  "checkpoint": "<local-path>",
+  "n_viste": 241,
+  "n_identita": 96,
+  "filtro": "neutral views without crop"
+ },
+ "heldout|dgcnnopen_s1234": "not available: held-out embeddings not saved (only calib_e230.json)"
+}

@@ -1,0 +1,1122 @@
+{
+ "seme": 20261011,
+ "n_righe": 398000,
+ "n_soggetti": 200,
+ "methods": {
+  "GNM Head fit": {
+   "n_mesh": 1000,
+   "S_fit/S_vero mediana": {
+    "valore": 0.9748642377774922,
+    "lo": 0.9699687528828199,
+    "hi": 0.981066689633334
+   },
+   "S_fit~S_vero pendenza OLS": {
+    "valore": 0.8490564485035258,
+    "lo": 0.7433274336852429,
+    "hi": 0.9527599867602995
+   },
+   "rapporto RMS dS_fit / dS": {
+    "valore": 1.1189381205245883,
+    "lo": 1.0209316438738392,
+    "hi": 1.2251091645068477
+   }
+  },
+  "FLAME 2023 fit": {
+   "n_mesh": 1000,
+   "S_fit/S_vero mediana": {
+    "valore": 0.9633728383781741,
+    "lo": 0.9586833912933406,
+    "hi": 0.9684376754512155
+   },
+   "S_fit~S_vero pendenza OLS": {
+    "valore": 0.7129044965403494,
+    "lo": 0.6287953184686833,
+    "hi": 0.7959069355724798
+   },
+   "rapporto RMS dS_fit / dS": {
+    "valore": 0.9580134864612005,
+    "lo": 0.8858453452589903,
+    "hi": 1.0441892861810285
+   }
+  },
+  "Rigid ICP (estimated size della composition)": {
+   "n_mesh": 1000,
+   "S_fit/S_vero mediana": {
+    "valore": 1.1171523858649584,
+    "lo": 1.1141983021017192,
+    "hi": 1.1217795721006742
+   },
+   "S_fit~S_vero pendenza OLS": {
+    "valore": 1.141838873832649,
+    "lo": 1.028292205771388,
+    "hi": 1.2717464029118155
+   },
+   "rapporto RMS dS_fit / dS": {
+    "valore": 1.321498480406517,
+    "lo": 1.176120776168922,
+    "hi": 1.4843640375377791
+   }
+  }
+ },
+ "controlli": {
+  "fit_vs_shrink_csv_max_abs": {
+   "GNM Head fit": 1.1102230246251565e-16,
+   "FLAME 2023 fit": 1.1102230246251565e-16
+  },
+  "S_est_vs_comp_est_max_abs": 0.0,
+  "k_icp_cs": 1.7075912151418042
+ },
+ "reproduction_superata": true,
+ "forma": {
+  "label": "POST HOC, DESCRIPTIVE",
+  "esito": "OK",
+  "falliti": [],
+  "ctrl": {
+   "stamp": {
+    "data": "2026-11-19",
+    "commit": "<commit>"
+   },
+   "n_righe": 398000,
+   "n_soggetti": 200,
+   "seme_replicates": 20261011,
+   "replicates": 1000,
+   "costanti": {
+    "open": 0.2685675847166179,
+    "dgcnn_open": 0.31014362273537033,
+    "gnm": 1.5687833970360294,
+    "flame2023": 1.5126420390560622,
+    "icp": 1.7075912151418042,
+    "compact_s1": 0.4052667604991996,
+    "compact_s2": 0.40544514090039896,
+    "full": 0.4258494827801095,
+    "dgcnn_s1": 0.46432653768751175,
+    "dgcnn_s2": 0.4569422625389526,
+    "dgcnn_s3": 0.4604987013899177
+   },
+   "senza_fonte": [
+    "dgcnn|c1|mdae",
+    "dgcnn|c1|bias_med",
+    "dgcnn|c1|ccc"
+   ],
+   "secondi": 934.0708272457123
+  },
+  "gate": {
+   "c_attese": {
+    "compact_s1": [
+     0.4053,
+     0.4053
+    ],
+    "full": [
+     0.4258,
+     0.4258
+    ],
+    "open": [
+     0.2686,
+     0.2686
+    ],
+    "dgcnn_open": [
+     0.3101,
+     0.3101
+    ],
+    "dgcnn_s1": [
+     0.4643,
+     0.4643
+    ],
+    "dgcnn_s2": [
+     0.4569,
+     0.4569
+    ],
+    "dgcnn_s3": [
+     0.4605,
+     0.4605
+    ]
+   },
+   "compact_s1|form_ricostruita": 0.0,
+   "compact_s1|x_vs_c_dP": 0.0,
+   "full|form_ricostruita": 0.0,
+   "full|x_vs_c_dP": 0.0,
+   "open|form_ricostruita": 0.0,
+   "open|x_vs_c_dP": 0.0,
+   "dgcnn_open|form_ricostruita": 0.0,
+   "dgcnn_open|x_vs_c_dP": 0.0,
+   "dgcnn_s1|form_ricostruita": 0.0,
+   "dgcnn_s1|x_vs_c_dP": 0.0,
+   "dgcnn_s2|form_ricostruita": 0.0,
+   "dgcnn_s2|x_vs_c_dP": 0.0,
+   "dgcnn_s3|form_ricostruita": 0.0,
+   "dgcnn_s3|x_vs_c_dP": 0.0,
+   "compact_s1|S_mesh_vs_ma": 0.0,
+   "full|S_mesh_vs_ma": 0.0,
+   "open|S_mesh_vs_ma": 0.0,
+   "esistente|gnm|k1|spearman_fr": 0.0,
+   "esistente|gnm|k1|mdae": 6.661338147750939e-16,
+   "esistente|gnm|k1|bias_med": 0.0,
+   "esistente|gnm|k1|ccc": 1.1102230246251565e-16,
+   "esistente|gnm|composta|spearman_fr": 0.0,
+   "esistente|gnm|composta|mdae": 2.220446049250313e-16,
+   "esistente|gnm|composta|bias_med": 0.0,
+   "esistente|gnm|composta|ccc": 0.0,
+   "esistente|flame2023|k1|spearman_fr": 0.0,
+   "esistente|flame2023|k1|mdae": 8.881784197001252e-16,
+   "esistente|flame2023|k1|bias_med": 0.0,
+   "esistente|flame2023|k1|ccc": 5.551115123125783e-17,
+   "esistente|flame2023|composta|spearman_fr": 0.0,
+   "esistente|flame2023|composta|mdae": 0.0,
+   "esistente|flame2023|composta|bias_med": 0.0,
+   "esistente|flame2023|composta|ccc": 0.0,
+   "esistente|icp|composta|spearman_fr": 0.0,
+   "esistente|icp|composta|mdae": 1.1102230246251565e-16,
+   "esistente|icp|composta|bias_med": 5.551115123125783e-17,
+   "esistente|icp|composta|ccc": 0.0,
+   "esistente|gnm|S_fit/S_vero mediana": 1.1102230246251565e-16,
+   "esistente|gnm|S_fit~S_vero pendenza OLS": 1.1102230246251565e-16,
+   "esistente|gnm|rapporto RMS dS_fit / dS": 0.0,
+   "esistente|gnm|d_P,fit/d_SR rapporto delle mediane": 0.0,
+   "esistente|gnm|k_x": 0.0,
+   "esistente|flame2023|S_fit/S_vero mediana": 1.1102230246251565e-16,
+   "esistente|flame2023|S_fit~S_vero pendenza OLS": 0.0,
+   "esistente|flame2023|rapporto RMS dS_fit / dS": 1.1102230246251565e-16,
+   "esistente|flame2023|d_P,fit/d_SR rapporto delle mediane": 1.1102230246251565e-16,
+   "esistente|flame2023|k_x": 0.0,
+   "esistente|icp|S_fit/S_vero mediana": 0.0,
+   "esistente|icp|S_fit~S_vero pendenza OLS": 0.0,
+   "esistente|icp|rapporto RMS dS_fit / dS": 0.0,
+   "esistente|icp|d_P,fit/d_SR rapporto delle mediane": 1.1102230246251565e-16,
+   "esistente|icp|k_x": 0.0,
+   "ksens|icp|k1|spearman": 0.0,
+   "ksens|icp|k1|mdae": 0.0,
+   "fonte|compact_s1|c1|spearman_fr": 0.0,
+   "fonte|compact_s1|c1|mdae": 3.552713678800501e-15,
+   "fonte|compact_s1|c1|bias_med": 3.552713678800501e-15,
+   "fonte|compact_s1|c1|ccc": 3.885780586188048e-16,
+   "fonte|compact_s1|cal|spearman_fr": 0.0,
+   "fonte|compact_s1|cal|mdae": 1.887379141862766e-15,
+   "fonte|compact_s1|cal|bias_med": 8.881784197001252e-16,
+   "fonte|compact_s1|cal|ccc": 1.1102230246251565e-15,
+   "fonte|compact_s1|S/S": 0.0,
+   "fonte|full|c1|spearman_fr": 0.0,
+   "fonte|full|c1|mdae": 0.0,
+   "fonte|full|c1|bias_med": 0.0,
+   "fonte|full|c1|ccc": 1.7208456881689926e-15,
+   "fonte|full|cal|spearman_fr": 0.0,
+   "fonte|full|cal|mdae": 2.6645352591003757e-15,
+   "fonte|full|cal|bias_med": 1.6653345369377348e-15,
+   "fonte|full|cal|ccc": 2.3314683517128287e-15,
+   "fonte|full|S/S": 1.1102230246251565e-16,
+   "fonte|open|c1|spearman_fr": 0.0,
+   "fonte|open|c1|mdae": 5.329070518200751e-15,
+   "fonte|open|c1|bias_med": 5.329070518200751e-15,
+   "fonte|open|c1|ccc": 6.245004513516506e-17,
+   "fonte|open|cal|spearman_fr": 0.0,
+   "fonte|open|cal|mdae": 0.0,
+   "fonte|open|cal|bias_med": 7.771561172376096e-16,
+   "fonte|open|cal|ccc": 1.887379141862766e-15,
+   "fonte|open|S/S": 1.1102230246251565e-16,
+   "fonte|dgcnn_open|c1|spearman_fr": 0.0,
+   "fonte|dgcnn_open|c1|mdae": 0.0,
+   "fonte|dgcnn_open|c1|bias_med": 0.0,
+   "fonte|dgcnn_open|c1|ccc": 3.191891195797325e-16,
+   "fonte|dgcnn_open|cal|spearman_fr": 0.0,
+   "fonte|dgcnn_open|cal|mdae": 2.220446049250313e-16,
+   "fonte|dgcnn_open|cal|bias_med": 0.0,
+   "fonte|dgcnn_open|cal|ccc": 1.6653345369377348e-15,
+   "fonte|dgcnn_open|S/S": 1.1102230246251565e-16,
+   "fonte|dgcnn_s1|c1|spearman_fr": 0.0,
+   "fonte|dgcnn_s1|c1|mdae": 3.552713678800501e-15,
+   "fonte|dgcnn_s1|c1|bias_med": 2.6645352591003757e-15,
+   "fonte|dgcnn_s1|c1|ccc": 1.2212453270876722e-15,
+   "fonte|dgcnn_s1|cal|spearman_fr": 0.0,
+   "fonte|dgcnn_s1|cal|mdae": 4.440892098500626e-15,
+   "fonte|dgcnn_s1|cal|bias_med": 1.1102230246251565e-16,
+   "fonte|dgcnn_s1|cal|ccc": 9.992007221626409e-16,
+   "fonte|dgcnn_s1|S/S": 1.1102230246251565e-16,
+   "fonte|dgcnn_s2|c1|spearman_fr": 0.0,
+   "fonte|dgcnn_s2|c1|mdae": 0.0,
+   "fonte|dgcnn_s2|c1|bias_med": 0.0,
+   "fonte|dgcnn_s2|c1|ccc": 2.7755575615628914e-16,
+   "fonte|dgcnn_s2|cal|spearman_fr": 0.0,
+   "fonte|dgcnn_s2|cal|mdae": 4.440892098500626e-15,
+   "fonte|dgcnn_s2|cal|bias_med": 2.4980018054066022e-15,
+   "fonte|dgcnn_s2|cal|ccc": 7.771561172376096e-16,
+   "fonte|dgcnn_s2|S/S": 1.1102230246251565e-16,
+   "fonte|dgcnn_s3|c1|spearman_fr": 0.0,
+   "fonte|dgcnn_s3|c1|mdae": 3.552713678800501e-15,
+   "fonte|dgcnn_s3|c1|bias_med": 3.552713678800501e-15,
+   "fonte|dgcnn_s3|c1|ccc": 1.1379786002407855e-15,
+   "fonte|dgcnn_s3|cal|spearman_fr": 0.0,
+   "fonte|dgcnn_s3|cal|mdae": 1.1102230246251565e-16,
+   "fonte|dgcnn_s3|cal|bias_med": 5.218048215738236e-15,
+   "fonte|dgcnn_s3|cal|ccc": 7.771561172376096e-16,
+   "fonte|dgcnn_s3|S/S": 1.1102230246251565e-16,
+   "fonte|dgcnn|c1|spearman_fr": 0.0,
+   "fonte|dgcnn|cal|spearman_fr": 0.0,
+   "fonte|dgcnn|cal|mdae": 1.5543122344752192e-15,
+   "fonte|dgcnn|cal|bias_med": 1.1102230246251565e-16,
+   "fonte|dgcnn|cal|ccc": 7.771561172376096e-16,
+   "fonte|dgcnn|S/S": 0.0
+  },
+  "definizioni": "supp:tab:compmech: FORMA rows (c = 1 and calibrated c) and Rigid ICP k = 1 in the top block, FORMA rows in the bottom block\n(POST HOC, descriptive; requested on 19/11/2026). Only quantities ALREADY SAVED (embeddings and c of FORMA, vb_beta of the\nfits, arguments of the composed ICP), no distance recomputed, constants unchanged.\n\n    v3_work/unified_gt/run.sh experiments/runs/evidence/posthoc/supp_fill/S6_compmech/cm_forma.py run --workers 32   (cm_forma.sbatch; READS THE GT of Ava-256)\n    v3_work/unified_gt/run.sh experiments/runs/evidence/posthoc/supp_fill/S6_compmech/cm_forma.py tex                (rows.tex, design notes (not included))\n\nnocrop rows of ``ma.load('ava256')`` (398,000 pairs, 200 subjects), 1,000 replicates per subject (seed 20261011), as\n``composition_mech/cm.py run``. Methods and components from ``errbound/eb.py load_methods`` and ``S7_errbound/eb_fill.py\nload_new`` (imported, unchanged): FORMA-Compact s1, FORMA-Full, FORMA-Open (columns of ``ma.ava_view``), FORMA-DGCNN-Open\ns1234 and FORMA-DGCNN s1/s2/s3 (``fact_paired.distances`` on the saved embeddings, c of the seed); composed GNM and FLAME\nfits (canonical reading) and composed rigid ICP (arguments of ``ma.comp_rows``).\nTop block (Spearman FR with ``fm.replicas``; MdAE, median bias, CCC with ``ma.Pair`` / ``ma.boot``):\n  * FORMA, c = 1: d_F = sqrt((S^_i - S^_j)^2 + S^_i S^_j d_P^2), the column ``form`` of ``fact_paired.distances``\n    (captured from the same calls of eb/eb_fill); calibrated c: ``form_cal``;\n  * Rigid ICP, k = 1: ``ma.comp_rows`` with k = 1 on the arguments of the composed ICP (S^ = estimated centroid size of the\n    mesh, d^_P = d_cs / CS_ref), as the k = 1 rows of the fits.\nBottom block (definitions of cm.py, k -> c): median S^/S per mesh, OLS slope S^ ~ S, RMS ratio dS^/dS (block\n\"3a size\" of cm.run, S^ = e^s per mesh), d_P/SR = median d_P / median SR on the pairs with SR > 0 (the \"ratio of the\nmedians\" of ``cm.shape_shrink``, uncalibrated d_P), c x d_P/SR, 1/c = median d_P of the model / median GT d_P on the\nheld-out pairs of ITS calibration (c = c_median of the model; for the fits 1/k on the 297,000 pairs of cm.py).\nFORMA-DGCNN (ind): every quantity per seed and per replicate, then mean over the 3 seeds replicate by replicate (``dg_ma.seed_mean``);\nCI of the mean; c x d_P/SR and 1/c = mean of the seeds.\nGate before every new number (``results.json`` with outcome OK only if all pass, otherwise stop):\n  * existing rows recomputed here (<= 1e-9): GNM and FLAME k = 1 and composed, composed ICP (Spearman, MdAE, bias, CCC)\n    against ``composition_mech/agreement.csv``; bottom block of GNM, FLAME, ICP against ``shrink.csv``, ``alpha.json`` and\n    ``results.json`` of cm_icp_size.py (size of ICP);\n  * FORMA cells already computed elsewhere, same rows and replicates (<= 1e-9): Spearman and mm of c = 1 and calibrated c\n    (``FORMA``: sources per method), median S^/S against size.csv / mean.csv; ICP k = 1 against\n    ``k_sensitivity/results.json`` (k = 1.0, Spearman and MdAE); c = expected constants (4 decimals);\n  * in ``tex``: the existing rows regenerated (without colors) = those of ``paper/main_paper_20261118.tex`` with colors removed,\n    and the ICP row of the bottom block = that of cm_icp_size.py.\nOutputs here: ``results.json`` (key ``forma``; the keys of cm_icp_size.py stay), ``rows.tex`` (new rows, format\nof the paper, without colors), ``design notes (not included)`` (section ``cm_forma.py`` appended at the end).\n",
+  "alto": {
+   "compact_s1|c1": {
+    "spearman_fr": {
+     "valore": 0.5824373891966635,
+     "lo": 0.5157433239142087,
+     "hi": 0.6444425459313543
+    },
+    "mdae": {
+     "valore": 6.12136456178334,
+     "lo": 5.718785760122548,
+     "hi": 6.599055900183355
+    },
+    "bias_med": {
+     "valore": 6.12136456178334,
+     "lo": 5.718785760122548,
+     "hi": 6.599055900183355
+    },
+    "ccc": {
+     "valore": 0.13119127580631498,
+     "lo": 0.09493084479786358,
+     "hi": 0.17219764519146977
+    }
+   },
+   "compact_s1|cal": {
+    "spearman_fr": {
+     "valore": 0.6410562430903471,
+     "lo": 0.5798214930714286,
+     "hi": 0.7017591322504262
+    },
+    "mdae": {
+     "valore": 1.0604460235203828,
+     "lo": 0.9445868115812949,
+     "hi": 1.1928151125778181
+    },
+    "bias_med": {
+     "valore": -0.47208568385268723,
+     "lo": -0.661842450944005,
+     "hi": -0.2585006562007065
+    },
+    "ccc": {
+     "valore": 0.6217638007071977,
+     "lo": 0.5270566077071098,
+     "hi": 0.686170980970829
+    }
+   },
+   "full|c1": {
+    "spearman_fr": {
+     "valore": 0.6597740110596266,
+     "lo": 0.6056534514825332,
+     "hi": 0.7059410018845955
+    },
+    "mdae": {
+     "valore": 5.5417183919265725,
+     "lo": 5.269681906361112,
+     "hi": 5.863550704945545
+    },
+    "bias_med": {
+     "valore": 5.5417183919265725,
+     "lo": 5.269681906361112,
+     "hi": 5.863550704945545
+    },
+    "ccc": {
+     "valore": 0.16426792064186738,
+     "lo": 0.12216969530107902,
+     "hi": 0.2082981060431305
+    }
+   },
+   "full|cal": {
+    "spearman_fr": {
+     "valore": 0.7348387356884973,
+     "lo": 0.6896032133396899,
+     "hi": 0.7752578072222154
+    },
+    "mdae": {
+     "valore": 0.8669752623893521,
+     "lo": 0.7790871394124813,
+     "hi": 0.9602320372612934
+    },
+    "bias_med": {
+     "valore": -0.5661665671869125,
+     "lo": -0.7154529064812835,
+     "hi": -0.41290195200246704
+    },
+    "ccc": {
+     "valore": 0.723612856347207,
+     "lo": 0.6462234439965641,
+     "hi": 0.7824076601657303
+    }
+   },
+   "open|c1": {
+    "spearman_fr": {
+     "valore": 0.5709329695735064,
+     "lo": 0.5052960273014502,
+     "hi": 0.6301675085388464
+    },
+    "mdae": {
+     "valore": 12.478688071587111,
+     "lo": 11.900008897329393,
+     "hi": 13.100805436603459
+    },
+    "bias_med": {
+     "valore": 12.478688071587111,
+     "lo": 11.900008897329393,
+     "hi": 13.100805436603459
+    },
+    "ccc": {
+     "valore": 0.05346556465677895,
+     "lo": 0.03818753119290246,
+     "hi": 0.07125844304060512
+    }
+   },
+   "open|cal": {
+    "spearman_fr": {
+     "valore": 0.7353680942268643,
+     "lo": 0.6870457949887875,
+     "hi": 0.7752201470161075
+    },
+    "mdae": {
+     "valore": 0.8591401270084353,
+     "lo": 0.782201957761808,
+     "hi": 0.9453074975652936
+    },
+    "bias_med": {
+     "valore": -0.41464810243246664,
+     "lo": -0.5680911682935257,
+     "hi": -0.2542641654512091
+    },
+    "ccc": {
+     "valore": 0.7358753265540717,
+     "lo": 0.6713156893524964,
+     "hi": 0.7904023457145541
+    }
+   },
+   "dgcnn_open|c1": {
+    "spearman_fr": {
+     "valore": 0.6175593495067977,
+     "lo": 0.5539329743968758,
+     "hi": 0.671969161394637
+    },
+    "mdae": {
+     "valore": 8.538184509978667,
+     "lo": 8.110012568237563,
+     "hi": 9.00161588662954
+    },
+    "bias_med": {
+     "valore": 8.538184509978667,
+     "lo": 8.110012568237563,
+     "hi": 9.00161588662954
+    },
+    "ccc": {
+     "valore": 0.08729801230318668,
+     "lo": 0.06559874915816662,
+     "hi": 0.11211496519355044
+    }
+   },
+   "dgcnn_open|cal": {
+    "spearman_fr": {
+     "valore": 0.7347028492631987,
+     "lo": 0.6856885311420734,
+     "hi": 0.7754955093753532
+    },
+    "mdae": {
+     "valore": 1.0849875524347201,
+     "lo": 0.983040811864584,
+     "hi": 1.1947837949520688
+    },
+    "bias_med": {
+     "valore": -0.8873120195853028,
+     "lo": -1.043211327820711,
+     "hi": -0.7259048843048831
+    },
+    "ccc": {
+     "valore": 0.6820865710853922,
+     "lo": 0.5952343533595464,
+     "hi": 0.7517619176422292
+    }
+   },
+   "dgcnn_s1|c1": {
+    "spearman_fr": {
+     "valore": 0.5988403186761091,
+     "lo": 0.5346502712716565,
+     "hi": 0.6592850686670335
+    },
+    "mdae": {
+     "valore": 4.238511515221009,
+     "lo": 3.9059551953004523,
+     "hi": 4.6488035596411414
+    },
+    "bias_med": {
+     "valore": 4.236998657468064,
+     "lo": 3.9026605309335873,
+     "hi": 4.647859181436898
+    },
+    "ccc": {
+     "valore": 0.20341185895785632,
+     "lo": 0.14949456341079434,
+     "hi": 0.2579926059767331
+    }
+   },
+   "dgcnn_s1|cal": {
+    "spearman_fr": {
+     "valore": 0.6405652945834588,
+     "lo": 0.5805463919743652,
+     "hi": 0.6962359363580233
+    },
+    "mdae": {
+     "valore": 1.124712702230838,
+     "lo": 1.0191529651850935,
+     "hi": 1.2418756629621315
+    },
+    "bias_med": {
+     "valore": -0.6500628232344852,
+     "lo": -0.8350789096137757,
+     "hi": -0.4387640487826776
+    },
+    "ccc": {
+     "valore": 0.6175389645410796,
+     "lo": 0.5172632935115528,
+     "hi": 0.682997290743978
+    }
+   },
+   "dgcnn_s2|c1": {
+    "spearman_fr": {
+     "valore": 0.604967726924534,
+     "lo": 0.542289754011304,
+     "hi": 0.6641780438301641
+    },
+    "mdae": {
+     "valore": 4.592065143782919,
+     "lo": 4.241168792362677,
+     "hi": 5.019952216434192
+    },
+    "bias_med": {
+     "valore": 4.591986707700468,
+     "lo": 4.24092217112913,
+     "hi": 5.019952216434192
+    },
+    "ccc": {
+     "valore": 0.18725750531786453,
+     "lo": 0.13720958263627658,
+     "hi": 0.24040700823505184
+    }
+   },
+   "dgcnn_s2|cal": {
+    "spearman_fr": {
+     "valore": 0.6363481793230729,
+     "lo": 0.5788983964524007,
+     "hi": 0.6945092175457622
+    },
+    "mdae": {
+     "valore": 1.1312364577367164,
+     "lo": 1.0107444550107052,
+     "hi": 1.2542381629117185
+    },
+    "bias_med": {
+     "valore": -0.5307276836698884,
+     "lo": -0.7359081140476107,
+     "hi": -0.3065468465564754
+    },
+    "ccc": {
+     "valore": 0.6080428180891756,
+     "lo": 0.5299195685996263,
+     "hi": 0.658342428822496
+    }
+   },
+   "dgcnn_s3|c1": {
+    "spearman_fr": {
+     "valore": 0.5924941731549043,
+     "lo": 0.5270783056692669,
+     "hi": 0.6517910375415036
+    },
+    "mdae": {
+     "valore": 4.74415117090137,
+     "lo": 4.385227106771275,
+     "hi": 5.1802323839106
+    },
+    "bias_med": {
+     "valore": 4.743926107051487,
+     "lo": 4.3842582046089955,
+     "hi": 5.180230285993061
+    },
+    "ccc": {
+     "valore": 0.1775982179554625,
+     "lo": 0.1298172909780778,
+     "hi": 0.22876107567419315
+    }
+   },
+   "dgcnn_s3|cal": {
+    "spearman_fr": {
+     "valore": 0.6246079921626951,
+     "lo": 0.5655155294054893,
+     "hi": 0.6813637740894595
+    },
+    "mdae": {
+     "valore": 1.1115418627726648,
+     "lo": 0.9987594628509179,
+     "hi": 1.2340035675214456
+    },
+    "bias_med": {
+     "valore": -0.46700212803373997,
+     "lo": -0.673477339193977,
+     "hi": -0.23850994069735995
+    },
+    "ccc": {
+     "valore": 0.6002890550256179,
+     "lo": 0.5150110207950706,
+     "hi": 0.6534090231321591
+    }
+   },
+   "gnm|k1": {
+    "spearman_fr": {
+     "valore": 0.6032020107936723,
+     "lo": 0.5394005786431815,
+     "hi": 0.6620868438146308
+    },
+    "mdae": {
+     "valore": 2.0712326637339293,
+     "lo": 1.930854478343031,
+     "hi": 2.228717202701103
+    },
+    "bias_med": {
+     "valore": -2.0084431549814195,
+     "lo": -2.1866905306504814,
+     "hi": -1.8456276826008824
+    },
+    "ccc": {
+     "valore": 0.44460760624563916,
+     "lo": 0.33264068098532484,
+     "hi": 0.5459810504854419
+    }
+   },
+   "gnm|composta": {
+    "spearman_fr": {
+     "valore": 0.657094495156834,
+     "lo": 0.6017225281641574,
+     "hi": 0.7070401240421299
+    },
+    "mdae": {
+     "valore": 1.1077598109965159,
+     "lo": 1.0044258550092062,
+     "hi": 1.2264060755615052
+    },
+    "bias_med": {
+     "valore": -0.5932210250775038,
+     "lo": -0.7772759291770716,
+     "hi": -0.4115794703540722
+    },
+    "ccc": {
+     "valore": 0.6487336234798953,
+     "lo": 0.5504041347347755,
+     "hi": 0.7222854921517892
+    }
+   },
+   "flame2023|k1": {
+    "spearman_fr": {
+     "valore": 0.6112880514682264,
+     "lo": 0.5568745033274703,
+     "hi": 0.659530182821163
+    },
+    "mdae": {
+     "valore": 2.2022878668442365,
+     "lo": 2.0404206137695673,
+     "hi": 2.380791448768156
+    },
+    "bias_med": {
+     "valore": -2.1912093042666543,
+     "lo": -2.371388778521972,
+     "hi": -2.0241279310165345
+    },
+    "ccc": {
+     "valore": 0.35037062823186854,
+     "lo": 0.28426815431100744,
+     "hi": 0.40931821124557294
+    }
+   },
+   "flame2023|composta": {
+    "spearman_fr": {
+     "valore": 0.6581894909367043,
+     "lo": 0.6070735863234997,
+     "hi": 0.7036265368478781
+    },
+    "mdae": {
+     "valore": 1.1569125615549,
+     "lo": 1.041138760314953,
+     "hi": 1.2876126971610802
+    },
+    "bias_med": {
+     "valore": -0.8861545189514142,
+     "lo": -1.0846734245410956,
+     "hi": -0.7059925674332151
+    },
+    "ccc": {
+     "valore": 0.5755657171513345,
+     "lo": 0.507193403767168,
+     "hi": 0.6335375069229303
+    }
+   },
+   "icp|k1": {
+    "spearman_fr": {
+     "valore": 0.6391987809814361,
+     "lo": 0.5810800887872737,
+     "hi": 0.6935695856203683
+    },
+    "mdae": {
+     "valore": 1.9781955187958875,
+     "lo": 1.8428309026176317,
+     "hi": 2.1343512763705226
+    },
+    "bias_med": {
+     "valore": -1.8324641871548355,
+     "lo": -2.016080635254651,
+     "hi": -1.636914819898469
+    },
+    "ccc": {
+     "valore": 0.5239520720324113,
+     "lo": 0.4048431729482035,
+     "hi": 0.603227058915044
+    }
+   },
+   "icp|composta": {
+    "spearman_fr": {
+     "valore": 0.7115385275391117,
+     "lo": 0.661135968627088,
+     "hi": 0.7581303632381426
+    },
+    "mdae": {
+     "valore": 0.8221072979111455,
+     "lo": 0.7504134642356023,
+     "hi": 0.9131331870113045
+    },
+    "bias_med": {
+     "valore": -0.1284946620006293,
+     "lo": -0.27377690718908915,
+     "hi": 0.03286132597551994
+    },
+    "ccc": {
+     "valore": 0.6951860010053507,
+     "lo": 0.6319958292109238,
+     "hi": 0.7458113454344231
+    }
+   },
+   "dgcnn|c1": {
+    "spearman_fr": {
+     "valore": 0.5987674062518492,
+     "lo": 0.5361158635973864,
+     "hi": 0.6571651193989415
+    },
+    "mdae": {
+     "valore": 4.524909276635099,
+     "lo": 4.180866038374848,
+     "hi": 4.930509976132259
+    },
+    "bias_med": {
+     "valore": 4.524303824073339,
+     "lo": 4.179588917725749,
+     "hi": 4.930493914546471
+    },
+    "ccc": {
+     "valore": 0.18942252741039445,
+     "lo": 0.13947283396883892,
+     "hi": 0.24302447555114082
+    }
+   },
+   "dgcnn|cal": {
+    "spearman_fr": {
+     "valore": 0.6338404886897423,
+     "lo": 0.5751277747585141,
+     "hi": 0.6886962730087576
+    },
+    "mdae": {
+     "valore": 1.122497007580073,
+     "lo": 1.0125617950392531,
+     "hi": 1.2400646687995918
+    },
+    "bias_med": {
+     "valore": -0.5492642116460379,
+     "lo": -0.7410542852037268,
+     "hi": -0.3298801138828685
+    },
+    "ccc": {
+     "valore": 0.6086236125519577,
+     "lo": 0.5210772521275411,
+     "hi": 0.6643326595862235
+    }
+   }
+  },
+  "basso": {
+   "compact_s1": {
+    "S_fit/S_vero mediana": {
+     "valore": 0.955406549693331,
+     "lo": 0.9497566217303234,
+     "hi": 0.9605663750540934
+    },
+    "S_fit~S_vero pendenza OLS": {
+     "valore": 0.8387846472170586,
+     "lo": 0.7011866764302678,
+     "hi": 0.9788862195115262
+    },
+    "rapporto RMS dS_fit / dS": {
+     "valore": 1.1145383428324134,
+     "lo": 0.9763280453295468,
+     "hi": 1.2654290095837033
+    },
+    "n_mesh": 1000,
+    "d_P,fit/d_SR rapporto delle mediane": {
+     "valore": 2.3024714679657916,
+     "lo": 2.233775460831389,
+     "hi": 2.3795862156365035
+    },
+    "c_x": {
+     "valore": 0.9331151529643329,
+     "lo": 0.9052749446937437,
+     "hi": 0.9643671969395555
+    },
+    "uno_su_c": {
+     "valore": 2.467510532490303,
+     "lo": 2.467510532490303,
+     "hi": 2.467510532490303
+    },
+    "n_SR_pos": 398000
+   },
+   "full": {
+    "S_fit/S_vero mediana": {
+     "valore": 0.9947967952302376,
+     "lo": 0.9923780992059055,
+     "hi": 0.9984408583698055
+    },
+    "S_fit~S_vero pendenza OLS": {
+     "valore": 0.9191166419247505,
+     "lo": 0.8400136054857966,
+     "hi": 1.0034619407714838
+    },
+    "rapporto RMS dS_fit / dS": {
+     "valore": 1.0571098344335084,
+     "lo": 0.9749574197586076,
+     "hi": 1.154677804975867
+    },
+    "n_mesh": 1000,
+    "d_P,fit/d_SR rapporto delle mediane": {
+     "valore": 2.0867386365881826,
+     "lo": 2.038216458996004,
+     "hi": 2.1305128762421868
+    },
+    "c_x": {
+     "valore": 0.8886365690883484,
+     "lo": 0.8679734248573546,
+     "hi": 0.9072778064040987
+    },
+    "uno_su_c": {
+     "valore": 2.3482475391812496,
+     "lo": 2.3482475391812496,
+     "hi": 2.3482475391812496
+    },
+    "n_SR_pos": 398000
+   },
+   "open": {
+    "S_fit/S_vero mediana": {
+     "valore": 0.9951375693777563,
+     "lo": 0.992317005012816,
+     "hi": 0.997703444823178
+    },
+    "S_fit~S_vero pendenza OLS": {
+     "valore": 0.9393988717947851,
+     "lo": 0.8770507422820067,
+     "hi": 1.010682744358378
+    },
+    "rapporto RMS dS_fit / dS": {
+     "valore": 1.0508093608577713,
+     "lo": 0.9879574727055378,
+     "hi": 1.1235321637948579
+    },
+    "n_mesh": 1000,
+    "d_P,fit/d_SR rapporto delle mediane": {
+     "valore": 3.38200362776744,
+     "lo": 3.291943368068356,
+     "hi": 3.4724819744785145
+    },
+    "c_x": {
+     "valore": 0.908296545812341,
+     "lo": 0.8841092793860067,
+     "hi": 0.932596096857687
+    },
+    "uno_su_c": {
+     "valore": 3.7234575462826656,
+     "lo": 3.7234575462826656,
+     "hi": 3.7234575462826656
+    },
+    "n_SR_pos": 398000
+   },
+   "dgcnn_open": {
+    "S_fit/S_vero mediana": {
+     "valore": 0.9851273324125406,
+     "lo": 0.9814788794910223,
+     "hi": 0.988946409771879
+    },
+    "S_fit~S_vero pendenza OLS": {
+     "valore": 0.9155815125669147,
+     "lo": 0.840158050146851,
+     "hi": 0.9971913081198774
+    },
+    "rapporto RMS dS_fit / dS": {
+     "valore": 1.0460745342600721,
+     "lo": 0.958528394733529,
+     "hi": 1.1404514381250976
+    },
+    "n_mesh": 1000,
+    "d_P,fit/d_SR rapporto delle mediane": {
+     "valore": 2.6877392004762815,
+     "lo": 2.6126680418946733,
+     "hi": 2.760920951798603
+    },
+    "c_x": {
+     "valore": 0.8335851726035817,
+     "lo": 0.8103023315181404,
+     "hi": 0.8562820260768056
+    },
+    "uno_su_c": {
+     "valore": 3.2243126303236895,
+     "lo": 3.2243126303236895,
+     "hi": 3.2243126303236895
+    },
+    "n_SR_pos": 398000
+   },
+   "dgcnn_s1": {
+    "S_fit/S_vero mediana": {
+     "valore": 0.954401747937304,
+     "lo": 0.949961448778817,
+     "hi": 0.9593133291225411
+    },
+    "S_fit~S_vero pendenza OLS": {
+     "valore": 0.8393922767653296,
+     "lo": 0.7163260335579646,
+     "hi": 0.9734670211659483
+    },
+    "rapporto RMS dS_fit / dS": {
+     "valore": 1.1140809770090583,
+     "lo": 0.9779335843906841,
+     "hi": 1.2656453609088247
+    },
+    "n_mesh": 1000,
+    "d_P,fit/d_SR rapporto delle mediane": {
+     "valore": 1.9188884182152723,
+     "lo": 1.8541931770325137,
+     "hi": 1.9857360972575098
+    },
+    "c_x": {
+     "valore": 0.8909908154385635,
+     "lo": 0.8609510980953146,
+     "hi": 0.9220299668006916
+    },
+    "uno_su_c": {
+     "valore": 2.1536567885615714,
+     "lo": 2.1536567885615714,
+     "hi": 2.1536567885615714
+    },
+    "n_SR_pos": 398000
+   },
+   "dgcnn_s2": {
+    "S_fit/S_vero mediana": {
+     "valore": 0.9650315109950488,
+     "lo": 0.9606876082106697,
+     "hi": 0.9695902688775528
+    },
+    "S_fit~S_vero pendenza OLS": {
+     "valore": 0.8941130467862503,
+     "lo": 0.7521867564527988,
+     "hi": 1.045423953817233
+    },
+    "rapporto RMS dS_fit / dS": {
+     "valore": 1.193169804927554,
+     "lo": 1.0348266240093082,
+     "hi": 1.3757517832923063
+    },
+    "n_mesh": 1000,
+    "d_P,fit/d_SR rapporto delle mediane": {
+     "valore": 1.969761489581909,
+     "lo": 1.9093962716195474,
+     "hi": 2.035191431009878
+    },
+    "c_x": {
+     "valore": 0.900067271711655,
+     "lo": 0.8724838524372764,
+     "hi": 0.9299649771855423
+    },
+    "uno_su_c": {
+     "valore": 2.188460297901978,
+     "lo": 2.188460297901978,
+     "hi": 2.188460297901978
+    },
+    "n_SR_pos": 398000
+   },
+   "dgcnn_s3": {
+    "S_fit/S_vero mediana": {
+     "valore": 0.9625865600749671,
+     "lo": 0.9564019019111687,
+     "hi": 0.9688819596879868
+    },
+    "S_fit~S_vero pendenza OLS": {
+     "valore": 0.8314448534554837,
+     "lo": 0.6921585679994913,
+     "hi": 0.9784380814293885
+    },
+    "rapporto RMS dS_fit / dS": {
+     "valore": 1.156050164737323,
+     "lo": 0.9981250806996518,
+     "hi": 1.3413088030261837
+    },
+    "n_mesh": 1000,
+    "d_P,fit/d_SR rapporto delle mediane": {
+     "valore": 2.0100350151432407,
+     "lo": 1.9492891711900613,
+     "hi": 2.07509886703929
+    },
+    "c_x": {
+     "valore": 0.9256185142217259,
+     "lo": 0.8976451319664522,
+     "hi": 0.9555803335272824
+    },
+    "uno_su_c": {
+     "valore": 2.1715587839481674,
+     "lo": 2.1715587839481674,
+     "hi": 2.1715587839481674
+    },
+    "n_SR_pos": 398000
+   },
+   "dgcnn": {
+    "S_fit/S_vero mediana": {
+     "valore": 0.96067327300244,
+     "lo": 0.9559885586102886,
+     "hi": 0.965763291967152
+    },
+    "S_fit~S_vero pendenza OLS": {
+     "valore": 0.8549833923356879,
+     "lo": 0.7172425450333385,
+     "hi": 0.9950212304887303
+    },
+    "rapporto RMS dS_fit / dS": {
+     "valore": 1.1544336488913116,
+     "lo": 1.0030995355076786,
+     "hi": 1.3290171225831702
+    },
+    "d_P,fit/d_SR rapporto delle mediane": {
+     "valore": 1.9662283076468074,
+     "lo": 1.9070107042420459,
+     "hi": 2.028753524662434
+    },
+    "c_x": {
+     "valore": 0.9055588671239816,
+     "lo": 0.8782949358166773,
+     "hi": 0.9343385730551554
+    },
+    "uno_su_c": {
+     "valore": 2.171225290137239,
+     "lo": 2.171225290137239,
+     "hi": 2.171225290137239
+    },
+    "n_mesh": 1000,
+    "n_SR_pos": 398000
+   },
+   "gnm": {
+    "S_fit/S_vero mediana": {
+     "valore": 0.9748642377774922,
+     "lo": 0.9699687528828199,
+     "hi": 0.981066689633334
+    },
+    "S_fit~S_vero pendenza OLS": {
+     "valore": 0.8490564485035258,
+     "lo": 0.7433274336852429,
+     "hi": 0.9527599867602995
+    },
+    "rapporto RMS dS_fit / dS": {
+     "valore": 1.1189381205245883,
+     "lo": 1.0209316438738392,
+     "hi": 1.2251091645068477
+    },
+    "n_mesh": 1000,
+    "d_P,fit/d_SR rapporto delle mediane": {
+     "valore": 0.539812659974621,
+     "lo": 0.5249305218353256,
+     "hi": 0.5566107650524621
+    },
+    "c_x": {
+     "valore": 0.846849138478041,
+     "lo": 0.8235022872527177,
+     "hi": 0.8732017268258248
+    },
+    "uno_su_c": {
+     "valore": 0.6374366288485099,
+     "lo": 0.6374366288485099,
+     "hi": 0.6374366288485099
+    },
+    "n_SR_pos": 398000
+   },
+   "flame2023": {
+    "S_fit/S_vero mediana": {
+     "valore": 0.9633728383781741,
+     "lo": 0.9586833912933406,
+     "hi": 0.9684376754512155
+    },
+    "S_fit~S_vero pendenza OLS": {
+     "valore": 0.7129044965403494,
+     "lo": 0.6287953184686833,
+     "hi": 0.7959069355724798
+    },
+    "rapporto RMS dS_fit / dS": {
+     "valore": 0.9580134864612005,
+     "lo": 0.8858453452589903,
+     "hi": 1.0441892861810285
+    },
+    "n_mesh": 1000,
+    "d_P,fit/d_SR rapporto delle mediane": {
+     "valore": 0.5543187198258515,
+     "lo": 0.5378385594877563,
+     "hi": 0.5715910324409934
+    },
+    "c_x": {
+     "valore": 0.838485798644322,
+     "lo": 0.8135572153065348,
+     "hi": 0.8646126248177042
+    },
+    "uno_su_c": {
+     "valore": 0.6610949412883128,
+     "lo": 0.6610949412883128,
+     "hi": 0.6610949412883128
+    },
+    "n_SR_pos": 398000
+   },
+   "icp": {
+    "S_fit/S_vero mediana": {
+     "valore": 1.1171523858649584,
+     "lo": 1.1141983021017192,
+     "hi": 1.1217795721006742
+    },
+    "S_fit~S_vero pendenza OLS": {
+     "valore": 1.141838873832649,
+     "lo": 1.028292205771388,
+     "hi": 1.2717464029118155
+    },
+    "rapporto RMS dS_fit / dS": {
+     "valore": 1.321498480406517,
+     "lo": 1.176120776168922,
+     "hi": 1.4843640375377791
+    },
+    "n_mesh": 1000,
+    "d_P,fit/d_SR rapporto delle mediane": {
+     "valore": 0.4708755012323224,
+     "lo": 0.4607537973940196,
+     "hi": 0.4803659110033744
+    },
+    "c_x": {
+     "valore": 0.8040628693298075,
+     "lo": 0.7867791367732546,
+     "hi": 0.8202686096829519
+    },
+    "uno_su_c": {
+     "valore": 0.5856202533326786,
+     "lo": 0.5856202533326786,
+     "hi": 0.5856202533326786
+    },
+    "n_SR_pos": 398000
+   }
+  }
+ }
+}

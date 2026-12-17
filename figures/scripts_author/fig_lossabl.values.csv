@@ -1,0 +1,61 @@
+quantity,domain,arm,reference,difference_from_full_loss,ci95_low,ci95_high,full_loss_value
+spearman,HIFI3D,without L_S,FR,0.013,-0.032,0.058,0.718
+spearman,HIFI3D,without L_S,SR,0.005,-0.044,0.054,0.57
+spearman,HIFI3D,without L_R,FR,0.006,-0.033,0.045,0.718
+spearman,HIFI3D,without L_R,SR,0.009,-0.03,0.048,0.57
+spearman,HIFI3D,without L_{id},FR,0.007,-0.033,0.046,0.718
+spearman,HIFI3D,without L_{id},SR,0.008,-0.032,0.047,0.57
+spearman,FaceScape,without L_S,FR,0.081,0.036,0.126,0.693
+spearman,FaceScape,without L_S,SR,0.095,0.051,0.138,0.739
+spearman,FaceScape,without L_R,FR,0.055,0.013,0.098,0.693
+spearman,FaceScape,without L_R,SR,0.043,0.001,0.084,0.739
+spearman,FaceScape,without L_{id},FR,0.02,-0.019,0.059,0.693
+spearman,FaceScape,without L_{id},SR,0.023,-0.016,0.062,0.739
+spearman,FaceVerse,without L_S,FR,-0.017,-0.063,0.029,0.343
+spearman,FaceVerse,without L_S,SR,-0.007,-0.056,0.042,0.326
+spearman,FaceVerse,without L_R,FR,-0.018,-0.058,0.021,0.343
+spearman,FaceVerse,without L_R,SR,-0.01,-0.05,0.029,0.326
+spearman,FaceVerse,without L_{id},FR,-0.001,-0.04,0.038,0.343
+spearman,FaceVerse,without L_{id},SR,0.012,-0.028,0.051,0.326
+spearman,FaceVerse neutral,without L_S,FR,0.0,-0.052,0.051,0.39
+spearman,FaceVerse neutral,without L_S,SR,0.005,-0.048,0.059,0.38
+spearman,FaceVerse neutral,without L_R,FR,-0.014,-0.053,0.026,0.39
+spearman,FaceVerse neutral,without L_R,SR,-0.016,-0.057,0.025,0.38
+spearman,FaceVerse neutral,without L_{id},FR,-0.004,-0.043,0.035,0.39
+spearman,FaceVerse neutral,without L_{id},SR,0.004,-0.036,0.043,0.38
+mm,HIFI3D,without L_S,FR,0.12,-0.02,0.25,1.09
+mm,HIFI3D,without L_R,FR,0.01,-0.12,0.14,1.09
+mm,HIFI3D,without L_{id},FR,0.07,-0.06,0.2,1.09
+mm,FaceScape,without L_S,FR,-0.17,-0.31,-0.03,0.54
+mm,FaceScape,without L_R,FR,-0.06,-0.19,0.07,0.54
+mm,FaceScape,without L_{id},FR,-0.02,-0.15,0.11,0.54
+mm,FaceVerse,without L_S,FR,0.48,0.34,0.63,1.56
+mm,FaceVerse,without L_R,FR,-0.11,-0.25,0.02,1.56
+mm,FaceVerse,without L_{id},FR,0.05,-0.08,0.18,1.56
+mm,FaceVerse neutral,without L_S,FR,0.56,0.42,0.71,1.84
+mm,FaceVerse neutral,without L_R,FR,-0.13,-0.26,0.01,1.84
+mm,FaceVerse neutral,without L_{id},FR,0.04,-0.1,0.17,1.84
+disc,HIFI3D,without L_S,FR,0.004,-0.02,0.027,-0.016
+disc,HIFI3D,without L_S,SR,0.007,-0.017,0.031,-0.013
+disc,HIFI3D,without L_R,FR,0.004,-0.02,0.028,-0.016
+disc,HIFI3D,without L_R,SR,0.001,-0.023,0.024,-0.013
+disc,HIFI3D,without L_{id},FR,0.002,-0.022,0.025,-0.016
+disc,HIFI3D,without L_{id},SR,-0.002,-0.025,0.022,-0.013
+disc,FaceScape,without L_S,FR,0.053,0.028,0.079,-0.085
+disc,FaceScape,without L_S,SR,0.067,0.039,0.095,-0.09
+disc,FaceScape,without L_R,FR,0.031,0.007,0.056,-0.085
+disc,FaceScape,without L_R,SR,0.041,0.016,0.066,-0.09
+disc,FaceScape,without L_{id},FR,0.022,-0.002,0.045,-0.085
+disc,FaceScape,without L_{id},SR,0.026,0.002,0.05,-0.09
+disc,FaceVerse,without L_S,FR,0.007,-0.017,0.031,-0.012
+disc,FaceVerse,without L_S,SR,0.005,-0.019,0.029,-0.007
+disc,FaceVerse,without L_R,FR,0.004,-0.02,0.028,-0.012
+disc,FaceVerse,without L_R,SR,0.001,-0.023,0.024,-0.007
+disc,FaceVerse,without L_{id},FR,0.002,-0.022,0.026,-0.012
+disc,FaceVerse,without L_{id},SR,0.0,-0.024,0.024,-0.007
+disc,FaceVerse neutral,without L_S,FR,0.013,-0.011,0.037,-0.018
+disc,FaceVerse neutral,without L_S,SR,0.009,-0.015,0.032,-0.012
+disc,FaceVerse neutral,without L_R,FR,0.011,-0.013,0.035,-0.018
+disc,FaceVerse neutral,without L_R,SR,0.003,-0.021,0.027,-0.012
+disc,FaceVerse neutral,without L_{id},FR,0.005,-0.019,0.029,-0.018
+disc,FaceVerse neutral,without L_{id},SR,-0.001,-0.025,0.023,-0.012

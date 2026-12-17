@@ -1,0 +1,16 @@
+{
+ "note": "Projections and checks read by cost_rows.py, N = 10,000 meshes (49,995,000 pairs), 16 cores and one GPU.",
+ "icp_all_pairs_wall_s": 207204.36497558403,
+ "forma_gpu_operators_projected_wall_s": 2056.691684944672,
+ "rigid_icp_verification_s": 418.362153233223,
+ "expressive_scans_projected_wall_s": {
+  "gnm": 3466.42419987038,
+  "flame2023": 16059.977868724673
+ },
+ "source": {
+  "icp_all_pairs_wall_s": "cost_comparison_ext/scala_ext.csv, N = 10000, method icp_anchor (not included)",
+  "forma_gpu_operators_projected_wall_s": "cost_comparison_ext/scala_ext.csv, N = 10000, row 'FORMA (operators on GPU)' (not included)",
+  "rigid_icp_verification_s": "posthoc/retrieve_ext/checks.json, cost section (not included)",
+  "expressive_scans_projected_wall_s": "posthoc/retrieve_ext/timing_fit/timing_<model>.json, projection to N = 10^4 from the mean time per FaMoS scan (not included)"
+ }
+}

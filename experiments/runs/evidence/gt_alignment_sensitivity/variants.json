@@ -1,0 +1,428 @@
+{
+ "variants": {
+  "ref": {
+   "family": "ref",
+   "what": "robust rigid towards mu, whole region, area weights",
+   "n_fit": 1478,
+   "n_sup": 1478,
+   "area_sup_frac": 1.0,
+   "target_rms_vs_mu_mm": 0.0,
+   "robust": true
+  },
+  "mu_gnm": {
+   "family": "mu",
+   "what": "target = mean of the GNM model (GT-F frame, mm)",
+   "n_fit": 1478,
+   "n_sup": 1478,
+   "area_sup_frac": 1.0,
+   "target_rms_vs_mu_mm": 1.0894875828439454,
+   "robust": true
+  },
+  "mu_flame2023": {
+   "family": "mu",
+   "what": "target = v_template of FLAME 2023 Open (GT-F frame, mm)",
+   "n_fit": 1478,
+   "n_sup": 1478,
+   "area_sup_frac": 1.0,
+   "target_rms_vs_mu_mm": 2.337786563133865,
+   "robust": true
+  },
+  "mu_lodo_flame": {
+   "family": "mu",
+   "what": "target = GPA of the means of the training domains without flame",
+   "n_fit": 1478,
+   "n_sup": 1478,
+   "area_sup_frac": 1.0,
+   "target_rms_vs_mu_mm": 0.3312216239525842,
+   "robust": true
+  },
+  "mu_lodo_bfm": {
+   "family": "mu",
+   "what": "target = GPA of the means of the training domains without bfm",
+   "n_fit": 1478,
+   "n_sup": 1478,
+   "area_sup_frac": 1.0,
+   "target_rms_vs_mu_mm": 0.393940691502881,
+   "robust": true
+  },
+  "mu_lodo_ict": {
+   "family": "mu",
+   "what": "target = GPA of the means of the training domains without ict",
+   "n_fit": 1478,
+   "n_sup": 1478,
+   "area_sup_frac": 1.0,
+   "target_rms_vs_mu_mm": 0.32822570345687785,
+   "robust": true
+  },
+  "mu_lodo_gnm": {
+   "family": "mu",
+   "what": "target = GPA of the means of the training domains without gnm",
+   "n_fit": 1478,
+   "n_sup": 1478,
+   "area_sup_frac": 1.0,
+   "target_rms_vs_mu_mm": 0.17909543019570046,
+   "robust": true
+  },
+  "mu_lodo_facescape": {
+   "family": "mu",
+   "what": "target = GPA of the means of the training domains without facescape",
+   "n_fit": 1478,
+   "n_sup": 1478,
+   "area_sup_frac": 1.0,
+   "target_rms_vs_mu_mm": 0.6130629437560028,
+   "robust": true
+  },
+  "mu_famos_neutral": {
+   "family": "mu",
+   "what": "target = mean of the FaMoS TRAIN neutral meshes (80 subjects)",
+   "n_fit": 1478,
+   "n_sup": 1478,
+   "area_sup_frac": 1.0,
+   "target_rms_vs_mu_mm": 1.6817853083491858,
+   "robust": true
+  },
+  "mu_famos_expr": {
+   "family": "mu",
+   "what": "target = mean of all saved FaMoS TRAIN frames (expressions included)",
+   "n_fit": 1478,
+   "n_sup": 1478,
+   "area_sup_frac": 1.0,
+   "target_rms_vs_mu_mm": 2.3689605425973363,
+   "robust": true
+  },
+  "region_inner": {
+   "family": "region",
+   "what": "alignment and distances on the inner face only",
+   "n_fit": 1155,
+   "n_sup": 1155,
+   "area_sup_frac": 0.5438151206481948,
+   "target_rms_vs_mu_mm": 0.0,
+   "robust": true
+  },
+  "region_blob_0": {
+   "family": "region",
+   "what": "alignment and distances on 80% of the points (blob removed, seed 20261022)",
+   "n_fit": 1182,
+   "n_sup": 1182,
+   "area_sup_frac": 0.9029647581505472,
+   "target_rms_vs_mu_mm": 0.0,
+   "robust": true
+  },
+  "region_blob_1": {
+   "family": "region",
+   "what": "alignment and distances on 80% of the points (blob removed, seed 20261023)",
+   "n_fit": 1182,
+   "n_sup": 1182,
+   "area_sup_frac": 0.9328556306742597,
+   "target_rms_vs_mu_mm": 0.0,
+   "robust": true
+  },
+  "region_blob_2": {
+   "family": "region",
+   "what": "alignment and distances on 80% of the points (blob removed, seed 20261024)",
+   "n_fit": 1182,
+   "n_sup": 1182,
+   "area_sup_frac": 0.8643366876837443,
+   "target_rms_vs_mu_mm": 0.0,
+   "robust": true
+  },
+  "weights_uniform": {
+   "family": "weights",
+   "what": "uniform weights in the alignment and in the distances",
+   "n_fit": 1478,
+   "n_sup": 1478,
+   "area_sup_frac": 1.0,
+   "target_rms_vs_mu_mm": 0.0,
+   "robust": true
+  },
+  "align_ls": {
+   "family": "align",
+   "what": "rigid least squares (not robust)",
+   "n_fit": 1478,
+   "n_sup": 1478,
+   "area_sup_frac": 1.0,
+   "target_rms_vs_mu_mm": 0.0,
+   "robust": false
+  },
+  "align_lmk7": {
+   "family": "align",
+   "what": "rigid least squares from the 7 NoW landmarks only, applied to the whole region",
+   "n_fit": 7,
+   "n_sup": 1478,
+   "area_sup_frac": 1.0,
+   "target_rms_vs_mu_mm": 0.0,
+   "robust": false
+  },
+  "align_inner": {
+   "family": "align",
+   "what": "robust rigid estimated on the inner face, applied to the whole region",
+   "n_fit": 1155,
+   "n_sup": 1478,
+   "area_sup_frac": 1.0,
+   "target_rms_vs_mu_mm": 0.0,
+   "robust": true
+  },
+  "support_inner": {
+   "family": "region",
+   "what": "robust rigid on the whole region, distances on the inner face only",
+   "n_fit": 1478,
+   "n_sup": 1155,
+   "area_sup_frac": 0.5438151206481948,
+   "target_rms_vs_mu_mm": 0.0,
+   "robust": true
+  },
+  "align_rob_conv": {
+   "family": "check",
+   "what": "robust rigid with convergence checked on the last update (max 2000 iterations)",
+   "n_fit": 1478,
+   "n_sup": 1478,
+   "area_sup_frac": 1.0,
+   "target_rms_vs_mu_mm": 0.0,
+   "robust": true
+  },
+  "edm": {
+   "family": "external",
+   "what": "EDMA of E12 (cgt.edm_features: 400 area-weighted points, internal distances, no alignment): EDM_F against FR, EDM_S (size-normalized) against SR",
+   "n_fit": 1478,
+   "n_sup": 1478,
+   "area_sup_frac": 1.0,
+   "target_rms_vs_mu_mm": 0.0,
+   "robust": true
+  }
+ },
+ "build": {
+  "gpa_all5_vs_mu_max_mm": 2.9182489758028396e-12,
+  "famos_means": {
+   "n_subjects": 80,
+   "n_frames": 51700
+  },
+  "lmk7_unified_idx": [
+   738,
+   1252,
+   1400,
+   196,
+   1202,
+   892,
+   340
+  ],
+  "lmk7_proxy_mm": [
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "n_inner": 1155,
+  "inner_area_frac": 0.5438151206481948
+ },
+ "gt_control": {
+  "hifi3d": {
+   "convergence": {
+    "n": 500,
+    "ref_iterations_max": 100,
+    "ref_at_limit": 3,
+    "ref_next_step_above_tol": 3,
+    "ref_next_step_dR": {
+     "median": 4.440892098500626e-16,
+     "max": 7.439286138131995e-06
+    },
+    "ref_next_step_dt_mm": {
+     "median": 1.7763568394002505e-14,
+     "max": 0.0001904636489733491
+    },
+    "conv_iterations": 286,
+    "conv_all": true,
+    "conv_last_dR_max": 9.90846918402788e-10,
+    "conv_last_dt_max_mm": 2.898364925840724e-08,
+    "pose_diff_angle_deg_max": 0.010636010691564562,
+    "pose_diff_t_mm_max": 0.004745369569291391,
+    "fr_abs_diff": {
+     "median": 1.4299672557172016e-13,
+     "max": 0.0045781429097147,
+     "max_rel": 0.00025224707221303507
+    },
+    "sr_abs_diff": {
+     "median": 1.5265566588595902e-15,
+     "max": 5.9102001166155826e-05,
+     "max_rel": 0.000281117829684737
+    }
+   },
+   "ref_fr_vs_saved_max_rel": 4.4469584537406056e-08,
+   "ref_sr_vs_saved_max_rel": 4.752331478584178e-08
+  },
+  "facescape": {
+   "convergence": {
+    "n": 500,
+    "ref_iterations_max": 100,
+    "ref_at_limit": 9,
+    "ref_next_step_above_tol": 8,
+    "ref_next_step_dR": {
+     "median": 5.551115123125783e-16,
+     "max": 2.1968144340439588e-07
+    },
+    "ref_next_step_dt_mm": {
+     "median": 2.1316282072803006e-14,
+     "max": 9.643891338839694e-06
+    },
+    "conv_iterations": 209,
+    "conv_all": true,
+    "conv_last_dR_max": 9.610574280838335e-10,
+    "conv_last_dt_max_mm": 3.340041843102881e-08,
+    "pose_diff_angle_deg_max": 0.0002563852549451595,
+    "pose_diff_t_mm_max": 0.00015486282492105374,
+    "fr_abs_diff": {
+     "median": 2.815525590449397e-13,
+     "max": 0.0001981000357957896,
+     "max_rel": 2.3588387473455734e-05
+    },
+    "sr_abs_diff": {
+     "median": 2.6020852139652106e-15,
+     "max": 2.6830198163324548e-06,
+     "max_rel": 2.072946440531879e-05
+    }
+   },
+   "ref_fr_vs_saved_max_rel": 5.9538096147356546e-08,
+   "ref_sr_vs_saved_max_rel": 6.081433353521588e-08
+  },
+  "faceverse": {
+   "convergence": {
+    "n": 500,
+    "ref_iterations_max": 100,
+    "ref_at_limit": 2,
+    "ref_next_step_above_tol": 2,
+    "ref_next_step_dR": {
+     "median": 4.440892098500626e-16,
+     "max": 1.3540560755975761e-09
+    },
+    "ref_next_step_dt_mm": {
+     "median": 1.4210854715202004e-14,
+     "max": 1.1710265113151763e-07
+    },
+    "conv_iterations": 104,
+    "conv_all": true,
+    "conv_last_dR_max": 9.792641975092664e-10,
+    "conv_last_dt_max_mm": 8.913778515307058e-08,
+    "pose_diff_angle_deg_max": 2.9575586669421963e-06,
+    "pose_diff_t_mm_max": 4.1078747159417617e-07,
+    "fr_abs_diff": {
+     "median": 1.1812772982011666e-13,
+     "max": 2.1663591365239654e-07,
+     "max_rel": 1.863171356780351e-08
+    },
+    "sr_abs_diff": {
+     "median": 8.881784197001252e-16,
+     "max": 1.31487892796045e-09,
+     "max_rel": 6.707338378749088e-09
+    }
+   },
+   "ref_fr_vs_saved_max_rel": 4.998266912655064e-08,
+   "ref_sr_vs_saved_max_rel": 5.345195075251125e-08
+  },
+  "famos": {
+   "convergence": {
+    "n": 15,
+    "ref_iterations_max": 22,
+    "ref_at_limit": 0,
+    "ref_next_step_above_tol": 0,
+    "ref_next_step_dR": {
+     "median": 3.334693632339736e-13,
+     "max": 3.2834772401013623e-10
+    },
+    "ref_next_step_dt_mm": {
+     "median": 2.3597124254592927e-11,
+     "max": 2.9703535631142586e-08
+    },
+    "conv_iterations": 22,
+    "conv_all": true,
+    "conv_last_dR_max": 6.383280709565398e-10,
+    "conv_last_dt_max_mm": 5.7745772608086554e-08,
+    "pose_diff_angle_deg_max": 2.9575586669421963e-06,
+    "pose_diff_t_mm_max": 0.0,
+    "fr_abs_diff": {
+     "median": 0.0,
+     "max": 0.0,
+     "max_rel": 0.0
+    },
+    "sr_abs_diff": {
+     "median": 0.0,
+     "max": 0.0,
+     "max_rel": 0.0
+    }
+   },
+   "ref_fr_vs_saved_max_rel": 3.900838657560817e-08,
+   "ref_sr_vs_saved_max_rel": 4.364770860285901e-08
+  }
+ },
+ "rows_control": {
+  "hifi3d": {
+   "n_rows": 98224,
+   "seed": 990708,
+   "gt_fr_ratio_spread": 1.9652675796409059e-07,
+   "gt_sr_ratio_spread": 1.6667509512343885e-07
+  },
+  "facescape": {
+   "n_rows": 88724,
+   "seed": 796786,
+   "gt_fr_ratio_spread": 2.4187491296441653e-07,
+   "gt_sr_ratio_spread": 2.825816593529366e-07
+  },
+  "faceverse": {
+   "n_rows": 99000,
+   "seed": 271049,
+   "gt_fr_ratio_spread": 1.554140817465883e-07,
+   "gt_sr_ratio_spread": 1.4410864295291618e-07
+  },
+  "faceverse_neutral": {
+   "n_rows": 99000,
+   "seed": 271049,
+   "gt_fr_ratio_spread": 1.554140817465883e-07,
+   "gt_sr_ratio_spread": 1.4410864295291618e-07
+  },
+  "famos": {
+   "n_rows": 105,
+   "seed": 1234,
+   "gt_fr_ratio_spread": 1.4005610820931281e-07,
+   "gt_sr_ratio_spread": 1.3163264756639133e-07
+  }
+ },
+ "repro": {
+  "facescape": {
+   "n_compared": 55,
+   "max_abs_diff_point_ci": 2.987783868424465e-06,
+   "worst": "plugin:ulrssm/faces_xyz|tpl_fr fr",
+   "not_compared": []
+  },
+  "faceverse": {
+   "n_compared": 55,
+   "max_abs_diff_point_ci": 2.4293948092668494e-06,
+   "worst": "plugin:now_original|mm fr",
+   "not_compared": []
+  },
+  "faceverse_neutral": {
+   "n_compared": 55,
+   "max_abs_diff_point_ci": 3.633582418893777e-06,
+   "worst": "mm_nicp_p2tri sr",
+   "not_compared": []
+  },
+  "famos": {
+   "n_compared": 55,
+   "max_abs_diff_point_ci": 1.6653345369377348e-15,
+   "worst": "varifold fr",
+   "not_compared": []
+  },
+  "hifi3d": {
+   "n_compared": 55,
+   "max_abs_diff_point_ci": 1.0816831367277402e-06,
+   "worst": "plugin:ulrssm/faces_xyz|pair_sr sr",
+   "not_compared": []
+  }
+ },
+ "prior": [
+  "- E8, hifi3d (100 subjects): unified GT, Procrustes towards mu against pairwise Procrustes 1.0000 [1.0000, 1.0000]; native similarity with uniform weights against area weights 0.9066 [0.8849, 0.9257] (`experiments/runs/evidence/e8/evidence.json`).",
+  "- E8, faceverse (100 subjects): unified GT, Procrustes towards mu against pairwise Procrustes 1.0000 [1.0000, 1.0000]; native similarity with uniform weights against area weights 0.9775 [0.9713, 0.9819] (`experiments/runs/evidence/e8/evidence.json`).",
+  "- E12, FR rigid LS against robust: hifi3d 0.980 [0.961, 0.992]; faceverse 0.993 [0.987, 0.997]; facescape 0.993 [0.988, 0.996]; famos_test 1.000 [0.995, 1.000] (`experiments/runs/evidence/e12/gt_corr.csv`). Here the same choice is the variant `align_ls`, also for SR."
+ ],
+ "seconds": 2160.5706355571747
+}

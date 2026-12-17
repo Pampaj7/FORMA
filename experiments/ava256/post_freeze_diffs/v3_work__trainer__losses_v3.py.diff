@@ -1,0 +1,25 @@
+diff --git a/v3_work/trainer/losses_v3.py b/v3_work/trainer/losses_v3.py
+--- a/v3_work/trainer/losses_v3.py
++++ b/v3_work/trainer/losses_v3.py
+@@ -4,7 +4,8 @@
+     lambda_subject (S_subj + lambda_rank R_subj) + lambda_mesh (S_mesh + lambda_rank R_mesh) + lambda_id L_id
+ (recipe: 1, 0.5, 1, 0.25). Same order of the terms, hence the same order of the CUDA draws of the two
+ ranks (first the subject one, then the mesh one). The smooth and teacher terms of v1 are 0.0 and are
+-omitted: x + 0.0 == x.
++omitted: x + 0.0 == x. ``--lambda-stress`` (default 1) multiplies the two stress terms, S_subj and S_mesh (loss
++ablation, experiments/runs/ablation_loss/PLAN.md: 0 = ranking only): 1.0 * x == x, so at the default loss and gradients are unchanged.
+ 
+ Log variants (design notes (not included) §6 with the audit's corrections of 8 October). Notation: d latent distance between
+ meshes, g the GT between their identities, "different" pairs = different identities, "same" = same identity,
+@@ -120,8 +121,9 @@ def loss_v2(b: StepBatch, args) -> Tuple[torch.Tensor, Dict[str, float]]:
+         l_id = torch.tensor(0.0, device=device)
+ 
+     lam_s, lam_m = float(args.lambda_subject), float(args.lambda_mesh)
+-    loss = lam_s * (s_subj + args.lambda_rank * r_subj) + lam_m * (s_mesh + args.lambda_rank * r_mesh) \
+-        + args.lambda_id * l_id
++    lam_st = float(getattr(args, "lambda_stress", 1.0))
++    loss = lam_s * (lam_st * s_subj + args.lambda_rank * r_subj) \
++        + lam_m * (lam_st * s_mesh + args.lambda_rank * r_mesh) + args.lambda_id * l_id
+     terms = {"subject_stress": float(s_subj.item()), "subject_rank": float(r_subj.item()),
+              "mesh_stress": float(s_mesh.item()), "mesh_rank": float(r_mesh.item()), "id": float(l_id.item())}
+     terms["stress"] = lam_s * terms["subject_stress"] + lam_m * terms["mesh_stress"]

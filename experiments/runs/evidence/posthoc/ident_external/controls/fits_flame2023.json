@@ -1,0 +1,30 @@
+{
+ "modello": "flame2023",
+ "mesh": 418,
+ "fallite": 0,
+ "motivi_indici": [],
+ "expression_libera": true,
+ "loop": {
+  "sigma": 2.0,
+  "tau": 5.0,
+  "iters": 5
+ },
+ "regione_vertici": 1697,
+ "rms_mm_mediana": 0.614998805807617,
+ "s_per_mesh_mediana": 45.4698485955596,
+ "s_cpu_totale": 17899.082181490958,
+ "C4_vb_beta_E_prime3": {
+  "n": 900,
+  "nan": 0,
+  "max_abs": 0.0,
+  "median_abs": 0.0,
+  "p95_abs": 0.0,
+  "equal": 900
+ },
+ "C4_tol": 1e-06,
+ "C4_ok": true,
+ "secondi": 311.31744289398193,
+ "host": "<host>",
+ "job": "<job>",
+ "date": "2026-11-11 02:26:05"
+}

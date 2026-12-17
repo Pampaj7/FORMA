@@ -1,0 +1,31 @@
+{
+ "altro_lam": "rifiutato: <local-path> checkpoint of another configuration (54f3326d8955 versus 1637218c4",
+ "altri_steps": "rifiutato: <local-path> checkpoint of another configuration (54f3326d8955 versus c16818a23",
+ "resume_vs_diritta_max_abs": 0.0,
+ "anchor": {
+  "coppie": 300,
+  "loss": [
+   1.2550410167382624,
+   1.1982582799179133
+  ],
+  "dz_max": 0.20753130621075083
+ },
+ "b_prior_s1_vs_vb_max_abs": 6.966205390313007e-12,
+ "pass": true,
+ "stamp": {
+  "data": "2026-10-30 17:59",
+  "commit": "<commit>",
+  "pulito": true,
+  "sha256": {
+   "gf_common.py": "e3dd61c7e17571e61b9e5491b3d0567d2f996fe366330afb8c5159f3ae090ccd",
+   "gf_embed.sbatch": "912f2b065d33cab74c099bfb89fb077b2027ad836969a647afdece16dd60ef3a",
+   "gf_g0.py": "131456930401c761e10553a066e9082493f65f0b2e949ab31a00c9b4f3fd4a38",
+   "gf_g0.sbatch": "4f869977644118762eececab79b7020189935a65a883cd50fb271db63180f774",
+   "gf_g1.py": "dcf8f841513168e3f73c45dd0103f01228b7ad462b73752c8f37a46111dd40e0",
+   "gf_g1.sbatch": "ad3089e36f92209a97304835f6cf347f6787716400ef10a7d11b8e9749903be4",
+   "gf_opt.py": "c904bfa1e3a8777f41e0453056bd88f447cf7980b8cdb559ba3cbde8fb25a69f",
+   "gf_vb.py": "231c2e5978e32b6361369a26743fbc7c529cdaa2ce67783592992f715d670032",
+   "gf_vb.sbatch": "462a62af97604ffbb82e2c4697feab00a2b6ae4f51e8721f038b3518d611b839"
+  }
+ }
+}

@@ -1,0 +1,150 @@
+{
+ "reproduction": {
+  "hifi3d": {
+   "n_compared": 236,
+   "max_abs_diff_point_ci": 3.3306690738754696e-16,
+   "worst": "massive_main|form_cal fr mean_20_ordered_without_crop",
+   "not_in_source": [
+    "plugin:now_original|mm fr mean_5_same_topology",
+    "plugin:now_metrical|mm fr mean_5_same_topology",
+    "plugin:stirling|mm fr mean_5_same_topology",
+    "plugin:now_original|mm sr mean_5_same_topology",
+    "plugin:now_metrical|mm sr mean_5_same_topology",
+    "plugin:stirling|mm sr mean_5_same_topology"
+   ]
+  },
+  "facescape": {
+   "n_compared": 236,
+   "max_abs_diff_point_ci": 2.220446049250313e-16,
+   "worst": "plugin:now_metrical|mm fr mean_20_ordered_without_crop",
+   "not_in_source": [
+    "plugin:now_original|mm fr mean_5_same_topology",
+    "plugin:now_metrical|mm fr mean_5_same_topology",
+    "plugin:stirling|mm fr mean_5_same_topology",
+    "plugin:now_original|mm sr mean_5_same_topology",
+    "plugin:now_metrical|mm sr mean_5_same_topology",
+    "plugin:stirling|mm sr mean_5_same_topology"
+   ]
+  },
+  "faceverse": {
+   "n_compared": 236,
+   "max_abs_diff_point_ci": 1.6653345369377348e-16,
+   "worst": "plugin:stirling|mm fr mean_20_ordered_without_crop",
+   "not_in_source": [
+    "plugin:now_original|mm fr mean_5_same_topology",
+    "plugin:now_metrical|mm fr mean_5_same_topology",
+    "plugin:stirling|mm fr mean_5_same_topology",
+    "plugin:now_original|mm sr mean_5_same_topology",
+    "plugin:now_metrical|mm sr mean_5_same_topology",
+    "plugin:stirling|mm sr mean_5_same_topology"
+   ]
+  },
+  "faceverse_neutral": {
+   "n_compared": 236,
+   "max_abs_diff_point_ci": 1.6653345369377348e-16,
+   "worst": "plugin:now_original|mm fr mean_20_ordered_without_crop",
+   "not_in_source": [
+    "plugin:now_original|mm fr mean_5_same_topology",
+    "plugin:now_metrical|mm fr mean_5_same_topology",
+    "plugin:stirling|mm fr mean_5_same_topology",
+    "plugin:now_original|mm sr mean_5_same_topology",
+    "plugin:now_metrical|mm sr mean_5_same_topology",
+    "plugin:stirling|mm sr mean_5_same_topology"
+   ]
+  }
+ },
+ "now_fill": {
+  "hifi3d": {
+   "now_original": {
+    "filled": 51500,
+    "one_way_missing": 0
+   },
+   "now_metrical": {
+    "filled": 51500,
+    "one_way_missing": 0
+   },
+   "stirling": {
+    "filled": 51500,
+    "one_way_missing": 0
+   }
+  },
+  "facescape": {
+   "now_original": {
+    "filled": 51500,
+    "one_way_missing": 0
+   },
+   "now_metrical": {
+    "filled": 51500,
+    "one_way_missing": 0
+   },
+   "stirling": {
+    "filled": 51500,
+    "one_way_missing": 0
+   }
+  },
+  "faceverse": {
+   "now_original": {
+    "filled": 51500,
+    "one_way_missing": 0
+   },
+   "now_metrical": {
+    "filled": 51500,
+    "one_way_missing": 0
+   },
+   "stirling": {
+    "filled": 51500,
+    "one_way_missing": 0
+   }
+  },
+  "faceverse_neutral": {
+   "now_original": {
+    "filled": 51500,
+    "one_way_missing": 0
+   },
+   "now_metrical": {
+    "filled": 51500,
+    "one_way_missing": 0
+   },
+   "stirling": {
+    "filled": 51500,
+    "one_way_missing": 0
+   }
+  }
+ },
+ "mask": {
+  "hifi3d": {
+   "cross": 147530,
+   "same": 29700,
+   "seed": 990708,
+   "n_rows_different": 98224,
+   "n_rows_stessa": 24750
+  },
+  "facescape": {
+   "cross": 135655,
+   "same": 29700,
+   "seed": 796786,
+   "n_rows_different": 88724,
+   "n_rows_stessa": 24750
+  },
+  "faceverse": {
+   "cross": 148500,
+   "same": 29700,
+   "seed": 271049,
+   "n_rows_different": 99000,
+   "n_rows_stessa": 24750
+  },
+  "faceverse_neutral": {
+   "cross": 148500,
+   "same": 29700,
+   "seed": 271049,
+   "n_rows_different": 99000,
+   "n_rows_stessa": 24750
+  }
+ },
+ "seconds": {
+  "hifi3d": 538.9984133243561,
+  "facescape": 418.8440852165222,
+  "faceverse": 433.7105555534363,
+  "faceverse_neutral": 426.07542061805725
+ }
+}

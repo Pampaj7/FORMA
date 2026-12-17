@@ -1,0 +1,62 @@
+diff --git a/v3_work/unified_gt/ugt.py b/v3_work/unified_gt/ugt.py
+--- a/v3_work/unified_gt/ugt.py
++++ b/v3_work/unified_gt/ugt.py
+@@ -8,11 +8,18 @@ Conventions:
+   - barycentric map: ``vidx`` (n, 3) vertex indices of the domain, ``bary`` (n, 3), point =
+     ``sum_k bary[:, k] * V[vidx[:, k]]``. The indices are of vertices, not of triangles: the map
+     holds for every mesh of the domain with the same vertices, whatever face table is used.
++
++Space (``FORMA_UGT_SPACE``, environment variable: all the processes of a run inherit it): empty = the space of E8 in
++``datasets/UNIFIED_GT`` (default); ``open`` = the OPEN-ONLY space in ``datasets/UNIFIED_GT_OPEN`` (FLAME 2023 Open, GNM,
++ICT; own region without FLAME_masks.pkl, ``flame_region.py --mask own``; weights/FORMA-Open/README.md); ``open_<x>``
++= open measurement variants (``open_facemask``: "face" mask on FLAME 2023 Open). In the open spaces ``domains.flame``
++is FLAME 2023 Open and the domains are flame, ict, gnm; data in ``datasets/UNIFIED_GT_<SPACE>``, figures in ``e8/<space>``.
+ """
+ 
+ from __future__ import annotations
+ 
+ import json
++import os
+ import sys
+ from pathlib import Path
+ 
+@@ -20,9 +27,13 @@ import numpy as np
+ 
+ THIS_DIR = Path(__file__).resolve().parent
+ REPO_ROOT = THIS_DIR.parents[1]
+-DATA_ROOT = REPO_ROOT / "datasets" / "UNIFIED_GT"
++SPACE = os.environ.get("FORMA_UGT_SPACE", "").strip()
++OPEN = SPACE.startswith("open")
++if SPACE and not OPEN:
++    raise SystemExit(f"FORMA_UGT_SPACE={SPACE!r}: empty (space of E8) or open[_<variant>]")
++DATA_ROOT = REPO_ROOT / "datasets" / (f"UNIFIED_GT_{SPACE.upper()}" if SPACE else "UNIFIED_GT")
+ CORR_DIR = DATA_ROOT / "corr"
+-EVID_DIR = REPO_ROOT / "experiments" / "runs" / "evidence" / "e8"
++EVID_DIR = REPO_ROOT / "experiments" / "runs" / "evidence" / "e8" / SPACE   # empty SPACE: e8, as before
+ 
+ for _p in (REPO_ROOT / "faceBench", REPO_ROOT / "v2_work" / "genflame", REPO_ROOT / "v2_work" / "genict",
+            REPO_ROOT / "experiments" / "zs3dmm"):
+@@ -224,15 +235,20 @@ def exterior(V: np.ndarray, F: np.ndarray, cand: np.ndarray, normals: np.ndarray
+     facing that direction (ray from the surface shifted by OFFSET_MM along the normal;
+     occluders = the whole mesh). Frame: +z out of the face, mm. ``normals`` outward (default: those
+     of F, i.e. F with outward orientation)."""
++    return openness(V, F, cand, normals) > 0
++
++
++def openness(V: np.ndarray, F: np.ndarray, cand: np.ndarray, normals: np.ndarray | None = None) -> np.ndarray:
++    """Fraction of the N_DIRS directions of ``exterior`` from which each vertex of ``cand`` is visible (same rule)."""
+     surf = Surface(V, F)
+     N = vertex_normals(V, F) if normals is None else normals
+-    vis = np.zeros(len(cand), dtype=bool)
++    n = np.zeros(len(cand))
+     for d in fibonacci_cone(N_DIRS, CONE_DEG):
+         facing = N[cand] @ d > 0.05
+         o = V[cand] + OFFSET_MM * N[cand] + 1e-3 * d
+         h = surf.cast(o, np.tile(d, (len(cand), 1)))
+-        vis |= facing & ~h["hit"]
+-    return vis
++        n += facing & ~h["hit"]
++    return n / N_DIRS
+ 
+ 
+ # ------------------------------------------------------------------------------- I/O

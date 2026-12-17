@@ -1,0 +1,57 @@
+diff --git a/v3_work/trainer/tools/fact_paired.py b/v3_work/trainer/tools/fact_paired.py
+--- a/v3_work/trainer/tools/fact_paired.py
++++ b/v3_work/trainer/tools/fact_paired.py
+@@ -60,6 +60,7 @@ MODELS = [(f"{a}_s{s}", a + ("" if s == 1234 else f"s{s}"), "072") for a in ARMS
+          [(f"factorizedc3m_e{e}", "factorizedc3m", e) for e in ("123", "205")]
+ FORM_DIR = {"hifi": "form_hifi", "devfs": "form_devfs", "fv": "form_fv_expr"}
+ FAMOS_LAT = REPO / "datasets/FAMOS/eval/embeddings"
++FAMOS_SRC: dict = {}   # tag -> (latents, results.json) outside the default folders (FORMA-DGCNN-Open, dg_ma.py)
+ 
+ 
+ def embeddings(dom: str, v: str, e: str):
+@@ -88,8 +89,13 @@ def distances(Z, i, j, ckpt: Path, cal=None, grid=()) -> dict:
+     args = torch.load(ckpt, map_location="cpu", weights_only=False)["args"]
+     head = args.get("head", "embed")
+     if head in ("factorized", "factorized2"):
+-        side = json.loads(Path(args["dist_npz"]).with_suffix(".json").read_text())
+-        dpu = float(side.get("dp_per_unit", side.get("dP_per_unit"))) / float(args.get("gt_scale", 1.0))
++        if args.get("dist_npz"):
++            side = json.loads(Path(args["dist_npz"]).with_suffix(".json").read_text())
++            dpu = float(side.get("dp_per_unit", side.get("dP_per_unit"))) / float(args.get("gt_scale", 1.0))
++        else:       # stream without --dist_npz (open-only variant): --stream-gt-mm, as in eval_factorized.dp_from_args
++            dpu = float(args.get("stream_gt_mm") or 0.0)
++            if not (args.get("stream") and args.get("stream_gt") == "sr" and dpu > 0):
++                raise SystemExit("checkpoint without --dist_npz or --stream-gt-mm: unit of d_P unknown")
+         S = np.exp(Z[:, 0])
+         dP = np.linalg.norm(Z[i, 1:] - Z[j, 1:], axis=1) * dpu
+         out = {"form": np.sqrt((S[i] - S[j]) ** 2 + S[i] * S[j] * dP ** 2), "shape": dP}
+@@ -249,7 +255,7 @@ def famos_frame(n_boot: int):
+     checks = []
+     for pre, v, e in MODELS:
+         tag = f"v3{v}e{e}"
+-        lat, res = FAMOS_LAT / f"latent_{tag}full_test_view.npz", EVAL / "famos" / tag / "results.json"
++        lat, res = FAMOS_SRC.get(tag, (FAMOS_LAT / f"latent_{tag}full_test_view.npz", EVAL / "famos" / tag / "results.json"))
+         if not (lat.exists() and res.exists()):
+             continue
+         with np.load(lat) as z:
+@@ -257,7 +263,7 @@ def famos_frame(n_boot: int):
+         ii, jj = np.repeat(np.arange(len(Z)), len(gal_all)), np.tile(gal_all, len(Z))
+         for k, d in distances(Z, ii, jj, Path(json.loads(res.read_text())["checkpoint"]), cal.get(pre)).items():
+             D[f"{pre}|{k}"] = d.reshape(len(Z), len(gal_all))
+-        checks.append((pre, tag))
++        checks.append((pre, tag, res.parent))
+     q_idx = np.flatnonzero((kind == "scan") & (role == "gallery"))
+     qa = np.repeat(q_idx, len(gt_names))
+     gb = np.tile(np.arange(len(gt_names)), len(q_idx))
+@@ -273,9 +279,9 @@ def famos_frame(n_boot: int):
+     # check: raw d_F / z against graded.csv of eval_famos_v3 (same rows, point estimate)
+     from scipy.stats import spearmanr
+     ctrl = []
+-    for pre, tag in checks:
++    for pre, tag, rdir in checks:
+         k = f"{pre}|{'form' if f'{pre}|form' in cols else ('zf' if f'{pre}|zf' in cols else 'z')}"
+-        ref = {r["method"]: r for r in csv.DictReader(open(EVAL / "famos" / tag / "graded.csv"))
++        ref = {r["method"]: r for r in csv.DictReader(open(rdir / "graded.csv"))
+                if r["block"] == "scan gallery -> scan" and r["gt"] == "fr"}
+         name = f"{tag}full" + {"form": "_form", "zf": "_zf", "z": ""}[k.split("|")[1]]
+         if name in ref:

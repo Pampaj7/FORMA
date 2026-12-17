@@ -1,0 +1,904 @@
+{
+ "label": "POST HOC, DESCRIPTIVE",
+ "ctrl": {
+  "stamp": {
+   "data": "2026-11-04",
+   "commit": "<commit>"
+  },
+  "n_righe": 398000,
+  "n_soggetti": 200,
+  "seme_replicates": 20261011,
+  "replicates": 1000,
+  "FR1_su_FR_mediana": 0.9921439446482121,
+  "FR1_oltre_FR": 0,
+  "secondi_caricamento": 384.9993119239807,
+  "secondi": 668.1680755615234
+ },
+ "definizioni": "Per-pair error bound of the composition (POST HOC, DESCRIPTIVE; request of the authors of 4/11/2026).\n\n    v3_work/unified_gt/run.sh experiments/runs/evidence/posthoc/errbound/eb.py run    (eb.sbatch; READS THE Ava-256 GT)\n    v3_work/unified_gt/run.sh experiments/runs/evidence/posthoc/errbound/eb.py tex    (table.tex from results.json)\n\nWith d = sqrt((S^_i - S^_j)^2 + S^_i S^_j x^2), x = k d^_P (FORMA: c d_P, S^ = e^s) and FR' = FR without translation,\nFR'^2 = (S_i - S_j)^2 + S_i S_j SR^2 (supp:sec:definitions), if x <= 1 and SR <= 1:\n    |d - FR'| <= B' = |S^_i - S_i| + |S^_j - S_j| + (2/sqrt 3) min(S^_i, S^_j) |x - SR|.\n(d/dx of sqrt((a-b)^2 + a b x^2) <= min(a, b) / sqrt(1 - x^2/4) <= (2/sqrt 3) min(a, b) for x <= 1; at fixed S the\nreading is |S_i u - S_j v| with |u| = |v| = 1, |u - v| = SR, 1-Lipschitz in each size.) The bound holds by\nconstruction where the conditions hold (any estimator): no count of violations, only a sanity assert;\nthe information is in the tightness (median of |d - FR'| / B') and in the shares of the terms. The constant 2/sqrt 3 is\nconservative: the effective one on the pairs is 1 / sqrt(1 - x_max^2 / 4), x_max = max(x, SR) (``costante_effettiva``).\nDescriptive (NOT a bound): size term replaced by |(S^_i - S^_j) - (S_i - S_j)|.\nThe previous version (B with |mu_i - mu_j| derived from FR, tautological) stays in results.json as ``superseded``.\n\nMethods (no-crop rows of ``ma.load('ava256')``, 398,000 pairs, per-subject replicates of tab:mm), no new computation:\n  * FORMA-Open: columns ``massive_open|Sa/Sb/shape/form_cal`` of ``ma.ava_view`` (saved embeddings), x = c d_P;\n  * FORMA-DGCNN-Open s1234: embeddings of ``ava_embed.OUT_OPEN/dgcnnopen_s1234``, c = c_median of ``calib_e230.json``,\n    ``fact_paired.distances`` as ``dg_ma.ava_view``;\n  * composed GNM and FLAME fits (canonical reading): ``ma_fits.canonical`` on the saved vb_beta, S^ = canonical centroid size,\n    x = k_can d_P (``fits/k.json``), as ``composition_mech/cm.py``;\n  * composed rigid ICP: arguments of ``ma.comp_rows`` (S^ = estimated centroid size of the whole mesh, x = k d_cs / CS_ref,\n    k = 1.708), captured as in cm.py.\nGate (before every new number): MdAE [CI] of every d against the source (agreement.csv) <= 1e-9 and d rebuilt from\nS^, x equal to the column. Output: ``results.json`` here.\n",
+ "esito": "OK",
+ "note_icp": "composed rigid ICP: S^ is the centroid size of the whole input mesh, not of the FR region, so the premise of compmech (S^ estimates S) does not hold and B' mainly measures the difference between the two definitions of size",
+ "note_costante": "2/sqrt 3 is conservative: with x_max = max(k d^_P, SR) <= 0.28 the effective constant 1 / sqrt(1 - x_max^2 / 4) is ~1.01 (costante_effettiva per method)",
+ "methods": {
+  "open": {
+   "label": "FORMA-Open",
+   "costante": 0.2685675847166179,
+   "mdae": {
+    "valore": 0.8591401270084353,
+    "lo": 0.782201957761808,
+    "hi": 0.9453074975652936
+   },
+   "fonte": "experiments/runs/evidence/posthoc/mm_agreement/agreement.csv",
+   "fonte_mdae": [
+    0.8591401270084353,
+    0.782201957761808,
+    0.9453074975652936
+   ],
+   "scarto_vs_fonte": 0.0,
+   "draft_tab": 0.86,
+   "draft_arrotondato_ok": true,
+   "d_ricostruita_max_abs": 0.0,
+   "quota_condizione": {
+    "valore": 1.0,
+    "lo": 1.0,
+    "hi": 1.0
+   },
+   "n_fuori_condizione": 0,
+   "max_SR": 0.20368680434792863,
+   "max_kdP": 0.22755688271690033,
+   "costante_effettiva": 1.0065362976644356,
+   "costante_usata": 1.1547005383792517,
+   "bound": {
+    "mediana_B1": {
+     "valore": 2.8260590738463423,
+     "lo": 2.6112726818043863,
+     "hi": 3.0633980400649845
+    },
+    "mediana_rapporto": {
+     "valore": 0.33226085784079035,
+     "lo": 0.30846547967687493,
+     "hi": 0.35671118425573817
+    },
+    "mediana_taglia": {
+     "valore": 1.8726534778284005,
+     "lo": 1.6940267116682766,
+     "hi": 2.078813096310906
+    },
+    "mediana_forma": {
+     "valore": 0.7818709112984222,
+     "lo": 0.7072245022251672,
+     "hi": 0.8670649360560355
+    },
+    "quota_taglia": {
+     "valore": 0.6626377683180094,
+     "lo": 0.6267951400365894,
+     "hi": 0.6946802953847268
+    },
+    "quota_forma": {
+     "valore": 0.2766647443905958,
+     "lo": 0.2512732471453644,
+     "hi": 0.30258161949587803
+    }
+   },
+   "descriptive_taglia_diff": {
+    "note": "NOT a bound: size term replaced by |(S^_i - S^_j) - (S_i - S_j)|",
+    "mediana_B1": {
+     "valore": 2.168014306868716,
+     "lo": 2.0209755616960003,
+     "hi": 2.341566862415167
+    },
+    "mediana_rapporto": {
+     "valore": 0.47584703057819494,
+     "lo": 0.449067119326672,
+     "hi": 0.5027701146560731
+    },
+    "mediana_taglia_diff": {
+     "valore": 1.202664420195859,
+     "lo": 1.1027478700572781,
+     "hi": 1.320919118081401
+    },
+    "quota_taglia_diff": {
+     "valore": 0.5547308504310005,
+     "lo": 0.5220029613580792,
+     "hi": 0.5868179095976529
+    },
+    "mediana_forma": {
+     "valore": 0.7818709112984222,
+     "lo": 0.7072245022251672,
+     "hi": 0.8670649360560355
+    },
+    "quota_forma": {
+     "valore": 0.36063918435468534,
+     "lo": 0.33446337901717166,
+     "hi": 0.3883091857669923
+    }
+   }
+  },
+  "dgcnn_open": {
+   "label": "FORMA-DGCNN-Open",
+   "costante": 0.31014362273537033,
+   "mdae": {
+    "valore": 1.0849875524347201,
+    "lo": 0.983040811864584,
+    "hi": 1.1947837949520688
+   },
+   "fonte": "experiments/runs/evidence/dgcnn_open/mm/s1234/agreement.csv",
+   "fonte_mdae": [
+    1.08498755243472,
+    0.983040811864584,
+    1.1947837949520688
+   ],
+   "scarto_vs_fonte": 2.220446049250313e-16,
+   "draft_tab": 1.08,
+   "draft_arrotondato_ok": true,
+   "d_ricostruita_max_abs": 0.0,
+   "quota_condizione": {
+    "valore": 1.0,
+    "lo": 1.0,
+    "hi": 1.0
+   },
+   "n_fuori_condizione": 0,
+   "max_SR": 0.20368680434792863,
+   "max_kdP": 0.19400881240607512,
+   "costante_effettiva": 1.0052267336791576,
+   "costante_usata": 1.1547005383792517,
+   "bound": {
+    "mediana_B1": {
+     "valore": 3.572468757233281,
+     "lo": 3.3073337714884863,
+     "hi": 3.8571092037459422
+    },
+    "mediana_rapporto": {
+     "valore": 0.31244490583124135,
+     "lo": 0.2863142134460496,
+     "hi": 0.34019545817862257
+    },
+    "mediana_taglia": {
+     "valore": 2.4192241633476144,
+     "lo": 2.183493697966103,
+     "hi": 2.6572423698767818
+    },
+    "mediana_forma": {
+     "valore": 1.0423381641937197,
+     "lo": 0.94564459601105,
+     "hi": 1.1606892265139808
+    },
+    "quota_taglia": {
+     "valore": 0.6771855340790149,
+     "lo": 0.6449038872229961,
+     "hi": 0.7041766264906503
+    },
+    "quota_forma": {
+     "valore": 0.2917697074560183,
+     "lo": 0.26550747116577517,
+     "hi": 0.3221818848321571
+    }
+   },
+   "descriptive_taglia_diff": {
+    "note": "NOT a bound: size term replaced by |(S^_i - S^_j) - (S_i - S_j)|",
+    "mediana_B1": {
+     "valore": 2.440975704891955,
+     "lo": 2.254933743985938,
+     "hi": 2.6423125685540945
+    },
+    "mediana_rapporto": {
+     "valore": 0.5133688008786189,
+     "lo": 0.47788460612810474,
+     "hi": 0.5441674259071474
+    },
+    "mediana_taglia_diff": {
+     "valore": 1.269823714498493,
+     "lo": 1.1558456746681591,
+     "hi": 1.4111478293769926
+    },
+    "quota_taglia_diff": {
+     "valore": 0.5202115334264251,
+     "lo": 0.4907126684964012,
+     "hi": 0.5530746185985481
+    },
+    "mediana_forma": {
+     "valore": 1.0423381641937197,
+     "lo": 0.94564459601105,
+     "hi": 1.1606892265139808
+    },
+    "quota_forma": {
+     "valore": 0.42701701704968703,
+     "lo": 0.39202870906577236,
+     "hi": 0.46063620692211527
+    }
+   }
+  },
+  "gnm": {
+   "label": "GNM fit",
+   "costante": 1.5687833970360294,
+   "mdae": {
+    "valore": 1.1077598109965159,
+    "lo": 1.0044258550092062,
+    "hi": 1.2264060755615052
+   },
+   "fonte": "experiments/runs/evidence/posthoc/mm_agreement/fits/agreement.csv",
+   "fonte_mdae": [
+    1.1077598109965603,
+    1.0044258550090048,
+    1.2264060755609254
+   ],
+   "scarto_vs_fonte": 5.797584634592567e-13,
+   "draft_tab": 1.11,
+   "draft_arrotondato_ok": true,
+   "d_ricostruita_max_abs": 0.0,
+   "quota_condizione": {
+    "valore": 1.0,
+    "lo": 1.0,
+    "hi": 1.0
+   },
+   "n_fuori_condizione": 0,
+   "max_SR": 0.20368680434792863,
+   "max_kdP": 0.24996098434939332,
+   "costante_effettiva": 1.0079027647950873,
+   "costante_usata": 1.1547005383792517,
+   "bound": {
+    "mediana_B1": {
+     "valore": 4.773254886519718,
+     "lo": 4.368476462576672,
+     "hi": 5.188259135776958
+    },
+    "mediana_rapporto": {
+     "valore": 0.23954786697141767,
+     "lo": 0.21936838846081747,
+     "hi": 0.2614915413492656
+    },
+    "mediana_taglia": {
+     "valore": 3.621258326336303,
+     "lo": 3.2694040839573573,
+     "hi": 4.004599575905153
+    },
+    "mediana_forma": {
+     "valore": 0.9933195421987698,
+     "lo": 0.8964451693682537,
+     "hi": 1.1028231129695176
+    },
+    "quota_taglia": {
+     "valore": 0.7586559721675873,
+     "lo": 0.7315786805867073,
+     "hi": 0.7842644158990975
+    },
+    "quota_forma": {
+     "valore": 0.20810108946916522,
+     "lo": 0.18565866062642444,
+     "hi": 0.23173663330503483
+    }
+   },
+   "descriptive_taglia_diff": {
+    "note": "NOT a bound: size term replaced by |(S^_i - S^_j) - (S_i - S_j)|",
+    "mediana_B1": {
+     "valore": 3.0336129617592364,
+     "lo": 2.7879296136422536,
+     "hi": 3.3063086768883228
+    },
+    "mediana_rapporto": {
+     "valore": 0.4210936789009634,
+     "lo": 0.391962042291525,
+     "hi": 0.4500864177835726
+    },
+    "mediana_taglia_diff": {
+     "valore": 1.8666241202525597,
+     "lo": 1.6622160922153653,
+     "hi": 2.0882123212634927
+    },
+    "quota_taglia_diff": {
+     "valore": 0.6153138662652856,
+     "lo": 0.5832587915621092,
+     "hi": 0.6491495987217427
+    },
+    "mediana_forma": {
+     "valore": 0.9933195421987698,
+     "lo": 0.8964451693682537,
+     "hi": 1.1028231129695176
+    },
+    "quota_forma": {
+     "valore": 0.32743779602745676,
+     "lo": 0.2978452815304778,
+     "hi": 0.355008520756473
+    }
+   }
+  },
+  "flame2023": {
+   "label": "FLAME fit",
+   "costante": 1.5126420390560622,
+   "mdae": {
+    "valore": 1.1569125615549,
+    "lo": 1.041138760314953,
+    "hi": 1.2876126971610802
+   },
+   "fonte": "experiments/runs/evidence/posthoc/mm_agreement/fits/agreement.csv",
+   "fonte_mdae": [
+    1.1569125615544764,
+    1.0411387603149893,
+    1.2876126971614754
+   ],
+   "scarto_vs_fonte": 4.2366110619695974e-13,
+   "draft_tab": 1.16,
+   "draft_arrotondato_ok": true,
+   "d_ricostruita_max_abs": 0.0,
+   "quota_condizione": {
+    "valore": 1.0,
+    "lo": 1.0,
+    "hi": 1.0
+   },
+   "n_fuori_condizione": 0,
+   "max_SR": 0.20368680434792863,
+   "max_kdP": 0.27391944834132803,
+   "costante_effettiva": 1.0095130280042441,
+   "costante_usata": 1.1547005383792517,
+   "bound": {
+    "mediana_B1": {
+     "valore": 5.62825880210785,
+     "lo": 5.151310008900352,
+     "hi": 6.144090883879138
+    },
+    "mediana_rapporto": {
+     "valore": 0.20914637088660573,
+     "lo": 0.189847070812078,
+     "hi": 0.23380878182764117
+    },
+    "mediana_taglia": {
+     "valore": 4.445935770166955,
+     "lo": 3.9874960948117613,
+     "hi": 4.911940577231687
+    },
+    "mediana_forma": {
+     "valore": 1.028429868055783,
+     "lo": 0.9246719080480779,
+     "hi": 1.154052352287263
+    },
+    "quota_taglia": {
+     "valore": 0.7899309407204052,
+     "lo": 0.764496533052769,
+     "hi": 0.8118855423973312
+    },
+    "quota_forma": {
+     "valore": 0.1827261155209536,
+     "lo": 0.16127457606882786,
+     "hi": 0.2075207048191784
+    }
+   },
+   "descriptive_taglia_diff": {
+    "note": "NOT a bound: size term replaced by |(S^_i - S^_j) - (S_i - S_j)|",
+    "mediana_B1": {
+     "valore": 3.0046193421886986,
+     "lo": 2.7654050496490354,
+     "hi": 3.253022539351635
+    },
+    "mediana_rapporto": {
+     "valore": 0.4441404117782602,
+     "lo": 0.41012261365030067,
+     "hi": 0.47947132250484215
+    },
+    "mediana_taglia_diff": {
+     "valore": 1.7830478531408005,
+     "lo": 1.6018768745258065,
+     "hi": 1.9796412957979002
+    },
+    "quota_taglia_diff": {
+     "valore": 0.593435523796485,
+     "lo": 0.5612850341908405,
+     "hi": 0.6287493787313068
+    },
+    "mediana_forma": {
+     "valore": 1.028429868055783,
+     "lo": 0.9246719080480779,
+     "hi": 1.154052352287263
+    },
+    "quota_forma": {
+     "valore": 0.3422829153814303,
+     "lo": 0.3113407301795103,
+     "hi": 0.3747196039337453
+    }
+   }
+  },
+  "icp": {
+   "label": "Rigid ICP",
+   "costante": 1.7075912151418042,
+   "mdae": {
+    "valore": 0.8221072979111455,
+    "lo": 0.7504134642356023,
+    "hi": 0.9131331870113045
+   },
+   "fonte": "experiments/runs/evidence/posthoc/composition_mech/agreement.csv",
+   "fonte_mdae": [
+    0.8221072979111455,
+    0.7504134642356023,
+    0.9131331870113044
+   ],
+   "scarto_vs_fonte": 1.1102230246251565e-16,
+   "draft_tab": 0.82,
+   "draft_arrotondato_ok": true,
+   "d_ricostruita_max_abs": 0.0,
+   "quota_condizione": {
+    "valore": 1.0,
+    "lo": 1.0,
+    "hi": 1.0
+   },
+   "n_fuori_condizione": 0,
+   "max_SR": 0.20368680434792863,
+   "max_kdP": 0.16898806965726806,
+   "costante_effettiva": 1.0052267336791576,
+   "costante_usata": 1.1547005383792517,
+   "bound": {
+    "mediana_B1": {
+     "valore": 15.185894516350324,
+     "lo": 14.722426473464093,
+     "hi": 15.686227581868598
+    },
+    "mediana_rapporto": {
+     "valore": 0.0536232746372961,
+     "lo": 0.0497131528196854,
+     "hi": 0.05843497076037839
+    },
+    "mediana_taglia": {
+     "valore": 13.76209986844706,
+     "lo": 13.35241609130752,
+     "hi": 14.180550805616388
+    },
+    "mediana_forma": {
+     "valore": 1.2462814125089399,
+     "lo": 1.1203857778710051,
+     "hi": 1.3935515544697006
+    },
+    "quota_taglia": {
+     "valore": 0.906242293045675,
+     "lo": 0.8957821457488958,
+     "hi": 0.9150826572273417
+    },
+    "quota_forma": {
+     "valore": 0.08206835699846958,
+     "lo": 0.07410985359879291,
+     "hi": 0.09077348636867737
+    }
+   },
+   "descriptive_taglia_diff": {
+    "note": "NOT a bound: size term replaced by |(S^_i - S^_j) - (S_i - S_j)|",
+    "mediana_B1": {
+     "valore": 2.8594099040326855,
+     "lo": 2.6320569718628946,
+     "hi": 3.1123507494366063
+    },
+    "mediana_rapporto": {
+     "valore": 0.3249184177424437,
+     "lo": 0.30860224828312466,
+     "hi": 0.3435327870708687
+    },
+    "mediana_taglia_diff": {
+     "valore": 1.4160531231701725,
+     "lo": 1.2842002103687844,
+     "hi": 1.572735487653655
+    },
+    "quota_taglia_diff": {
+     "valore": 0.4952256481916368,
+     "lo": 0.463743769441774,
+     "hi": 0.5280663911554263
+    },
+    "mediana_forma": {
+     "valore": 1.2462814125089399,
+     "lo": 1.1203857778710051,
+     "hi": 1.3935515544697006
+    },
+    "quota_forma": {
+     "valore": 0.43585265993213607,
+     "lo": 0.3991145388291432,
+     "hi": 0.4682556727272778
+    }
+   },
+   "note": "composed rigid ICP: S^ is the centroid size of the whole input mesh, not of the FR region, so the premise of compmech (S^ estimates S) does not hold and B' mainly measures the difference between the two definitions of size"
+  }
+ },
+ "superseded": {
+  "note": "previous version: B with |mu_i - mu_j| = sqrt(FR^2 - FR'^2) derived from FR; |d - FR| <= B holds by construction for any estimator (tautology), replaced by B' against FR'",
+  "methods": {
+   "open": {
+    "bound": {
+     "mediana_B": {
+      "valore": 3.687358980912484,
+      "lo": 3.430169969018697,
+      "hi": 3.989955340329663
+     },
+     "mediana_rapporto": {
+      "valore": 0.25326606534843005,
+      "lo": 0.2363550699899284,
+      "hi": 0.27029487060911705
+     },
+     "mediana_taglia": {
+      "valore": 1.8726534778284005,
+      "lo": 1.6940267116682766,
+      "hi": 2.078813096310906
+     },
+     "mediana_forma": {
+      "valore": 0.7818709112984222,
+      "lo": 0.7072245022251672,
+      "hi": 0.8670649360560355
+     },
+     "mediana_traslazione": {
+      "valore": 0.8061804531524414,
+      "lo": 0.7144441793044776,
+      "hi": 0.9069027724916237
+     },
+     "quota_taglia": {
+      "valore": 0.5078576530037194,
+      "lo": 0.47554221576840094,
+      "hi": 0.5390427853239594
+     },
+     "quota_forma": {
+      "valore": 0.21204089847117039,
+      "lo": 0.19290218236363194,
+      "hi": 0.23155245776865696
+     },
+     "quota_traslazione": {
+      "valore": 0.21863356872103126,
+      "lo": 0.1986465723643679,
+      "hi": 0.2390999224659518
+     }
+    },
+    "descriptive_taglia_diff": {
+     "mediana_B": {
+      "valore": 3.0357532722614033,
+      "lo": 2.836637548398831,
+      "hi": 3.2863859201361323
+     },
+     "mediana_rapporto": {
+      "valore": 0.32158701036195675,
+      "lo": 0.3024414543478573,
+      "hi": 0.34098994799054616
+     },
+     "mediana_taglia_diff": {
+      "valore": 1.202664420195859,
+      "lo": 1.1027478700572781,
+      "hi": 1.320919118081401
+     },
+     "quota_taglia_diff": {
+      "valore": 0.3961667211841515,
+      "lo": 0.37057283541379454,
+      "hi": 0.42249306797167113
+     },
+     "quota_forma": {
+      "valore": 0.2575541689908114,
+      "lo": 0.23794845197216602,
+      "hi": 0.2782233723145969
+     },
+     "quota_traslazione": {
+      "valore": 0.26556191523163497,
+      "lo": 0.24332396388129518,
+      "hi": 0.2868505244715701
+     },
+     "quota_coppie_e_oltre_B2": {
+      "valore": 2.512562814070352e-06,
+      "lo": 0.0,
+      "hi": 1.5140866848323093e-05
+     }
+    }
+   },
+   "dgcnn_open": {
+    "bound": {
+     "mediana_B": {
+      "valore": 4.443744112047329,
+      "lo": 4.133253839357707,
+      "hi": 4.772699937166904
+     },
+     "mediana_rapporto": {
+      "valore": 0.25828065412989054,
+      "lo": 0.23817069583405384,
+      "hi": 0.27784598452172754
+     },
+     "mediana_taglia": {
+      "valore": 2.4192241633476144,
+      "lo": 2.183493697966103,
+      "hi": 2.6572423698767818
+     },
+     "mediana_forma": {
+      "valore": 1.0423381641937197,
+      "lo": 0.94564459601105,
+      "hi": 1.1606892265139808
+     },
+     "mediana_traslazione": {
+      "valore": 0.8061804531524414,
+      "lo": 0.7144441793044776,
+      "hi": 0.9069027724916237
+     },
+     "quota_taglia": {
+      "valore": 0.5444112222368774,
+      "lo": 0.5103932089259333,
+      "hi": 0.5746724972302961
+     },
+     "quota_forma": {
+      "valore": 0.2345630481664913,
+      "lo": 0.2153824627097118,
+      "hi": 0.2564172461021671
+     },
+     "quota_traslazione": {
+      "valore": 0.18141918904979804,
+      "lo": 0.16430818128139735,
+      "hi": 0.20142318507741797
+     }
+    },
+    "descriptive_taglia_diff": {
+     "mediana_B": {
+      "valore": 3.293622919632188,
+      "lo": 3.070799096363554,
+      "hi": 3.553835159265517
+     },
+     "mediana_rapporto": {
+      "valore": 0.3716423833316098,
+      "lo": 0.3469131076752472,
+      "hi": 0.39453624898526896
+     },
+     "mediana_taglia_diff": {
+      "valore": 1.269823714498493,
+      "lo": 1.1558456746681591,
+      "hi": 1.4111478293769926
+     },
+     "quota_taglia_diff": {
+      "valore": 0.3855401014273666,
+      "lo": 0.359477500442645,
+      "hi": 0.4122507023384203
+     },
+     "quota_forma": {
+      "valore": 0.3164716148836254,
+      "lo": 0.2917865867739597,
+      "hi": 0.3425451679302591
+     },
+     "quota_traslazione": {
+      "valore": 0.24477011267655097,
+      "lo": 0.22515825204568765,
+      "hi": 0.26641054666978803
+     },
+     "quota_coppie_e_oltre_B2": {
+      "valore": 5.025125628140704e-06,
+      "lo": 0.0,
+      "hi": 2.0185886846350758e-05
+     }
+    }
+   },
+   "gnm": {
+    "bound": {
+     "mediana_B": {
+      "valore": 5.702412152509776,
+      "lo": 5.266727910275277,
+      "hi": 6.175156290425321
+     },
+     "mediana_rapporto": {
+      "valore": 0.20645704792988254,
+      "lo": 0.19091644117022177,
+      "hi": 0.22373645232188177
+     },
+     "mediana_taglia": {
+      "valore": 3.621258326336303,
+      "lo": 3.2694040839573573,
+      "hi": 4.004599575905153
+     },
+     "mediana_forma": {
+      "valore": 0.9933195421987698,
+      "lo": 0.8964451693682537,
+      "hi": 1.1028231129695176
+     },
+     "mediana_traslazione": {
+      "valore": 0.8061804531524414,
+      "lo": 0.7144441793044776,
+      "hi": 0.9069027724916237
+     },
+     "quota_taglia": {
+      "valore": 0.6350397392342985,
+      "lo": 0.601681887866578,
+      "hi": 0.664655141699062
+     },
+     "quota_forma": {
+      "valore": 0.1741928706015374,
+      "lo": 0.15706640227436647,
+      "hi": 0.1919310450035347
+     },
+     "quota_traslazione": {
+      "valore": 0.14137533934610827,
+      "lo": 0.12617094585090607,
+      "hi": 0.15816435340842697
+     }
+    },
+    "descriptive_taglia_diff": {
+     "mediana_B": {
+      "valore": 3.9287816797692723,
+      "lo": 3.6395374114667574,
+      "hi": 4.286091450828858
+     },
+     "mediana_rapporto": {
+      "valore": 0.31730110877950984,
+      "lo": 0.296702066911407,
+      "hi": 0.338119224313672
+     },
+     "mediana_taglia_diff": {
+      "valore": 1.8666241202525597,
+      "lo": 1.6622160922153653,
+      "hi": 2.0882123212634927
+     },
+     "quota_taglia_diff": {
+      "valore": 0.4751152577055852,
+      "lo": 0.44353974965749415,
+      "hi": 0.5087655150896776
+     },
+     "quota_forma": {
+      "valore": 0.25283144322163126,
+      "lo": 0.23064310630373092,
+      "hi": 0.2732855392899106
+     },
+     "quota_traslazione": {
+      "valore": 0.20519858797544238,
+      "lo": 0.18593210432272905,
+      "hi": 0.2246682596677157
+     },
+     "quota_coppie_e_oltre_B2": {
+      "valore": 3.2663316582914576e-05,
+      "lo": 0.0,
+      "hi": 0.00013392719401804685
+     }
+    }
+   },
+   "flame2023": {
+    "bound": {
+     "mediana_B": {
+      "valore": 6.5803845529311085,
+      "lo": 6.077168703021717,
+      "hi": 7.148265402620017
+     },
+     "mediana_rapporto": {
+      "valore": 0.18702371190205241,
+      "lo": 0.17073706717803933,
+      "hi": 0.20792711847450607
+     },
+     "mediana_taglia": {
+      "valore": 4.445935770166955,
+      "lo": 3.9874960948117613,
+      "hi": 4.911940577231687
+     },
+     "mediana_forma": {
+      "valore": 1.028429868055783,
+      "lo": 0.9246719080480779,
+      "hi": 1.154052352287263
+     },
+     "mediana_traslazione": {
+      "valore": 0.8061804531524414,
+      "lo": 0.7144441793044776,
+      "hi": 0.9069027724916237
+     },
+     "quota_taglia": {
+      "valore": 0.6756346432955193,
+      "lo": 0.6418376184019157,
+      "hi": 0.7032552542192018
+     },
+     "quota_forma": {
+      "valore": 0.1562871986862361,
+      "lo": 0.13971599332435544,
+      "hi": 0.17590403641655114
+     },
+     "quota_traslazione": {
+      "valore": 0.12251266573673775,
+      "lo": 0.10888247931661676,
+      "hi": 0.13771703833861448
+     }
+    },
+    "descriptive_taglia_diff": {
+     "mediana_B": {
+      "valore": 3.923017554020713,
+      "lo": 3.6376114028533415,
+      "hi": 4.247401376756594
+     },
+     "mediana_rapporto": {
+      "valore": 0.33974733146349784,
+      "lo": 0.31500492874838726,
+      "hi": 0.36533129669311
+     },
+     "mediana_taglia_diff": {
+      "valore": 1.7830478531408005,
+      "lo": 1.6018768745258065,
+      "hi": 1.9796412957979002
+     },
+     "quota_taglia_diff": {
+      "valore": 0.4545092721579462,
+      "lo": 0.4230603950936968,
+      "hi": 0.4868779902317955
+     },
+     "quota_forma": {
+      "valore": 0.26215275712996544,
+      "lo": 0.2385999687777751,
+      "hi": 0.2858292463670238
+     },
+     "quota_traslazione": {
+      "valore": 0.205500088146734,
+      "lo": 0.18691507070912966,
+      "hi": 0.22646121547347367
+     },
+     "quota_coppie_e_oltre_B2": {
+      "valore": 0.000135678391959799,
+      "lo": 2.5169571472844648e-05,
+      "hi": 0.00032836828139552493
+     }
+    }
+   },
+   "icp": {
+    "bound": {
+     "mediana_B": {
+      "valore": 16.056834843143147,
+      "lo": 15.562395825287407,
+      "hi": 16.56901606096728
+     },
+     "mediana_rapporto": {
+      "valore": 0.05221678383003018,
+      "lo": 0.048302084513467756,
+      "hi": 0.056918658841080196
+     },
+     "mediana_taglia": {
+      "valore": 13.76209986844706,
+      "lo": 13.35241609130752,
+      "hi": 14.180550805616388
+     },
+     "mediana_forma": {
+      "valore": 1.2462814125089399,
+      "lo": 1.1203857778710051,
+      "hi": 1.3935515544697006
+     },
+     "mediana_traslazione": {
+      "valore": 0.8061804531524414,
+      "lo": 0.7144441793044776,
+      "hi": 0.9069027724916237
+     },
+     "quota_taglia": {
+      "valore": 0.8570867174562723,
+      "lo": 0.8442450779276915,
+      "hi": 0.8682548557025376
+     },
+     "quota_forma": {
+      "valore": 0.07761687933417011,
+      "lo": 0.07032560780332839,
+      "hi": 0.08569602207104446
+     },
+     "quota_traslazione": {
+      "valore": 0.050207930829948705,
+      "lo": 0.04490083043411888,
+      "hi": 0.05588531232294878
+     }
+    },
+    "descriptive_taglia_diff": {
+     "mediana_B": {
+      "valore": 3.745345626010062,
+      "lo": 3.4715551454610045,
+      "hi": 4.053319562231803
+     },
+     "mediana_rapporto": {
+      "valore": 0.24691876573501836,
+      "lo": 0.23464763211552347,
+      "hi": 0.2605504647751671
+     },
+     "mediana_taglia_diff": {
+      "valore": 1.4160531231701725,
+      "lo": 1.2842002103687844,
+      "hi": 1.572735487653655
+     },
+     "quota_taglia_diff": {
+      "valore": 0.37808343062819066,
+      "lo": 0.350604672275725,
+      "hi": 0.4089980425981253
+     },
+     "quota_forma": {
+      "valore": 0.3327547139719147,
+      "lo": 0.30630465010864294,
+      "hi": 0.3580357950164786
+     },
+     "quota_traslazione": {
+      "valore": 0.21524861352015462,
+      "lo": 0.1957005959076473,
+      "hi": 0.23582690216098823
+     },
+     "quota_coppie_e_oltre_B2": {
+      "valore": 0.0017964824120603015,
+      "lo": 0.0010807441255436608,
+      "hi": 0.002615067614574731
+     }
+    }
+   }
+  }
+ }
+}

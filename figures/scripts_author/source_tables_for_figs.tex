@@ -1,0 +1,145 @@
+% Table bodies read by make_supp_figs.py (extracted from the supplementary before these tables were replaced by figures).
+
+\appendix
+
+\begin{table*}[tp]
+  \centering
+  \scriptsize
+  \caption{\textbf{Loss ablation} (shorter recipe, three seeds per arm; validation only). Each arm removes one term from the full loss: $L_S$, the stress terms; $L_R$, the ranking terms; $L_{id}$, identity consistency (Supp.~\ref{supp:sec:training}). Reference rows give the values of the full loss; the other rows give the difference from it, with a 95\% interval from a random-effects bootstrap over subjects and seeds. FR rows use the calibrated $d_F$, SR rows use $d_P$. Cost of changing the discretization: Spearman correlation on pairs in different discretizations minus that on pairs in the same one (Tab.~\ref{supp:tab:xdisc}); a positive difference means a smaller cost. Minimum AUC: Tab.~\ref{supp:tab:xdisc_inv}, without replicates. Neutral FaceVerse and the per-cell cost are secondary readings.}
+  \label{supp:tab:lossabl}
+  \setlength{\tabcolsep}{2pt}
+\begin{tabular*}{\textwidth}{@{}ll@{\extracolsep{\fill}}cccc@{}}
+\toprule
+ & & \multicolumn{3}{c}{primary} & secondary \\
+\cmidrule(lr){3-5}\cmidrule(lr){6-6}
+Arm & Reading & HIFI3D & FaceScape & FaceVerse & FaceVerse neutral \\
+\midrule
+\multicolumn{6}{@{}l}{\textit{Spearman correlation}} \\
+full loss (reference) & FR & 0.718 & 0.693 & 0.343 & 0.390 \\
+full loss (reference) & SR & 0.570 & 0.739 & 0.326 & 0.380 \\
+without $L_S$ & FR & \ci{+0.013}{$-$0.032}{+0.058} & \ci{+0.081}{+0.036}{+0.126} & \ci{$-$0.017}{$-$0.063}{+0.029} & \ci{+0.000}{$-$0.052}{+0.051} \\
+without $L_S$ & SR & \ci{+0.005}{$-$0.044}{+0.054} & \ci{+0.095}{+0.051}{+0.138} & \ci{$-$0.007}{$-$0.056}{+0.042} & \ci{+0.005}{$-$0.048}{+0.059} \\
+without $L_R$ & FR & \ci{+0.006}{$-$0.033}{+0.045} & \ci{+0.055}{+0.013}{+0.098} & \ci{$-$0.018}{$-$0.058}{+0.021} & \ci{$-$0.014}{$-$0.053}{+0.026} \\
+without $L_R$ & SR & \ci{+0.009}{$-$0.030}{+0.048} & \ci{+0.043}{+0.001}{+0.084} & \ci{$-$0.010}{$-$0.050}{+0.029} & \ci{$-$0.016}{$-$0.057}{+0.025} \\
+without $L_{id}$ & FR & \ci{+0.007}{$-$0.033}{+0.046} & \ci{+0.020}{$-$0.019}{+0.059} & \ci{$-$0.001}{$-$0.040}{+0.038} & \ci{$-$0.004}{$-$0.043}{+0.035} \\
+without $L_{id}$ & SR & \ci{+0.008}{$-$0.032}{+0.047} & \ci{+0.023}{$-$0.016}{+0.062} & \ci{+0.012}{$-$0.028}{+0.051} & \ci{+0.004}{$-$0.036}{+0.043} \\
+\midrule
+\multicolumn{6}{@{}l}{\textit{Median absolute error of $d_F$ (mm)}} \\
+full loss (reference) & FR & 1.09 & 0.54 & 1.56 & 1.84 \\
+without $L_S$ & FR & \ci{+0.12}{$-$0.02}{+0.25} & \ci{$-$0.17}{$-$0.31}{$-$0.03} & \ci{+0.48}{+0.34}{+0.63} & \ci{+0.56}{+0.42}{+0.71} \\
+without $L_R$ & FR & \ci{+0.01}{$-$0.12}{+0.14} & \ci{$-$0.06}{$-$0.19}{+0.07} & \ci{$-$0.11}{$-$0.25}{+0.02} & \ci{$-$0.13}{$-$0.26}{+0.01} \\
+without $L_{id}$ & FR & \ci{+0.07}{$-$0.06}{+0.20} & \ci{$-$0.02}{$-$0.15}{+0.11} & \ci{+0.05}{$-$0.08}{+0.18} & \ci{+0.04}{$-$0.10}{+0.17} \\
+\midrule
+\multicolumn{6}{@{}l}{\textit{Cost of changing the discretization ($\Delta$, pooled)}} \\
+full loss (reference) & FR & $-$0.016 & $-$0.085 & $-$0.012 & $-$0.018 \\
+full loss (reference) & SR & $-$0.013 & $-$0.090 & $-$0.007 & $-$0.012 \\
+without $L_S$ & FR & \ci{+0.004}{$-$0.020}{+0.027} & \ci{+0.053}{+0.028}{+0.079} & \ci{+0.007}{$-$0.017}{+0.031} & \ci{+0.013}{$-$0.011}{+0.037} \\
+without $L_S$ & SR & \ci{+0.007}{$-$0.017}{+0.031} & \ci{+0.067}{+0.039}{+0.095} & \ci{+0.005}{$-$0.019}{+0.029} & \ci{+0.009}{$-$0.015}{+0.032} \\
+without $L_R$ & FR & \ci{+0.004}{$-$0.020}{+0.028} & \ci{+0.031}{+0.007}{+0.056} & \ci{+0.004}{$-$0.020}{+0.028} & \ci{+0.011}{$-$0.013}{+0.035} \\
+without $L_R$ & SR & \ci{+0.001}{$-$0.023}{+0.024} & \ci{+0.041}{+0.016}{+0.066} & \ci{+0.001}{$-$0.023}{+0.024} & \ci{+0.003}{$-$0.021}{+0.027} \\
+without $L_{id}$ & FR & \ci{+0.002}{$-$0.022}{+0.025} & \ci{+0.022}{$-$0.002}{+0.045} & \ci{+0.002}{$-$0.022}{+0.026} & \ci{+0.005}{$-$0.019}{+0.029} \\
+without $L_{id}$ & SR & \ci{$-$0.002}{$-$0.025}{+0.022} & \ci{+0.026}{+0.002}{+0.050} & \ci{+0.000}{$-$0.024}{+0.024} & \ci{$-$0.001}{$-$0.025}{+0.023} \\
+\midrule
+\multicolumn{6}{@{}l}{\textit{Minimum AUC across variant pairs (point estimates)}} \\
+full loss (reference) & FR & 1.000 & 0.997 & 0.983 & 0.999 \\
+full loss (reference) & SR & 1.000 & 0.996 & 0.984 & 0.999 \\
+without $L_S$ & FR & +0.000 & +0.003 & $-$0.030 & $-$0.003 \\
+without $L_S$ & SR & +0.000 & +0.003 & $-$0.031 & $-$0.002 \\
+without $L_R$ & FR & +0.000 & +0.003 & $-$0.001 & +0.000 \\
+without $L_R$ & SR & +0.000 & +0.004 & +0.000 & +0.000 \\
+without $L_{id}$ & FR & +0.000 & +0.001 & +0.000 & $-$0.001 \\
+without $L_{id}$ & SR & +0.000 & +0.002 & $-$0.001 & $-$0.002 \\
+\midrule
+ & & \multicolumn{4}{c}{secondary: cost of changing the discretization, per cell} \\
+\cmidrule(lr){3-6}
+ & & HIFI3D & FaceScape & FaceVerse & FaceVerse neutral \\
+\midrule
+full loss (reference) & FR & $-$0.016 & $-$0.049 & $-$0.013 & $-$0.017 \\
+full loss (reference) & SR & $-$0.012 & $-$0.040 & $-$0.009 & $-$0.014 \\
+without $L_S$ & FR & \ci{+0.003}{$-$0.008}{+0.015} & \ci{+0.023}{+0.011}{+0.035} & \ci{+0.007}{$-$0.005}{+0.019} & \ci{+0.012}{$-$0.001}{+0.024} \\
+without $L_S$ & SR & \ci{+0.006}{$-$0.006}{+0.017} & \ci{+0.023}{+0.011}{+0.036} & \ci{+0.007}{$-$0.005}{+0.019} & \ci{+0.010}{$-$0.002}{+0.022} \\
+without $L_R$ & FR & \ci{+0.004}{$-$0.007}{+0.016} & \ci{+0.011}{+0.000}{+0.023} & \ci{+0.003}{$-$0.008}{+0.015} & \ci{+0.008}{$-$0.003}{+0.020} \\
+without $L_R$ & SR & \ci{+0.001}{$-$0.010}{+0.013} & \ci{+0.012}{+0.000}{+0.023} & \ci{+0.001}{$-$0.011}{+0.012} & \ci{+0.003}{$-$0.008}{+0.015} \\
+without $L_{id}$ & FR & \ci{+0.002}{$-$0.009}{+0.014} & \ci{+0.009}{$-$0.003}{+0.020} & \ci{+0.002}{$-$0.010}{+0.014} & \ci{+0.004}{$-$0.008}{+0.015} \\
+without $L_{id}$ & SR & \ci{+0.000}{$-$0.012}{+0.011} & \ci{+0.010}{$-$0.002}{+0.021} & \ci{+0.000}{$-$0.011}{+0.012} & \ci{+0.000}{$-$0.012}{+0.011} \\
+\bottomrule
+\end{tabular*}
+\end{table*}
+
+\begin{table*}[tp]
+  \centering
+  \scriptsize
+  \caption{\textbf{Ranking stability across discretizations} (post hoc). For each identity, Spearman correlation between its distances to the other identities when it is meshed in two different no-crop variants, and overlap of its 10 nearest identities; the other identities stay in the original discretization. Mean over variant pairs per identity, median over identities, with 95\% identity-bootstrap intervals. FORMA rows use the calibrated $d_F$. Colors rank the methods within each column and block; bold: best. In-domain rows ($^{\mathrm{in}}$) are not ranked. $^\S$Oracle landmarks. $^\dagger$Refined fit (post hoc).}
+  \label{supp:tab:rankstab}
+  \setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}lcccc@{}}
+\toprule
+Distance & HIFI3D & FaceScape & FaceVerse & FV neutral \\
+\midrule
+\multicolumn{5}{@{}l}{\textit{Spearman of the ranking of the other identities}} \\
+\ours{FORMA-Compact}, s1 & \cellcolor{accentblue!22}\ci{0.987}{0.983}{0.989} & \cellcolor{accentblue!22}\ci{0.938}{0.932}{0.944} & \cellcolor{accentblue!48}\ci{0.864}{0.815}{0.878} & \cellcolor{accentred!20}\ci{0.972}{0.966}{0.975} \\
+\ours{FORMA-Compact}, s2 & \cellcolor{accentred!20}\ci{0.982}{0.979}{0.985} & \cellcolor{accentred!15}\ci{0.935}{0.930}{0.942} & \cellcolor{accentblue!35}\ci{0.863}{0.850}{0.875} & \cellcolor{accentblue!22}\ci{0.976}{0.971}{0.980} \\
+\ours{FORMA-Full}$^{\mathrm{in}}$ & \ci{0.987}{0.985}{0.990} & \ci{0.961}{0.956}{0.965} & \ci{0.799}{0.772}{0.814} & \ci{0.855}{0.835}{0.870} \\
+\ours{FORMA-Open} & \ci{0.985}{0.981}{0.988} & \cellcolor{accentred!50}\ci{0.849}{0.832}{0.866} & \cellcolor{accentred!40}\ci{0.784}{0.757}{0.806} & \cellcolor{accentred!50}\ci{0.890}{0.876}{0.902} \\
+\ours{FORMA-DGCNN} (3 seeds) & \cellcolor{accentred!30}\ci{0.979}{0.973}{0.982} & \cellcolor{accentred!30}\ci{0.901}{0.888}{0.910} & \ci{0.846}{0.820}{0.864} & \ci{0.973}{0.971}{0.976} \\
+\ours{FORMA-DGCNN-Open} (2 seeds) & \cellcolor{accentred!40}\ci{0.977}{0.972}{0.982} & \cellcolor{accentred!15}\ci{0.935}{0.926}{0.942} & \cellcolor{accentred!20}\ci{0.834}{0.800}{0.857} & \cellcolor{accentred!30}\ci{0.967}{0.962}{0.969} \\
+\addlinespace[2pt]
+Rigid ICP + Chamfer, mm & \cellcolor{accentred!50}\ci{0.949}{0.939}{0.953} & \cellcolor{accentred!40}\ci{0.877}{0.860}{0.891} & \cellcolor{accentblue!22}\ci{0.854}{0.818}{0.866} & \cellcolor{accentred!40}\ci{0.961}{0.955}{0.964} \\
+NoW metrical$^\S$ & \cellcolor{accentblue!35}\ci{0.992}{0.991}{0.993} & \cellcolor{accentblue!35}\ci{0.985}{0.984}{0.986} & \cellcolor{accentred!30}\ci{0.829}{0.803}{0.857} & \cellcolor{accentblue!35}\ci{0.993}{0.993}{0.994} \\
+Stirling/ESRC$^\S$ & \cellcolor{accentblue!48}\ci{0.995}{0.994}{0.995} & \cellcolor{accentblue!60}\ci{\textbf{0.989}}{0.987}{0.989} & \cellcolor{accentred!50}\ci{0.723}{0.667}{0.754} & \cellcolor{accentblue!60}\ci{\textbf{0.996}}{0.996}{0.996} \\
+GNM fit$^\dagger$, size + shape & \cellcolor{accentblue!60}\ci{\textbf{0.996}}{0.995}{0.997} & \cellcolor{accentblue!48}\ci{0.987}{0.985}{0.991} & \cellcolor{accentblue!60}\ci{\textbf{0.893}}{0.869}{0.906} & \cellcolor{accentblue!48}\ci{0.995}{0.993}{0.995} \\
+\midrule
+\multicolumn{5}{@{}l}{\textit{Overlap of the 10 nearest identities}} \\
+\ours{FORMA-Compact}, s1 & \cellcolor{accentblue!22}\ci{0.850}{0.830}{0.860} & \cellcolor{accentred!25}\ci{0.710}{0.690}{0.740} & \cellcolor{accentblue!41}\ci{0.600}{0.580}{0.640} & \cellcolor{accentblue!16}\ci{0.850}{0.830}{0.870} \\
+\ours{FORMA-Compact}, s2 & \ci{0.840}{0.820}{0.860} & \cellcolor{accentblue!22}\ci{0.730}{0.700}{0.750} & \cellcolor{accentblue!22}\ci{0.590}{0.570}{0.620} & \cellcolor{accentblue!16}\ci{0.850}{0.830}{0.860} \\
+\ours{FORMA-Full}$^{\mathrm{in}}$ & \ci{0.860}{0.840}{0.880} & \ci{0.775}{0.750}{0.800} & \ci{0.540}{0.510}{0.560} & \ci{0.660}{0.620}{0.680} \\
+\ours{FORMA-Open} & \cellcolor{accentred!20}\ci{0.815}{0.790}{0.830} & \cellcolor{accentred!50}\ci{0.620}{0.590}{0.640} & \cellcolor{accentred!40}\ci{0.490}{0.470}{0.520} & \cellcolor{accentred!50}\ci{0.650}{0.630}{0.660} \\
+\ours{FORMA-DGCNN} (3 seeds) & \cellcolor{accentred!50}\ci{0.790}{0.777}{0.810} & \cellcolor{accentred!40}\ci{0.662}{0.643}{0.677} & \ci{0.582}{0.553}{0.610} & \cellcolor{accentred!20}\ci{0.837}{0.820}{0.850} \\
+\ours{FORMA-DGCNN-Open} (2 seeds) & \cellcolor{accentred!30}\ci{0.805}{0.785}{0.825} & \cellcolor{accentred!25}\ci{0.710}{0.690}{0.730} & \cellcolor{accentred!30}\ci{0.557}{0.530}{0.595} & \cellcolor{accentred!40}\ci{0.795}{0.785}{0.810} \\
+\addlinespace[2pt]
+Rigid ICP + Chamfer, mm & \cellcolor{accentred!40}\ci{0.800}{0.770}{0.820} & \ci{0.720}{0.690}{0.760} & \cellcolor{accentblue!41}\ci{0.600}{0.590}{0.630} & \cellcolor{accentred!30}\ci{0.825}{0.800}{0.860} \\
+NoW metrical$^\S$ & \cellcolor{accentblue!35}\ci{0.920}{0.900}{0.930} & \cellcolor{accentblue!41}\ci{0.890}{0.880}{0.900} & \cellcolor{accentred!20}\ci{0.560}{0.540}{0.580} & \cellcolor{accentblue!41}\ci{0.920}{0.920}{0.930} \\
+Stirling/ESRC$^\S$ & \cellcolor{accentblue!54}\ci{\textbf{0.930}}{0.920}{0.940} & \cellcolor{accentblue!60}\ci{\textbf{0.910}}{0.900}{0.920} & \cellcolor{accentred!50}\ci{0.415}{0.380}{0.450} & \cellcolor{accentblue!60}\ci{\textbf{0.940}}{0.940}{0.960} \\
+GNM fit$^\dagger$, size + shape & \cellcolor{accentblue!54}\ci{\textbf{0.930}}{0.920}{0.940} & \cellcolor{accentblue!41}\ci{0.890}{0.880}{0.900} & \cellcolor{accentblue!60}\ci{\textbf{0.620}}{0.590}{0.640} & \cellcolor{accentblue!41}\ci{0.920}{0.910}{0.930} \\
+\bottomrule
+\end{tabular}
+\end{table*}
+
+\begin{table*}[tp]
+  \centering
+  \scriptsize
+  \caption{\textbf{Ranking stability across templates}, as in Tab.~\ref{supp:tab:rankstab} but across template connectivities, with the other identities in the native template. Common region: as in Tab.~\ref{supp:tab:xtemplate}. Full patch: templates also differ in extent (Tab.~\ref{supp:tab:xtemplate_patch}). Colors rank the methods within each column and block; bold: best. In-domain rows ($^{\mathrm{in}}$) are not ranked. $^\S$Oracle landmarks. FORMA-DGCNN: mean of three seeds; (2 seeds): mean of seeds 1 and 2, with intervals of the mean. Metrical NoW on the full patch was not computed, because of its cost.}
+  \label{supp:tab:rankstab_xt}
+  \setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}lcccccc@{}}
+\toprule
+ & \multicolumn{3}{c}{Common region} & \multicolumn{3}{c}{Full patch} \\
+\cmidrule(lr){2-4}\cmidrule(lr){5-7}
+Distance & HIFI3D & FaceScape & FaceVerse & HIFI3D & FaceScape & FaceVerse \\
+\midrule
+\multicolumn{7}{@{}l}{\textit{Spearman of the ranking of the other identities}} \\
+\ours{FORMA-Compact}, s1 & \cellcolor{accentblue!60}\ci{\textbf{0.973}}{0.965}{0.979} & \cellcolor{accentblue!60}\ci{\textbf{0.959}}{0.952}{0.963} & \cellcolor{accentblue!46}\ci{0.954}{0.949}{0.964} & \cellcolor{accentred!37}\ci{0.534}{0.488}{0.573} & \cellcolor{accentred!37}\ci{0.620}{0.568}{0.666} & \cellcolor{accentblue!27}\ci{0.724}{0.698}{0.757} \\
+\ours{FORMA-Compact}, s2 & \cellcolor{accentblue!31}\ci{0.970}{0.965}{0.976} & \cellcolor{accentblue!31}\ci{0.956}{0.951}{0.962} & \cellcolor{accentblue!17}\ci{0.946}{0.933}{0.952} & \cellcolor{accentred!50}\ci{0.446}{0.413}{0.511} & \cellcolor{accentred!50}\ci{0.604}{0.560}{0.641} & \ci{0.703}{0.673}{0.723} \\
+\ours{FORMA-Full}$^{\mathrm{in}}$ & \ci{0.933}{0.916}{0.946} & \ci{0.837}{0.803}{0.865} & \ci{0.928}{0.904}{0.941} & \ci{0.874}{0.837}{0.900} & \ci{0.795}{0.773}{0.811} & \ci{0.772}{0.745}{0.805} \\
+\ours{FORMA-Open} & \cellcolor{accentred!39}\ci{0.953}{0.945}{0.963} & \cellcolor{accentred!39}\ci{0.860}{0.826}{0.887} & \cellcolor{accentred!16}\ci{0.944}{0.938}{0.952} & \ci{0.615}{0.568}{0.640} & \ci{0.630}{0.596}{0.686} & \cellcolor{accentred!37}\ci{0.573}{0.560}{0.634} \\
+\ours{FORMA-DGCNN} (3 seeds) & \cellcolor{accentblue!17}\ci{0.969}{0.961}{0.974} & \cellcolor{accentred!27}\ci{0.942}{0.935}{0.948} & \cellcolor{accentblue!31}\ci{0.948}{0.941}{0.955} & \cellcolor{accentred!23}\ci{0.537}{0.502}{0.575} & \cellcolor{accentblue!27}\ci{0.654}{0.601}{0.698} & \cellcolor{accentred!23}\ci{0.684}{0.635}{0.719} \\
+\ours{FORMA-DGCNN-Open} (2 seeds) & \cellcolor{accentblue!46}\ci{0.972}{0.965}{0.975} & \cellcolor{accentred!16}\ci{0.948}{0.942}{0.954} & \cellcolor{accentblue!60}\ci{\textbf{0.957}}{0.951}{0.962} & \cellcolor{accentblue!43}\ci{0.701}{0.668}{0.727} & \cellcolor{accentblue!43}\ci{0.677}{0.606}{0.710} & \cellcolor{accentblue!60}\ci{\textbf{0.771}}{0.748}{0.787} \\
+\addlinespace[2pt]
+Rigid ICP + Chamfer, mm & \cellcolor{accentred!27}\ci{0.959}{0.954}{0.962} & \cellcolor{accentblue!17}\ci{0.951}{0.948}{0.953} & \cellcolor{accentred!39}\ci{0.928}{0.920}{0.934} & \cellcolor{accentblue!60}\ci{\textbf{0.737}}{0.710}{0.769} & \cellcolor{accentblue!60}\ci{\textbf{0.828}}{0.816}{0.840} & \cellcolor{accentblue!43}\ci{0.762}{0.742}{0.787} \\
+NoW metrical$^\S$ & \cellcolor{accentred!16}\ci{0.968}{0.965}{0.970} & \cellcolor{accentblue!46}\ci{0.958}{0.957}{0.961} & \cellcolor{accentred!27}\ci{0.942}{0.937}{0.949} & -- & -- & -- \\
+NICP to a template, mm & \cellcolor{accentred!50}\ci{0.907}{0.886}{0.929} & \cellcolor{accentred!50}\ci{0.754}{0.655}{0.828} & \cellcolor{accentred!50}\ci{0.878}{0.858}{0.895} & \cellcolor{accentblue!27}\ci{0.637}{0.505}{0.726} & \cellcolor{accentred!23}\ci{0.628}{0.523}{0.696} & \cellcolor{accentred!50}\ci{0.561}{0.512}{0.703} \\
+\midrule
+\multicolumn{7}{@{}l}{\textit{Overlap of the 10 nearest identities}} \\
+\ours{FORMA-Compact}, s1 & \cellcolor{accentblue!31}\ci{0.806}{0.791}{0.820} & \cellcolor{accentblue!31}\ci{0.768}{0.736}{0.789} & \cellcolor{accentblue!46}\ci{0.791}{0.764}{0.814} & \cellcolor{accentred!23}\ci{0.286}{0.257}{0.336} & \cellcolor{accentred!50}\ci{0.364}{0.329}{0.381} & \cellcolor{accentblue!27}\ci{0.443}{0.420}{0.473} \\
+\ours{FORMA-Compact}, s2 & \cellcolor{accentblue!17}\ci{0.802}{0.781}{0.820} & \cellcolor{accentblue!17}\ci{0.759}{0.736}{0.771} & \cellcolor{accentblue!31}\ci{0.786}{0.764}{0.796} & \cellcolor{accentred!37}\ci{0.273}{0.254}{0.289} & \cellcolor{accentred!37}\ci{0.379}{0.357}{0.407} & \cellcolor{accentred!23}\ci{0.407}{0.393}{0.447} \\
+\ours{FORMA-Full}$^{\mathrm{in}}$ & \ci{0.678}{0.662}{0.722} & \ci{0.578}{0.558}{0.602} & \ci{0.729}{0.700}{0.750} & \ci{0.520}{0.500}{0.547} & \ci{0.473}{0.457}{0.490} & \ci{0.508}{0.493}{0.527} \\
+\ours{FORMA-Open} & \cellcolor{accentred!39}\ci{0.719}{0.704}{0.740} & \cellcolor{accentred!39}\ci{0.591}{0.550}{0.614} & \cellcolor{accentred!16}\ci{0.771}{0.757}{0.789} & \cellcolor{accentblue!27}\ci{0.307}{0.293}{0.338} & \ci{0.420}{0.395}{0.450} & \cellcolor{accentred!50}\ci{0.347}{0.313}{0.367} \\
+\ours{FORMA-DGCNN} (3 seeds) & \cellcolor{accentred!16}\ci{0.791}{0.767}{0.801} & \cellcolor{accentred!21}\ci{0.724}{0.701}{0.737} & \cellcolor{accentred!27}\ci{0.768}{0.750}{0.780} & \ci{0.292}{0.265}{0.315} & \cellcolor{accentred!23}\ci{0.383}{0.363}{0.413} & \ci{0.432}{0.402}{0.462} \\
+\ours{FORMA-DGCNN-Open} (2 seeds) & \cellcolor{accentred!27}\ci{0.786}{0.767}{0.803} & \cellcolor{accentred!21}\ci{0.724}{0.701}{0.742} & \cellcolor{accentblue!60}\ci{\textbf{0.796}}{0.779}{0.802} & \cellcolor{accentblue!43}\ci{0.358}{0.335}{0.373} & \cellcolor{accentblue!27}\ci{0.423}{0.400}{0.450} & \cellcolor{accentblue!43}\ci{0.522}{0.495}{0.540} \\
+\addlinespace[2pt]
+Rigid ICP + Chamfer, mm & \cellcolor{accentblue!46}\ci{0.816}{0.802}{0.827} & \cellcolor{accentblue!46}\ci{0.789}{0.772}{0.803} & \cellcolor{accentred!39}\ci{0.738}{0.725}{0.752} & \cellcolor{accentblue!60}\ci{\textbf{0.535}}{0.511}{0.554} & \cellcolor{accentblue!60}\ci{\textbf{0.564}}{0.552}{0.586} & \cellcolor{accentblue!60}\ci{\textbf{0.530}}{0.510}{0.540} \\
+NoW metrical$^\S$ & \cellcolor{accentblue!60}\ci{\textbf{0.836}}{0.828}{0.851} & \cellcolor{accentblue!60}\ci{\textbf{0.814}}{0.800}{0.825} & \cellcolor{accentblue!17}\ci{0.772}{0.754}{0.789} & -- & -- & -- \\
+NICP to a template, mm & \cellcolor{accentred!50}\ci{0.531}{0.491}{0.593} & \cellcolor{accentred!50}\ci{0.484}{0.411}{0.517} & \cellcolor{accentred!50}\ci{0.579}{0.543}{0.596} & \cellcolor{accentred!50}\ci{0.264}{0.243}{0.296} & \cellcolor{accentblue!43}\ci{0.476}{0.453}{0.486} & \cellcolor{accentred!37}\ci{0.350}{0.313}{0.393} \\
+\bottomrule
+\end{tabular}
+\end{table*}

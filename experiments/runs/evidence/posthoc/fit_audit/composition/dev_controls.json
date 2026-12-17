@@ -1,0 +1,70 @@
+{
+ "note": "POST HOC, DESCRIPTIVE",
+ "commit": "<commit>",
+ "code_dirty": "",
+ "host": "<host>",
+ "job": "<job>",
+ "date": "2026-10-27 17:29:43",
+ "n_boot": 1000,
+ "views": {
+  "hifi3d": {
+   "rows_nocrop_mask": 98224,
+   "seed": 990708,
+   "core_columns": 50
+  },
+  "facescape": {
+   "rows_nocrop_mask": 88724,
+   "seed": 796786,
+   "core_columns": 47
+  },
+  "faceverse": {
+   "rows_nocrop_mask": 99000,
+   "seed": 271049,
+   "core_columns": 48
+  },
+  "faceverse_neutral": {
+   "rows_nocrop_mask": 99000,
+   "seed": 271049,
+   "core_columns": 47
+  },
+  "famos": {
+   "rows_nocrop_mask": 105,
+   "seed": 1234,
+   "core_columns": 47
+  }
+ },
+ "k_bl": {
+  "icp_cs": 1.7075912151418042,
+  "nicp_cs": 2.1727636796726366,
+  "icp_cs_sub": 1.713507000735527
+ },
+ "rows_vs_matrix": {
+  "hifi3d": [
+   98224,
+   98224
+  ],
+  "facescape": [
+   88724,
+   88724
+  ],
+  "faceverse": [
+   99000,
+   99000
+  ],
+  "faceverse_neutral": [
+   99000,
+   99000
+  ],
+  "famos": [
+   105,
+   105
+  ]
+ },
+ "spearman_vs_matrix_max_abs": {
+  "n": 35,
+  "rho": 5.551115123125783e-17,
+  "ic_lo": 5.551115123125783e-17,
+  "ic_hi": 1.1102230246251565e-16
+ },
+ "seconds": 394.60010719299316
+}

@@ -1,0 +1,943 @@
+{
+ "note": "POST HOC, descriptive",
+ "reproduction": {
+  "ok": true,
+  "max_abs": 0.0,
+  "righe": {
+   "factorized_s1234|form": {
+    "stampata": "\\ours{FORMA-Compact} s1, $c{=}1$ & 0.853 & 0.893 & 0.900 & 0.913 & 0.933 & \\ci{$-$0.033}{$-$0.060}{$-$0.007} & \\ci{$-$0.013}{$-$0.033}{+0.000} \\\\",
+    "rifatta": "\\ours{FORMA-Compact} s1, $c{=}1$ & 0.853 & 0.893 & 0.900 & 0.913 & 0.933 & \\ci{$-$0.033}{$-$0.060}{$-$0.007} & \\ci{$-$0.013}{$-$0.033}{+0.000} \\\\",
+    "uguale": true,
+    "celle": {
+     "solo": {
+      "fonte": "experiments/runs/evidence/retrieve_verify/metrics.csv:6",
+      "max_abs": 0.0
+     },
+     "k3": {
+      "fonte": "experiments/runs/evidence/retrieve_verify/metrics.csv:30",
+      "max_abs": 0.0
+     },
+     "k5": {
+      "fonte": "experiments/runs/evidence/retrieve_verify/metrics.csv:36",
+      "max_abs": 0.0
+     },
+     "k10": {
+      "fonte": "experiments/runs/evidence/retrieve_verify/metrics.csv:42",
+      "max_abs": 0.0
+     },
+     "k20": {
+      "fonte": "experiments/runs/evidence/retrieve_verify/metrics.csv:48",
+      "max_abs": 0.0
+     },
+     "delta10": {
+      "fonte": "experiments/runs/evidence/retrieve_verify/metrics.csv:44",
+      "max_abs": 0.0
+     },
+     "delta20": {
+      "fonte": "experiments/runs/evidence/retrieve_verify/metrics.csv:50",
+      "max_abs": 0.0
+     }
+    }
+   },
+   "factorized_s2345|form": {
+    "stampata": "\\ours{FORMA-Compact} s2, $c{=}1$ & 0.820 & 0.887 & 0.913 & 0.927 & 0.933 & \\ci{$-$0.020}{$-$0.047}{+0.007} & \\ci{$-$0.013}{$-$0.027}{+0.000} \\\\",
+    "rifatta": "\\ours{FORMA-Compact} s2, $c{=}1$ & 0.820 & 0.887 & 0.913 & 0.927 & 0.933 & \\ci{$-$0.020}{$-$0.047}{+0.007} & \\ci{$-$0.013}{$-$0.027}{+0.000} \\\\",
+    "uguale": true,
+    "celle": {
+     "solo": {
+      "fonte": "experiments/runs/evidence/retrieve_verify/metrics.csv:8",
+      "max_abs": 0.0
+     },
+     "k3": {
+      "fonte": "experiments/runs/evidence/retrieve_verify/metrics.csv:108",
+      "max_abs": 0.0
+     },
+     "k5": {
+      "fonte": "experiments/runs/evidence/retrieve_verify/metrics.csv:114",
+      "max_abs": 0.0
+     },
+     "k10": {
+      "fonte": "experiments/runs/evidence/retrieve_verify/metrics.csv:120",
+      "max_abs": 0.0
+     },
+     "k20": {
+      "fonte": "experiments/runs/evidence/retrieve_verify/metrics.csv:126",
+      "max_abs": 0.0
+     },
+     "delta10": {
+      "fonte": "experiments/runs/evidence/retrieve_verify/metrics.csv:122",
+      "max_abs": 0.0
+     },
+     "delta20": {
+      "fonte": "experiments/runs/evidence/retrieve_verify/metrics.csv:128",
+      "max_abs": 0.0
+     }
+    }
+   },
+   "massive_open|form_cal": {
+    "stampata": "\\ours{FORMA-Open}, cal. & 0.887 & 0.927 & 0.940 & 0.947 & 0.953 & \\ci{+0.000}{$-$0.020}{+0.020} & \\ci{+0.007}{+0.000}{+0.020} \\\\",
+    "rifatta": "\\ours{FORMA-Open}, cal. & 0.887 & 0.927 & 0.940 & 0.947 & 0.953 & \\ci{+0.000}{$-$0.020}{+0.020} & \\ci{+0.007}{+0.000}{+0.020} \\\\",
+    "uguale": true,
+    "celle": {
+     "solo": {
+      "fonte": "experiments/runs/evidence/retrieve_verify/metrics.csv:10",
+      "max_abs": 0.0
+     },
+     "k3": {
+      "fonte": "experiments/runs/evidence/retrieve_verify/metrics.csv:186",
+      "max_abs": 0.0
+     },
+     "k5": {
+      "fonte": "experiments/runs/evidence/retrieve_verify/metrics.csv:192",
+      "max_abs": 0.0
+     },
+     "k10": {
+      "fonte": "experiments/runs/evidence/retrieve_verify/metrics.csv:198",
+      "max_abs": 0.0
+     },
+     "k20": {
+      "fonte": "experiments/runs/evidence/retrieve_verify/metrics.csv:204",
+      "max_abs": 0.0
+     },
+     "delta10": {
+      "fonte": "experiments/runs/evidence/retrieve_verify/metrics.csv:200",
+      "max_abs": 0.0
+     },
+     "delta20": {
+      "fonte": "experiments/runs/evidence/retrieve_verify/metrics.csv:206",
+      "max_abs": 0.0
+     }
+    }
+   },
+   "massive_main|form_cal": {
+    "stampata": "\\ours{FORMA-Full}$^{\\mathrm{in}}$, cal. & 0.880 & 0.920 & 0.920 & 0.933 & 0.940 & \\ci{$-$0.013}{$-$0.047}{+0.020} & \\ci{$-$0.007}{$-$0.027}{+0.013} \\\\",
+    "rifatta": "\\ours{FORMA-Full}$^{\\mathrm{in}}$, cal. & 0.880 & 0.920 & 0.920 & 0.933 & 0.940 & \\ci{$-$0.013}{$-$0.047}{+0.020} & \\ci{$-$0.007}{$-$0.027}{+0.013} \\\\",
+    "uguale": true,
+    "celle": {
+     "solo": {
+      "fonte": "experiments/runs/evidence/retrieve_verify/metrics.csv:12",
+      "max_abs": 0.0
+     },
+     "k3": {
+      "fonte": "experiments/runs/evidence/retrieve_verify/metrics.csv:264",
+      "max_abs": 0.0
+     },
+     "k5": {
+      "fonte": "experiments/runs/evidence/retrieve_verify/metrics.csv:270",
+      "max_abs": 0.0
+     },
+     "k10": {
+      "fonte": "experiments/runs/evidence/retrieve_verify/metrics.csv:276",
+      "max_abs": 0.0
+     },
+     "k20": {
+      "fonte": "experiments/runs/evidence/retrieve_verify/metrics.csv:282",
+      "max_abs": 0.0
+     },
+     "delta10": {
+      "fonte": "experiments/runs/evidence/retrieve_verify/metrics.csv:278",
+      "max_abs": 0.0
+     },
+     "delta20": {
+      "fonte": "experiments/runs/evidence/retrieve_verify/metrics.csv:284",
+      "max_abs": 0.0
+     }
+    }
+   },
+   "dgcnn_s1234": {
+    "stampata": "\\ours{FORMA-DGCNN} s1, cal. & 0.860 & 0.907 & 0.940 & 0.933 & 0.940 & \\ci{$-$0.013}{$-$0.033}{+0.000} & \\ci{$-$0.007}{$-$0.020}{+0.000} \\\\",
+    "rifatta": "\\ours{FORMA-DGCNN} s1, cal. & 0.860 & 0.907 & 0.940 & 0.933 & 0.940 & \\ci{$-$0.013}{$-$0.033}{+0.000} & \\ci{$-$0.007}{$-$0.020}{+0.000} \\\\",
+    "uguale": true,
+    "celle": {
+     "tutte": {
+      "fonte": "experiments/runs/evidence/posthoc/supp_fill/S48_retrieve/results.json values",
+      "max_abs": 0.0
+     }
+    }
+   },
+   "dgcnnopen_s1234": {
+    "stampata": "\\ours{FORMA-DGCNN-Open} s1, cal. & 0.920 & 0.947 & 0.940 & 0.953 & 0.953 & \\ci{+0.007}{$-$0.020}{+0.033} & \\ci{+0.007}{+0.000}{+0.020} \\\\",
+    "rifatta": "\\ours{FORMA-DGCNN-Open} s1, cal. & 0.920 & 0.947 & 0.940 & 0.953 & 0.953 & \\ci{+0.007}{$-$0.020}{+0.033} & \\ci{+0.007}{+0.000}{+0.020} \\\\",
+    "uguale": true,
+    "celle": {
+     "tutte": {
+      "fonte": "experiments/runs/evidence/posthoc/supp_fill/S48_retrieve/results.json values",
+      "max_abs": 0.0
+     }
+    }
+   }
+  }
+ },
+ "controlli": {
+  "src": {
+   "icp|mm": "datasets/FAMOS/external_id/eval/dist/icp.npz D_mm (rv.load)",
+   "factorized_s1234|form": "datasets/FAMOS/external_id/eval/dist/factorized_s1234.npz D_form (rv.load)",
+   "factorized_s2345|form": "datasets/FAMOS/external_id/eval/dist/factorized_s2345.npz D_form (rv.load)",
+   "massive_open|form_cal": "datasets/FAMOS/external_id/eval/dist/massive_open.npz D_form_cal (rv.load)",
+   "massive_main|form_cal": "datasets/FAMOS/external_id/eval/dist/massive_main.npz D_form_cal (rv.load)",
+   "dgcnn_s1234": "datasets/FAMOS/external_id/eval/emb/dgcnn_s1234.npz; fact_paired.distances form_cal c=0.4643",
+   "dgcnn_s2345": "datasets/FAMOS/external_id/eval/emb/dgcnn_s2345.npz; fact_paired.distances form_cal c=0.4569",
+   "dgcnn_s3456": "datasets/FAMOS/external_id/eval/emb/dgcnn_s3456.npz; fact_paired.distances form_cal c=0.4605",
+   "dgcnnopen_s1234": "experiments/runs/evidence/dgcnn_open/famos_id/dgcnnopen_s1234.npz; fact_paired.distances form_cal c=0.3101",
+   "dgcnnopen_s2345": "experiments/runs/evidence/dgcnn_open/famos_id/dgcnnopen_s2345.npz; fact_paired.distances form_cal c=0.3070"
+  },
+  "c": {
+   "dgcnn_s1234": 0.46432653768751175,
+   "dgcnn_s2345": 0.4569422625389526,
+   "dgcnn_s3456": 0.4604987013899177,
+   "dgcnnopen_s1234": 0.31014362273537033,
+   "dgcnnopen_s2345": 0.3070350178651497
+  },
+  "rv_load_non_finite": {
+   "factorized_s1234|form": 0,
+   "factorized_s2345|form": 0,
+   "massive_open|form_cal": 0,
+   "massive_main|form_cal": 0,
+   "massive_open|form": 0,
+   "massive_main|form": 0,
+   "icp|mm": 0,
+   "now_metrical|mm": 0
+  }
+ },
+ "controllo_retrieve_ext": {
+  "ok": true,
+  "dgcnn_s1234|solo": {
+   "fonte": "experiments/runs/evidence/posthoc/retrieve_ext/metrics.csv:14",
+   "valore": 0.86,
+   "max_abs": 0.0
+  },
+  "dgcnn_s1234|ibrido": {
+   "fonte": "experiments/runs/evidence/posthoc/retrieve_ext/metrics.csv:18",
+   "valore": 0.9333333333333333,
+   "max_abs": 0.0
+  },
+  "dgcnnopen_s1234|solo": {
+   "fonte": "experiments/runs/evidence/posthoc/retrieve_dgcnn_open/results.json righe",
+   "valore": 0.92,
+   "max_abs": 0.0
+  },
+  "dgcnnopen_s1234|ibrido": {
+   "fonte": "experiments/runs/evidence/posthoc/retrieve_dgcnn_open/results.json righe",
+   "valore": 0.9533333333333334,
+   "max_abs": 0.0
+  },
+  "dgcnn_s2345|testo": {
+   "printed": [
+    "0.873",
+    "0.920"
+   ],
+   "rifatto": [
+    "0.873",
+    "0.920"
+   ]
+  },
+  "dgcnn_s2345|solo": {
+   "fonte": "experiments/runs/evidence/posthoc/retrieve_ext/metrics.csv:24",
+   "valore": 0.8733333333333333,
+   "max_abs": 0.0
+  },
+  "dgcnn_s2345|ibrido": {
+   "fonte": "experiments/runs/evidence/posthoc/retrieve_ext/metrics.csv:28",
+   "valore": 0.92,
+   "max_abs": 0.0
+  },
+  "dgcnn_s3456|testo": {
+   "printed": [
+    "0.853",
+    "0.933"
+   ],
+   "rifatto": [
+    "0.853",
+    "0.933"
+   ]
+  },
+  "dgcnn_s3456|solo": {
+   "fonte": "experiments/runs/evidence/posthoc/retrieve_ext/metrics.csv:34",
+   "valore": 0.8533333333333334,
+   "max_abs": 0.0
+  },
+  "dgcnn_s3456|ibrido": {
+   "fonte": "experiments/runs/evidence/posthoc/retrieve_ext/metrics.csv:38",
+   "valore": 0.9333333333333333,
+   "max_abs": 0.0
+  },
+  "dgcnnopen_s2345|testo": {
+   "printed": [
+    "0.933",
+    "0.960"
+   ],
+   "rifatto": [
+    "0.933",
+    "0.960"
+   ]
+  },
+  "dgcnnopen_s2345|solo": {
+   "fonte": "experiments/runs/evidence/posthoc/retrieve_dgcnn_open/results.json righe",
+   "valore": 0.9333333333333333,
+   "max_abs": 0.0
+  },
+  "dgcnnopen_s2345|ibrido": {
+   "fonte": "experiments/runs/evidence/posthoc/retrieve_dgcnn_open/results.json righe",
+   "valore": 0.96,
+   "max_abs": 0.0
+  }
+ },
+ "values": {
+  "factorized_s1234|form": {
+   "icp": {
+    "valore": 0.9466666666666667,
+    "ic": [
+     0.9133333333333333,
+     0.98
+    ]
+   },
+   "solo": {
+    "valore": 0.8533333333333334,
+    "ic": [
+     0.8133333333333334,
+     0.9
+    ]
+   },
+   "3": {
+    "valore": 0.8933333333333333,
+    "ic": [
+     0.86,
+     0.9333333333333333
+    ]
+   },
+   "delta3": {
+    "valore": -0.053333333333333344,
+    "ic": [
+     -0.07999999999999996,
+     -0.026666666666666616
+    ]
+   },
+   "5": {
+    "valore": 0.9,
+    "ic": [
+     0.86,
+     0.94
+    ]
+   },
+   "delta5": {
+    "valore": -0.046666666666666634,
+    "ic": [
+     -0.07999999999999996,
+     -0.019999999999999907
+    ]
+   },
+   "10": {
+    "valore": 0.9133333333333333,
+    "ic": [
+     0.8666666666666667,
+     0.96
+    ]
+   },
+   "delta10": {
+    "valore": -0.033333333333333326,
+    "ic": [
+     -0.06000000000000005,
+     -0.006666666666666599
+    ]
+   },
+   "20": {
+    "valore": 0.9333333333333333,
+    "ic": [
+     0.9,
+     0.9666666666666667
+    ]
+   },
+   "delta20": {
+    "valore": -0.013333333333333308,
+    "ic": [
+     -0.033333333333333326,
+     0.0
+    ]
+   }
+  },
+  "factorized_s2345|form": {
+   "icp": {
+    "valore": 0.9466666666666667,
+    "ic": [
+     0.9133333333333333,
+     0.98
+    ]
+   },
+   "solo": {
+    "valore": 0.82,
+    "ic": [
+     0.7666666666666667,
+     0.88
+    ]
+   },
+   "3": {
+    "valore": 0.8866666666666667,
+    "ic": [
+     0.8466666666666667,
+     0.9266666666666666
+    ]
+   },
+   "delta3": {
+    "valore": -0.05999999999999994,
+    "ic": [
+     -0.09999999999999998,
+     -0.026666666666666616
+    ]
+   },
+   "5": {
+    "valore": 0.9133333333333333,
+    "ic": [
+     0.88,
+     0.9466666666666667
+    ]
+   },
+   "delta5": {
+    "valore": -0.033333333333333326,
+    "ic": [
+     -0.06666666666666665,
+     -0.006666666666666599
+    ]
+   },
+   "10": {
+    "valore": 0.9266666666666666,
+    "ic": [
+     0.9,
+     0.9533333333333334
+    ]
+   },
+   "delta10": {
+    "valore": -0.020000000000000018,
+    "ic": [
+     -0.046666666666666634,
+     0.00666666666666671
+    ]
+   },
+   "20": {
+    "valore": 0.9333333333333333,
+    "ic": [
+     0.8998333333333334,
+     0.9666666666666667
+    ]
+   },
+   "delta20": {
+    "valore": -0.013333333333333308,
+    "ic": [
+     -0.026833333333333383,
+     0.0
+    ]
+   }
+  },
+  "massive_open|form_cal": {
+   "icp": {
+    "valore": 0.9466666666666667,
+    "ic": [
+     0.9133333333333333,
+     0.98
+    ]
+   },
+   "solo": {
+    "valore": 0.8866666666666667,
+    "ic": [
+     0.84,
+     0.9333333333333333
+    ]
+   },
+   "3": {
+    "valore": 0.9266666666666666,
+    "ic": [
+     0.8933333333333333,
+     0.96
+    ]
+   },
+   "delta3": {
+    "valore": -0.020000000000000018,
+    "ic": [
+     -0.046666666666666634,
+     0.00666666666666671
+    ]
+   },
+   "5": {
+    "valore": 0.94,
+    "ic": [
+     0.9066666666666666,
+     0.9666666666666667
+    ]
+   },
+   "delta5": {
+    "valore": -0.00666666666666671,
+    "ic": [
+     -0.033333333333333326,
+     0.01333333333333342
+    ]
+   },
+   "10": {
+    "valore": 0.9466666666666667,
+    "ic": [
+     0.9066666666666666,
+     0.98
+    ]
+   },
+   "delta10": {
+    "valore": 0.0,
+    "ic": [
+     -0.020000000000000018,
+     0.020000000000000018
+    ]
+   },
+   "20": {
+    "valore": 0.9533333333333334,
+    "ic": [
+     0.92,
+     0.9866666666666667
+    ]
+   },
+   "delta20": {
+    "valore": 0.00666666666666671,
+    "ic": [
+     0.0,
+     0.020000000000000018
+    ]
+   }
+  },
+  "massive_main|form_cal": {
+   "icp": {
+    "valore": 0.9466666666666667,
+    "ic": [
+     0.9133333333333333,
+     0.98
+    ]
+   },
+   "solo": {
+    "valore": 0.88,
+    "ic": [
+     0.82,
+     0.9333333333333333
+    ]
+   },
+   "3": {
+    "valore": 0.92,
+    "ic": [
+     0.88,
+     0.96
+    ]
+   },
+   "delta3": {
+    "valore": -0.026666666666666616,
+    "ic": [
+     -0.06000000000000005,
+     0.020000000000000018
+    ]
+   },
+   "5": {
+    "valore": 0.92,
+    "ic": [
+     0.88,
+     0.96
+    ]
+   },
+   "delta5": {
+    "valore": -0.026666666666666616,
+    "ic": [
+     -0.06000000000000005,
+     0.020000000000000018
+    ]
+   },
+   "10": {
+    "valore": 0.9333333333333333,
+    "ic": [
+     0.9066666666666666,
+     0.9666666666666667
+    ]
+   },
+   "delta10": {
+    "valore": -0.013333333333333308,
+    "ic": [
+     -0.046666666666666634,
+     0.020000000000000018
+    ]
+   },
+   "20": {
+    "valore": 0.94,
+    "ic": [
+     0.9065,
+     0.9733333333333334
+    ]
+   },
+   "delta20": {
+    "valore": -0.00666666666666671,
+    "ic": [
+     -0.026666666666666727,
+     0.01333333333333342
+    ]
+   }
+  },
+  "dgcnn_s1234": {
+   "icp": {
+    "valore": 0.9466666666666667,
+    "ic": [
+     0.9133333333333333,
+     0.98
+    ]
+   },
+   "solo": {
+    "valore": 0.86,
+    "ic": [
+     0.8066666666666666,
+     0.9133333333333333
+    ]
+   },
+   "3": {
+    "valore": 0.9066666666666666,
+    "ic": [
+     0.8666666666666667,
+     0.9466666666666667
+    ]
+   },
+   "delta3": {
+    "valore": -0.040000000000000036,
+    "ic": [
+     -0.07333333333333325,
+     -0.013333333333333308
+    ]
+   },
+   "5": {
+    "valore": 0.94,
+    "ic": [
+     0.9133333333333333,
+     0.9666666666666667
+    ]
+   },
+   "delta5": {
+    "valore": -0.00666666666666671,
+    "ic": [
+     -0.033333333333333326,
+     0.020000000000000018
+    ]
+   },
+   "10": {
+    "valore": 0.9333333333333333,
+    "ic": [
+     0.9,
+     0.9666666666666667
+    ]
+   },
+   "delta10": {
+    "valore": -0.013333333333333308,
+    "ic": [
+     -0.033333333333333326,
+     0.0
+    ]
+   },
+   "20": {
+    "valore": 0.94,
+    "ic": [
+     0.9066666666666666,
+     0.9666666666666667
+    ]
+   },
+   "delta20": {
+    "valore": -0.00666666666666671,
+    "ic": [
+     -0.020000000000000018,
+     0.0
+    ]
+   }
+  },
+  "dgcnnopen_s1234": {
+   "icp": {
+    "valore": 0.9466666666666667,
+    "ic": [
+     0.9133333333333333,
+     0.98
+    ]
+   },
+   "solo": {
+    "valore": 0.92,
+    "ic": [
+     0.88,
+     0.9534999999999999
+    ]
+   },
+   "3": {
+    "valore": 0.9466666666666667,
+    "ic": [
+     0.9133333333333333,
+     0.9733333333333334
+    ]
+   },
+   "delta3": {
+    "valore": 0.0,
+    "ic": [
+     -0.026666666666666727,
+     0.026666666666666727
+    ]
+   },
+   "5": {
+    "valore": 0.94,
+    "ic": [
+     0.9133333333333333,
+     0.9733333333333334
+    ]
+   },
+   "delta5": {
+    "valore": -0.00666666666666671,
+    "ic": [
+     -0.026666666666666727,
+     0.01333333333333342
+    ]
+   },
+   "10": {
+    "valore": 0.9533333333333334,
+    "ic": [
+     0.9266666666666666,
+     0.98
+    ]
+   },
+   "delta10": {
+    "valore": 0.00666666666666671,
+    "ic": [
+     -0.020000000000000018,
+     0.033333333333333326
+    ]
+   },
+   "20": {
+    "valore": 0.9533333333333334,
+    "ic": [
+     0.92,
+     0.9866666666666667
+    ]
+   },
+   "delta20": {
+    "valore": 0.00666666666666671,
+    "ic": [
+     0.0,
+     0.020000000000000018
+    ]
+   }
+  },
+  "dgcnn_s2345": {
+   "icp": {
+    "valore": 0.9466666666666667,
+    "ic": [
+     0.9133333333333333,
+     0.98
+    ]
+   },
+   "solo": {
+    "valore": 0.8733333333333333,
+    "ic": [
+     0.82,
+     0.9266666666666666
+    ]
+   },
+   "3": {
+    "valore": 0.88,
+    "ic": [
+     0.8333333333333334,
+     0.9266666666666666
+    ]
+   },
+   "delta3": {
+    "valore": -0.06666666666666665,
+    "ic": [
+     -0.10666666666666658,
+     -0.033333333333333326
+    ]
+   },
+   "5": {
+    "valore": 0.8933333333333333,
+    "ic": [
+     0.8466666666666667,
+     0.9333333333333333
+    ]
+   },
+   "delta5": {
+    "valore": -0.053333333333333344,
+    "ic": [
+     -0.08666666666666667,
+     -0.020000000000000018
+    ]
+   },
+   "10": {
+    "valore": 0.92,
+    "ic": [
+     0.88,
+     0.96
+    ]
+   },
+   "delta10": {
+    "valore": -0.026666666666666616,
+    "ic": [
+     -0.05999999999999994,
+     0.0
+    ]
+   },
+   "20": {
+    "valore": 0.9333333333333333,
+    "ic": [
+     0.8933333333333333,
+     0.9666666666666667
+    ]
+   },
+   "delta20": {
+    "valore": -0.013333333333333308,
+    "ic": [
+     -0.033333333333333326,
+     0.0
+    ]
+   }
+  },
+  "dgcnn_s3456": {
+   "icp": {
+    "valore": 0.9466666666666667,
+    "ic": [
+     0.9133333333333333,
+     0.98
+    ]
+   },
+   "solo": {
+    "valore": 0.8533333333333334,
+    "ic": [
+     0.7866666666666666,
+     0.92
+    ]
+   },
+   "3": {
+    "valore": 0.88,
+    "ic": [
+     0.8266666666666667,
+     0.9333333333333333
+    ]
+   },
+   "delta3": {
+    "valore": -0.06666666666666665,
+    "ic": [
+     -0.09999999999999998,
+     -0.03333333333333344
+    ]
+   },
+   "5": {
+    "valore": 0.9,
+    "ic": [
+     0.8533333333333334,
+     0.9466666666666667
+    ]
+   },
+   "delta5": {
+    "valore": -0.046666666666666634,
+    "ic": [
+     -0.07333333333333336,
+     -0.020000000000000018
+    ]
+   },
+   "10": {
+    "valore": 0.9333333333333333,
+    "ic": [
+     0.9,
+     0.9666666666666667
+    ]
+   },
+   "delta10": {
+    "valore": -0.013333333333333308,
+    "ic": [
+     -0.033333333333333326,
+     0.0
+    ]
+   },
+   "20": {
+    "valore": 0.9466666666666667,
+    "ic": [
+     0.9133333333333333,
+     0.98
+    ]
+   },
+   "delta20": {
+    "valore": 0.0,
+    "ic": [
+     0.0,
+     0.0
+    ]
+   }
+  },
+  "dgcnnopen_s2345": {
+   "icp": {
+    "valore": 0.9466666666666667,
+    "ic": [
+     0.9133333333333333,
+     0.98
+    ]
+   },
+   "solo": {
+    "valore": 0.9333333333333333,
+    "ic": [
+     0.9,
+     0.9666666666666667
+    ]
+   },
+   "3": {
+    "valore": 0.9533333333333334,
+    "ic": [
+     0.9266666666666666,
+     0.98
+    ]
+   },
+   "delta3": {
+    "valore": 0.00666666666666671,
+    "ic": [
+     -0.026666666666666616,
+     0.033333333333333326
+    ]
+   },
+   "5": {
+    "valore": 0.96,
+    "ic": [
+     0.9333333333333333,
+     0.9866666666666667
+    ]
+   },
+   "delta5": {
+    "valore": 0.013333333333333308,
+    "ic": [
+     -0.020000000000000018,
+     0.046666666666666634
+    ]
+   },
+   "10": {
+    "valore": 0.96,
+    "ic": [
+     0.9333333333333333,
+     0.9866666666666667
+    ]
+   },
+   "delta10": {
+    "valore": 0.013333333333333308,
+    "ic": [
+     0.0,
+     0.033333333333333326
+    ]
+   },
+   "20": {
+    "valore": 0.9533333333333334,
+    "ic": [
+     0.92,
+     0.9866666666666667
+    ]
+   },
+   "delta20": {
+    "valore": 0.00666666666666671,
+    "ic": [
+     0.0,
+     0.020000000000000018
+    ]
+   }
+  }
+ },
+ "n_query": 150,
+ "n_soggetti": 15,
+ "replicates": 1000,
+ "seme_bootstrap": 1234,
+ "seconds": 1.802988052368164,
+ "host": "<host>",
+ "job": "<job>",
+ "date": "2026-11-19 15:23:49"
+}

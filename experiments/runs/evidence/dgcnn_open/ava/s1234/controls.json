@@ -1,0 +1,102 @@
+{
+ "note": "POST HOC, DESCRIPTIVE",
+ "commit": "<commit>",
+ "prereg": "experiments/massive/PREREG_dgcnn_open_ava.md",
+ "open": {
+  "seeds": [
+   1234
+  ],
+  "runs": {
+   "1234": "<local-path>"
+  },
+  "epoch": "230"
+ },
+ "job": "<job>",
+ "spec": "experiments/ava256/spec/ava256.json",
+ "boot_seed": 20261011,
+ "n_boot": 1000,
+ "rows_mask_confirmatory": 597000,
+ "reproduction": {
+  "rows_nocrop": 398000,
+  "R1_s1234": {
+   "frozen": [
+    0.0169735779756099,
+    -0.037719546612025,
+    0.0685275567112067
+   ],
+   "here": [
+    0.016973577975609944,
+    -0.03771954661202502,
+    0.06852755671120675
+   ]
+  },
+  "spearman_vs_frozen": {
+   "n": 32,
+   "columns": [
+    "cs_nicp_p2tri",
+    "cs_rigid_icp_chamfer",
+    "est_cs",
+    "factorized_s1234|form",
+    "factorized_s1234|form_cal",
+    "factorized_s1234|shape",
+    "factorized_s2345|form",
+    "factorized_s2345|form_cal",
+    "factorized_s2345|shape",
+    "flame2023_vb_comp",
+    "flame2023_vb_sr",
+    "gnm_vb_comp",
+    "gnm_vb_sr",
+    "mm_nicp_p2tri",
+    "mm_rigid_icp_chamfer",
+    "now_original"
+   ],
+   "rho": 5.551115123125783e-17,
+   "ic_lo": 6.938893903907228e-17,
+   "ic_hi": 0.0
+  },
+  "massive_vs_massive_eval": {
+   "n": 12,
+   "columns": [
+    "massive_main|form",
+    "massive_main|form_cal",
+    "massive_main|shape",
+    "massive_open|form",
+    "massive_open|form_cal",
+    "massive_open|shape"
+   ],
+   "rho": 0.0,
+   "ic_lo": 5.551115123125783e-17,
+   "ic_hi": 0.0
+  },
+  "compact_s1234_fr": 0.6410562430903471,
+  "max_abs": 6.938893903907228e-17
+ },
+ "esito": "riprodotta",
+ "dgcnn": {
+  "factorizeddgcnnpurenative_s1234": {
+   "c": 0.46432653768751175,
+   "mesh_non_finite": 0,
+   "mesh_non_finite_nocrop": 0,
+   "righe_nocrop_non_finite": 0
+  },
+  "factorizeddgcnnpurenative_s2345": {
+   "c": 0.4569422625389526,
+   "mesh_non_finite": 0,
+   "mesh_non_finite_nocrop": 0,
+   "righe_nocrop_non_finite": 0
+  },
+  "factorizeddgcnnpurenative_s3456": {
+   "c": 0.4604987013899177,
+   "mesh_non_finite": 0,
+   "mesh_non_finite_nocrop": 0,
+   "righe_nocrop_non_finite": 0
+  },
+  "dgcnnopen_s1234": {
+   "c": 0.31014362273537033,
+   "mesh_non_finite": 0,
+   "mesh_non_finite_nocrop": 0,
+   "righe_nocrop_non_finite": 0
+  }
+ },
+ "seconds": 1004.6014113426208
+}

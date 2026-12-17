@@ -1,0 +1,1274 @@
+{
+ "note": "POST HOC, descriptive; fixed k = 10",
+ "righe": [
+  {
+   "dataset": "famos",
+   "shortlist": "icp",
+   "ruolo": "icp",
+   "k": "-",
+   "metrica": "rank1",
+   "valore": 0.9466666666666667,
+   "ic_lo": 0.9133333333333333,
+   "ic_hi": 0.98,
+   "replicates": 1000,
+   "seme_bootstrap": 1234,
+   "fonte": "datasets/FAMOS/external_id/eval/dist/icp.npz D_mm (rv.load); ei.retrieval"
+  },
+  {
+   "dataset": "famos",
+   "shortlist": "icp",
+   "ruolo": "icp",
+   "k": "-",
+   "metrica": "mAP",
+   "valore": 0.8223721683327821,
+   "ic_lo": 0.7725185313105893,
+   "ic_hi": 0.8731409562255388,
+   "replicates": 1000,
+   "seme_bootstrap": 1234,
+   "fonte": "datasets/FAMOS/external_id/eval/dist/icp.npz D_mm (rv.load); ei.retrieval"
+  },
+  {
+   "dataset": "famos",
+   "shortlist": "open",
+   "ruolo": "solo",
+   "k": "-",
+   "metrica": "rank1",
+   "valore": 0.8866666666666667,
+   "ic_lo": 0.84,
+   "ic_hi": 0.9333333333333333,
+   "replicates": 1000,
+   "seme_bootstrap": 1234,
+   "fonte": "datasets/FAMOS/external_id/eval/dist/massive_open.npz D_form_cal (rv.load); ei.retrieval"
+  },
+  {
+   "dataset": "famos",
+   "shortlist": "open",
+   "ruolo": "solo",
+   "k": "-",
+   "metrica": "mAP",
+   "valore": 0.6919581121895547,
+   "ic_lo": 0.6102733484297233,
+   "ic_hi": 0.7708324886602296,
+   "replicates": 1000,
+   "seme_bootstrap": 1234,
+   "fonte": "datasets/FAMOS/external_id/eval/dist/massive_open.npz D_form_cal (rv.load); ei.retrieval"
+  },
+  {
+   "dataset": "famos",
+   "shortlist": "open",
+   "ruolo": "solo",
+   "k": "-",
+   "metrica": "delta_rank1_vs_icp",
+   "valore": -0.05999999999999994,
+   "ic_lo": -0.09333333333333327,
+   "ic_hi": -0.026666666666666727,
+   "replicates": 1000,
+   "seme_bootstrap": 1234,
+   "fonte": "datasets/FAMOS/external_id/eval/dist/massive_open.npz D_form_cal (rv.load); ei.retrieval"
+  },
+  {
+   "dataset": "famos",
+   "shortlist": "open",
+   "ruolo": "solo",
+   "k": "-",
+   "metrica": "delta_mAP_vs_icp",
+   "valore": -0.13041405614322743,
+   "ic_lo": -0.19546203239389795,
+   "ic_hi": -0.07487278634874152,
+   "replicates": 1000,
+   "seme_bootstrap": 1234,
+   "fonte": "datasets/FAMOS/external_id/eval/dist/massive_open.npz D_form_cal (rv.load); ei.retrieval"
+  },
+  {
+   "dataset": "famos",
+   "shortlist": "open",
+   "ruolo": "ibrido",
+   "k": 10,
+   "metrica": "rank1",
+   "valore": 0.9466666666666667,
+   "ic_lo": 0.9066666666666666,
+   "ic_hi": 0.98,
+   "replicates": 1000,
+   "seme_bootstrap": 1234,
+   "fonte": "top-10: datasets/FAMOS/external_id/eval/dist/massive_open.npz D_form_cal (rv.load); re-ranking: datasets/FAMOS/external_id/eval/dist/icp.npz D_mm (rv.load); rv.enc_order + rv.hybrid + ei.retrieval; coppie distinte su 11175"
+  },
+  {
+   "dataset": "famos",
+   "shortlist": "open",
+   "ruolo": "ibrido",
+   "k": 10,
+   "metrica": "mAP",
+   "valore": 0.7207488235358216,
+   "ic_lo": 0.6469873503954439,
+   "ic_hi": 0.7922542670621456,
+   "replicates": 1000,
+   "seme_bootstrap": 1234,
+   "fonte": "top-10: datasets/FAMOS/external_id/eval/dist/massive_open.npz D_form_cal (rv.load); re-ranking: datasets/FAMOS/external_id/eval/dist/icp.npz D_mm (rv.load); rv.enc_order + rv.hybrid + ei.retrieval; coppie distinte su 11175"
+  },
+  {
+   "dataset": "famos",
+   "shortlist": "open",
+   "ruolo": "ibrido",
+   "k": 10,
+   "metrica": "delta_rank1_vs_icp",
+   "valore": 0.0,
+   "ic_lo": -0.020000000000000018,
+   "ic_hi": 0.020000000000000018,
+   "replicates": 1000,
+   "seme_bootstrap": 1234,
+   "fonte": "top-10: datasets/FAMOS/external_id/eval/dist/massive_open.npz D_form_cal (rv.load); re-ranking: datasets/FAMOS/external_id/eval/dist/icp.npz D_mm (rv.load); rv.enc_order + rv.hybrid + ei.retrieval; coppie distinte su 11175"
+  },
+  {
+   "dataset": "famos",
+   "shortlist": "open",
+   "ruolo": "ibrido",
+   "k": 10,
+   "metrica": "delta_mAP_vs_icp",
+   "valore": -0.10162334479696056,
+   "ic_lo": -0.15399625527925834,
+   "ic_hi": -0.053899434754035025,
+   "replicates": 1000,
+   "seme_bootstrap": 1234,
+   "fonte": "top-10: datasets/FAMOS/external_id/eval/dist/massive_open.npz D_form_cal (rv.load); re-ranking: datasets/FAMOS/external_id/eval/dist/icp.npz D_mm (rv.load); rv.enc_order + rv.hybrid + ei.retrieval; coppie distinte su 11175"
+  },
+  {
+   "dataset": "famos",
+   "shortlist": "open",
+   "ruolo": "ibrido",
+   "k": 10,
+   "metrica": "coppie",
+   "valore": 1045.0,
+   "ic_lo": "",
+   "ic_hi": "",
+   "replicates": "",
+   "seme_bootstrap": "",
+   "fonte": "top-10: datasets/FAMOS/external_id/eval/dist/massive_open.npz D_form_cal (rv.load); re-ranking: datasets/FAMOS/external_id/eval/dist/icp.npz D_mm (rv.load); rv.enc_order + rv.hybrid + ei.retrieval; coppie distinte su 11175"
+  },
+  {
+   "dataset": "famos",
+   "shortlist": "open",
+   "ruolo": "ibrido",
+   "k": 10,
+   "metrica": "fraction_coppie",
+   "valore": 0.09351230425055929,
+   "ic_lo": "",
+   "ic_hi": "",
+   "replicates": "",
+   "seme_bootstrap": "",
+   "fonte": "top-10: datasets/FAMOS/external_id/eval/dist/massive_open.npz D_form_cal (rv.load); re-ranking: datasets/FAMOS/external_id/eval/dist/icp.npz D_mm (rv.load); rv.enc_order + rv.hybrid + ei.retrieval; coppie distinte su 11175"
+  },
+  {
+   "dataset": "ava",
+   "shortlist": "icp",
+   "ruolo": "icp",
+   "k": "-",
+   "metrica": "rank1",
+   "valore": 1.0,
+   "ic_lo": 1.0,
+   "ic_hi": 1.0,
+   "replicates": 1000,
+   "seme_bootstrap": 20261011,
+   "fonte": "experiments/runs/ava256_conf/blmm/mm/matrices + matrices_same/rigid_icp_chamfer (zs_expr_summarize.facebench_distances) + experiments/runs/ava256_conf/desc/icp_same_mm.npz (stessa topology); riga = query; ei.retrieval"
+  },
+  {
+   "dataset": "ava",
+   "shortlist": "icp",
+   "ruolo": "icp",
+   "k": "-",
+   "metrica": "mAP",
+   "valore": 0.9996166666666667,
+   "ic_lo": 0.9992995833333334,
+   "ic_hi": 0.9998500000000001,
+   "replicates": 1000,
+   "seme_bootstrap": 20261011,
+   "fonte": "experiments/runs/ava256_conf/blmm/mm/matrices + matrices_same/rigid_icp_chamfer (zs_expr_summarize.facebench_distances) + experiments/runs/ava256_conf/desc/icp_same_mm.npz (stessa topology); riga = query; ei.retrieval"
+  },
+  {
+   "dataset": "ava",
+   "shortlist": "open",
+   "ruolo": "solo",
+   "k": "-",
+   "metrica": "rank1",
+   "valore": 0.977,
+   "ic_lo": 0.968,
+   "ic_hi": 0.985,
+   "replicates": 1000,
+   "seme_bootstrap": 20261011,
+   "fonte": "experiments/runs/massive_eval/ava256/embed/eval_view/massive_open/embeddings.npz; fact_paired.distances form_cal c=0.2686; ei.retrieval"
+  },
+  {
+   "dataset": "ava",
+   "shortlist": "open",
+   "ruolo": "solo",
+   "k": "-",
+   "metrica": "mAP",
+   "valore": 0.9435925296908791,
+   "ic_lo": 0.9318327425258192,
+   "ic_hi": 0.9550715734429412,
+   "replicates": 1000,
+   "seme_bootstrap": 20261011,
+   "fonte": "experiments/runs/massive_eval/ava256/embed/eval_view/massive_open/embeddings.npz; fact_paired.distances form_cal c=0.2686; ei.retrieval"
+  },
+  {
+   "dataset": "ava",
+   "shortlist": "open",
+   "ruolo": "solo",
+   "k": "-",
+   "metrica": "delta_rank1_vs_icp",
+   "valore": -0.02300000000000002,
+   "ic_lo": -0.03200000000000003,
+   "ic_hi": -0.015000000000000013,
+   "replicates": 1000,
+   "seme_bootstrap": 20261011,
+   "fonte": "experiments/runs/massive_eval/ava256/embed/eval_view/massive_open/embeddings.npz; fact_paired.distances form_cal c=0.2686; ei.retrieval"
+  },
+  {
+   "dataset": "ava",
+   "shortlist": "open",
+   "ruolo": "solo",
+   "k": "-",
+   "metrica": "delta_mAP_vs_icp",
+   "valore": -0.056024136975787564,
+   "ic_lo": -0.06760310199509686,
+   "ic_hi": -0.04453162531175743,
+   "replicates": 1000,
+   "seme_bootstrap": 20261011,
+   "fonte": "experiments/runs/massive_eval/ava256/embed/eval_view/massive_open/embeddings.npz; fact_paired.distances form_cal c=0.2686; ei.retrieval"
+  },
+  {
+   "dataset": "ava",
+   "shortlist": "open",
+   "ruolo": "ibrido",
+   "k": 10,
+   "metrica": "rank1",
+   "valore": 0.999,
+   "ic_lo": 0.997,
+   "ic_hi": 1.0,
+   "replicates": 1000,
+   "seme_bootstrap": 20261011,
+   "fonte": "top-10: experiments/runs/massive_eval/ava256/embed/eval_view/massive_open/embeddings.npz; fact_paired.distances form_cal c=0.2686; re-ranking: experiments/runs/ava256_conf/blmm/mm/matrices + matrices_same/rigid_icp_chamfer (zs_expr_summarize.facebench_distances) + experiments/runs/ava256_conf/desc/icp_same_mm.npz (stessa topology); riga = query; rv.enc_order + rv.hybrid + ei.retrieval; coppie distinte su 499500"
+  },
+  {
+   "dataset": "ava",
+   "shortlist": "open",
+   "ruolo": "ibrido",
+   "k": 10,
+   "metrica": "mAP",
+   "valore": 0.9764680257226253,
+   "ic_lo": 0.9689825143092774,
+   "ic_hi": 0.9836462059613458,
+   "replicates": 1000,
+   "seme_bootstrap": 20261011,
+   "fonte": "top-10: experiments/runs/massive_eval/ava256/embed/eval_view/massive_open/embeddings.npz; fact_paired.distances form_cal c=0.2686; re-ranking: experiments/runs/ava256_conf/blmm/mm/matrices + matrices_same/rigid_icp_chamfer (zs_expr_summarize.facebench_distances) + experiments/runs/ava256_conf/desc/icp_same_mm.npz (stessa topology); riga = query; rv.enc_order + rv.hybrid + ei.retrieval; coppie distinte su 499500"
+  },
+  {
+   "dataset": "ava",
+   "shortlist": "open",
+   "ruolo": "ibrido",
+   "k": 10,
+   "metrica": "delta_rank1_vs_icp",
+   "valore": -0.0010000000000000009,
+   "ic_lo": -0.0030000000000000027,
+   "ic_hi": 0.0,
+   "replicates": 1000,
+   "seme_bootstrap": 20261011,
+   "fonte": "top-10: experiments/runs/massive_eval/ava256/embed/eval_view/massive_open/embeddings.npz; fact_paired.distances form_cal c=0.2686; re-ranking: experiments/runs/ava256_conf/blmm/mm/matrices + matrices_same/rigid_icp_chamfer (zs_expr_summarize.facebench_distances) + experiments/runs/ava256_conf/desc/icp_same_mm.npz (stessa topology); riga = query; rv.enc_order + rv.hybrid + ei.retrieval; coppie distinte su 499500"
+  },
+  {
+   "dataset": "ava",
+   "shortlist": "open",
+   "ruolo": "ibrido",
+   "k": 10,
+   "metrica": "delta_mAP_vs_icp",
+   "valore": -0.023148640944041454,
+   "ic_lo": -0.03053081902405587,
+   "ic_hi": -0.01597817008990895,
+   "replicates": 1000,
+   "seme_bootstrap": 20261011,
+   "fonte": "top-10: experiments/runs/massive_eval/ava256/embed/eval_view/massive_open/embeddings.npz; fact_paired.distances form_cal c=0.2686; re-ranking: experiments/runs/ava256_conf/blmm/mm/matrices + matrices_same/rigid_icp_chamfer (zs_expr_summarize.facebench_distances) + experiments/runs/ava256_conf/desc/icp_same_mm.npz (stessa topology); riga = query; rv.enc_order + rv.hybrid + ei.retrieval; coppie distinte su 499500"
+  },
+  {
+   "dataset": "ava",
+   "shortlist": "open",
+   "ruolo": "ibrido",
+   "k": 10,
+   "metrica": "coppie",
+   "valore": 6885.0,
+   "ic_lo": "",
+   "ic_hi": "",
+   "replicates": "",
+   "seme_bootstrap": "",
+   "fonte": "top-10: experiments/runs/massive_eval/ava256/embed/eval_view/massive_open/embeddings.npz; fact_paired.distances form_cal c=0.2686; re-ranking: experiments/runs/ava256_conf/blmm/mm/matrices + matrices_same/rigid_icp_chamfer (zs_expr_summarize.facebench_distances) + experiments/runs/ava256_conf/desc/icp_same_mm.npz (stessa topology); riga = query; rv.enc_order + rv.hybrid + ei.retrieval; coppie distinte su 499500"
+  },
+  {
+   "dataset": "ava",
+   "shortlist": "open",
+   "ruolo": "ibrido",
+   "k": 10,
+   "metrica": "fraction_coppie",
+   "valore": 0.013783783783783784,
+   "ic_lo": "",
+   "ic_hi": "",
+   "replicates": "",
+   "seme_bootstrap": "",
+   "fonte": "top-10: experiments/runs/massive_eval/ava256/embed/eval_view/massive_open/embeddings.npz; fact_paired.distances form_cal c=0.2686; re-ranking: experiments/runs/ava256_conf/blmm/mm/matrices + matrices_same/rigid_icp_chamfer (zs_expr_summarize.facebench_distances) + experiments/runs/ava256_conf/desc/icp_same_mm.npz (stessa topology); riga = query; rv.enc_order + rv.hybrid + ei.retrieval; coppie distinte su 499500"
+  },
+  {
+   "dataset": "famos",
+   "shortlist": "dgcnnopen_s1234",
+   "ruolo": "solo",
+   "k": "-",
+   "metrica": "rank1",
+   "valore": 0.92,
+   "ic_lo": 0.88,
+   "ic_hi": 0.9534999999999999,
+   "replicates": 1000,
+   "seme_bootstrap": 1234,
+   "fonte": "experiments/runs/evidence/dgcnn_open/famos_id/dgcnnopen_s1234.npz; fact_paired.distances form_cal c=0.3101; ei.retrieval"
+  },
+  {
+   "dataset": "famos",
+   "shortlist": "dgcnnopen_s1234",
+   "ruolo": "solo",
+   "k": "-",
+   "metrica": "mAP",
+   "valore": 0.7416340295260334,
+   "ic_lo": 0.6685283718794501,
+   "ic_hi": 0.8091003805948506,
+   "replicates": 1000,
+   "seme_bootstrap": 1234,
+   "fonte": "experiments/runs/evidence/dgcnn_open/famos_id/dgcnnopen_s1234.npz; fact_paired.distances form_cal c=0.3101; ei.retrieval"
+  },
+  {
+   "dataset": "famos",
+   "shortlist": "dgcnnopen_s1234",
+   "ruolo": "solo",
+   "k": "-",
+   "metrica": "delta_rank1_vs_icp",
+   "valore": -0.026666666666666616,
+   "ic_lo": -0.0535,
+   "ic_hi": 0.0,
+   "replicates": 1000,
+   "seme_bootstrap": 1234,
+   "fonte": "experiments/runs/evidence/dgcnn_open/famos_id/dgcnnopen_s1234.npz; fact_paired.distances form_cal c=0.3101; ei.retrieval"
+  },
+  {
+   "dataset": "famos",
+   "shortlist": "dgcnnopen_s1234",
+   "ruolo": "solo",
+   "k": "-",
+   "metrica": "delta_mAP_vs_icp",
+   "valore": -0.08073813880674874,
+   "ic_lo": -0.14085927104560045,
+   "ic_hi": -0.024741089288051854,
+   "replicates": 1000,
+   "seme_bootstrap": 1234,
+   "fonte": "experiments/runs/evidence/dgcnn_open/famos_id/dgcnnopen_s1234.npz; fact_paired.distances form_cal c=0.3101; ei.retrieval"
+  },
+  {
+   "dataset": "famos",
+   "shortlist": "dgcnnopen_s1234",
+   "ruolo": "ibrido",
+   "k": 10,
+   "metrica": "rank1",
+   "valore": 0.9533333333333334,
+   "ic_lo": 0.9266666666666666,
+   "ic_hi": 0.98,
+   "replicates": 1000,
+   "seme_bootstrap": 1234,
+   "fonte": "top-10: experiments/runs/evidence/dgcnn_open/famos_id/dgcnnopen_s1234.npz; fact_paired.distances form_cal c=0.3101; re-ranking: datasets/FAMOS/external_id/eval/dist/icp.npz D_mm (rv.load); rv.enc_order + rv.hybrid + ei.retrieval; coppie distinte su 11175"
+  },
+  {
+   "dataset": "famos",
+   "shortlist": "dgcnnopen_s1234",
+   "ruolo": "ibrido",
+   "k": 10,
+   "metrica": "mAP",
+   "valore": 0.7544653052461979,
+   "ic_lo": 0.6912587146307971,
+   "ic_hi": 0.8182404431472406,
+   "replicates": 1000,
+   "seme_bootstrap": 1234,
+   "fonte": "top-10: experiments/runs/evidence/dgcnn_open/famos_id/dgcnnopen_s1234.npz; fact_paired.distances form_cal c=0.3101; re-ranking: datasets/FAMOS/external_id/eval/dist/icp.npz D_mm (rv.load); rv.enc_order + rv.hybrid + ei.retrieval; coppie distinte su 11175"
+  },
+  {
+   "dataset": "famos",
+   "shortlist": "dgcnnopen_s1234",
+   "ruolo": "ibrido",
+   "k": 10,
+   "metrica": "delta_rank1_vs_icp",
+   "valore": 0.00666666666666671,
+   "ic_lo": -0.020000000000000018,
+   "ic_hi": 0.033333333333333326,
+   "replicates": 1000,
+   "seme_bootstrap": 1234,
+   "fonte": "top-10: experiments/runs/evidence/dgcnn_open/famos_id/dgcnnopen_s1234.npz; fact_paired.distances form_cal c=0.3101; re-ranking: datasets/FAMOS/external_id/eval/dist/icp.npz D_mm (rv.load); rv.enc_order + rv.hybrid + ei.retrieval; coppie distinte su 11175"
+  },
+  {
+   "dataset": "famos",
+   "shortlist": "dgcnnopen_s1234",
+   "ruolo": "ibrido",
+   "k": 10,
+   "metrica": "delta_mAP_vs_icp",
+   "valore": -0.06790686308658422,
+   "ic_lo": -0.1147389572886169,
+   "ic_hi": -0.02541476994648712,
+   "replicates": 1000,
+   "seme_bootstrap": 1234,
+   "fonte": "top-10: experiments/runs/evidence/dgcnn_open/famos_id/dgcnnopen_s1234.npz; fact_paired.distances form_cal c=0.3101; re-ranking: datasets/FAMOS/external_id/eval/dist/icp.npz D_mm (rv.load); rv.enc_order + rv.hybrid + ei.retrieval; coppie distinte su 11175"
+  },
+  {
+   "dataset": "famos",
+   "shortlist": "dgcnnopen_s1234",
+   "ruolo": "ibrido",
+   "k": 10,
+   "metrica": "coppie",
+   "valore": 1018.0,
+   "ic_lo": "",
+   "ic_hi": "",
+   "replicates": "",
+   "seme_bootstrap": "",
+   "fonte": "top-10: experiments/runs/evidence/dgcnn_open/famos_id/dgcnnopen_s1234.npz; fact_paired.distances form_cal c=0.3101; re-ranking: datasets/FAMOS/external_id/eval/dist/icp.npz D_mm (rv.load); rv.enc_order + rv.hybrid + ei.retrieval; coppie distinte su 11175"
+  },
+  {
+   "dataset": "famos",
+   "shortlist": "dgcnnopen_s1234",
+   "ruolo": "ibrido",
+   "k": 10,
+   "metrica": "fraction_coppie",
+   "valore": 0.09109619686800895,
+   "ic_lo": "",
+   "ic_hi": "",
+   "replicates": "",
+   "seme_bootstrap": "",
+   "fonte": "top-10: experiments/runs/evidence/dgcnn_open/famos_id/dgcnnopen_s1234.npz; fact_paired.distances form_cal c=0.3101; re-ranking: datasets/FAMOS/external_id/eval/dist/icp.npz D_mm (rv.load); rv.enc_order + rv.hybrid + ei.retrieval; coppie distinte su 11175"
+  },
+  {
+   "dataset": "famos",
+   "shortlist": "dgcnnopen_s2345",
+   "ruolo": "solo",
+   "k": "-",
+   "metrica": "rank1",
+   "valore": 0.9333333333333333,
+   "ic_lo": 0.9,
+   "ic_hi": 0.9666666666666667,
+   "replicates": 1000,
+   "seme_bootstrap": 1234,
+   "fonte": "experiments/runs/evidence/dgcnn_open/famos_id/dgcnnopen_s2345.npz; fact_paired.distances form_cal c=0.3070; ei.retrieval"
+  },
+  {
+   "dataset": "famos",
+   "shortlist": "dgcnnopen_s2345",
+   "ruolo": "solo",
+   "k": "-",
+   "metrica": "mAP",
+   "valore": 0.7700356760054732,
+   "ic_lo": 0.6949432073312922,
+   "ic_hi": 0.8415907062807982,
+   "replicates": 1000,
+   "seme_bootstrap": 1234,
+   "fonte": "experiments/runs/evidence/dgcnn_open/famos_id/dgcnnopen_s2345.npz; fact_paired.distances form_cal c=0.3070; ei.retrieval"
+  },
+  {
+   "dataset": "famos",
+   "shortlist": "dgcnnopen_s2345",
+   "ruolo": "solo",
+   "k": "-",
+   "metrica": "delta_rank1_vs_icp",
+   "valore": -0.013333333333333308,
+   "ic_lo": -0.05333333333333323,
+   "ic_hi": 0.020000000000000018,
+   "replicates": 1000,
+   "seme_bootstrap": 1234,
+   "fonte": "experiments/runs/evidence/dgcnn_open/famos_id/dgcnnopen_s2345.npz; fact_paired.distances form_cal c=0.3070; ei.retrieval"
+  },
+  {
+   "dataset": "famos",
+   "shortlist": "dgcnnopen_s2345",
+   "ruolo": "solo",
+   "k": "-",
+   "metrica": "delta_mAP_vs_icp",
+   "valore": -0.05233649232730897,
+   "ic_lo": -0.11301088986726379,
+   "ic_hi": 0.007347506147540855,
+   "replicates": 1000,
+   "seme_bootstrap": 1234,
+   "fonte": "experiments/runs/evidence/dgcnn_open/famos_id/dgcnnopen_s2345.npz; fact_paired.distances form_cal c=0.3070; ei.retrieval"
+  },
+  {
+   "dataset": "famos",
+   "shortlist": "dgcnnopen_s2345",
+   "ruolo": "ibrido",
+   "k": 10,
+   "metrica": "rank1",
+   "valore": 0.96,
+   "ic_lo": 0.9333333333333333,
+   "ic_hi": 0.9866666666666667,
+   "replicates": 1000,
+   "seme_bootstrap": 1234,
+   "fonte": "top-10: experiments/runs/evidence/dgcnn_open/famos_id/dgcnnopen_s2345.npz; fact_paired.distances form_cal c=0.3070; re-ranking: datasets/FAMOS/external_id/eval/dist/icp.npz D_mm (rv.load); rv.enc_order + rv.hybrid + ei.retrieval; coppie distinte su 11175"
+  },
+  {
+   "dataset": "famos",
+   "shortlist": "dgcnnopen_s2345",
+   "ruolo": "ibrido",
+   "k": 10,
+   "metrica": "mAP",
+   "valore": 0.7814301498443913,
+   "ic_lo": 0.7159244726252003,
+   "ic_hi": 0.8445567631443378,
+   "replicates": 1000,
+   "seme_bootstrap": 1234,
+   "fonte": "top-10: experiments/runs/evidence/dgcnn_open/famos_id/dgcnnopen_s2345.npz; fact_paired.distances form_cal c=0.3070; re-ranking: datasets/FAMOS/external_id/eval/dist/icp.npz D_mm (rv.load); rv.enc_order + rv.hybrid + ei.retrieval; coppie distinte su 11175"
+  },
+  {
+   "dataset": "famos",
+   "shortlist": "dgcnnopen_s2345",
+   "ruolo": "ibrido",
+   "k": 10,
+   "metrica": "delta_rank1_vs_icp",
+   "valore": 0.013333333333333308,
+   "ic_lo": 0.0,
+   "ic_hi": 0.033333333333333326,
+   "replicates": 1000,
+   "seme_bootstrap": 1234,
+   "fonte": "top-10: experiments/runs/evidence/dgcnn_open/famos_id/dgcnnopen_s2345.npz; fact_paired.distances form_cal c=0.3070; re-ranking: datasets/FAMOS/external_id/eval/dist/icp.npz D_mm (rv.load); rv.enc_order + rv.hybrid + ei.retrieval; coppie distinte su 11175"
+  },
+  {
+   "dataset": "famos",
+   "shortlist": "dgcnnopen_s2345",
+   "ruolo": "ibrido",
+   "k": 10,
+   "metrica": "delta_mAP_vs_icp",
+   "valore": -0.04094201848839085,
+   "ic_lo": -0.08950009517528637,
+   "ic_hi": 0.008319097569473645,
+   "replicates": 1000,
+   "seme_bootstrap": 1234,
+   "fonte": "top-10: experiments/runs/evidence/dgcnn_open/famos_id/dgcnnopen_s2345.npz; fact_paired.distances form_cal c=0.3070; re-ranking: datasets/FAMOS/external_id/eval/dist/icp.npz D_mm (rv.load); rv.enc_order + rv.hybrid + ei.retrieval; coppie distinte su 11175"
+  },
+  {
+   "dataset": "famos",
+   "shortlist": "dgcnnopen_s2345",
+   "ruolo": "ibrido",
+   "k": 10,
+   "metrica": "coppie",
+   "valore": 999.0,
+   "ic_lo": "",
+   "ic_hi": "",
+   "replicates": "",
+   "seme_bootstrap": "",
+   "fonte": "top-10: experiments/runs/evidence/dgcnn_open/famos_id/dgcnnopen_s2345.npz; fact_paired.distances form_cal c=0.3070; re-ranking: datasets/FAMOS/external_id/eval/dist/icp.npz D_mm (rv.load); rv.enc_order + rv.hybrid + ei.retrieval; coppie distinte su 11175"
+  },
+  {
+   "dataset": "famos",
+   "shortlist": "dgcnnopen_s2345",
+   "ruolo": "ibrido",
+   "k": 10,
+   "metrica": "fraction_coppie",
+   "valore": 0.08939597315436242,
+   "ic_lo": "",
+   "ic_hi": "",
+   "replicates": "",
+   "seme_bootstrap": "",
+   "fonte": "top-10: experiments/runs/evidence/dgcnn_open/famos_id/dgcnnopen_s2345.npz; fact_paired.distances form_cal c=0.3070; re-ranking: datasets/FAMOS/external_id/eval/dist/icp.npz D_mm (rv.load); rv.enc_order + rv.hybrid + ei.retrieval; coppie distinte su 11175"
+  },
+  {
+   "dataset": "ava",
+   "shortlist": "dgcnnopen_s1234",
+   "ruolo": "solo",
+   "k": "-",
+   "metrica": "rank1",
+   "valore": 1.0,
+   "ic_lo": 1.0,
+   "ic_hi": 1.0,
+   "replicates": 1000,
+   "seme_bootstrap": 20261011,
+   "fonte": "experiments/runs/evidence/dgcnn_open/ava/embed/dgcnnopen_s1234/embeddings.npz; fact_paired.distances form_cal c=0.3101; ei.retrieval"
+  },
+  {
+   "dataset": "ava",
+   "shortlist": "dgcnnopen_s1234",
+   "ruolo": "solo",
+   "k": "-",
+   "metrica": "mAP",
+   "valore": 0.9990149229564783,
+   "ic_lo": 0.9974610188694353,
+   "ic_hi": 0.9999166666666667,
+   "replicates": 1000,
+   "seme_bootstrap": 20261011,
+   "fonte": "experiments/runs/evidence/dgcnn_open/ava/embed/dgcnnopen_s1234/embeddings.npz; fact_paired.distances form_cal c=0.3101; ei.retrieval"
+  },
+  {
+   "dataset": "ava",
+   "shortlist": "dgcnnopen_s1234",
+   "ruolo": "solo",
+   "k": "-",
+   "metrica": "delta_rank1_vs_icp",
+   "valore": 0.0,
+   "ic_lo": 0.0,
+   "ic_hi": 0.0,
+   "replicates": 1000,
+   "seme_bootstrap": 20261011,
+   "fonte": "experiments/runs/evidence/dgcnn_open/ava/embed/dgcnnopen_s1234/embeddings.npz; fact_paired.distances form_cal c=0.3101; ei.retrieval"
+  },
+  {
+   "dataset": "ava",
+   "shortlist": "dgcnnopen_s1234",
+   "ruolo": "solo",
+   "k": "-",
+   "metrica": "delta_mAP_vs_icp",
+   "valore": -0.000601743710188396,
+   "ic_lo": -0.002205231130564811,
+   "ic_hi": 0.0004166666666665125,
+   "replicates": 1000,
+   "seme_bootstrap": 20261011,
+   "fonte": "experiments/runs/evidence/dgcnn_open/ava/embed/dgcnnopen_s1234/embeddings.npz; fact_paired.distances form_cal c=0.3101; ei.retrieval"
+  },
+  {
+   "dataset": "ava",
+   "shortlist": "dgcnnopen_s1234",
+   "ruolo": "ibrido",
+   "k": 10,
+   "metrica": "rank1",
+   "valore": 1.0,
+   "ic_lo": 1.0,
+   "ic_hi": 1.0,
+   "replicates": 1000,
+   "seme_bootstrap": 20261011,
+   "fonte": "top-10: experiments/runs/evidence/dgcnn_open/ava/embed/dgcnnopen_s1234/embeddings.npz; fact_paired.distances form_cal c=0.3101; re-ranking: experiments/runs/ava256_conf/blmm/mm/matrices + matrices_same/rigid_icp_chamfer (zs_expr_summarize.facebench_distances) + experiments/runs/ava256_conf/desc/icp_same_mm.npz (stessa topology); riga = query; rv.enc_order + rv.hybrid + ei.retrieval; coppie distinte su 499500"
+  },
+  {
+   "dataset": "ava",
+   "shortlist": "dgcnnopen_s1234",
+   "ruolo": "ibrido",
+   "k": 10,
+   "metrica": "mAP",
+   "valore": 0.9991315896231452,
+   "ic_lo": 0.9976447688694353,
+   "ic_hi": 0.9999012500000001,
+   "replicates": 1000,
+   "seme_bootstrap": 20261011,
+   "fonte": "top-10: experiments/runs/evidence/dgcnn_open/ava/embed/dgcnnopen_s1234/embeddings.npz; fact_paired.distances form_cal c=0.3101; re-ranking: experiments/runs/ava256_conf/blmm/mm/matrices + matrices_same/rigid_icp_chamfer (zs_expr_summarize.facebench_distances) + experiments/runs/ava256_conf/desc/icp_same_mm.npz (stessa topology); riga = query; rv.enc_order + rv.hybrid + ei.retrieval; coppie distinte su 499500"
+  },
+  {
+   "dataset": "ava",
+   "shortlist": "dgcnnopen_s1234",
+   "ruolo": "ibrido",
+   "k": 10,
+   "metrica": "delta_rank1_vs_icp",
+   "valore": 0.0,
+   "ic_lo": 0.0,
+   "ic_hi": 0.0,
+   "replicates": 1000,
+   "seme_bootstrap": 20261011,
+   "fonte": "top-10: experiments/runs/evidence/dgcnn_open/ava/embed/dgcnnopen_s1234/embeddings.npz; fact_paired.distances form_cal c=0.3101; re-ranking: experiments/runs/ava256_conf/blmm/mm/matrices + matrices_same/rigid_icp_chamfer (zs_expr_summarize.facebench_distances) + experiments/runs/ava256_conf/desc/icp_same_mm.npz (stessa topology); riga = query; rv.enc_order + rv.hybrid + ei.retrieval; coppie distinte su 499500"
+  },
+  {
+   "dataset": "ava",
+   "shortlist": "dgcnnopen_s1234",
+   "ruolo": "ibrido",
+   "k": 10,
+   "metrica": "delta_mAP_vs_icp",
+   "valore": -0.00048507704352152015,
+   "ic_lo": -0.0019218977972313978,
+   "ic_hi": 0.0003166666666666318,
+   "replicates": 1000,
+   "seme_bootstrap": 20261011,
+   "fonte": "top-10: experiments/runs/evidence/dgcnn_open/ava/embed/dgcnnopen_s1234/embeddings.npz; fact_paired.distances form_cal c=0.3101; re-ranking: experiments/runs/ava256_conf/blmm/mm/matrices + matrices_same/rigid_icp_chamfer (zs_expr_summarize.facebench_distances) + experiments/runs/ava256_conf/desc/icp_same_mm.npz (stessa topology); riga = query; rv.enc_order + rv.hybrid + ei.retrieval; coppie distinte su 499500"
+  },
+  {
+   "dataset": "ava",
+   "shortlist": "dgcnnopen_s1234",
+   "ruolo": "ibrido",
+   "k": 10,
+   "metrica": "coppie",
+   "valore": 6883.0,
+   "ic_lo": "",
+   "ic_hi": "",
+   "replicates": "",
+   "seme_bootstrap": "",
+   "fonte": "top-10: experiments/runs/evidence/dgcnn_open/ava/embed/dgcnnopen_s1234/embeddings.npz; fact_paired.distances form_cal c=0.3101; re-ranking: experiments/runs/ava256_conf/blmm/mm/matrices + matrices_same/rigid_icp_chamfer (zs_expr_summarize.facebench_distances) + experiments/runs/ava256_conf/desc/icp_same_mm.npz (stessa topology); riga = query; rv.enc_order + rv.hybrid + ei.retrieval; coppie distinte su 499500"
+  },
+  {
+   "dataset": "ava",
+   "shortlist": "dgcnnopen_s1234",
+   "ruolo": "ibrido",
+   "k": 10,
+   "metrica": "fraction_coppie",
+   "valore": 0.01377977977977978,
+   "ic_lo": "",
+   "ic_hi": "",
+   "replicates": "",
+   "seme_bootstrap": "",
+   "fonte": "top-10: experiments/runs/evidence/dgcnn_open/ava/embed/dgcnnopen_s1234/embeddings.npz; fact_paired.distances form_cal c=0.3101; re-ranking: experiments/runs/ava256_conf/blmm/mm/matrices + matrices_same/rigid_icp_chamfer (zs_expr_summarize.facebench_distances) + experiments/runs/ava256_conf/desc/icp_same_mm.npz (stessa topology); riga = query; rv.enc_order + rv.hybrid + ei.retrieval; coppie distinte su 499500"
+  },
+  {
+   "dataset": "ava",
+   "shortlist": "dgcnnopen_s2345",
+   "ruolo": "solo",
+   "k": "-",
+   "metrica": "rank1",
+   "valore": 1.0,
+   "ic_lo": 1.0,
+   "ic_hi": 1.0,
+   "replicates": 1000,
+   "seme_bootstrap": 20261011,
+   "fonte": "experiments/runs/evidence/dgcnn_open/ava/embed/dgcnnopen_s2345/embeddings.npz; fact_paired.distances form_cal c=0.3070; ei.retrieval"
+  },
+  {
+   "dataset": "ava",
+   "shortlist": "dgcnnopen_s2345",
+   "ruolo": "solo",
+   "k": "-",
+   "metrica": "mAP",
+   "valore": 0.9989107142857142,
+   "ic_lo": 0.99719625,
+   "ic_hi": 1.0,
+   "replicates": 1000,
+   "seme_bootstrap": 20261011,
+   "fonte": "experiments/runs/evidence/dgcnn_open/ava/embed/dgcnnopen_s2345/embeddings.npz; fact_paired.distances form_cal c=0.3070; ei.retrieval"
+  },
+  {
+   "dataset": "ava",
+   "shortlist": "dgcnnopen_s2345",
+   "ruolo": "solo",
+   "k": "-",
+   "metrica": "delta_rank1_vs_icp",
+   "valore": 0.0,
+   "ic_lo": 0.0,
+   "ic_hi": 0.0,
+   "replicates": 1000,
+   "seme_bootstrap": 20261011,
+   "fonte": "experiments/runs/evidence/dgcnn_open/ava/embed/dgcnnopen_s2345/embeddings.npz; fact_paired.distances form_cal c=0.3070; ei.retrieval"
+  },
+  {
+   "dataset": "ava",
+   "shortlist": "dgcnnopen_s2345",
+   "ruolo": "solo",
+   "k": "-",
+   "metrica": "delta_mAP_vs_icp",
+   "valore": -0.0007059523809525015,
+   "ic_lo": -0.0024773809523809254,
+   "ic_hi": 0.00041666666666650976,
+   "replicates": 1000,
+   "seme_bootstrap": 20261011,
+   "fonte": "experiments/runs/evidence/dgcnn_open/ava/embed/dgcnnopen_s2345/embeddings.npz; fact_paired.distances form_cal c=0.3070; ei.retrieval"
+  },
+  {
+   "dataset": "ava",
+   "shortlist": "dgcnnopen_s2345",
+   "ruolo": "ibrido",
+   "k": 10,
+   "metrica": "rank1",
+   "valore": 1.0,
+   "ic_lo": 1.0,
+   "ic_hi": 1.0,
+   "replicates": 1000,
+   "seme_bootstrap": 20261011,
+   "fonte": "top-10: experiments/runs/evidence/dgcnn_open/ava/embed/dgcnnopen_s2345/embeddings.npz; fact_paired.distances form_cal c=0.3070; re-ranking: experiments/runs/ava256_conf/blmm/mm/matrices + matrices_same/rigid_icp_chamfer (zs_expr_summarize.facebench_distances) + experiments/runs/ava256_conf/desc/icp_same_mm.npz (stessa topology); riga = query; rv.enc_order + rv.hybrid + ei.retrieval; coppie distinte su 499500"
+  },
+  {
+   "dataset": "ava",
+   "shortlist": "dgcnnopen_s2345",
+   "ruolo": "ibrido",
+   "k": 10,
+   "metrica": "mAP",
+   "valore": 0.9998,
+   "ic_lo": 0.9995999999999999,
+   "ic_hi": 0.99995,
+   "replicates": 1000,
+   "seme_bootstrap": 20261011,
+   "fonte": "top-10: experiments/runs/evidence/dgcnn_open/ava/embed/dgcnnopen_s2345/embeddings.npz; fact_paired.distances form_cal c=0.3070; re-ranking: experiments/runs/ava256_conf/blmm/mm/matrices + matrices_same/rigid_icp_chamfer (zs_expr_summarize.facebench_distances) + experiments/runs/ava256_conf/desc/icp_same_mm.npz (stessa topology); riga = query; rv.enc_order + rv.hybrid + ei.retrieval; coppie distinte su 499500"
+  },
+  {
+   "dataset": "ava",
+   "shortlist": "dgcnnopen_s2345",
+   "ruolo": "ibrido",
+   "k": 10,
+   "metrica": "delta_rank1_vs_icp",
+   "valore": 0.0,
+   "ic_lo": 0.0,
+   "ic_hi": 0.0,
+   "replicates": 1000,
+   "seme_bootstrap": 20261011,
+   "fonte": "top-10: experiments/runs/evidence/dgcnn_open/ava/embed/dgcnnopen_s2345/embeddings.npz; fact_paired.distances form_cal c=0.3070; re-ranking: experiments/runs/ava256_conf/blmm/mm/matrices + matrices_same/rigid_icp_chamfer (zs_expr_summarize.facebench_distances) + experiments/runs/ava256_conf/desc/icp_same_mm.npz (stessa topology); riga = query; rv.enc_order + rv.hybrid + ei.retrieval; coppie distinte su 499500"
+  },
+  {
+   "dataset": "ava",
+   "shortlist": "dgcnnopen_s2345",
+   "ruolo": "ibrido",
+   "k": 10,
+   "metrica": "delta_mAP_vs_icp",
+   "valore": 0.00018333333333331314,
+   "ic_lo": 3.3333333333437906e-05,
+   "ic_hi": 0.00039999999999995595,
+   "replicates": 1000,
+   "seme_bootstrap": 20261011,
+   "fonte": "top-10: experiments/runs/evidence/dgcnn_open/ava/embed/dgcnnopen_s2345/embeddings.npz; fact_paired.distances form_cal c=0.3070; re-ranking: experiments/runs/ava256_conf/blmm/mm/matrices + matrices_same/rigid_icp_chamfer (zs_expr_summarize.facebench_distances) + experiments/runs/ava256_conf/desc/icp_same_mm.npz (stessa topology); riga = query; rv.enc_order + rv.hybrid + ei.retrieval; coppie distinte su 499500"
+  },
+  {
+   "dataset": "ava",
+   "shortlist": "dgcnnopen_s2345",
+   "ruolo": "ibrido",
+   "k": 10,
+   "metrica": "coppie",
+   "valore": 6833.0,
+   "ic_lo": "",
+   "ic_hi": "",
+   "replicates": "",
+   "seme_bootstrap": "",
+   "fonte": "top-10: experiments/runs/evidence/dgcnn_open/ava/embed/dgcnnopen_s2345/embeddings.npz; fact_paired.distances form_cal c=0.3070; re-ranking: experiments/runs/ava256_conf/blmm/mm/matrices + matrices_same/rigid_icp_chamfer (zs_expr_summarize.facebench_distances) + experiments/runs/ava256_conf/desc/icp_same_mm.npz (stessa topology); riga = query; rv.enc_order + rv.hybrid + ei.retrieval; coppie distinte su 499500"
+  },
+  {
+   "dataset": "ava",
+   "shortlist": "dgcnnopen_s2345",
+   "ruolo": "ibrido",
+   "k": 10,
+   "metrica": "fraction_coppie",
+   "valore": 0.013679679679679679,
+   "ic_lo": "",
+   "ic_hi": "",
+   "replicates": "",
+   "seme_bootstrap": "",
+   "fonte": "top-10: experiments/runs/evidence/dgcnn_open/ava/embed/dgcnnopen_s2345/embeddings.npz; fact_paired.distances form_cal c=0.3070; re-ranking: experiments/runs/ava256_conf/blmm/mm/matrices + matrices_same/rigid_icp_chamfer (zs_expr_summarize.facebench_distances) + experiments/runs/ava256_conf/desc/icp_same_mm.npz (stessa topology); riga = query; rv.enc_order + rv.hybrid + ei.retrieval; coppie distinte su 499500"
+  },
+  {
+   "dataset": "cost_N10000",
+   "shortlist": "dgcnnopen",
+   "ruolo": "solo",
+   "k": "-",
+   "metrica": "muro_s",
+   "valore": 74.9984217621386,
+   "ic_lo": "",
+   "ic_hi": "",
+   "replicates": "",
+   "seme_bootstrap": "",
+   "fonte": "experiments/runs/evidence/cost_comparison_ext/e2e_synth/e2e_measured.csv:2 a_muro_s (MEASURED, job <job>) (FORMA-DGCNN Compact, same architecture)"
+  },
+  {
+   "dataset": "cost_N10000",
+   "shortlist": "dgcnnopen",
+   "ruolo": "solo",
+   "k": "-",
+   "metrica": "icp_all_pairs_on_this",
+   "valore": 2762.7830040576514,
+   "ic_lo": "",
+   "ic_hi": "",
+   "replicates": "",
+   "seme_bootstrap": "",
+   "fonte": "experiments/runs/evidence/cost_comparison_ext/e2e_synth/e2e_measured.csv:2 a_muro_s (MEASURED, job <job>) (FORMA-DGCNN Compact, same architecture)"
+  },
+  {
+   "dataset": "cost_N10000",
+   "shortlist": "dgcnnopen",
+   "ruolo": "ibrido",
+   "k": 10,
+   "metrica": "muro_s",
+   "valore": 493.3605749953616,
+   "ic_lo": "",
+   "ic_hi": "",
+   "replicates": "",
+   "seme_bootstrap": "",
+   "fonte": "experiments/runs/evidence/cost_comparison_ext/e2e_synth/e2e_measured.csv:2 a_muro_s (MEASURED, job <job>) (FORMA-DGCNN Compact, same architecture) + N x experiments/runs/evidence/cost_comparison_ext/sintesi.csv:280 + 10 N x experiments/runs/evidence/cost_comparison_ext/sintesi.csv:268 (means), / 16 cores"
+  },
+  {
+   "dataset": "cost_N10000",
+   "shortlist": "dgcnnopen",
+   "ruolo": "ibrido",
+   "k": 10,
+   "metrica": "icp_all_pairs_on_this",
+   "valore": 419.985656489743,
+   "ic_lo": "",
+   "ic_hi": "",
+   "replicates": "",
+   "seme_bootstrap": "",
+   "fonte": "experiments/runs/evidence/cost_comparison_ext/e2e_synth/e2e_measured.csv:2 a_muro_s (MEASURED, job <job>) (FORMA-DGCNN Compact, same architecture) + N x experiments/runs/evidence/cost_comparison_ext/sintesi.csv:280 + 10 N x experiments/runs/evidence/cost_comparison_ext/sintesi.csv:268 (means), / 16 cores"
+  }
+ ],
+ "reproduction": {
+  "ok": true,
+  "max_abs_retrieve_ext": 0.0,
+  "celle": {
+   "famos|icp|icp|rank1": {
+    "fonte": "experiments/runs/evidence/posthoc/retrieve_ext/metrics.csv:2",
+    "valore": 0.9466666666666667,
+    "ic": [
+     0.9133333333333333,
+     0.98
+    ],
+    "max_abs": 0.0
+   },
+   "famos|icp|icp|mAP": {
+    "fonte": "experiments/runs/evidence/posthoc/retrieve_ext/metrics.csv:3",
+    "valore": 0.8223721683327821,
+    "ic": [
+     0.7725185313105893,
+     0.8731409562255388
+    ],
+    "max_abs": 0.0
+   },
+   "famos|open|solo|rank1": {
+    "fonte": "experiments/runs/evidence/posthoc/retrieve_ext/metrics.csv:4",
+    "valore": 0.8866666666666667,
+    "ic": [
+     0.84,
+     0.9333333333333333
+    ],
+    "max_abs": 0.0
+   },
+   "famos|open|solo|mAP": {
+    "fonte": "experiments/runs/evidence/posthoc/retrieve_ext/metrics.csv:5",
+    "valore": 0.6919581121895547,
+    "ic": [
+     0.6102733484297233,
+     0.7708324886602296
+    ],
+    "max_abs": 0.0
+   },
+   "famos|open|solo|delta_rank1_vs_icp": {
+    "fonte": "experiments/runs/evidence/posthoc/retrieve_ext/metrics.csv:6",
+    "valore": -0.05999999999999994,
+    "ic": [
+     -0.09333333333333327,
+     -0.026666666666666727
+    ],
+    "max_abs": 0.0
+   },
+   "famos|open|solo|delta_mAP_vs_icp": {
+    "fonte": "experiments/runs/evidence/posthoc/retrieve_ext/metrics.csv:7",
+    "valore": -0.13041405614322743,
+    "ic": [
+     -0.19546203239389795,
+     -0.07487278634874152
+    ],
+    "max_abs": 0.0
+   },
+   "famos|open|ibrido|rank1": {
+    "fonte": "experiments/runs/evidence/posthoc/retrieve_ext/metrics.csv:8",
+    "valore": 0.9466666666666667,
+    "ic": [
+     0.9066666666666666,
+     0.98
+    ],
+    "max_abs": 0.0
+   },
+   "famos|open|ibrido|mAP": {
+    "fonte": "experiments/runs/evidence/posthoc/retrieve_ext/metrics.csv:9",
+    "valore": 0.7207488235358216,
+    "ic": [
+     0.6469873503954439,
+     0.7922542670621456
+    ],
+    "max_abs": 0.0
+   },
+   "famos|open|ibrido|delta_rank1_vs_icp": {
+    "fonte": "experiments/runs/evidence/posthoc/retrieve_ext/metrics.csv:10",
+    "valore": 0.0,
+    "ic": [
+     -0.020000000000000018,
+     0.020000000000000018
+    ],
+    "max_abs": 0.0
+   },
+   "famos|open|ibrido|delta_mAP_vs_icp": {
+    "fonte": "experiments/runs/evidence/posthoc/retrieve_ext/metrics.csv:11",
+    "valore": -0.10162334479696056,
+    "ic": [
+     -0.15399625527925834,
+     -0.053899434754035025
+    ],
+    "max_abs": 0.0
+   },
+   "famos|open|ibrido|coppie": {
+    "fonte": "experiments/runs/evidence/posthoc/retrieve_ext/metrics.csv:12",
+    "valore": 1045.0,
+    "ic": [
+     "",
+     ""
+    ],
+    "max_abs": 0.0
+   },
+   "famos|open|ibrido|fraction_coppie": {
+    "fonte": "experiments/runs/evidence/posthoc/retrieve_ext/metrics.csv:13",
+    "valore": 0.09351230425055929,
+    "ic": [
+     "",
+     ""
+    ],
+    "max_abs": 0.0
+   },
+   "ava|icp|icp|rank1": {
+    "fonte": "experiments/runs/evidence/posthoc/retrieve_ext/metrics.csv:84",
+    "valore": 1.0,
+    "ic": [
+     1.0,
+     1.0
+    ],
+    "max_abs": 0.0
+   },
+   "ava|icp|icp|mAP": {
+    "fonte": "experiments/runs/evidence/posthoc/retrieve_ext/metrics.csv:85",
+    "valore": 0.9996166666666667,
+    "ic": [
+     0.9992995833333334,
+     0.9998500000000001
+    ],
+    "max_abs": 0.0
+   },
+   "ava|open|solo|rank1": {
+    "fonte": "experiments/runs/evidence/posthoc/retrieve_ext/metrics.csv:86",
+    "valore": 0.977,
+    "ic": [
+     0.968,
+     0.985
+    ],
+    "max_abs": 0.0
+   },
+   "ava|open|solo|mAP": {
+    "fonte": "experiments/runs/evidence/posthoc/retrieve_ext/metrics.csv:87",
+    "valore": 0.9435925296908791,
+    "ic": [
+     0.9318327425258192,
+     0.9550715734429412
+    ],
+    "max_abs": 0.0
+   },
+   "ava|open|solo|delta_rank1_vs_icp": {
+    "fonte": "experiments/runs/evidence/posthoc/retrieve_ext/metrics.csv:88",
+    "valore": -0.02300000000000002,
+    "ic": [
+     -0.03200000000000003,
+     -0.015000000000000013
+    ],
+    "max_abs": 0.0
+   },
+   "ava|open|solo|delta_mAP_vs_icp": {
+    "fonte": "experiments/runs/evidence/posthoc/retrieve_ext/metrics.csv:89",
+    "valore": -0.056024136975787564,
+    "ic": [
+     -0.06760310199509686,
+     -0.04453162531175743
+    ],
+    "max_abs": 0.0
+   },
+   "ava|open|ibrido|rank1": {
+    "fonte": "experiments/runs/evidence/posthoc/retrieve_ext/metrics.csv:90",
+    "valore": 0.999,
+    "ic": [
+     0.997,
+     1.0
+    ],
+    "max_abs": 0.0
+   },
+   "ava|open|ibrido|mAP": {
+    "fonte": "experiments/runs/evidence/posthoc/retrieve_ext/metrics.csv:91",
+    "valore": 0.9764680257226253,
+    "ic": [
+     0.9689825143092774,
+     0.9836462059613458
+    ],
+    "max_abs": 0.0
+   },
+   "ava|open|ibrido|delta_rank1_vs_icp": {
+    "fonte": "experiments/runs/evidence/posthoc/retrieve_ext/metrics.csv:92",
+    "valore": -0.0010000000000000009,
+    "ic": [
+     -0.0030000000000000027,
+     0.0
+    ],
+    "max_abs": 0.0
+   },
+   "ava|open|ibrido|delta_mAP_vs_icp": {
+    "fonte": "experiments/runs/evidence/posthoc/retrieve_ext/metrics.csv:93",
+    "valore": -0.023148640944041454,
+    "ic": [
+     -0.03053081902405587,
+     -0.01597817008990895
+    ],
+    "max_abs": 0.0
+   },
+   "ava|open|ibrido|coppie": {
+    "fonte": "experiments/runs/evidence/posthoc/retrieve_ext/metrics.csv:94",
+    "valore": 6885.0,
+    "ic": [
+     "",
+     ""
+    ],
+    "max_abs": 0.0
+   },
+   "ava|open|ibrido|fraction_coppie": {
+    "fonte": "experiments/runs/evidence/posthoc/retrieve_ext/metrics.csv:95",
+    "valore": 0.013783783783783784,
+    "ic": [
+     "",
+     ""
+    ],
+    "max_abs": 0.0
+   }
+  },
+  "stampate": {
+   "famos|open|solo|rank1": {
+    "stampata": "\\ci{0.887}{0.840}{0.933}",
+    "rifatta": "\\ci{0.887}{0.840}{0.933}",
+    "uguale": true
+   },
+   "famos|open|ibrido|rank1": {
+    "stampata": "\\ci{0.947}{0.907}{0.980}",
+    "rifatta": "\\ci{0.947}{0.907}{0.980}",
+    "uguale": true
+   },
+   "famos|open|solo|mAP": {
+    "stampata": "\\ci{0.692}{0.610}{0.771}",
+    "rifatta": "\\ci{0.692}{0.610}{0.771}",
+    "uguale": true
+   },
+   "famos|open|ibrido|mAP": {
+    "stampata": "\\ci{0.721}{0.647}{0.792}",
+    "rifatta": "\\ci{0.721}{0.647}{0.792}",
+    "uguale": true
+   }
+  },
+  "rv_ext.reproduce": {
+   "icp|icp|rank1|famos": {
+    "fonte": "experiments/runs/evidence/retrieve_verify/metrics.csv:2",
+    "valore": 0.9466666666666667,
+    "max_abs": 0.0
+   },
+   "icp|icp|mAP|famos": {
+    "fonte": "experiments/runs/evidence/retrieve_verify/metrics.csv:3",
+    "valore": 0.8223721683327821,
+    "max_abs": 1.1102230246251565e-16
+   },
+   "open|solo|rank1|famos": {
+    "fonte": "experiments/runs/evidence/retrieve_verify/metrics.csv:10",
+    "valore": 0.8866666666666667,
+    "max_abs": 0.0
+   },
+   "open|solo|mAP|famos": {
+    "fonte": "experiments/runs/evidence/retrieve_verify/metrics.csv:11",
+    "valore": 0.6919581121895547,
+    "max_abs": 0.0
+   },
+   "open|ibrido|rank1|famos": {
+    "fonte": "experiments/runs/evidence/retrieve_verify/metrics.csv:198",
+    "valore": 0.9466666666666667,
+    "max_abs": 0.0
+   },
+   "open|ibrido|fraction_coppie|famos": {
+    "fonte": "experiments/runs/evidence/retrieve_verify/metrics.csv:394",
+    "valore": 0.09351230425055929,
+    "max_abs": 0.0
+   },
+   "open|ibrido|mAP|famos": {
+    "fonte": "experiments/runs/evidence/retrieve_verify/metrics.csv:201",
+    "valore": 0.7207488235358216,
+    "max_abs": 0.0
+   },
+   "icp|icp|rank1|ava": {
+    "fonte": "experiments/runs/evidence/retrieve_verify/ava_gallery/metrics.csv:2",
+    "valore": 1.0,
+    "max_abs": 0.0
+   },
+   "icp|icp|mAP|ava": {
+    "fonte": "experiments/runs/evidence/retrieve_verify/ava_gallery/metrics.csv:3",
+    "valore": 0.9996166666666667,
+    "max_abs": 0.0
+   },
+   "open|solo|rank1|ava": {
+    "fonte": "experiments/runs/evidence/retrieve_verify/ava_gallery/metrics.csv:8",
+    "valore": 0.977,
+    "max_abs": 0.0
+   },
+   "open|solo|mAP|ava": {
+    "fonte": "experiments/runs/evidence/retrieve_verify/ava_gallery/metrics.csv:9",
+    "valore": 0.9435925296908791,
+    "max_abs": 0.0
+   },
+   "open|ibrido|rank1|ava": {
+    "fonte": "experiments/runs/evidence/retrieve_verify/ava_gallery/metrics.csv:99",
+    "valore": 0.999,
+    "max_abs": 0.0
+   },
+   "open|ibrido|fraction_coppie|ava": {
+    "fonte": "experiments/runs/evidence/retrieve_verify/ava_gallery/metrics.csv:103",
+    "valore": 0.013783783783783784,
+    "max_abs": 0.0
+   }
+  }
+ },
+ "controlli": {
+  "rv_load_non_finite": {
+   "factorized_s1234|form": 0,
+   "factorized_s2345|form": 0,
+   "massive_open|form_cal": 0,
+   "massive_main|form_cal": 0,
+   "massive_open|form": 0,
+   "massive_main|form": 0,
+   "icp|mm": 0,
+   "now_metrical|mm": 0
+  },
+  "rv_ava_load": {
+   "icp_non_finite_fuori_diagonale": 0,
+   "icp_vs_geo_columns_topologies_different": {
+    "coppie_ordered": 800000,
+    "max_abs": 0.0
+   },
+   "icp_same_topology": {
+    "coppie_ordered": 199000,
+    "attese": 199000,
+    "multiinsieme_uguale_a_icp_same": true
+   },
+   "icp_s_per_coppia": {
+    "media": 0.15305858886221946,
+    "n": 119400,
+    "fonte": "experiments/runs/ava256_conf/desc/icp_same_mm.npz seconds"
+   }
+  },
+  "dgcnnopen_s1234|ava_mesh_Z_non_finiti": 0,
+  "dgcnnopen_s2345|ava_mesh_Z_non_finiti": 0,
+  "non_finite_fuori_diagonale|famos|icp": 0,
+  "non_finite_fuori_diagonale|famos|open": 0,
+  "non_finite_fuori_diagonale|famos|dgcnnopen_s1234": 0,
+  "non_finite_fuori_diagonale|famos|dgcnnopen_s2345": 0,
+  "k1_uguale_alla_shortlist|famos|open": 0.0,
+  "non_finite_fuori_diagonale|ava|icp": 0,
+  "non_finite_fuori_diagonale|ava|open": 0,
+  "non_finite_fuori_diagonale|ava|dgcnnopen_s1234": 0,
+  "non_finite_fuori_diagonale|ava|dgcnnopen_s2345": 0,
+  "k1_uguale_alla_shortlist|ava|open": 0.0,
+  "k1_uguale_alla_shortlist|famos|dgcnnopen_s1234": 0.0,
+  "k1_uguale_alla_shortlist|famos|dgcnnopen_s2345": 0.0,
+  "k1_uguale_alla_shortlist|ava|dgcnnopen_s1234": 0.0,
+  "k1_uguale_alla_shortlist|ava|dgcnnopen_s2345": 0.0,
+  "solo_famos_vs_open_famos_id": {
+   "dgcnnopen_s1234|rank1": {
+    "fonte": "experiments/runs/evidence/dgcnn_open/famos_id/size_s1234_s2345.csv:10",
+    "max_abs": 0.0
+   },
+   "dgcnnopen_s1234|mAP": {
+    "fonte": "experiments/runs/evidence/dgcnn_open/famos_id/size_s1234_s2345.csv:11",
+    "max_abs": 1.1102230246251565e-16
+   },
+   "dgcnnopen_s2345|rank1": {
+    "fonte": "experiments/runs/evidence/dgcnn_open/famos_id/size_s1234_s2345.csv:18",
+    "max_abs": 0.0
+   },
+   "dgcnnopen_s2345|mAP": {
+    "fonte": "experiments/runs/evidence/dgcnn_open/famos_id/size_s1234_s2345.csv:19",
+    "max_abs": 0.0
+   },
+   "ok": true
+  },
+  "cost": {
+   "icp_completo_ricomposto_vs_scala_ext_rel": 0.0,
+   "icp_s_per_mesh": 0.0062717098975554105,
+   "icp_s_per_coppia": 0.06631077352756014,
+   "verifica_s": 418.362153233223
+  }
+ },
+ "seconds": 361.0832254886627,
+ "host": "<host>",
+ "job": "<job>",
+ "date": "2026-11-04 15:28:11"
+}

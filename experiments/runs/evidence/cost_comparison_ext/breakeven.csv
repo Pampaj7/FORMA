@@ -1,0 +1,10 @@
+hardware,nostro,contro,N_star_a_muro,N_star_sommato
+Xeon 8168 + V100 (this file),nostro_gpu,icp_anchor,99.63402303402036,9.878579146809718
+Xeon 8168 + V100 (this file),nostro_gpu,gnm_fit,4578.2487019233995,1.0
+Xeon 8168 + V100 (this file),nostro_gpu,flame_fit,208906.8918219136,1.0
+Xeon 8168 + V100 (this file),nostro,icp_anchor,160.99554480505847,153.3235597873127
+Xeon 8168 + V100 (this file),nostro,gnm_fit,44097.73062180383,39156.639455099714
+Xeon 8168 + V100 (this file),nostro,flame_fit,406532.4082304481,381823.43822367466
+EPYC 9354 + L40S (main measurement),nostro_gpu,icp_anchor,294.6471120109365,27.00371520186933
+EPYC 9354 + L40S (main measurement),nostro_gpu_bk,icp_anchor,129.20859701096472,11.775411280642988
+EPYC 9354 + L40S (main measurement),nostro,icp_anchor,112.41838078178225,106.94912392797029

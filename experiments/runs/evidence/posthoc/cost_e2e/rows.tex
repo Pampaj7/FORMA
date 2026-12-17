@@ -1,0 +1,28 @@
+% Rows at N = 10,000 written by cost_rows.py (this folder) from the included measurements; do not edit by hand.
+%
+% ---- Tab. 2 (retrieve_ext.tex). Time 'expressive / neutral': expressive = PROJECTION from the mean time per
+% FaMoS scan, neutral = MEASURED end to end on the synthetic meshes; + rigid ICP adds the verification time.
+% Factor = ICP on all pairs / row time. Retrieval columns from ../retrieve_ext/metrics.csv.
+GNM fit$^\dagger$ & \ci{0.960}{0.933}{0.987} & \ci{1.000}{1.000}{1.000} & -- & \ci{0.840}{0.770}{0.896} & 57.8\,min / 35.0\,min & 60 / 99$\times$ \\
+\quad + rigid ICP, $k{=}10$ & \ci{0.953}{0.927}{0.980} & \ci{1.000}{1.000}{1.000} & 8.7\% / 1.4\% & \ci{0.835}{0.770}{0.888} & 1.1\,h / 41.9\,min & 53 / 82$\times$ \\
+FLAME 2023 fit$^\dagger$ & \ci{0.927}{0.880}{0.967} & \ci{1.000}{1.000}{1.000} & -- & \ci{0.771}{0.694}{0.836} & 4.5\,h / 13.8\,min & 13 / 250$\times$ \\
+\quad + rigid ICP, $k{=}10$ & \ci{0.953}{0.927}{0.980} & \ci{1.000}{1.000}{1.000} & 8.8\% / 1.4\% & \ci{0.781}{0.710}{0.844} & 4.6\,h / 20.8\,min & 13 / 166$\times$ \\
+%
+% ---- supp:tab:cost, N = 10,000: CPU = core-h used (meshes + startup + pairs), GPU 0, wall clock measured;
+% x FORMA = against the PROJECTED row 'FORMA (operators on GPU)' of the table (cpu/scale_inputs.json).
+10{,}000 & GNM fit$^\dagger$ & 8.81 & 0 & 35.0\,min & 1.02 \\
+10{,}000 & FLAME 2023 fit$^\dagger$ & 3.51 & 0 & 13.8\,min & 0.40 \\
+% optional rows, standard fit:
+10{,}000 & GNM fit, standard & 7.51 & 0 & 28.9\,min & 0.84 \\
+10{,}000 & FLAME 2023 fit, standard & 33 & 0 & 2.1\,h & 3.66 \\
+%
+% ---- supp:tab:cost, section "measured resources" (N = 10,000, all rows MEASURED end to end).
+% Columns: CPU (core-h) | GPU (h) | wall clock | x FORMA. GPU (h) = time of the phases with the GPU. CPU of
+% FORMA-DN = estimate from the job accounting (cpu/sacct_summary.json); DGCNN: CPU-only phases - 1 core x wall clock.
+% x FORMA = against FORMA-DN measured (1 process, CPU phases in series; the fits on 16 processes).
+10{,}000 & FORMA-DN (measured) & 0.65--0.70 & 0.460 & 41.6\,min & 1.00 \\
+10{,}000 & FORMA-DGCNN (measured) & 0.0081--0.0208 & 0.0110 & 1.2\,min & 0.03 \\
+10{,}000 & GNM fit$^\dagger$ (measured) & 8.81 & 0 & 35.0\,min & 0.84 \\
+10{,}000 & FLAME 2023 fit$^\dagger$ (measured) & 3.51 & 0 & 13.8\,min & 0.33 \\
+10{,}000 & GNM fit, standard (measured) & 7.51 & 0 & 28.9\,min & 0.69 \\
+10{,}000 & FLAME 2023 fit, standard (measured) & 33 & 0 & 2.1\,h & 3.01 \\

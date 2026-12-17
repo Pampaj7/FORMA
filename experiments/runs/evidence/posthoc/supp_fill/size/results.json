@@ -1,0 +1,191 @@
+{
+ "label": "POST HOC / descriptive",
+ "table": "supp:tab:size",
+ "computed_here": false,
+ "reproduction": {
+  "FORMA-Compact": {
+   "cells": 12,
+   "equal": 12
+  },
+  "FORMA-Full": {
+   "cells": 12,
+   "equal": 12
+  },
+  "FORMA-Open": {
+   "cells": 12,
+   "equal": 12
+  },
+  "FORMA-DGCNN": {
+   "cells": 12,
+   "equal": 12
+  },
+  "paper_models_in_dgcnn_open_run_vs_mm_agreement": {
+   "rows": 884,
+   "max_abs": 1.1368683772161603e-13
+  }
+ },
+ "FORMA-DGCNN-Open_s1234": {
+  "hifi3d": {
+   "mae": [
+    1.80661691911508,
+    1.7056591721460606,
+    1.919820962319399
+   ],
+   "bias_med": [
+    -1.823447012705884,
+    -1.9065407338289648,
+    -1.704314792768301
+   ]
+  },
+  "facescape": {
+   "mae": [
+    2.256053664418445,
+    2.1521358919212963,
+    2.351619713596633
+   ],
+   "bias_med": [
+    2.223303050479579,
+    2.122775034452851,
+    2.367345654408436
+   ]
+  },
+  "faceverse": {
+   "mae": [
+    0.9815217739091738,
+    0.857140833818424,
+    1.1171602246739876
+   ],
+   "bias_med": [
+    -0.3726379168047629,
+    -0.5829569744943441,
+    -0.1883613129287482
+   ]
+  },
+  "faceverse_neutral": {
+   "mae": [
+    0.8798896474289205,
+    0.7388263077839632,
+    1.0219220156606386
+   ],
+   "bias_med": [
+    -0.3508914089598605,
+    -0.5667789861548442,
+    -0.1840874899663944
+   ]
+  },
+  "famos": {
+   "mae": [
+    1.7072919566722802,
+    1.4077417296004784,
+    1.9906888799032545
+   ],
+   "bias_med": [
+    -1.7065108687770802,
+    -1.8731204588513397,
+    -1.5932401778451035
+   ]
+  },
+  "ava256": {
+   "mae": [
+    1.2771604789342266,
+    1.1611070665954326,
+    1.3943136087142671
+   ],
+   "bias_med": [
+    -0.8630842920019504,
+    -1.0529038722000692,
+    -0.6289203779870137
+   ]
+  }
+ },
+ "n_per_mesh": {
+  "hifi3d": 500,
+  "facescape": 500,
+  "faceverse": 500,
+  "faceverse_neutral": 500,
+  "famos": 15,
+  "ava256": 1000
+ },
+ "ranks": {
+  "mae|HIFI3D": [
+   "FORMA-DGCNN-Open",
+   "FORMA-DGCNN",
+   "FORMA-Open",
+   "FORMA-Compact"
+  ],
+  "bias|HIFI3D": [
+   "FORMA-DGCNN-Open",
+   "FORMA-DGCNN",
+   "FORMA-Open",
+   "FORMA-Compact"
+  ],
+  "mae|FaceScape": [
+   "FORMA-DGCNN-Open",
+   "FORMA-DGCNN",
+   "FORMA-Compact",
+   "FORMA-Open"
+  ],
+  "bias|FaceScape": [
+   "FORMA-DGCNN-Open",
+   "FORMA-DGCNN",
+   "FORMA-Compact",
+   "FORMA-Open"
+  ],
+  "mae|FaceVerse": [
+   "FORMA-DGCNN-Open",
+   "FORMA-Open",
+   "FORMA-DGCNN",
+   "FORMA-Compact"
+  ],
+  "bias|FaceVerse": [
+   "FORMA-DGCNN-Open",
+   "FORMA-Open",
+   "FORMA-DGCNN",
+   "FORMA-Compact"
+  ],
+  "mae|FaceVerse neutral": [
+   "FORMA-DGCNN-Open",
+   "FORMA-Open",
+   "FORMA-DGCNN",
+   "FORMA-Compact"
+  ],
+  "bias|FaceVerse neutral": [
+   "FORMA-DGCNN-Open",
+   "FORMA-Open",
+   "FORMA-DGCNN",
+   "FORMA-Compact"
+  ],
+  "mae|FaMoS": [
+   "FORMA-DGCNN-Open",
+   "FORMA-Open",
+   "FORMA-DGCNN",
+   "FORMA-Compact"
+  ],
+  "bias|FaMoS": [
+   "FORMA-DGCNN-Open",
+   "FORMA-Open",
+   "FORMA-DGCNN",
+   "FORMA-Compact"
+  ],
+  "mae|Ava-256": [
+   "FORMA-Open",
+   "FORMA-Full",
+   "FORMA-DGCNN-Open",
+   "FORMA-DGCNN",
+   "FORMA-Compact"
+  ],
+  "bias|Ava-256": [
+   "FORMA-Open",
+   "FORMA-Full",
+   "FORMA-DGCNN-Open",
+   "FORMA-DGCNN",
+   "FORMA-Compact"
+  ]
+ },
+ "sources": {
+  "paper": "experiments/runs/evidence/posthoc/mm_agreement/size.csv",
+  "open1": "experiments/runs/evidence/dgcnn_open/mm/s1234/size.csv",
+  "open2": "experiments/runs/evidence/dgcnn_open/mm/s1234_s2345/size.csv",
+  "dgcnn": "experiments/runs/evidence/posthoc/dgcnn/mm/mean.csv"
+ }
+}

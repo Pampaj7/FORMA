@@ -1,0 +1,63 @@
+diff --git a/v3_work/mm/loaders.py b/v3_work/mm/loaders.py
+--- a/v3_work/mm/loaders.py
++++ b/v3_work/mm/loaders.py
+@@ -37,7 +37,7 @@ from pathlib import Path
+ 
+ import numpy as np
+ 
+-from .model import BilinearModel, ExpressionSpace, Frame, MorphableModel
++from .model import UGT_DIR, UGT_SPACE, BilinearModel, ExpressionSpace, Frame, MorphableModel
+ 
+ REPO_ROOT = Path(__file__).resolve().parents[2]
+ for _p in (REPO_ROOT / "experiments" / "zs3dmm", REPO_ROOT / "v2_work" / "genict", REPO_ROOT / "v2_work" / "genflame"):
+@@ -342,29 +342,40 @@ def load_flame(name: str = "flame2020") -> MorphableModel:
+     "face" mask of ``FLAME_masks.pkl``, triangles with all three vertices inside, largest
+     component (``experiments/flame/flame_mask.crop_faces``): 1787 vertices, 3408 triangles, those of the
+     zero-shot FLAME set. Landmarks: the 51 of ``assets/utils/FLAME-face.json`` on the same region.
++    Open space (``FORMA_UGT_SPACE=open``): the region is ``face_mask`` of ``flame_region.npz`` of the space (the
++    own mask of ``flame_region.py --mask own``, without FLAME_masks.pkl) and no landmarks (they are indices of
++    ``face``; the stream does not need them).
+     """
+     from flame_model import load_flame as _load
+     path = model_path(name)
+     m = _load(str(path))
+-    with open(model_path("flame_masks"), "rb") as fh:
+-        masks = pickle.load(fh, encoding="latin1")
++    if UGT_SPACE:
++        masks_file = UGT_DIR / "flame_region.npz"
++        with np.load(masks_file) as z:
++            face = np.asarray(z["face_mask"], dtype=np.int64)
++    else:
++        masks_file = model_path("flame_masks")
++        with open(masks_file, "rb") as fh:
++            face = np.asarray(pickle.load(fh, encoding="latin1")["face"], dtype=np.int64)
+     n_full = len(m["v_template"])
+     keep = np.zeros(n_full, dtype=bool)
+-    keep[np.asarray(masks["face"], dtype=np.int64)] = True
++    keep[face] = True
+     F_full = mo.largest_component(m["f"][keep[m["f"]].all(axis=1)])
+     used, F = _compact(F_full, n_full)
+-    js = json.loads(FLAME_LMK_JSON.read_text())
+-    if js["Npoints"] != len(used):
+-        raise ValueError(f"{FLAME_LMK_JSON.name}: {js['Npoints']} points, region of {len(used)}")
++    lmk = {}
++    if not UGT_SPACE:
++        js = json.loads(FLAME_LMK_JSON.read_text())
++        if js["Npoints"] != len(used):
++            raise ValueError(f"{FLAME_LMK_JSON.name}: {js['Npoints']} points, region of {len(used)}")
++        lmk = {"landmarks": np.asarray(js["lmk_indices"]), "landmark_ids": np.arange(17, 68), "landmark_scheme": "ibug51"}
+     return MorphableModel(
+         name=name, role=ROLES[name], faces=F, mean=m["v_template"][used], id_basis=m["shapedirs"][used, :, :300],
+         id_sigma=np.ones(300),
+         expr=ExpressionSpace("pca", [f"exp{i:03d}" for i in range(100)], np.arange(100),
+                              basis=m["shapedirs"][used, :, 300:400], scale=EXPR_SCALE[name]),
+-        frame=Frame("+x", "+y", "+z", "outward", "m", 1000.0, "measured: 51 landmarks on the mean"),
+-        landmarks=np.asarray(js["lmk_indices"]), landmark_ids=np.arange(17, 68), landmark_scheme="ibug51",
+-        region="face mask of FLAME_masks.pkl", region_vertices=used,
+-        info={"file": str(path), "masks": str(model_path("flame_masks"))}, aliases=ALIASES[name])
++        frame=Frame("+x", "+y", "+z", "outward", "m", 1000.0, "measured: 51 landmarks on the mean"), **lmk,
++        region=f"own mask of the space {UGT_SPACE}" if UGT_SPACE else "face mask of FLAME_masks.pkl",
++        region_vertices=used, info={"file": str(path), "masks": str(masks_file)}, aliases=ALIASES[name])
+ 
+ 
+ # ----------------------------------------------------------------------------- FaceScape

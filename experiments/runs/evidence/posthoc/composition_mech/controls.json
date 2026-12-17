@@ -1,0 +1,48 @@
+{
+ "stamp": {
+  "data": "2026-10-29",
+  "commit": "<commit>"
+ },
+ "heldout": {
+  "k_canonica_vs_k_json_max_abs": 1.7763568394002505e-15,
+  "gt_heldout": {
+   "dP_gt_vs_gt_sr_max_abs": 0.0,
+   "identita_FR2_rel_max": 2.288635809595967e-06,
+   "identita_FR2_rel_mediana": 8.212523192053417e-08,
+   "quota_forma_mediana": 0.7925130719498138,
+   "FR_gt_mediana_mm": 4.872722990344393
+  },
+  "gnm|k_can_da_dp_gram_vs_k_json": 2.511324481702104e-13,
+  "flame2023|k_can_da_dp_gram_vs_k_json": 1.7763568394002505e-15,
+  "k_icp_recomputed_vs_csv": 0.0,
+  "icp_cs_controllo_vs_fast_npz_max_abs": 4.85722573273506e-16
+ },
+ "n_righe": 398000,
+ "dP_per_unit_sr": 0.20368680434792863,
+ "k_icp": 1.7075912151418042,
+ "k_can": {
+  "gnm": 1.5687833970360294,
+  "flame2023": 1.5126420390560622
+ },
+ "gnm|S_vs_ma_fits_max_abs": 0.0,
+ "gnm|identita_FR2_max_abs": 1.3514522834157106e-11,
+ "gnm|k1_vs_comp_kcan_1": 0.0,
+ "flame2023|S_vs_ma_fits_max_abs": 0.0,
+ "flame2023|identita_FR2_max_abs": 1.3281820088195673e-11,
+ "flame2023|k1_vs_comp_kcan_1": 0.0,
+ "gnm|k1|sostituzione_tutte_vs_osservato_max_abs": 4.440892098500626e-16,
+ "gnm|composta|sostituzione_tutte_vs_osservato_max_abs": 4.440892098500626e-16,
+ "flame2023|k1|sostituzione_tutte_vs_osservato_max_abs": 4.440892098500626e-16,
+ "flame2023|composta|sostituzione_tutte_vs_osservato_max_abs": 4.440892098500626e-16,
+ "vs_fonti": {
+  "celle": 18,
+  "max_abs": 5.797584634592567e-13,
+  "fonti": [
+   "fits/agreement.csv",
+   "fits/canonical_appendix/spearman.csv",
+   "fit_audit/composition/ava_spearman.csv",
+   "mm_agreement/agreement.csv"
+  ]
+ },
+ "secondi": 1213.1136763095856
+}

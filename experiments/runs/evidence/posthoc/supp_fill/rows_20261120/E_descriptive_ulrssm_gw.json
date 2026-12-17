@@ -1,0 +1,211 @@
+{
+ "label": "POST HOC / descriptive",
+ "section": "Supp. E, Ava-256 protocol, Descriptive comparisons",
+ "direction": "FORMA-Compact s1 (d_F cal.) - other; the sentence prints other - FORMA for NoW, GNM, FLAME, LPIPS",
+ "gt": "fr",
+ "righe": "nocrop, confirmatory reading (+inf)",
+ "n_righe": 398000,
+ "n_soggetti": 200,
+ "seme": 20261011,
+ "n_replicates": 1000,
+ "ic": "95% percentile, subject bootstrap, Spearman weighted c_a c_b",
+ "rho_a": {
+  "value": 0.6410562430903471,
+  "lo": 0.5798214930714286,
+  "hi": 0.7017591322504262,
+  "p_le0": 0.0
+ },
+ "confronti": {
+  "now_metrical": {
+   "metodo_b": "NoW metrical",
+   "colonna_b": "now_metrical",
+   "rho_a": 0.6410562430903471,
+   "rho_b": 0.6244772283318587,
+   "value": 0.016579014758488442,
+   "lo": -0.03383196954275202,
+   "hi": 0.064301220127141,
+   "p_le0": 0.256,
+   "fonte": "recomputed (replicates of conf_desc)"
+  },
+  "lpips_depth": {
+   "metodo_b": "LPIPS on depth renders",
+   "colonna_b": "plugin:lpips/depth|fr",
+   "rho_a": 0.6410562430903471,
+   "rho_b": 0.5956923384126714,
+   "value": 0.045363904677675704,
+   "lo": -0.0023323009339119905,
+   "hi": 0.09297773719007595,
+   "p_le0": 0.029,
+   "fonte": "recomputed (replicates of conf_desc)"
+  },
+  "ulrssm_pairwise": {
+   "metodo_b": "ULRSSM, pairwise map",
+   "colonna_b": "plugin:ulrssm/faces_xyz|pair_fr",
+   "rho_a": 0.6410562430903471,
+   "rho_b": 0.4786246208584182,
+   "value": 0.16243162223192892,
+   "lo": 0.11135645902619049,
+   "hi": 0.2087936162967824,
+   "p_le0": 0.0,
+   "fonte": "recomputed (replicates of conf_desc)"
+  },
+  "gw": {
+   "metodo_b": "Gromov-Wasserstein",
+   "colonna_b": "plugin:gw/euclid_128_cgw2|fr",
+   "rho_a": 0.6410562430903471,
+   "rho_b": 0.4137792564893662,
+   "value": 0.22727698660098095,
+   "lo": 0.16558729085615526,
+   "hi": 0.2853236251924146,
+   "p_le0": 0.0,
+   "fonte": "recomputed (replicates of conf_desc)"
+  },
+  "gnm_comp_canonical": {
+   "metodo_b": "composed GNM fit",
+   "colonna_b": "gnm|canonica|comp",
+   "rho_a": 0.6410562430903471,
+   "rho_b": 0.657094495156834,
+   "value": -0.0160382520664869,
+   "lo": -0.0692916679980635,
+   "hi": 0.03226166521615,
+   "p_le0": 0.72,
+   "n_rows": 398000,
+   "seed": 20261011,
+   "fonte": "reread (canonical reading of the fits, ma_appendix)"
+  },
+  "flame_comp_canonical": {
+   "metodo_b": "composed FLAME fit",
+   "colonna_b": "flame2023|canonica|comp",
+   "rho_a": 0.6410562430903471,
+   "rho_b": 0.6581894909367043,
+   "value": -0.0171332478463571,
+   "lo": -0.076147173245623,
+   "hi": 0.0371573320436251,
+   "p_le0": 0.723,
+   "n_rows": 398000,
+   "seed": 20261011,
+   "fonte": "reread (canonical reading of the fits, ma_appendix)"
+  }
+ },
+ "inf_rows_pairwise_methods": {
+  "now_metrical": 0
+ },
+ "controlli": {
+  "rho factorized_s1234|form_cal vs desc": {
+   "max_abs": 0.0,
+   "n_righe": 398000,
+   "seme": 20261011,
+   "ok": true
+  },
+  "rho now_metrical vs desc": {
+   "max_abs": 0.0,
+   "n_righe": 398000,
+   "seme": 20261011,
+   "ok": true
+  },
+  "rho plugin:lpips/depth|fr vs desc": {
+   "max_abs": 0.0,
+   "n_righe": 398000,
+   "seme": 20261011,
+   "ok": true
+  },
+  "rho plugin:ulrssm/faces_xyz|pair_fr vs desc": {
+   "max_abs": 5.551115123125783e-17,
+   "n_righe": 398000,
+   "seme": 20261011,
+   "ok": true
+  },
+  "rho plugin:gw/euclid_128_cgw2|fr vs desc": {
+   "max_abs": 5.551115123125783e-17,
+   "n_righe": 398000,
+   "seme": 20261011,
+   "ok": true
+  },
+  "delta now_metrical vs desc": {
+   "max_abs": 4.163336342344337e-17,
+   "ok": true
+  },
+  "delta lpips_depth vs desc": {
+   "max_abs": 9.063930161978817e-17,
+   "ok": true
+  },
+  "delta ulrssm_pairwise vs desc": {
+   "max_abs": 8.326672684688674e-17,
+   "ok": true
+  },
+  "delta gw vs desc": {
+   "max_abs": 5.551115123125783e-17,
+   "ok": true
+  },
+  "printed now_metrical": {
+   "expected": [
+    "-0.017",
+    "-0.064",
+    "+0.034"
+   ],
+   "recomputed": [
+    "-0.017",
+    "-0.064",
+    "+0.034"
+   ],
+   "ok": true
+  },
+  "printed lpips_depth": {
+   "expected": [
+    "-0.045",
+    "-0.093",
+    "+0.002"
+   ],
+   "recomputed": [
+    "-0.045",
+    "-0.093",
+    "+0.002"
+   ],
+   "ok": true
+  },
+  "printed ulrssm_pairwise": {
+   "expected": "+0.162",
+   "recomputed": "+0.162",
+   "ok": true
+  },
+  "printed gw": {
+   "expected": "+0.227",
+   "recomputed": "+0.227",
+   "ok": true
+  },
+  "gnm_comp_canonical: model reading vs desc (same replicates)": {
+   "max_abs": 0.0,
+   "ok": true
+  },
+  "printed gnm_comp_canonical": {
+   "expected": [
+    "+0.016",
+    "-0.032",
+    "+0.069"
+   ],
+   "reread": [
+    "+0.016",
+    "-0.032",
+    "+0.069"
+   ],
+   "ok": true
+  },
+  "flame_comp_canonical: model reading vs desc (same replicates)": {
+   "max_abs": 0.0,
+   "ok": true
+  },
+  "printed flame_comp_canonical": {
+   "expected": [
+    "+0.017",
+    "-0.037",
+    "+0.076"
+   ],
+   "reread": [
+    "+0.017",
+    "-0.037",
+    "+0.076"
+   ],
+   "ok": true
+  }
+ }
+}

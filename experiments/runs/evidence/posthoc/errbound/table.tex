@@ -1,0 +1,31 @@
+\begin{table*}[t]
+  \centering
+  \scriptsize
+  \caption{\textbf{Per-pair error bound of the composition} (Ava-256, 200 subjects, 398{,}000 pairs; post hoc, descriptive). $\mathrm{FR}'_{ij}=\sqrt{(S_i-S_j)^2+S_iS_j\,\mathrm{SR}_{ij}^2}$ is FR without its translational term, and $B'=|\hat S_i-S_i|+|\hat S_j-S_j|+\tfrac{2}{\sqrt3}\min(\hat S_i,\hat S_j)\,|k\hat d_P-\mathrm{SR}|$ bounds $|d-\mathrm{FR}'|$ when $k\hat d_P\leq1$ and SR $\leq1$ (Eq.~\ref{eq:errbound}); for FORMA, $\hat S=e^{s}$ and $k\hat d_P=c\,d_P$. The bound holds by construction for any estimator where the conditions hold; the information is in its tightness and in the shares of its terms. Top: share of pairs satisfying the conditions, median of $B'$, median of $|d-\mathrm{FR}'|/B'$, and median of each term with its share of the median of $B'$ (medians do not add). Bottom (descriptive, not a bound): the size term replaced by $|(\hat S_i-\hat S_j)-(S_i-S_j)|$. For rigid ICP, $\hat S$ is the centroid size of the whole input mesh rather than of the FR region, so the premise that $\hat S$ estimates $S$ does not hold and $B'$ mainly measures the difference between the two definitions of size. The constant $2/\sqrt3$ is conservative: with $k\hat d_P$ and SR at most 0.27, the effective constant is 1.01. 95\% subject-bootstrap intervals.}
+  \label{supp:tab:errbound}
+  \setlength{\tabcolsep}{3pt}
+  \begin{tabular*}{\textwidth}{@{}l@{\extracolsep{\fill}}ccccc@{}}
+  \toprule
+  Method & Conditions (\%) & $B'$, mm & $|d-\mathrm{FR}'|/B'$ & Size $i{+}j$, mm (share) & Shape, mm (share) \\
+  \midrule
+  \ours{Open} & \ci{100}{100}{100} & \ci{2.83}{2.61}{3.06} & \ci{0.33}{0.31}{0.36} & 1.87 (66\%) & 0.78 (28\%) \\
+  \ours{DGCNN-Open} & \ci{100}{100}{100} & \ci{3.57}{3.31}{3.86} & \ci{0.31}{0.29}{0.34} & 2.42 (68\%) & 1.04 (29\%) \\
+  GNM fit$^\dagger$ & \ci{100}{100}{100} & \ci{4.77}{4.37}{5.19} & \ci{0.24}{0.22}{0.26} & 3.62 (76\%) & 0.99 (21\%) \\
+  FLAME fit$^\dagger$ & \ci{100}{100}{100} & \ci{5.63}{5.15}{6.14} & \ci{0.21}{0.19}{0.23} & 4.45 (79\%) & 1.03 (18\%) \\
+  Rigid ICP & \ci{100}{100}{100} & \ci{15.19}{14.72}{15.69} & \ci{0.05}{0.05}{0.06} & 13.76 (91\%) & 1.25 (8\%) \\
+  \bottomrule
+  \end{tabular*}
+
+  \vspace{4pt}
+  \begin{tabular*}{\textwidth}{@{}l@{\extracolsep{\fill}}cccc@{}}
+  \toprule
+  Method (not a bound) & Median, mm & Median ratio & Size difference, mm (share) & Shape, mm (share) \\
+  \midrule
+  \ours{Open} & \ci{2.17}{2.02}{2.34} & \ci{0.48}{0.45}{0.50} & 1.20 (55\%) & 0.78 (36\%) \\
+  \ours{DGCNN-Open} & \ci{2.44}{2.25}{2.64} & \ci{0.51}{0.48}{0.54} & 1.27 (52\%) & 1.04 (43\%) \\
+  GNM fit$^\dagger$ & \ci{3.03}{2.79}{3.31} & \ci{0.42}{0.39}{0.45} & 1.87 (62\%) & 0.99 (33\%) \\
+  FLAME fit$^\dagger$ & \ci{3.00}{2.77}{3.25} & \ci{0.44}{0.41}{0.48} & 1.78 (59\%) & 1.03 (34\%) \\
+  Rigid ICP & \ci{2.86}{2.63}{3.11} & \ci{0.32}{0.31}{0.34} & 1.42 (50\%) & 1.25 (44\%) \\
+  \bottomrule
+  \end{tabular*}
+\end{table*}

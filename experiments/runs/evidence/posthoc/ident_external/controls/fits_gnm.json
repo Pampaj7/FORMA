@@ -1,0 +1,30 @@
+{
+ "modello": "gnm",
+ "mesh": 418,
+ "fallite": 0,
+ "motivi_indici": [],
+ "expression_libera": true,
+ "loop": {
+  "sigma": 2.0,
+  "tau": 10.0,
+  "iters": 5
+ },
+ "regione_vertici": 8631,
+ "rms_mm_mediana": 0.5538701822255665,
+ "s_per_mesh_mediana": 6.228553078137338,
+ "s_cpu_totale": 6619.503599227406,
+ "C4_vb_beta_E_prime3": {
+  "n": 510,
+  "nan": 0,
+  "max_abs": 0.0,
+  "median_abs": 0.0,
+  "p95_abs": 0.0,
+  "equal": 510
+ },
+ "C4_tol": 1e-06,
+ "C4_ok": true,
+ "secondi": 117.03947281837463,
+ "host": "<host>",
+ "job": "<job>",
+ "date": "2026-11-11 02:20:54"
+}

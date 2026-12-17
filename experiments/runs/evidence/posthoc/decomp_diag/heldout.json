@@ -1,0 +1,130 @@
+{
+ "label": "DIAGNOSI/ORACOLO",
+ "unita_dSR": "Procrustes distance (pre-shapes at centroid size 1)",
+ "dP_per_unit_gt": 0.2549341917037964,
+ "definition": "Compact: pairs of fact_calib.calib_one, cm.by_domain (k = c = median d_SR / median d_P, uno_su_k = 1/c, LS slope through the origin of d_P on d_SR, median of the per-pair ratio); Open and DGCNN-Open: 1/c of the me_calib json files (no pair saved)",
+ "factorized_s1234": {
+  "checkpoint": "<local-path>",
+  "dp_per_unit_modello": 0.24411710201003828,
+  "c_csv": 0.4052667604991996,
+  "mediana_dP": 0.17589743626217894,
+  "mediana_dSR": 0.0712853841740877,
+  "tutti": {
+   "n": 297000,
+   "k": 0.4052667604991996,
+   "uno_su_k": 2.467510532490303,
+   "pendenza_LS_dP_su_dPgt": 2.4558179151037574,
+   "rapporto_mediana": 2.482109051722391
+  },
+  "bfm": {
+   "n": 99000,
+   "k": 0.42606693378152083,
+   "uno_su_k": 2.3470490683813106,
+   "pendenza_LS_dP_su_dPgt": 2.3403497523910786,
+   "rapporto_mediana": 2.3548348714815925
+  },
+  "ict": {
+   "n": 99000,
+   "k": 0.3773382975354909,
+   "uno_su_k": 2.6501418131456536,
+   "pendenza_LS_dP_su_dPgt": 2.6375917992219,
+   "rapporto_mediana": 2.6538720724167764
+  },
+  "gnm": {
+   "n": 99000,
+   "k": 0.40952827374517964,
+   "uno_su_k": 2.4418338466716683,
+   "pendenza_LS_dP_su_dPgt": 2.4243863824893825,
+   "rapporto_mediana": 2.4463094914857177
+  }
+ },
+ "factorized_s2345": {
+  "checkpoint": "<local-path>",
+  "dp_per_unit_modello": 0.24411710201003828,
+  "c_csv": 0.40544514090039896,
+  "mediana_dP": 0.17582004809770196,
+  "mediana_dSR": 0.0712853841740877,
+  "tutti": {
+   "n": 297000,
+   "k": 0.40544514090039896,
+   "uno_su_k": 2.466424921949326,
+   "pendenza_LS_dP_su_dPgt": 2.4584790325072805,
+   "rapporto_mediana": 2.4885849007258845
+  },
+  "bfm": {
+   "n": 99000,
+   "k": 0.41006419007412553,
+   "uno_su_k": 2.4386425935394023,
+   "pendenza_LS_dP_su_dPgt": 2.439519959752598,
+   "rapporto_mediana": 2.4543028082239777
+  },
+  "ict": {
+   "n": 99000,
+   "k": 0.38373482894569505,
+   "uno_su_k": 2.605966215648142,
+   "pendenza_LS_dP_su_dPgt": 2.596609200497648,
+   "rapporto_mediana": 2.6123998769351218
+  },
+  "gnm": {
+   "n": 99000,
+   "k": 0.41957686160451335,
+   "uno_su_k": 2.383353543796189,
+   "pendenza_LS_dP_su_dPgt": 2.3706469403472537,
+   "rapporto_mediana": 2.387426843629875
+  }
+ },
+ "massive_open": {
+  "fonte": "experiments/runs/evidence/massive_eval/calib/open.json",
+  "checkpoint": "experiments/runs/massive_release/release_open/runs/v3_mixed_xtopo_xyz_dn_rank0.50_id0.25_z256_w128_b4_bs5_poolmeanmax_noise60_forward-groups_pooling-area_meanmax_inputnorm-global_areaweights-smooth_emadecay-0.999_head-factorized_seed1234__de7684b8/checkpoints/epoch230_ema.pth",
+  "n_pairs": 7474,
+  "mediana_dP": 0.30183057341654307,
+  "mediana_dSR": 0.08106190809611279,
+  "tutti": {
+   "k": 0.2685675847166179,
+   "uno_su_k": 3.7234575462826656,
+   "n": 7474
+  },
+  "gnm": {
+   "k": 0.2815904511293482,
+   "uno_su_k": 3.5512567844164975,
+   "n": 2532
+  },
+  "ict": {
+   "k": 0.2572093969869279,
+   "uno_su_k": 3.887882836764408,
+   "n": 2415
+  },
+  "flame2023": {
+   "k": 0.26447292529083233,
+   "uno_su_k": 3.781105377423161,
+   "n": 2527
+  }
+ },
+ "dgcnnopen_s1234": {
+  "fonte": "experiments/runs/massive_release/release_open_dgcnn_geom/dev_eval_native/calib_e230.json",
+  "checkpoint": "<local-path>",
+  "n_pairs": 7474,
+  "mediana_dP": 0.2613689341124346,
+  "mediana_dSR": 0.08106190809611279,
+  "tutti": {
+   "k": 0.31014362273537033,
+   "uno_su_k": 3.2243126303236895,
+   "n": 7474
+  },
+  "gnm": {
+   "k": 0.3338091970806472,
+   "uno_su_k": 2.9957233316085157,
+   "n": 2532
+  },
+  "ict": {
+   "k": 0.2935654844163463,
+   "uno_su_k": 3.406395005830318,
+   "n": 2415
+  },
+  "flame2023": {
+   "k": 0.30201387924759143,
+   "uno_su_k": 3.311106107081253,
+   "n": 2527
+  }
+ }
+}

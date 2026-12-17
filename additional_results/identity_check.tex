@@ -1,0 +1,16 @@
+% Omitted from the paper: subsection "Identity check without the references" (supp:sec:identity) of an earlier version of
+% the supplementary, kept as written there. Sources: experiments/runs/evidence/posthoc/ident_external/ (results.json, table.md,
+% rows.tex; protocol PROTOCOL.md).
+\subsection{Identity check without the references}
+\label{supp:sec:identity}
+Every distance, FORMA included, is consistent with identity when no reference is involved. All agreement scores in the main paper are measured against FR and SR. This check uses neither. We test whether a distance places two captures of the same person closer than captures of different people, and report the AUC of this comparison.
+
+The analysis is post hoc and descriptive. Its protocol was written before any number was computed, and no parameter was selected on these data: $k$ and $c$ are those of the main paper.
+
+\minisection{Data.} We use the 15 FaMoS test subjects and their 418 near-neutral frames, one per sequence, the least expressive. They give 87{,}153 pairs, of which 5{,}616 are of the same person. Recognition on expressive scans is reported in Supp.~\ref{supp:sec:famos_zs}.
+
+Two aspects of the data limit the check. Captures of one person come from different sequences of the same session, because no dataset available to us has neutral captures from different sessions. The preprocessing relies on the per-frame FLAME registration: its landmarks crop the patches, and an expression distance computed on it selects the near-neutral frames. The criterion itself uses only identity labels.
+
+Intervals are 95\% bootstrap intervals over the 15 identities (1{,}000 replicates). They are likely to understate the uncertainty.
+
+\minisection{Results.} On near-neutral frames, every method exceeds an AUC of 0.999, for both the form and the shape distance (lowest interval bound 0.997). The test is saturated. It shows that each distance is consistent with identity, and it does not rank methods. For rigid ICP, the median distance is 1.56\,mm between captures of the same person and 3.47\,mm between different people.

@@ -1,0 +1,96 @@
+{
+ "description": "Subset of the canonical transforms of the unified reference space for the open generators: x_canon = s * R @ x + t (R row by row, x column vector in the frame and units of the domain data). Canonical frame = FLAME: +y up, +z out of the face, millimetres. Least-squares similarity (FLAME vertex-area weights) from the unified region of the mean template of the domain to the FLAME mean. flip_faces: reverse the triangles (F[:, ::-1]) for outward normals. Used by v3_work/mm (FORMA_MM_CANONICAL_JSON) to put the generated meshes in the canonical frame of the training views.",
+ "source": "subset (flame, gnm, ict; keys s, R, t, det_R, flip_faces) of canonical_transforms.json written by v3_work/unified_gt/unified.py",
+ "domains": {
+  "flame": {
+   "s": 1000.0,
+   "R": [
+    [
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     1.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "t": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "det_R": 0.9999999999999999,
+   "flip_faces": false,
+   "units_in": "metres",
+   "frame_in": "FLAME: +y up, +z nose",
+   "applies_to": "FLAME meshes (and FLAME 2023 Open, same topology), metres"
+  },
+  "gnm": {
+   "s": 985.5794377980476,
+   "R": [
+    [
+     0.9999415546864853,
+     0.0012941898352167344,
+     -0.010733698516566647
+    ],
+    [
+     -0.0007209366254418305,
+     0.9985814980220533,
+     0.05323976012731304
+    ],
+    [
+     0.010787375100376355,
+     -0.05322891019645416,
+     0.9985240686421843
+    ]
+   ],
+   "t": [
+    0.9272276157488456,
+    -278.4281286405974,
+    -58.18647482283169
+   ],
+   "det_R": 0.9999999999999996,
+   "flip_faces": false,
+   "units_in": "metres",
+   "frame_in": "GNM: +y up, +z nose",
+   "applies_to": "GNM meshes and the whole head of gnm_head.npz, metres"
+  },
+  "ict": {
+   "s": 9.646078874591415,
+   "R": [
+    [
+     0.999768426010202,
+     0.0022403775345559334,
+     -0.021402688185983242
+    ],
+    [
+     -0.0010689131689511108,
+     0.9985082893186316,
+     0.05458986706906651
+    ],
+    [
+     0.021493063479202136,
+     -0.05455434786049409,
+     0.9982794555392767
+    ]
+   ],
+   "t": [
+    1.4939192092698896,
+    -15.33092985603957,
+    -51.50820932687123
+   ],
+   "det_R": 1.0000000000000007,
+   "flip_faces": false,
+   "units_in": "ICT units (about centimetres)",
+   "frame_in": "ICT: +y up, +z nose",
+   "applies_to": "ICT meshes, ICT units (about cm)"
+  }
+ }
+}

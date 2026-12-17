@@ -1,0 +1,74 @@
+{
+ "controls": {
+  "hifi3d/common": {
+   "meshes": {
+    "variant": "common",
+    "n_meshes": 986,
+    "n_excluded": 14,
+    "excluded_by_template": {
+     "bfm2019": 1,
+     "flame2023": 4,
+     "ict": 9
+    },
+    "n_failed": 0,
+    "n_without_embedding": 0
+   },
+   "same_topology_check_max_dev": {
+    "compact_s1234|dF": 0.0,
+    "icp": 0.0,
+    "nicp_template": 0.0,
+    "now": 0.0,
+    "bbc_factorizeddgcnnpurenative_s1234|dF": 0.0
+   },
+   "gt_fr_stability_min_spearman": 1.0,
+   "seconds": 268.7593684196472
+  },
+  "facescape/common": {
+   "meshes": {
+    "variant": "common",
+    "n_meshes": 844,
+    "n_excluded": 156,
+    "excluded_by_template": {
+     "bfm2019": 78,
+     "ict": 78
+    },
+    "n_failed": 0,
+    "n_without_embedding": 0
+   },
+   "same_topology_check_max_dev": {
+    "compact_s1234|dF": 0.0,
+    "icp": 0.0,
+    "nicp_template": 0.0,
+    "now": 0.0,
+    "bbc_factorizeddgcnnpurenative_s1234|dF": 0.0
+   },
+   "gt_fr_stability_min_spearman": 1.0,
+   "seconds": 209.39503002166748
+  },
+  "faceverse/common": {
+   "meshes": {
+    "variant": "common",
+    "n_meshes": 770,
+    "n_excluded": 230,
+    "excluded_by_template": {
+     "bfm2019": 92,
+     "flame2023": 41,
+     "ict": 96,
+     "multiface": 1
+    },
+    "n_failed": 0,
+    "n_without_embedding": 0
+   },
+   "same_topology_check_max_dev": {
+    "compact_s1234|dF": 0.0,
+    "icp": 0.0,
+    "nicp_template": 0.0,
+    "now": 0.0,
+    "bbc_factorizeddgcnnpurenative_s1234|dF": 0.0
+   },
+   "gt_fr_stability_min_spearman": 1.0,
+   "seconds": 178.32372736930847
+  }
+ },
+ "labels": {}
+}

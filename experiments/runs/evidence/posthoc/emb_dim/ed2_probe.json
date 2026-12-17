@@ -1,0 +1,153 @@
+{
+ "label": "POST HOC, DESCRIPTIVE",
+ "commit": "<commit>",
+ "campione": {
+  "hifi3d": {
+   "n_mesh": 200,
+   "n_identita": 91
+  },
+  "facescape": {
+   "n_mesh": 200,
+   "n_identita": 86
+  },
+  "faceverse": {
+   "n_mesh": 200,
+   "n_identita": 95
+  },
+  "famos": {
+   "n_mesh": 200,
+   "n_identita": 15
+  },
+  "ava256": {
+   "n_mesh": 200,
+   "n_identita": 132
+  }
+ },
+ "n": {
+  "mesh": 1000,
+  "identita": 419
+ },
+ "pipeline": "StandardScaler -> PCA(n in [16, 32, 64, 128, 192, 256], covariance_eigh) -> LogisticRegression(L2, C=1.0, lbfgs multinomiale, max_iter 5000), stimati inside il fold; threadpool_limits(1)",
+ "cv": "StratifiedGroupKFold(5, shuffle), groups = domain|identity, 20 repetitions, seeds 20261030..20261049",
+ "ic": "repetition 0: bootstrap of the identities within domain, 1000, seed 20261030, percentile",
+ "scaler": "the StandardScaler changes the metric of the GT (standardized coordinates, no longer area-weighted)",
+ "caso": 0.2,
+ "direzione": {
+  "mesh|16": {
+   "u_min": 0.9199999999999999,
+   "gt_max": 0.749,
+   "u_sopra_gt": true,
+   "margine_estremi": 0.17099999999999993,
+   "u_media_min": 0.9317,
+   "gt_media_max": 0.7062999999999999,
+   "margine_medie": 0.22540000000000004
+  },
+  "mesh|32": {
+   "u_min": 0.9400000000000001,
+   "gt_max": 0.833,
+   "u_sopra_gt": true,
+   "margine_estremi": 0.1070000000000001,
+   "u_media_min": 0.9617000000000001,
+   "gt_media_max": 0.7947,
+   "margine_medie": 0.16700000000000015
+  },
+  "mesh|64": {
+   "u_min": 0.967,
+   "gt_max": 0.922,
+   "u_sopra_gt": true,
+   "margine_estremi": 0.04499999999999993,
+   "u_media_min": 0.9813000000000001,
+   "gt_media_max": 0.8956,
+   "margine_medie": 0.08570000000000011
+  },
+  "mesh|128": {
+   "u_min": 0.9710000000000001,
+   "gt_max": 0.9570000000000001,
+   "u_sopra_gt": true,
+   "margine_estremi": 0.014000000000000012,
+   "u_media_min": 0.9839500000000001,
+   "gt_media_max": 0.9454499999999999,
+   "margine_medie": 0.0385000000000002
+  },
+  "mesh|192": {
+   "u_min": 0.97,
+   "gt_max": 0.9630000000000001,
+   "u_sopra_gt": true,
+   "margine_estremi": 0.006999999999999895,
+   "u_media_min": 0.9843,
+   "gt_media_max": 0.9513,
+   "margine_medie": 0.03299999999999992
+  },
+  "mesh|256": {
+   "u_min": 0.97,
+   "gt_max": 0.962,
+   "u_sopra_gt": true,
+   "margine_estremi": 0.008000000000000007,
+   "u_media_min": 0.9843499999999998,
+   "gt_media_max": 0.9512499999999999,
+   "margine_medie": 0.03309999999999991
+  },
+  "identita|16": {
+   "u_min": 0.9066985645933014,
+   "gt_max": 0.7113991190368179,
+   "u_sopra_gt": true,
+   "margine_estremi": 0.1952994455564836,
+   "u_media_min": 0.9501698564593302,
+   "gt_media_max": 0.6646503569869543,
+   "margine_medie": 0.28551949947237587
+  },
+  "identita|32": {
+   "u_min": 0.9421212121212121,
+   "gt_max": 0.8177319579645161,
+   "u_sopra_gt": true,
+   "margine_estremi": 0.124389254156696,
+   "u_media_min": 0.9626060606060607,
+   "gt_media_max": 0.7877564826034839,
+   "margine_medie": 0.17484957800257683
+  },
+  "identita|64": {
+   "u_min": 0.9436363636363637,
+   "gt_max": 0.9046880944432963,
+   "u_sopra_gt": true,
+   "margine_estremi": 0.038948269193067375,
+   "u_media_min": 0.9737424242424242,
+   "gt_media_max": 0.8817770689123197,
+   "margine_medie": 0.09196535533010453
+  },
+  "identita|128": {
+   "u_min": 0.956969696969697,
+   "gt_max": 0.9536265488897069,
+   "u_sopra_gt": true,
+   "margine_estremi": 0.0033431480799901436,
+   "u_media_min": 0.978348484848485,
+   "gt_media_max": 0.9361064443512422,
+   "margine_medie": 0.04224204049724278
+  },
+  "identita|192": {
+   "u_min": 0.9584848484848484,
+   "gt_max": 0.9602199554831135,
+   "u_sopra_gt": false,
+   "margine_estremi": -0.001735106998265068,
+   "u_media_min": 0.9784242424242425,
+   "gt_media_max": 0.9439348984348983,
+   "margine_medie": 0.03448934398934422
+  },
+  "identita|256": {
+   "u_min": 0.9584848484848484,
+   "gt_max": 0.9602199554831135,
+   "u_sopra_gt": false,
+   "margine_estremi": -0.001735106998265068,
+   "u_media_min": 0.9784242424242425,
+   "gt_media_max": 0.9447105000262896,
+   "margine_medie": 0.033713742397952884
+  }
+ },
+ "tsne": {
+  "perplexity": 30.0,
+  "init": "pca",
+  "learning_rate": "auto",
+  "seme": 20261030,
+  "points": "one point per identity (419), codes = centroid of u",
+  "metric": "Euclidean on u, sqrt(W) z and sqrt(W) a (= d_P, SR and FR in mm)"
+ }
+}

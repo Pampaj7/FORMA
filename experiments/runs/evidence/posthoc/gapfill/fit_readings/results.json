@@ -1,0 +1,441 @@
+{
+ "label": "POST HOC / descriptive",
+ "table": "supp:tab:fit_readings",
+ "reproduction": {
+  "spearman_vs_canonical_appendix": {
+   "rows": 108,
+   "rows_ref": 108,
+   "max_abs": 0.0
+  },
+  "deltas_vs_canonical_appendix": {
+   "rows": 144,
+   "rows_ref": 144,
+   "max_abs": 0.0
+  },
+  "fr_canonica_vs_supp_mm_mdae": {
+   "righe_compared": 12,
+   "max_abs": 1.1086687123906813e-12
+  }
+ },
+ "mean_rule": "Spearman of each DGCNN seed averaged over the 3 seeds replicate by replicate, minus the fit, on the same rows and subject-bootstrap replicates (1,000); 95% percentile interval",
+ "rows_fr_then_sr": {
+  "fr|gnm|modello": {
+   "hifi3d": {
+    "delta": 0.0151825673820266,
+    "ic_lo": -0.0202373184516023,
+    "ic_hi": 0.0522640078921264,
+    "rho_a": 0.713056313857008,
+    "rho_b": 0.6978737464749813
+   },
+   "facescape": {
+    "delta": -0.2416327271947793,
+    "ic_lo": -0.2975942928829326,
+    "ic_hi": -0.1932572491977488,
+    "rho_a": 0.5578935779465829,
+    "rho_b": 0.7995263051413622
+   },
+   "faceverse": {
+    "delta": -0.0162880005819345,
+    "ic_lo": -0.0722107351010785,
+    "ic_hi": 0.0428507667975997,
+    "rho_a": 0.3220366051600212,
+    "rho_b": 0.3383246057419557
+   },
+   "famos": {
+    "delta": -0.0679037943188886,
+    "ic_lo": -0.17249972757315,
+    "ic_hi": 0.006605307235843,
+    "rho_a": 0.6848434584283641,
+    "rho_b": 0.7527472527472527
+   },
+   "ava256": {
+    "delta": -0.0107075608463526,
+    "ic_lo": -0.0568852457958985,
+    "ic_hi": 0.0314301849232329,
+    "rho_a": 0.6338404886897423,
+    "rho_b": 0.6445480495360949
+   }
+  },
+  "fr|gnm|canonica": {
+   "hifi3d": {
+    "delta": 0.0124087393392311,
+    "ic_lo": -0.0263449410721942,
+    "ic_hi": 0.0521618873257346,
+    "rho_a": 0.713056313857008,
+    "rho_b": 0.7006475745177768
+   },
+   "facescape": {
+    "delta": -0.2207291169747514,
+    "ic_lo": -0.2830841081238971,
+    "ic_hi": -0.1677036637593909,
+    "rho_a": 0.5578935779465829,
+    "rho_b": 0.7786226949213343
+   },
+   "faceverse": {
+    "delta": -0.0046112861357097,
+    "ic_lo": -0.066970059787656,
+    "ic_hi": 0.0604343111937022,
+    "rho_a": 0.3220366051600212,
+    "rho_b": 0.3266478912957309
+   },
+   "famos": {
+    "delta": -0.0637051627617665,
+    "ic_lo": -0.1910557156873225,
+    "ic_hi": 0.0153386749307707,
+    "rho_a": 0.6848434584283641,
+    "rho_b": 0.7485486211901307
+   },
+   "ava256": {
+    "delta": -0.0232540064670917,
+    "ic_lo": -0.0718160619115637,
+    "ic_hi": 0.0215542482224799,
+    "rho_a": 0.6338404886897423,
+    "rho_b": 0.657094495156834
+   }
+  },
+  "fr|flame2023|modello": {
+   "hifi3d": {
+    "delta": 0.0014454261323539,
+    "ic_lo": -0.0348233598295303,
+    "ic_hi": 0.0379856943826646,
+    "rho_a": 0.713056313857008,
+    "rho_b": 0.711610887724654
+   },
+   "facescape": {
+    "delta": -0.1730732259475953,
+    "ic_lo": -0.2326029809819632,
+    "ic_hi": -0.1220026033012745,
+    "rho_a": 0.5578935779465829,
+    "rho_b": 0.7309668038941782
+   },
+   "faceverse": {
+    "delta": 0.0205128427650386,
+    "ic_lo": -0.0442690727841606,
+    "ic_hi": 0.0842355981477935,
+    "rho_a": 0.3220366051600212,
+    "rho_b": 0.3015237623949825
+   },
+   "famos": {
+    "delta": -0.0235019697283848,
+    "ic_lo": -0.1265013528677157,
+    "ic_hi": 0.0500121742308514,
+    "rho_a": 0.6848434584283641,
+    "rho_b": 0.708345428156749
+   },
+   "ava256": {
+    "delta": -0.0089518480233314,
+    "ic_lo": -0.0618470507670729,
+    "ic_hi": 0.0385811372068524,
+    "rho_a": 0.6338404886897423,
+    "rho_b": 0.6427923367130738
+   }
+  },
+  "fr|flame2023|canonica": {
+   "hifi3d": {
+    "delta": -0.0020657082657475,
+    "ic_lo": -0.0465328489864001,
+    "ic_hi": 0.0439383054469492,
+    "rho_a": 0.713056313857008,
+    "rho_b": 0.7151220221227556
+   },
+   "facescape": {
+    "delta": -0.1803808602351611,
+    "ic_lo": -0.2469838998558663,
+    "ic_hi": -0.1240505589740745,
+    "rho_a": 0.5578935779465829,
+    "rho_b": 0.738274438181744
+   },
+   "faceverse": {
+    "delta": 0.0320824364545364,
+    "ic_lo": -0.042105709204904,
+    "ic_hi": 0.1025224920578486,
+    "rho_a": 0.3220366051600212,
+    "rho_b": 0.2899541687054847
+   },
+   "famos": {
+    "delta": -0.0277006012855068,
+    "ic_lo": -0.156896788265628,
+    "ic_hi": 0.0585092952581995,
+    "rho_a": 0.6848434584283641,
+    "rho_b": 0.712544059713871
+   },
+   "ava256": {
+    "delta": -0.024349002246962,
+    "ic_lo": -0.0765039797381984,
+    "ic_hi": 0.0231215790950254,
+    "rho_a": 0.6338404886897423,
+    "rho_b": 0.6581894909367043
+   }
+  },
+  "sr|gnm|modello": {
+   "hifi3d": {
+    "delta": 0.0200725330803809,
+    "ic_lo": -0.0259194796868187,
+    "ic_hi": 0.0683612191164646,
+    "rho_a": 0.6269425221106856,
+    "rho_b": 0.6068699890303046
+   },
+   "facescape": {
+    "delta": -0.1967464725126645,
+    "ic_lo": -0.2495063891961546,
+    "ic_hi": -0.1500511570055836,
+    "rho_a": 0.6570210003692406,
+    "rho_b": 0.8537674728819051
+   },
+   "faceverse": {
+    "delta": -0.0105233264664325,
+    "ic_lo": -0.0656833426734625,
+    "ic_hi": 0.0474466255859375,
+    "rho_a": 0.3167759148116344,
+    "rho_b": 0.3272992412780669
+   },
+   "famos": {
+    "delta": -0.0123505425392218,
+    "ic_lo": -0.207429788755552,
+    "ic_hi": 0.205764736348765,
+    "rho_a": 0.7537597622503283,
+    "rho_b": 0.7661103047895501
+   },
+   "ava256": {
+    "delta": -0.0324635586549025,
+    "ic_lo": -0.0726758604561302,
+    "ic_hi": 0.0086998106445057,
+    "rho_a": 0.6765526766207562,
+    "rho_b": 0.7090162352756588
+   }
+  },
+  "sr|gnm|canonica": {
+   "hifi3d": {
+    "delta": 0.0247936307460248,
+    "ic_lo": -0.0224448144684654,
+    "ic_hi": 0.0731763484665028,
+    "rho_a": 0.6269425221106856,
+    "rho_b": 0.6021488913646608
+   },
+   "facescape": {
+    "delta": -0.1962774679833968,
+    "ic_lo": -0.2523429364639308,
+    "ic_hi": -0.145082823248245,
+    "rho_a": 0.6570210003692406,
+    "rho_b": 0.8532984683526375
+   },
+   "faceverse": {
+    "delta": -0.0019161898679266,
+    "ic_lo": -0.0610018344531482,
+    "ic_hi": 0.0593923225945427,
+    "rho_a": 0.3167759148116344,
+    "rho_b": 0.318692104679561
+   },
+   "famos": {
+    "delta": -0.0618943949132628,
+    "ic_lo": -0.2367082414554742,
+    "ic_hi": 0.1114498644598374,
+    "rho_a": 0.7537597622503283,
+    "rho_b": 0.8156541571635911
+   },
+   "ava256": {
+    "delta": -0.0349666331986533,
+    "ic_lo": -0.0825428096002795,
+    "ic_hi": 0.0115192653304036,
+    "rho_a": 0.6765526766207562,
+    "rho_b": 0.7115193098194096
+   }
+  },
+  "sr|flame2023|modello": {
+   "hifi3d": {
+    "delta": 0.0294496880687425,
+    "ic_lo": -0.0180292143787346,
+    "ic_hi": 0.0836430839244358,
+    "rho_a": 0.6269425221106856,
+    "rho_b": 0.597492834041943
+   },
+   "facescape": {
+    "delta": -0.1631932844676981,
+    "ic_lo": -0.2227125266215444,
+    "ic_hi": -0.1080933437817061,
+    "rho_a": 0.6570210003692406,
+    "rho_b": 0.8202142848369387
+   },
+   "faceverse": {
+    "delta": 0.0242613344941553,
+    "ic_lo": -0.042340039804232,
+    "ic_hi": 0.0912324996532164,
+    "rho_a": 0.3167759148116344,
+    "rho_b": 0.292514580317479
+   },
+   "famos": {
+    "delta": -0.036847743451517,
+    "ic_lo": -0.204458172865139,
+    "ic_hi": 0.1309275161504815,
+    "rho_a": 0.7537597622503283,
+    "rho_b": 0.7906075057018453
+   },
+   "ava256": {
+    "delta": -0.0110210889886832,
+    "ic_lo": -0.0655781418105382,
+    "ic_hi": 0.0431941850306012,
+    "rho_a": 0.6765526766207562,
+    "rho_b": 0.6875737656094395
+   }
+  },
+  "sr|flame2023|canonica": {
+   "hifi3d": {
+    "delta": 0.035138155719997,
+    "ic_lo": -0.0262106903299075,
+    "ic_hi": 0.1022717285329121,
+    "rho_a": 0.6269425221106856,
+    "rho_b": 0.5918043663906886
+   },
+   "facescape": {
+    "delta": -0.1687869199417332,
+    "ic_lo": -0.2309371356916048,
+    "ic_hi": -0.1122542703095828,
+    "rho_a": 0.6570210003692406,
+    "rho_b": 0.8258079203109738
+   },
+   "faceverse": {
+    "delta": 0.0327392497780176,
+    "ic_lo": -0.037134630136709,
+    "ic_hi": 0.1066458516161884,
+    "rho_a": 0.3167759148116344,
+    "rho_b": 0.2840366650336168
+   },
+   "famos": {
+    "delta": -0.0722613864123298,
+    "ic_lo": -0.2537144973719771,
+    "ic_hi": 0.0885110731395105,
+    "rho_a": 0.7537597622503283,
+    "rho_b": 0.8260211486626581
+   },
+   "ava256": {
+    "delta": -0.0161603949468457,
+    "ic_lo": -0.0724852867483419,
+    "ic_hi": 0.0387553883113768,
+    "rho_a": 0.6765526766207562,
+    "rho_b": 0.692713071567602
+   }
+  }
+ },
+ "per_seed": {
+  "FORMA-DGCNN s1|GNM Head fit|canonica|fr|hifi3d": 0.0375,
+  "FORMA-DGCNN s1|GNM Head fit|canonica|sr|hifi3d": 0.0364,
+  "FORMA-DGCNN s1|GNM Head fit|modello|fr|hifi3d": 0.0402,
+  "FORMA-DGCNN s1|GNM Head fit|modello|sr|hifi3d": 0.0317,
+  "FORMA-DGCNN s1|FLAME 2023 fit|canonica|fr|hifi3d": 0.023,
+  "FORMA-DGCNN s1|FLAME 2023 fit|canonica|sr|hifi3d": 0.0468,
+  "FORMA-DGCNN s1|FLAME 2023 fit|modello|fr|hifi3d": 0.0265,
+  "FORMA-DGCNN s1|FLAME 2023 fit|modello|sr|hifi3d": 0.0411,
+  "FORMA-DGCNN s2|GNM Head fit|canonica|fr|hifi3d": -0.0004,
+  "FORMA-DGCNN s2|GNM Head fit|canonica|sr|hifi3d": 0.0148,
+  "FORMA-DGCNN s2|GNM Head fit|modello|fr|hifi3d": 0.0024,
+  "FORMA-DGCNN s2|GNM Head fit|modello|sr|hifi3d": 0.0101,
+  "FORMA-DGCNN s2|FLAME 2023 fit|canonica|fr|hifi3d": -0.0149,
+  "FORMA-DGCNN s2|FLAME 2023 fit|canonica|sr|hifi3d": 0.0252,
+  "FORMA-DGCNN s2|FLAME 2023 fit|modello|fr|hifi3d": -0.0114,
+  "FORMA-DGCNN s2|FLAME 2023 fit|modello|sr|hifi3d": 0.0195,
+  "FORMA-DGCNN s3|GNM Head fit|canonica|fr|hifi3d": 0.0002,
+  "FORMA-DGCNN s3|GNM Head fit|canonica|sr|hifi3d": 0.0231,
+  "FORMA-DGCNN s3|GNM Head fit|modello|fr|hifi3d": 0.0029,
+  "FORMA-DGCNN s3|GNM Head fit|modello|sr|hifi3d": 0.0184,
+  "FORMA-DGCNN s3|FLAME 2023 fit|canonica|fr|hifi3d": -0.0143,
+  "FORMA-DGCNN s3|FLAME 2023 fit|canonica|sr|hifi3d": 0.0335,
+  "FORMA-DGCNN s3|FLAME 2023 fit|modello|fr|hifi3d": -0.0108,
+  "FORMA-DGCNN s3|FLAME 2023 fit|modello|sr|hifi3d": 0.0278,
+  "FORMA-DGCNN s1|GNM Head fit|canonica|fr|facescape": -0.1847,
+  "FORMA-DGCNN s1|GNM Head fit|canonica|sr|facescape": -0.207,
+  "FORMA-DGCNN s1|GNM Head fit|modello|fr|facescape": -0.2056,
+  "FORMA-DGCNN s1|GNM Head fit|modello|sr|facescape": -0.2074,
+  "FORMA-DGCNN s1|FLAME 2023 fit|canonica|fr|facescape": -0.1444,
+  "FORMA-DGCNN s1|FLAME 2023 fit|canonica|sr|facescape": -0.1795,
+  "FORMA-DGCNN s1|FLAME 2023 fit|modello|fr|facescape": -0.1371,
+  "FORMA-DGCNN s1|FLAME 2023 fit|modello|sr|facescape": -0.1739,
+  "FORMA-DGCNN s2|GNM Head fit|canonica|fr|facescape": -0.2634,
+  "FORMA-DGCNN s2|GNM Head fit|canonica|sr|facescape": -0.2177,
+  "FORMA-DGCNN s2|GNM Head fit|modello|fr|facescape": -0.2843,
+  "FORMA-DGCNN s2|GNM Head fit|modello|sr|facescape": -0.2182,
+  "FORMA-DGCNN s2|FLAME 2023 fit|canonica|fr|facescape": -0.223,
+  "FORMA-DGCNN s2|FLAME 2023 fit|canonica|sr|facescape": -0.1902,
+  "FORMA-DGCNN s2|FLAME 2023 fit|modello|fr|facescape": -0.2157,
+  "FORMA-DGCNN s2|FLAME 2023 fit|modello|sr|facescape": -0.1846,
+  "FORMA-DGCNN s3|GNM Head fit|canonica|fr|facescape": -0.2141,
+  "FORMA-DGCNN s3|GNM Head fit|canonica|sr|facescape": -0.1642,
+  "FORMA-DGCNN s3|GNM Head fit|modello|fr|facescape": -0.235,
+  "FORMA-DGCNN s3|GNM Head fit|modello|sr|facescape": -0.1646,
+  "FORMA-DGCNN s3|FLAME 2023 fit|canonica|fr|facescape": -0.1738,
+  "FORMA-DGCNN s3|FLAME 2023 fit|canonica|sr|facescape": -0.1367,
+  "FORMA-DGCNN s3|FLAME 2023 fit|modello|fr|facescape": -0.1665,
+  "FORMA-DGCNN s3|FLAME 2023 fit|modello|sr|facescape": -0.1311,
+  "FORMA-DGCNN s1|GNM Head fit|canonica|fr|faceverse": 0.0022,
+  "FORMA-DGCNN s1|GNM Head fit|canonica|sr|faceverse": 0.0045,
+  "FORMA-DGCNN s1|GNM Head fit|modello|fr|faceverse": -0.0095,
+  "FORMA-DGCNN s1|GNM Head fit|modello|sr|faceverse": -0.0041,
+  "FORMA-DGCNN s1|FLAME 2023 fit|canonica|fr|faceverse": 0.0389,
+  "FORMA-DGCNN s1|FLAME 2023 fit|canonica|sr|faceverse": 0.0392,
+  "FORMA-DGCNN s1|FLAME 2023 fit|modello|fr|faceverse": 0.0273,
+  "FORMA-DGCNN s1|FLAME 2023 fit|modello|sr|faceverse": 0.0307,
+  "FORMA-DGCNN s2|GNM Head fit|canonica|fr|faceverse": -0.0193,
+  "FORMA-DGCNN s2|GNM Head fit|canonica|sr|faceverse": -0.0096,
+  "FORMA-DGCNN s2|GNM Head fit|modello|fr|faceverse": -0.031,
+  "FORMA-DGCNN s2|GNM Head fit|modello|sr|faceverse": -0.0182,
+  "FORMA-DGCNN s2|FLAME 2023 fit|canonica|fr|faceverse": 0.0174,
+  "FORMA-DGCNN s2|FLAME 2023 fit|canonica|sr|faceverse": 0.025,
+  "FORMA-DGCNN s2|FLAME 2023 fit|modello|fr|faceverse": 0.0058,
+  "FORMA-DGCNN s2|FLAME 2023 fit|modello|sr|faceverse": 0.0166,
+  "FORMA-DGCNN s3|GNM Head fit|canonica|fr|faceverse": 0.0033,
+  "FORMA-DGCNN s3|GNM Head fit|canonica|sr|faceverse": -0.0007,
+  "FORMA-DGCNN s3|GNM Head fit|modello|fr|faceverse": -0.0084,
+  "FORMA-DGCNN s3|GNM Head fit|modello|sr|faceverse": -0.0093,
+  "FORMA-DGCNN s3|FLAME 2023 fit|canonica|fr|faceverse": 0.04,
+  "FORMA-DGCNN s3|FLAME 2023 fit|canonica|sr|faceverse": 0.034,
+  "FORMA-DGCNN s3|FLAME 2023 fit|modello|fr|faceverse": 0.0284,
+  "FORMA-DGCNN s3|FLAME 2023 fit|modello|sr|faceverse": 0.0255,
+  "FORMA-DGCNN s1|GNM Head fit|canonica|fr|famos": -0.0426,
+  "FORMA-DGCNN s1|GNM Head fit|canonica|sr|famos": -0.0261,
+  "FORMA-DGCNN s1|GNM Head fit|modello|fr|famos": -0.0468,
+  "FORMA-DGCNN s1|GNM Head fit|modello|sr|famos": 0.0235,
+  "FORMA-DGCNN s1|FLAME 2023 fit|canonica|fr|famos": -0.0066,
+  "FORMA-DGCNN s1|FLAME 2023 fit|canonica|sr|famos": -0.0364,
+  "FORMA-DGCNN s1|FLAME 2023 fit|modello|fr|famos": -0.0024,
+  "FORMA-DGCNN s1|FLAME 2023 fit|modello|sr|famos": -0.001,
+  "FORMA-DGCNN s2|GNM Head fit|canonica|fr|famos": -0.0632,
+  "FORMA-DGCNN s2|GNM Head fit|canonica|sr|famos": -0.0876,
+  "FORMA-DGCNN s2|GNM Head fit|modello|fr|famos": -0.0674,
+  "FORMA-DGCNN s2|GNM Head fit|modello|sr|famos": -0.038,
+  "FORMA-DGCNN s2|FLAME 2023 fit|canonica|fr|famos": -0.0272,
+  "FORMA-DGCNN s2|FLAME 2023 fit|canonica|sr|famos": -0.098,
+  "FORMA-DGCNN s2|FLAME 2023 fit|modello|fr|famos": -0.023,
+  "FORMA-DGCNN s2|FLAME 2023 fit|modello|sr|famos": -0.0625,
+  "FORMA-DGCNN s3|GNM Head fit|canonica|fr|famos": -0.0853,
+  "FORMA-DGCNN s3|GNM Head fit|canonica|sr|famos": -0.072,
+  "FORMA-DGCNN s3|GNM Head fit|modello|fr|famos": -0.0895,
+  "FORMA-DGCNN s3|GNM Head fit|modello|sr|famos": -0.0225,
+  "FORMA-DGCNN s3|FLAME 2023 fit|canonica|fr|famos": -0.0493,
+  "FORMA-DGCNN s3|FLAME 2023 fit|canonica|sr|famos": -0.0824,
+  "FORMA-DGCNN s3|FLAME 2023 fit|modello|fr|famos": -0.0451,
+  "FORMA-DGCNN s3|FLAME 2023 fit|modello|sr|famos": -0.047,
+  "FORMA-DGCNN s1|GNM Head fit|canonica|fr|ava256": -0.0165,
+  "FORMA-DGCNN s1|GNM Head fit|canonica|sr|ava256": -0.0335,
+  "FORMA-DGCNN s1|GNM Head fit|modello|fr|ava256": -0.004,
+  "FORMA-DGCNN s1|GNM Head fit|modello|sr|ava256": -0.031,
+  "FORMA-DGCNN s1|FLAME 2023 fit|canonica|fr|ava256": -0.0176,
+  "FORMA-DGCNN s1|FLAME 2023 fit|canonica|sr|ava256": -0.0147,
+  "FORMA-DGCNN s1|FLAME 2023 fit|modello|fr|ava256": -0.0022,
+  "FORMA-DGCNN s1|FLAME 2023 fit|modello|sr|ava256": -0.0096,
+  "FORMA-DGCNN s2|GNM Head fit|canonica|fr|ava256": -0.0207,
+  "FORMA-DGCNN s2|GNM Head fit|canonica|sr|ava256": -0.0368,
+  "FORMA-DGCNN s2|GNM Head fit|modello|fr|ava256": -0.0082,
+  "FORMA-DGCNN s2|GNM Head fit|modello|sr|ava256": -0.0343,
+  "FORMA-DGCNN s2|FLAME 2023 fit|canonica|fr|ava256": -0.0218,
+  "FORMA-DGCNN s2|FLAME 2023 fit|canonica|sr|ava256": -0.018,
+  "FORMA-DGCNN s2|FLAME 2023 fit|modello|fr|ava256": -0.0064,
+  "FORMA-DGCNN s2|FLAME 2023 fit|modello|sr|ava256": -0.0129,
+  "FORMA-DGCNN s3|GNM Head fit|canonica|fr|ava256": -0.0325,
+  "FORMA-DGCNN s3|GNM Head fit|canonica|sr|ava256": -0.0346,
+  "FORMA-DGCNN s3|GNM Head fit|modello|fr|ava256": -0.0199,
+  "FORMA-DGCNN s3|GNM Head fit|modello|sr|ava256": -0.0321,
+  "FORMA-DGCNN s3|FLAME 2023 fit|canonica|fr|ava256": -0.0336,
+  "FORMA-DGCNN s3|FLAME 2023 fit|canonica|sr|ava256": -0.0157,
+  "FORMA-DGCNN s3|FLAME 2023 fit|modello|fr|ava256": -0.0182,
+  "FORMA-DGCNN s3|FLAME 2023 fit|modello|sr|ava256": -0.0106
+ }
+}

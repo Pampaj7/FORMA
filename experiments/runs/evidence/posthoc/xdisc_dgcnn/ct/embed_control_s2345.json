@@ -1,0 +1,29 @@
+{
+ "label": "POST HOC / descriptive",
+ "model": "dgcnnopen_s2345",
+ "checkpoint": "<local-path>",
+ "hifi3d": {
+  "dev": "experiments/runs/massive_release/release_open_dgcnn_geom_s2345/dev_eval_native/embed/form_hifi/data_328f2bfc1a/scale_v3factorizedreleaseopendgcnngeoms2345fulle230_embed/zs_zeroshot/embeddings.npz",
+  "n": 100,
+  "failed": 0,
+  "max_abs": 0.009695082902908325,
+  "median_abs": 0.003273695707321167,
+  "max_rel_l2": 0.007489395918930458
+ },
+ "facescape": {
+  "dev": "experiments/runs/massive_release/release_open_dgcnn_geom_s2345/dev_eval_native/embed/form_devfs/data_aca84a16c6/scale_v3factorizedreleaseopendgcnngeoms2345fulle230_embed/zs_zeroshot/embeddings.npz",
+  "n": 100,
+  "failed": 0,
+  "max_abs": 0.017136722803115845,
+  "median_abs": 0.004741474986076355,
+  "max_rel_l2": 0.012138956221744764
+ },
+ "faceverse": {
+  "dev": "experiments/runs/massive_release/release_open_dgcnn_geom_s2345/dev_eval_native/embed/embed/data_184ec4171e/scale_v3factorizedreleaseopendgcnngeoms2345fulle230_embed/zs_zeroshot/embeddings.npz",
+  "n": 100,
+  "failed": 0,
+  "max_abs": 0.013387143611907959,
+  "median_abs": 0.007298126816749573,
+  "max_rel_l2": 0.009320243444907983
+ }
+}

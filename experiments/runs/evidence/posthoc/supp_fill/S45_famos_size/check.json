@@ -1,0 +1,128 @@
+{
+ "rows": [
+  {
+   "row": "Compact",
+   "paper": [
+    "0.816",
+    "\\ci{-0.014}{-0.051}{0.026}",
+    "0.873",
+    "\\ci{+0.060}{0.013}{0.113}"
+   ],
+   "csv_cells": [
+    "0.816",
+    "\\ci{-0.014}{-0.051}{0.026}",
+    "0.873",
+    "\\ci{+0.060}{0.013}{0.113}"
+   ],
+   "values_equal": true,
+   "csv_key": "factorized_s1234|form_cal",
+   "csv": "experiments/runs/evidence/posthoc/famos_size/size.csv",
+   "c": 0.4052667604991996,
+   "c_csv": "0.4052667604991996",
+   "c_source": "trainer_v3/factorized_calibration.csv",
+   "famos_zs_cal_row": "\\ours{FORMA-Compact} s1",
+   "famos_zs_same_rank1_auc": true
+  },
+  {
+   "row": "Full",
+   "paper": [
+    "0.866",
+    "\\ci{+0.024}{-0.009}{0.059}",
+    "0.880",
+    "\\ci{-0.027}{-0.053}{0.000}"
+   ],
+   "csv_cells": [
+    "0.866",
+    "\\ci{+0.024}{-0.009}{0.059}",
+    "0.880",
+    "\\ci{-0.027}{-0.053}{0.000}"
+   ],
+   "values_equal": true,
+   "csv_key": "massive_main|form_cal",
+   "csv": "experiments/runs/evidence/posthoc/famos_size/size.csv",
+   "c": 0.4258494827801095,
+   "c_csv": "0.4258494827801095",
+   "c_source": "massive_eval/calib/main.json",
+   "famos_zs_cal_row": "\\ours{FORMA-Full}$^{\\mathrm{in}}$",
+   "famos_zs_same_rank1_auc": true
+  },
+  {
+   "row": "Open",
+   "paper": [
+    "0.860",
+    "\\ci{+0.032}{-0.003}{0.070}",
+    "0.887",
+    "\\ci{+0.020}{-0.040}{0.087}"
+   ],
+   "csv_cells": [
+    "0.860",
+    "\\ci{+0.032}{-0.003}{0.070}",
+    "0.887",
+    "\\ci{+0.020}{-0.040}{0.087}"
+   ],
+   "values_equal": true,
+   "csv_key": "massive_open|form_cal",
+   "csv": "experiments/runs/evidence/posthoc/famos_size/size.csv",
+   "c": 0.2685675847166179,
+   "c_csv": "0.2685675847166179",
+   "c_source": "massive_eval/calib/open.json",
+   "famos_zs_cal_row": "\\ours{FORMA-Open}",
+   "famos_zs_same_rank1_auc": true
+  },
+  {
+   "row": "DGCNN",
+   "paper": [
+    "0.844",
+    "\\ci{+0.015}{-0.020}{0.051}",
+    "0.862",
+    "\\ci{+0.038}{-0.011}{0.089}"
+   ],
+   "csv_cells": [
+    "0.844",
+    "\\ci{+0.015}{-0.020}{0.051}",
+    "0.862",
+    "\\ci{+0.038}{-0.011}{0.089}"
+   ],
+   "values_equal": true,
+   "csv_key": "dgcnn_mean|form_cal",
+   "csv": "experiments/runs/evidence/posthoc/famos_size/size.csv",
+   "c": {
+    "dgcnn_s1234": 0.46432653768751175,
+    "dgcnn_s2345": 0.4569422625389526,
+    "dgcnn_s3456": 0.4604987013899177
+   },
+   "c_csv": "0.4605891672054607",
+   "c_source": {
+    "dgcnn_s1234": "backbone_ablation/compact/calib/factorizeddgcnnpurenative_s1234/calib.json",
+    "dgcnn_s2345": "backbone_ablation/compact/calib/factorizeddgcnnpurenative_s2345/calib.json",
+    "dgcnn_s3456": "backbone_ablation/compact/calib/factorizeddgcnnpurenative_s3456/calib.json"
+   },
+   "famos_zs_cal_row": "\\quad DGCNN mean",
+   "famos_zs_same_rank1_auc": true
+  },
+  {
+   "row": "DGCNN-Open",
+   "paper": [
+    "0.895",
+    "\\ci{+0.017}{-0.013}{0.046}",
+    "0.920",
+    "\\ci{+0.013}{-0.013}{0.040}"
+   ],
+   "csv_cells": [
+    "0.895",
+    "\\ci{+0.017}{-0.013}{0.046}",
+    "0.920",
+    "\\ci{+0.013}{-0.013}{0.040}"
+   ],
+   "values_equal": true,
+   "csv_key": "dgcnnopen_s1234|form_cal",
+   "csv": "experiments/runs/evidence/dgcnn_open/famos_id/size_s1234_s2345.csv",
+   "c": 0.31014362273537033,
+   "c_csv": "0.31014362273537033",
+   "c_source": "experiments/runs/massive_release/release_open_dgcnn_geom/dev_eval_native/calib_e230.json",
+   "famos_zs_cal_row": "\\ours{FORMA-DGCNN-Open} s1",
+   "famos_zs_same_rank1_auc": null
+  }
+ ],
+ "ok": true
+}

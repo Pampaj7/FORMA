@@ -1,0 +1,632 @@
+{
+ "cells": {
+  "comp|fr|hifi3d": {
+   "rho": 0.7142166564801645,
+   "ic_lo": 0.63510267218489,
+   "ic_hi": 0.7782330106135101,
+   "fonte": "experiments/runs/evidence/posthoc/fit_audit/composition/dev_spearman.csv:9",
+   "n_righe": 98224,
+   "seme": 990708
+  },
+  "dgcnn_open|fr|hifi3d": {
+   "rho": 0.8055188938984899,
+   "ic_lo": 0.7393876466008529,
+   "ic_hi": 0.8554052218567316,
+   "fonte": "experiments/runs/evidence/dgcnn_open/mm/s1234/spearman_dev.csv:2",
+   "n_righe": 98224,
+   "seme": 990708
+  },
+  "dgcnn_open|sr|hifi3d": {
+   "rho": 0.6341018141351477,
+   "ic_lo": 0.5633790860289534,
+   "ic_hi": 0.6998366329112716,
+   "fonte": "experiments/runs/evidence/dgcnn_open/mm/s1234/spearman_dev.csv:3",
+   "n_righe": 98224,
+   "seme": 990708
+  },
+  "dgcnn|fr|hifi3d": {
+   "rho": 0.713056313857008,
+   "ic_lo": 0.6363344758287497,
+   "ic_hi": 0.7734067369845381,
+   "n_righe": 98224,
+   "seme": 990708,
+   "fonte": "computed here from experiments/runs/evidence/point_variants/confirm/matrix/replicas_hifi3d.npz (mean of the 3 seeds replicate by replicate)",
+   "seeds": [
+    0.7381188104643858,
+    0.7002415720099785,
+    0.7008085590966597
+   ]
+  },
+  "dgcnn|sr|hifi3d": {
+   "rho": 0.6269425221106856,
+   "ic_lo": 0.5598133120004798,
+   "ic_hi": 0.6898527039673911,
+   "n_righe": 98224,
+   "seme": 990708,
+   "fonte": "computed here from experiments/runs/evidence/point_variants/confirm/matrix/replicas_hifi3d.npz (mean of the 3 seeds replicate by replicate)",
+   "seeds": [
+    0.638565802190049,
+    0.6169677161590794,
+    0.6252940479829285
+   ]
+  },
+  "comp|fr|facescape": {
+   "rho": 0.4689043131874131,
+   "ic_lo": 0.40961115170360923,
+   "ic_hi": 0.523245853052803,
+   "fonte": "experiments/runs/evidence/posthoc/fit_audit/composition/dev_spearman.csv:18",
+   "n_righe": 88724,
+   "seme": 796786
+  },
+  "dgcnn_open|fr|facescape": {
+   "rho": 0.7228678062225385,
+   "ic_lo": 0.6640788468745705,
+   "ic_hi": 0.7703810470014868,
+   "fonte": "experiments/runs/evidence/dgcnn_open/mm/s1234/spearman_dev.csv:6",
+   "n_righe": 88724,
+   "seme": 796786
+  },
+  "dgcnn_open|sr|facescape": {
+   "rho": 0.7655117952525258,
+   "ic_lo": 0.7125291789106732,
+   "ic_hi": 0.8092878391375603,
+   "fonte": "experiments/runs/evidence/dgcnn_open/mm/s1234/spearman_dev.csv:7",
+   "n_righe": 88724,
+   "seme": 796786
+  },
+  "dgcnn|fr|facescape": {
+   "rho": 0.5578935779465829,
+   "ic_lo": 0.4824088060918273,
+   "ic_hi": 0.625171257589638,
+   "n_righe": 88724,
+   "seme": 796786,
+   "fonte": "computed here from experiments/runs/evidence/point_variants/confirm/matrix/replicas_facescape.npz (mean of the 3 seeds replicate by replicate)",
+   "seeds": [
+    0.5939017590474474,
+    0.5152717004200879,
+    0.5645072743722132
+   ]
+  },
+  "dgcnn|sr|facescape": {
+   "rho": 0.6570210003692406,
+   "ic_lo": 0.5840204549427325,
+   "ic_hi": 0.7194578650083198,
+   "n_righe": 88724,
+   "seme": 796786,
+   "fonte": "computed here from experiments/runs/evidence/point_variants/confirm/matrix/replicas_facescape.npz (mean of the 3 seeds replicate by replicate)",
+   "seeds": [
+    0.6463194784446461,
+    0.635609119986614,
+    0.6891344026764618
+   ]
+  },
+  "comp|fr|faceverse": {
+   "rho": 0.31945958999760615,
+   "ic_lo": 0.2405555344932025,
+   "ic_hi": 0.39088388298617055,
+   "fonte": "experiments/runs/evidence/posthoc/fit_audit/composition/dev_spearman.csv:27",
+   "n_righe": 99000,
+   "seme": 271049
+  },
+  "dgcnn_open|fr|faceverse": {
+   "rho": 0.370238810772707,
+   "ic_lo": 0.3089282394756495,
+   "ic_hi": 0.4270709737065892,
+   "fonte": "experiments/runs/evidence/dgcnn_open/mm/s1234/spearman_dev.csv:10",
+   "n_righe": 99000,
+   "seme": 271049
+  },
+  "dgcnn_open|sr|faceverse": {
+   "rho": 0.38758189345502236,
+   "ic_lo": 0.31610026175626804,
+   "ic_hi": 0.45118042377954415,
+   "fonte": "experiments/runs/evidence/dgcnn_open/mm/s1234/spearman_dev.csv:11",
+   "n_righe": 99000,
+   "seme": 271049
+  },
+  "dgcnn|fr|faceverse": {
+   "rho": 0.3220366051600212,
+   "ic_lo": 0.26487421077512313,
+   "ic_hi": 0.3743670259432325,
+   "n_righe": 99000,
+   "seme": 271049,
+   "fonte": "computed here from experiments/runs/evidence/point_variants/confirm/matrix/replicas_faceverse.npz (mean of the 3 seeds replicate by replicate)",
+   "seeds": [
+    0.32880433732808584,
+    0.30734693530789553,
+    0.32995854284408227
+   ]
+  },
+  "dgcnn|sr|faceverse": {
+   "rho": 0.3167759148116344,
+   "ic_lo": 0.25142246742650615,
+   "ic_hi": 0.37517076429389973,
+   "n_righe": 99000,
+   "seme": 271049,
+   "fonte": "computed here from experiments/runs/evidence/point_variants/confirm/matrix/replicas_faceverse.npz (mean of the 3 seeds replicate by replicate)",
+   "seeds": [
+    0.3232378690652067,
+    0.3090679206108161,
+    0.31802195475888045
+   ]
+  },
+  "comp|fr|faceverse_neutral": {
+   "rho": 0.3967275127309064,
+   "ic_lo": 0.308414301125443,
+   "ic_hi": 0.4772529150517773,
+   "fonte": "experiments/runs/evidence/posthoc/fit_audit/composition/dev_spearman.csv:36",
+   "n_righe": 99000,
+   "seme": 271049
+  },
+  "dgcnn_open|fr|faceverse_neutral": {
+   "rho": 0.4832393216520418,
+   "ic_lo": 0.41201411346306227,
+   "ic_hi": 0.5472013167223391,
+   "fonte": "experiments/runs/evidence/dgcnn_open/mm/s1234/spearman_dev.csv:14",
+   "n_righe": 99000,
+   "seme": 271049
+  },
+  "dgcnn_open|sr|faceverse_neutral": {
+   "rho": 0.5136658344893296,
+   "ic_lo": 0.43910544080477665,
+   "ic_hi": 0.5794523253911805,
+   "fonte": "experiments/runs/evidence/dgcnn_open/mm/s1234/spearman_dev.csv:15",
+   "n_righe": 99000,
+   "seme": 271049
+  },
+  "dgcnn|fr|faceverse_neutral": {
+   "rho": 0.3935976131021557,
+   "ic_lo": 0.32978875595236484,
+   "ic_hi": 0.4537053789157424,
+   "n_righe": 99000,
+   "seme": 271049,
+   "fonte": "computed here from experiments/runs/evidence/point_variants/confirm/matrix/replicas_faceverse_neutral.npz (mean of the 3 seeds replicate by replicate)",
+   "seeds": [
+    0.4153375942297991,
+    0.36545493506686044,
+    0.4000003100098075
+   ]
+  },
+  "dgcnn|sr|faceverse_neutral": {
+   "rho": 0.4104626484708351,
+   "ic_lo": 0.34012841800915256,
+   "ic_hi": 0.4685622168305123,
+   "n_righe": 99000,
+   "seme": 271049,
+   "fonte": "computed here from experiments/runs/evidence/point_variants/confirm/matrix/replicas_faceverse_neutral.npz (mean of the 3 seeds replicate by replicate)",
+   "seeds": [
+    0.4267541919042128,
+    0.3862604224095019,
+    0.41837333109879055
+   ]
+  },
+  "comp|fr|famos": {
+   "rho": 0.8431785195936139,
+   "ic_lo": 0.6234562364041218,
+   "ic_hi": 0.9413022723357602,
+   "fonte": "experiments/runs/evidence/posthoc/fit_audit/composition/dev_spearman.csv:45",
+   "n_righe": 105,
+   "seme": 1234
+  },
+  "dgcnn_open|fr|famos": {
+   "rho": 0.8927534729421522,
+   "ic_lo": 0.7249468541921457,
+   "ic_hi": 0.955224492556408,
+   "fonte": "experiments/runs/evidence/dgcnn_open/mm/s1234/spearman_dev.csv:18",
+   "n_righe": 105,
+   "seme": 1234
+  },
+  "dgcnn_open|sr|famos": {
+   "rho": 0.7820651047066142,
+   "ic_lo": 0.5268446520446252,
+   "ic_hi": 0.9129499737609247,
+   "fonte": "experiments/runs/evidence/dgcnn_open/mm/s1234/spearman_dev.csv:19",
+   "n_righe": 105,
+   "seme": 1234
+  },
+  "dgcnn|fr|famos": {
+   "rho": 0.6848434584283641,
+   "ic_lo": 0.29143925804716003,
+   "ic_hi": 0.9104274690360934,
+   "n_righe": 105,
+   "seme": 1234,
+   "fonte": "computed here from experiments/runs/evidence/posthoc/dgcnn/dev_famos/matrix/replicas_famos.npz (mean of the 3 seeds replicate by replicate)",
+   "seeds": [
+    0.7059402861289654,
+    0.6853410740203193,
+    0.6632490151358076
+   ]
+  },
+  "dgcnn|sr|famos": {
+   "rho": 0.7537597622503283,
+   "ic_lo": 0.5296855048525212,
+   "ic_hi": 0.8801365178106318,
+   "n_righe": 105,
+   "seme": 1234,
+   "fonte": "computed here from experiments/runs/evidence/posthoc/dgcnn/dev_famos/matrix/replicas_famos.npz (mean of the 3 seeds replicate by replicate)",
+   "seeds": [
+    0.7895811735434377,
+    0.7280634459879743,
+    0.7436346672195728
+   ]
+  },
+  "comp|fr|ava256": {
+   "rho": 0.7115385275391117,
+   "ic_lo": 0.661135968627088,
+   "ic_hi": 0.7581303632381426,
+   "fonte": "experiments/runs/evidence/posthoc/fit_audit/composition/ava_spearman.csv:6",
+   "n_righe": 398000,
+   "seme": null
+  },
+  "dgcnn_open|fr|ava256": {
+   "rho": 0.7347028492631987,
+   "ic_lo": 0.6856885311420734,
+   "ic_hi": 0.7754955093753532,
+   "fonte": "experiments/runs/evidence/dgcnn_open/ava/s1234/spearman.csv:20",
+   "n_righe": 398000,
+   "seme": null
+  },
+  "dgcnn|fr|ava256": {
+   "rho": 0.6338404886897423,
+   "ic_lo": 0.5751277747585141,
+   "ic_hi": 0.6886962730087576,
+   "fonte": "experiments/runs/evidence/posthoc/dgcnn/ava/spearman.csv:20",
+   "n_righe": 398000,
+   "seme": null
+  },
+  "dgcnn_open|sr|ava256": {
+   "rho": 0.7065766930086517,
+   "ic_lo": 0.6467930557127204,
+   "ic_hi": 0.7581579165245659,
+   "fonte": "experiments/runs/evidence/dgcnn_open/ava/s1234/spearman.csv:25",
+   "n_righe": 398000,
+   "seme": null
+  },
+  "dgcnn|sr|ava256": {
+   "rho": 0.6765526766207562,
+   "ic_lo": 0.6142171434989163,
+   "ic_hi": 0.7296689122329808,
+   "fonte": "experiments/runs/evidence/posthoc/dgcnn/ava/spearman.csv:25",
+   "n_righe": 398000,
+   "seme": null
+  }
+ },
+ "controls": {
+  "hifi3d|media_seeds": {
+   "replicas": "experiments/runs/evidence/point_variants/confirm/matrix/replicas_hifi3d.npz",
+   "paper|fr|factorized_s1234|form_cal": 0.0,
+   "paper|fr|factorized_s2345|form_cal": 0.0,
+   "paper|sr|factorized_s1234|shape": 0.0,
+   "paper|sr|factorized_s2345|shape": 0.0,
+   "seed|fr|factorizeddgcnnpurenative_s1234|form_cal": {
+    "rho": 0.7381188104643858,
+    "fonte": "experiments/runs/evidence/point_variants/confirm/matrix/spearman.csv:61",
+    "max_abs": 0.0
+   },
+   "seed|fr|factorizeddgcnnpurenative_s2345|form_cal": {
+    "rho": 0.7002415720099785,
+    "fonte": "experiments/runs/evidence/point_variants/confirm/matrix/spearman.csv:64",
+    "max_abs": 0.0
+   },
+   "seed|fr|factorizeddgcnnpurenative_s3456|form_cal": {
+    "rho": 0.7008085590966597,
+    "fonte": "experiments/runs/evidence/point_variants/confirm/matrix/spearman.csv:67",
+    "max_abs": 0.0
+   },
+   "seed|sr|factorizeddgcnnpurenative_s1234|shape": {
+    "rho": 0.638565802190049,
+    "fonte": "experiments/runs/evidence/point_variants/confirm/matrix/spearman.csv:170",
+    "max_abs": 0.0
+   },
+   "seed|sr|factorizeddgcnnpurenative_s2345|shape": {
+    "rho": 0.6169677161590794,
+    "fonte": "experiments/runs/evidence/point_variants/confirm/matrix/spearman.csv:173",
+    "max_abs": 0.0
+   },
+   "seed|sr|factorizeddgcnnpurenative_s3456|shape": {
+    "rho": 0.6252940479829285,
+    "fonte": "experiments/runs/evidence/point_variants/confirm/matrix/spearman.csv:176",
+    "max_abs": 0.0
+   }
+  },
+  "hifi3d|condivise|comp": {
+   "fonte": "experiments/runs/evidence/posthoc/fit_audit/composition/dev_spearman.csv",
+   "n": 7,
+   "max_abs": 0.0
+  },
+  "hifi3d|condivise|open_dev_massive_open_fonte_max_abs": 0.0,
+  "facescape|media_seeds": {
+   "replicas": "experiments/runs/evidence/point_variants/confirm/matrix/replicas_facescape.npz",
+   "paper|fr|factorized_s1234|form_cal": 0.0,
+   "paper|fr|factorized_s2345|form_cal": 0.0,
+   "paper|sr|factorized_s1234|shape": 0.0,
+   "paper|sr|factorized_s2345|shape": 0.0,
+   "seed|fr|factorizeddgcnnpurenative_s1234|form_cal": {
+    "rho": 0.5939017590474474,
+    "fonte": "experiments/runs/evidence/point_variants/confirm/matrix/spearman.csv:33278",
+    "max_abs": 0.0
+   },
+   "seed|fr|factorizeddgcnnpurenative_s2345|form_cal": {
+    "rho": 0.5152717004200879,
+    "fonte": "experiments/runs/evidence/point_variants/confirm/matrix/spearman.csv:33281",
+    "max_abs": 0.0
+   },
+   "seed|fr|factorizeddgcnnpurenative_s3456|form_cal": {
+    "rho": 0.5645072743722132,
+    "fonte": "experiments/runs/evidence/point_variants/confirm/matrix/spearman.csv:33284",
+    "max_abs": 0.0
+   },
+   "seed|sr|factorizeddgcnnpurenative_s1234|shape": {
+    "rho": 0.6463194784446461,
+    "fonte": "experiments/runs/evidence/point_variants/confirm/matrix/spearman.csv:33384",
+    "max_abs": 0.0
+   },
+   "seed|sr|factorizeddgcnnpurenative_s2345|shape": {
+    "rho": 0.635609119986614,
+    "fonte": "experiments/runs/evidence/point_variants/confirm/matrix/spearman.csv:33387",
+    "max_abs": 0.0
+   },
+   "seed|sr|factorizeddgcnnpurenative_s3456|shape": {
+    "rho": 0.6891344026764618,
+    "fonte": "experiments/runs/evidence/point_variants/confirm/matrix/spearman.csv:33390",
+    "max_abs": 0.0
+   }
+  },
+  "facescape|condivise|comp": {
+   "fonte": "experiments/runs/evidence/posthoc/fit_audit/composition/dev_spearman.csv",
+   "n": 7,
+   "max_abs": 0.0
+  },
+  "facescape|condivise|open_dev_massive_open_fonte_max_abs": 0.0,
+  "faceverse|media_seeds": {
+   "replicas": "experiments/runs/evidence/point_variants/confirm/matrix/replicas_faceverse.npz",
+   "paper|fr|factorized_s1234|form_cal": 0.0,
+   "paper|fr|factorized_s2345|form_cal": 0.0,
+   "paper|sr|factorized_s1234|shape": 0.0,
+   "paper|sr|factorized_s2345|shape": 0.0,
+   "seed|fr|factorizeddgcnnpurenative_s1234|form_cal": {
+    "rho": 0.32880433732808584,
+    "fonte": "experiments/runs/evidence/point_variants/confirm/matrix/spearman.csv:65731",
+    "max_abs": 0.0
+   },
+   "seed|fr|factorizeddgcnnpurenative_s2345|form_cal": {
+    "rho": 0.30734693530789553,
+    "fonte": "experiments/runs/evidence/point_variants/confirm/matrix/spearman.csv:65734",
+    "max_abs": 0.0
+   },
+   "seed|fr|factorizeddgcnnpurenative_s3456|form_cal": {
+    "rho": 0.32995854284408227,
+    "fonte": "experiments/runs/evidence/point_variants/confirm/matrix/spearman.csv:65737",
+    "max_abs": 0.0
+   },
+   "seed|sr|factorizeddgcnnpurenative_s1234|shape": {
+    "rho": 0.3232378690652067,
+    "fonte": "experiments/runs/evidence/point_variants/confirm/matrix/spearman.csv:65838",
+    "max_abs": 0.0
+   },
+   "seed|sr|factorizeddgcnnpurenative_s2345|shape": {
+    "rho": 0.3090679206108161,
+    "fonte": "experiments/runs/evidence/point_variants/confirm/matrix/spearman.csv:65841",
+    "max_abs": 0.0
+   },
+   "seed|sr|factorizeddgcnnpurenative_s3456|shape": {
+    "rho": 0.31802195475888045,
+    "fonte": "experiments/runs/evidence/point_variants/confirm/matrix/spearman.csv:65844",
+    "max_abs": 0.0
+   }
+  },
+  "faceverse|condivise|comp": {
+   "fonte": "experiments/runs/evidence/posthoc/fit_audit/composition/dev_spearman.csv",
+   "n": 7,
+   "max_abs": 0.0
+  },
+  "faceverse|condivise|open_dev_massive_open_fonte_max_abs": 5.551115123125783e-17,
+  "faceverse_neutral|media_seeds": {
+   "replicas": "experiments/runs/evidence/point_variants/confirm/matrix/replicas_faceverse_neutral.npz",
+   "paper|fr|factorized_s1234|form_cal": 0.0,
+   "paper|fr|factorized_s2345|form_cal": 0.0,
+   "paper|sr|factorized_s1234|shape": 0.0,
+   "paper|sr|factorized_s2345|shape": 0.0,
+   "seed|fr|factorizeddgcnnpurenative_s1234|form_cal": {
+    "rho": 0.4153375942297991,
+    "fonte": "experiments/runs/evidence/point_variants/confirm/matrix/spearman.csv:82502",
+    "max_abs": 0.0
+   },
+   "seed|fr|factorizeddgcnnpurenative_s2345|form_cal": {
+    "rho": 0.36545493506686044,
+    "fonte": "experiments/runs/evidence/point_variants/confirm/matrix/spearman.csv:82505",
+    "max_abs": 0.0
+   },
+   "seed|fr|factorizeddgcnnpurenative_s3456|form_cal": {
+    "rho": 0.4000003100098075,
+    "fonte": "experiments/runs/evidence/point_variants/confirm/matrix/spearman.csv:82508",
+    "max_abs": 0.0
+   },
+   "seed|sr|factorizeddgcnnpurenative_s1234|shape": {
+    "rho": 0.4267541919042128,
+    "fonte": "experiments/runs/evidence/point_variants/confirm/matrix/spearman.csv:82608",
+    "max_abs": 0.0
+   },
+   "seed|sr|factorizeddgcnnpurenative_s2345|shape": {
+    "rho": 0.3862604224095019,
+    "fonte": "experiments/runs/evidence/point_variants/confirm/matrix/spearman.csv:82611",
+    "max_abs": 0.0
+   },
+   "seed|sr|factorizeddgcnnpurenative_s3456|shape": {
+    "rho": 0.41837333109879055,
+    "fonte": "experiments/runs/evidence/point_variants/confirm/matrix/spearman.csv:82614",
+    "max_abs": 0.0
+   }
+  },
+  "faceverse_neutral|condivise|comp": {
+   "fonte": "experiments/runs/evidence/posthoc/fit_audit/composition/dev_spearman.csv",
+   "n": 7,
+   "max_abs": 0.0
+  },
+  "faceverse_neutral|condivise|open_dev_massive_open_fonte_max_abs": 5.551115123125783e-17,
+  "famos|media_seeds": {
+   "replicas": "experiments/runs/evidence/posthoc/dgcnn/dev_famos/matrix/replicas_famos.npz",
+   "paper|fr|factorized_s1234|form_cal": 0.0,
+   "paper|fr|factorized_s2345|form_cal": 0.0,
+   "paper|sr|factorized_s1234|shape": 0.0,
+   "paper|sr|factorized_s2345|shape": 0.0,
+   "seed|fr|factorizeddgcnnpurenative_s1234|form_cal": {
+    "rho": 0.7059402861289654,
+    "fonte": "experiments/runs/evidence/posthoc/dgcnn/dev_famos/matrix/spearman.csv:48",
+    "max_abs": 0.0
+   },
+   "seed|fr|factorizeddgcnnpurenative_s2345|form_cal": {
+    "rho": 0.6853410740203193,
+    "fonte": "experiments/runs/evidence/posthoc/dgcnn/dev_famos/matrix/spearman.csv:51",
+    "max_abs": 0.0
+   },
+   "seed|fr|factorizeddgcnnpurenative_s3456|form_cal": {
+    "rho": 0.6632490151358076,
+    "fonte": "experiments/runs/evidence/posthoc/dgcnn/dev_famos/matrix/spearman.csv:54",
+    "max_abs": 0.0
+   },
+   "seed|sr|factorizeddgcnnpurenative_s1234|shape": {
+    "rho": 0.7895811735434377,
+    "fonte": "experiments/runs/evidence/posthoc/dgcnn/dev_famos/matrix/spearman.csv:123",
+    "max_abs": 0.0
+   },
+   "seed|sr|factorizeddgcnnpurenative_s2345|shape": {
+    "rho": 0.7280634459879743,
+    "fonte": "experiments/runs/evidence/posthoc/dgcnn/dev_famos/matrix/spearman.csv:126",
+    "max_abs": 0.0
+   },
+   "seed|sr|factorizeddgcnnpurenative_s3456|shape": {
+    "rho": 0.7436346672195728,
+    "fonte": "experiments/runs/evidence/posthoc/dgcnn/dev_famos/matrix/spearman.csv:129",
+    "max_abs": 0.0
+   }
+  },
+  "famos|condivise|comp": {
+   "fonte": "experiments/runs/evidence/posthoc/fit_audit/composition/dev_spearman.csv",
+   "n": 7,
+   "max_abs": 0.0
+  },
+  "famos|condivise|open_dev_massive_open_fonte_max_abs": 1.1102230246251565e-16,
+  "ava256|condivise|comp": {
+   "fonte": "experiments/runs/evidence/posthoc/fit_audit/composition/ava_spearman.csv",
+   "n": 7,
+   "max_abs": 0.0
+  },
+  "ava256|condivise|dgcnn_ava": {
+   "fonte": "experiments/runs/evidence/posthoc/dgcnn/ava/spearman.csv",
+   "n": 32,
+   "max_abs": 0.0
+  },
+  "ava256|condivise|open_ava": {
+   "fonte": "experiments/runs/evidence/dgcnn_open/ava/s1234/spearman.csv",
+   "n": 32,
+   "max_abs": 0.0
+  },
+  "points_scritti": {
+   "comp|fr|hifi3d": [
+    0.714,
+    0.714
+   ],
+   "comp|fr|facescape": [
+    0.469,
+    0.469
+   ],
+   "comp|fr|faceverse": [
+    0.319,
+    0.319
+   ],
+   "comp|fr|famos": [
+    0.843,
+    0.843
+   ],
+   "comp|fr|ava256": [
+    0.712,
+    0.712
+   ],
+   "dgcnn|fr|hifi3d": [
+    0.713,
+    0.713
+   ],
+   "dgcnn|fr|facescape": [
+    0.558,
+    0.558
+   ],
+   "dgcnn|fr|faceverse": [
+    0.322,
+    0.322
+   ],
+   "dgcnn|fr|famos": [
+    0.685,
+    0.685
+   ],
+   "dgcnn|fr|ava256": [
+    0.634,
+    0.634
+   ],
+   "dgcnn|sr|hifi3d": [
+    0.627,
+    0.627
+   ],
+   "dgcnn|sr|facescape": [
+    0.657,
+    0.657
+   ],
+   "dgcnn|sr|faceverse": [
+    0.317,
+    0.317
+   ],
+   "dgcnn|sr|famos": [
+    0.754,
+    0.754
+   ],
+   "dgcnn|sr|ava256": [
+    0.677,
+    0.677
+   ],
+   "dgcnn_open|fr|hifi3d": [
+    0.806,
+    0.806
+   ],
+   "dgcnn_open|fr|facescape": [
+    0.723,
+    0.723
+   ],
+   "dgcnn_open|fr|faceverse": [
+    0.37,
+    0.37
+   ],
+   "dgcnn_open|fr|famos": [
+    0.893,
+    0.893
+   ],
+   "dgcnn_open|fr|ava256": [
+    0.735,
+    0.735
+   ],
+   "dgcnn_open|sr|hifi3d": [
+    0.634,
+    0.634
+   ],
+   "dgcnn_open|sr|facescape": [
+    0.766,
+    0.766
+   ],
+   "dgcnn_open|sr|faceverse": [
+    0.388,
+    0.388
+   ],
+   "dgcnn_open|sr|famos": [
+    0.782,
+    0.782
+   ],
+   "dgcnn_open|sr|ava256": [
+    0.707,
+    0.707
+   ]
+  }
+ },
+ "definizioni": {
+  "comp": "comp_icp_cs_est (fa.py point 7 = fact_paired.compositions, amendment 5): d = sqrt((S_i - S_j)^2 + S_i S_j (k d_P)^2), S = estimated centroid size of the input mesh (blmm.scalars_of, 'cs'), d_P = D_cs / CS_ref, D_cs = rigid ICP + Chamfer at normalized size (cs_rigid_icp_chamfer, per mesh at the CS_ref of the domain), k = 1.7076 (synthetic held-out set, factorized_calibration_bl.csv)",
+  "dgcnn_media": "point = mean of the three Spearman (s1234, s2345, s3456; c per seed from the held-out calibration); 95% CI = percentile of the mean replicate by replicate on the same 1000 per-subject replicates of the domain"
+ }
+}

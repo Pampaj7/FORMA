@@ -1,0 +1,65 @@
+{
+ "n_proc": 18,
+ "k_eig": 128,
+ "evecs_dtype": "fp32",
+ "alpha": 0.0,
+ "probs": {
+  "flame2023": 0.3333333333333333,
+  "gnm": 0.3333333333333333,
+  "ict": 0.3333333333333333
+ },
+ "views_per_group": 6,
+ "elapsed_s": 217976.20597147942,
+ "views": 972510,
+ "views_per_s_wall": 4.461542009439534,
+ "views_steady": 972294,
+ "views_per_s_steady": 4.461779064758898,
+ "groups": 162084,
+ "shards_written": 81042,
+ "bytes_written": 5143059491348,
+ "mean_verts_per_view": 7354.477715396242,
+ "bytes_per_view": 5288438.670397219,
+ "failures": 0,
+ "expr_fraction": 0.5,
+ "expr_fraction_by_domain": {
+  "gnm": 0.5,
+  "flame2023": 0.5,
+  "ict": 0.5
+ },
+ "views_by_origin": {
+  "pure": 972510
+ },
+ "mm_aug": {},
+ "canonical_gt": true,
+ "expr_frac": 0.5,
+ "p_expr": 0.6,
+ "label_draw": "perm",
+ "last_failure": "",
+ "cpu_s_per_view": {
+  "ident": 0.004117652243098726,
+  "mesh": 0.01150144344149316,
+  "gen": 0.28763522004286496,
+  "ops": 3.669003931310021,
+  "pack": 0.050555445551532574,
+  "write": 0.006600607783405873
+ },
+ "views_by_domain": {
+  "gnm": 324240,
+  "flame2023": 323982,
+  "ict": 324288
+ },
+ "views_by_label": {
+  "remesh": 162085,
+  "noisy": 162085,
+  "down8k": 162085,
+  "original": 162085,
+  "up60k": 162085,
+  "crop": 162085
+ },
+ "ring": {
+  "shards": 519,
+  "gib": 29.988222010433674,
+  "seq_min": 80524,
+  "seq_max": 81042
+ }
+}

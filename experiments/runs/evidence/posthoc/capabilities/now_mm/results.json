@@ -1,0 +1,323 @@
+{
+ "label": "POST HOC / descriptive",
+ "dominio": "Ava-256 (descr.)",
+ "controlli": {
+  "stamp": {
+   "data": "2026-11-02",
+   "commit": "<commit>"
+  },
+  "n_righe": 398000,
+  "n_righe_fits_agreement": 398000,
+  "n_soggetti": 200,
+  "seme": 20261011,
+  "replicates": 1000,
+  "open_vs_fits_agreement_max_abs": 4.973799150320701e-14,
+  "open_cifre_ricalcolate": {
+   "mdae": "0.86",
+   "bias_med": "-0.41",
+   "mdre_pct": "13.3",
+   "ccc": "0.74"
+  },
+  "open_cifre_tab_mm": {
+   "mdae": "0.86",
+   "bias_med": "-0.41",
+   "mdre_pct": "13.3",
+   "ccc": "0.74"
+  },
+  "open_cifre_equal": true,
+  "now_ratio_med_vs_mm_agreement_max_abs": 5.551115123125783e-17,
+  "secondi": 405.3540756702423
+ },
+ "diretta": {
+  "NoW metrical": {
+   "mdae": {
+    "valore": 4.153672651954134,
+    "lo": 3.9639696633519623,
+    "hi": 4.379331620501723
+   },
+   "bias_med": {
+    "valore": -4.153675847164926,
+    "lo": -4.379331620501723,
+    "hi": -3.963987373176321
+   },
+   "mdre_pct": {
+    "valore": 64.68654272741237,
+    "lo": 63.743379171794466,
+    "hi": 65.63979129025438
+   },
+   "ccc": {
+    "valore": 0.05585328389853924,
+    "lo": 0.04714755163528097,
+    "hi": 0.0644739023976776
+   },
+   "ratio_med": {
+    "valore": 0.353134457290232,
+    "lo": 0.34360007585949753,
+    "hi": 0.3625661015961803
+   },
+   "y_med": {
+    "valore": 6.578873503467493,
+    "lo": 6.3304353757054015,
+    "hi": 6.841955161318893
+   }
+  },
+  "FORMA-Open": {
+   "mdae": {
+    "valore": 0.8591401270084353,
+    "lo": 0.782201957761808,
+    "hi": 0.9453074975652936
+   },
+   "bias_med": {
+    "valore": -0.41464810243246664,
+    "lo": -0.5680911682935257,
+    "hi": -0.2542641654512091
+   },
+   "mdre_pct": {
+    "valore": 13.32278482916602,
+    "lo": 12.341291405524162,
+    "hi": 14.410794415103439
+   },
+   "ccc": {
+    "valore": 0.7358753265540717,
+    "lo": 0.6713156893524964,
+    "hi": 0.7904023457145541
+   },
+   "ratio_med": {
+    "valore": 0.9340243628778502,
+    "lo": 0.9106620730462011,
+    "hi": 0.9597490842004224
+   },
+   "y_med": {
+    "valore": 6.578873503467493,
+    "lo": 6.3304353757054015,
+    "hi": 6.841955161318893
+   }
+  },
+  "appaiata_Open_meno_NoW": {
+   "dae_med": {
+    "delta": -3.1854164052166016,
+    "lo": -3.343287815005111,
+    "hi": -3.0437603548579872,
+    "p_le0": 1.0
+   },
+   "dae_mean": {
+    "delta": -3.407281611820806,
+    "lo": -3.6026427851425487,
+    "hi": -3.215144143905346,
+    "p_le0": 1.0
+   },
+   "dmdae": {
+    "delta": -3.2945325249456983,
+    "lo": -3.470156913329453,
+    "hi": -3.138623469409277,
+    "p_le0": 1.0
+   }
+  }
+ },
+ "diretta_x_alpha": {
+  "calcolata": false,
+  "motivo": "NoW metrical not saved on the synthetic held-out pairs of alpha (rule of cm.py alpha_heldout)",
+  "held_out": {
+   "n_coppie": 297000,
+   "n_mesh": 1500,
+   "domains": [
+    "bfm",
+    "gnm",
+    "ict"
+   ],
+   "file_salvati": {
+    "fast.npz": [
+     "dP",
+     "i",
+     "j",
+     "metric",
+     "n_failed",
+     "names",
+     "q"
+    ],
+    "nicp.npz": [
+     "dP",
+     "i",
+     "j",
+     "metric",
+     "n_failed",
+     "names",
+     "q"
+    ]
+   },
+   "now_metrical_salvato": false,
+   "cost": {
+    "coppie_ordered": 594000,
+    "s_per_ordered_pair_ava": {
+     "mean": 0.5857152250018061,
+     "median": 0.47321928408928216
+    },
+    "ore_core_media": 96.643012125298,
+    "ore_core_mediana": 78.08118187473156,
+    "fonte_tempi": "experiments/runs/ava256_conf/protocols/plugin/now_metrical/lmk_det/ava256.json",
+    "job_ava": [
+     "<job>",
+     "<job>",
+     "<job>",
+     "<job>",
+     "<job>",
+     "<job>",
+     "<job>",
+     "<job>"
+    ]
+   }
+  }
+ },
+ "definizioni": {
+  "mdae": "median |d - FR| (mm)",
+  "bias_med": "median d - FR (mm)",
+  "mdre_pct": "100 x median |d - FR| / FR",
+  "ccc": "Lin",
+  "ratio_med": "median d / FR",
+  "dae_med": "per-pair median of |e_Open| - |e_NoW| (mm)",
+  "dmdae": "MdAE(Open) - MdAE(NoW)",
+  "ic": "95% percentile, 1000 replicates per subject (ma.load ava256), weights c_a c_b"
+ },
+ "residui": {
+  "label": "POST HOC / descriptive",
+  "lettura": "direct (no constant)",
+  "methods": {
+   "Rigid ICP": {
+    "mdae": {
+     "valore": 3.2865045591703113,
+     "lo": 3.1010284329767392,
+     "hi": 3.501448432136173
+    },
+    "bias_med": {
+     "valore": -3.286506638818982,
+     "lo": -3.501448432136173,
+     "hi": -3.1010284329767392
+    },
+    "mdre_pct": {
+     "valore": 50.92300051181077,
+     "lo": 49.69763567905469,
+     "hi": 52.20173346151358
+    },
+    "ccc": {
+     "valore": 0.10495882948010928,
+     "lo": 0.07817202768531804,
+     "hi": 0.13607449517073417
+    },
+    "ratio_med": {
+     "valore": 0.49076945176757303,
+     "lo": 0.47798017206843973,
+     "hi": 0.5030231018204344
+    },
+    "y_med": {
+     "valore": 6.578873503467493,
+     "lo": 6.3304353757054015,
+     "hi": 6.841955161318893
+    },
+    "spearman_fr": {
+     "valore": 0.6240826651147372,
+     "lo": 0.5644503376291055,
+     "hi": 0.6727512110312682
+    },
+    "n_righe": 398000,
+    "copertura": 1.0,
+    "riga_tex": "Rigid ICP & direct & -- & \\ci{0.624}{0.564}{0.673} & \\ci{3.29}{3.10}{3.50} & \\ci{$-$3.29}{$-$3.50}{$-$3.10} & \\ci{0.105}{0.078}{0.136} \\\\"
+   },
+   "NoW metrical": {
+    "mdae": {
+     "valore": 4.153672651954134,
+     "lo": 3.9639696633519623,
+     "hi": 4.379331620501723
+    },
+    "bias_med": {
+     "valore": -4.153675847164926,
+     "lo": -4.379331620501723,
+     "hi": -3.963987373176321
+    },
+    "mdre_pct": {
+     "valore": 64.68654272741237,
+     "lo": 63.743379171794466,
+     "hi": 65.63979129025438
+    },
+    "ccc": {
+     "valore": 0.05585328389853924,
+     "lo": 0.04714755163528097,
+     "hi": 0.0644739023976776
+    },
+    "ratio_med": {
+     "valore": 0.353134457290232,
+     "lo": 0.34360007585949753,
+     "hi": 0.3625661015961803
+    },
+    "y_med": {
+     "valore": 6.578873503467493,
+     "lo": 6.3304353757054015,
+     "hi": 6.841955161318893
+    },
+    "spearman_fr": {
+     "valore": 0.6244772283318587,
+     "lo": 0.5781952676766434,
+     "hi": 0.667210580296694
+    },
+    "n_righe": 398000,
+    "copertura": 1.0,
+    "riga_tex": "NoW metrical & direct & -- & \\ci{0.624}{0.578}{0.667} & \\ci{4.15}{3.96}{4.38} & \\ci{$-$4.15}{$-$4.38}{$-$3.96} & \\ci{0.056}{0.047}{0.064} \\\\"
+   },
+   "ULRSSM, pairwise map": {
+    "mdae": {
+     "valore": 1.8033569307785493,
+     "lo": 1.608290948456329,
+     "hi": 2.0365245862322867
+    },
+    "bias_med": {
+     "valore": 1.4396844651654943,
+     "lo": 1.1277887858142102,
+     "hi": 1.8075224453369454
+    },
+    "mdre_pct": {
+     "valore": 25.293970768393482,
+     "lo": 22.77345175469023,
+     "hi": 28.544969926075535
+    },
+    "ccc": {
+     "valore": 0.37290323156205246,
+     "lo": 0.2897615660473155,
+     "hi": 0.4378498803468791
+    },
+    "ratio_med": {
+     "valore": 1.2098178813891016,
+     "lo": 1.1653562670464745,
+     "hi": 1.2623278376197808
+    },
+    "y_med": {
+     "valore": 6.578873503467493,
+     "lo": 6.3304353757054015,
+     "hi": 6.841955161318893
+    },
+    "spearman_fr": {
+     "valore": 0.4786246208584182,
+     "lo": 0.42484318940860366,
+     "hi": 0.530999487570531
+    },
+    "n_righe": 398000,
+    "copertura": 1.0,
+    "riga_tex": "ULRSSM, pairwise map & direct & -- & \\ci{0.479}{0.425}{0.531} & \\ci{1.80}{1.61}{2.04} & \\ci{+1.44}{+1.13}{+1.81} & \\ci{0.373}{0.290}{0.438} \\\\"
+   }
+  },
+  "controlli": {
+   "stamp": {
+    "data": "2026-11-04",
+    "commit": "<commit>"
+   },
+   "n_righe_nocrop": 398000,
+   "seme": 20261011,
+   "replicates": 1000,
+   "icp_vs_composition_mech_max_abs": 4.440892098500626e-16,
+   "icp_riga_uguale_a_compmech": true,
+   "NoW metrical|spearman_vs_desc_max_abs": 0.0,
+   "ULRSSM, pairwise map|spearman_vs_desc_max_abs": 5.551115123125783e-17,
+   "now_vs_run_max_abs": 0.0,
+   "secondi": 466.7895333766937
+  },
+  "fonte_ulrssm": "ava256_conf/desc/gp/ulrssm/faces_xyz/ava256.npz, D_pair_fr"
+ }
+}

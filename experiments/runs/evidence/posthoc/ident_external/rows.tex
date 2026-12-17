@@ -1,0 +1,15 @@
+% post hoc, descriptive. External identity criterion on FaMoS TEST: AUC = P(d same person < d different people), ties 1/2, 95% intervals from 1000 identity-bootstrap replicates (seed 20261011).
+% columns: method & near-neutral form & near-neutral shape & expressive form & expressive shape (15 subjects; 418 / 150 captures; 87153 / 11175 pairs, 5616 / 675 same-person). Captures from different sequences of the same session.
+% near-neutral (4 decimals): saturated, non-discriminative; identity bootstrap, 15 clusters (percentile CIs may under-cover). Expressive: 3 decimals.
+% FLAME dependencies of the near-neutral set: crop landmarks from the FLAME registration of the same frame; near-neutral frame chosen by expr_mm computed on the registrations; the criterion uses identity labels only.
+% FORMA-Full in-domain (FaMoS TRAIN subjects in training); FORMA-Open and FORMA-DGCNN-Open have FLAME 2023 among the generators; the fit region was voted on the gallery scans of the same subjects.
+% $^\dagger$ fits: vB fits (free expression), size + shape read canonically (ma_fits.canonical: canonical FR region, k recalibrated on the canonical d_P), user decision of 28/10/2026 as in ma_tabmain.py.
+Rigid ICP + Chamfer & \ci{1.0000}{0.9999}{1.0000} & \ci{1.0000}{0.9999}{1.0000} & \ci{0.895}{0.862}{0.930} & \ci{0.860}{0.821}{0.904} \\
+Rigid ICP, composed & \ci{1.0000}{1.0000}{1.0000} & \ci{1.0000}{0.9999}{1.0000} & \ci{0.893}{0.846}{0.935} & \ci{0.860}{0.821}{0.904} \\  % shape = Rigid ICP shape (D_cs) by definition
+GNM fit$^\dagger$ & \ci{1.0000}{0.9999}{1.0000} & \ci{0.9999}{0.9997}{1.0000} & \ci{0.914}{0.870}{0.957} & \ci{0.880}{0.838}{0.928} \\
+FLAME 2023 fit$^\dagger$ & \ci{0.9997}{0.9987}{1.0000} & \ci{0.9994}{0.9979}{1.0000} & \ci{0.883}{0.831}{0.936} & \ci{0.862}{0.814}{0.913} \\
+FORMA-Compact & \ci{0.9995}{0.9981}{1.0000} & \ci{0.9999}{0.9996}{1.0000} & \ci{0.816}{0.763}{0.875} & \ci{0.830}{0.779}{0.882} \\
+FORMA-Open & \ci{0.9990}{0.9969}{1.0000} & \ci{0.9996}{0.9988}{1.0000} & \ci{0.860}{0.810}{0.910} & \ci{0.828}{0.777}{0.879} \\
+FORMA-DGCNN-Open & \ci{0.9997}{0.9988}{1.0000} & \ci{0.9999}{0.9996}{1.0000} & \ci{0.895}{0.851}{0.935} & \ci{0.879}{0.836}{0.923} \\
+FORMA-Full$^{\mathrm{in}}$ & \ci{0.9991}{0.9968}{1.0000} & \ci{0.9992}{0.9973}{1.0000} & \ci{0.866}{0.813}{0.919} & \ci{0.842}{0.791}{0.893} \\
+per-capture FLAME registration (FR/SR formula) & \ci{0.9997}{0.9990}{1.0000} & \ci{0.9998}{0.9993}{1.0000} & \ci{0.791}{0.745}{0.842} & \ci{0.744}{0.700}{0.791} \\  % distance between registrations of the single captures, expression included; the paper's FR/SR references use one neutral per identity and meet the criterion by construction (AUC 1, tautological)

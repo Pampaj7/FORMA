@@ -1,0 +1,64 @@
+{
+ "label": "POST HOC, DESCRIPTIVE",
+ "commit": "<commit>",
+ "hifi3d": {
+  "fr": {
+   "file": "datasets/CANONICAL_GT/eval/hifi3d_fr.npz",
+   "n": 500,
+   "max_rel": 2.9800939437130967e-08
+  },
+  "sr": {
+   "file": "datasets/CANONICAL_GT/eval/hifi3d_sr.npz",
+   "n": 500,
+   "max_rel": 2.9801401039282412e-08
+  }
+ },
+ "facescape": {
+  "fr": {
+   "file": "datasets/CANONICAL_GT/eval/facescape_fr.npz",
+   "n": 500,
+   "max_rel": 2.9801093750559825e-08
+  },
+  "sr": {
+   "file": "datasets/CANONICAL_GT/eval/facescape_sr.npz",
+   "n": 500,
+   "max_rel": 2.9801259532686828e-08
+  }
+ },
+ "faceverse": {
+  "fr": {
+   "file": "datasets/CANONICAL_GT/eval/faceverse_fr.npz",
+   "n": 500,
+   "max_rel": 2.9802156488773495e-08
+  },
+  "sr": {
+   "file": "datasets/CANONICAL_GT/eval/faceverse_sr.npz",
+   "n": 500,
+   "max_rel": 2.980200248661756e-08
+  }
+ },
+ "famos": {
+  "fr": {
+   "file": "datasets/CANONICAL_GT/eval/famos_test_fr.npz",
+   "n": 15,
+   "max_rel": 2.9021934878614596e-08
+  },
+  "sr": {
+   "file": "datasets/CANONICAL_GT/eval/famos_test_sr.npz",
+   "n": 15,
+   "max_rel": 2.8716630620171778e-08
+  }
+ },
+ "ava256": {
+  "fr": {
+   "file": "datasets/AVA256/gt/ava256_eval_fr.npz",
+   "n": 200,
+   "max_rel": 2.9801760813793896e-08
+  },
+  "sr": {
+   "file": "datasets/AVA256/gt/ava256_eval_sr.npz",
+   "n": 200,
+   "max_rel": 2.9802084695556875e-08
+  }
+ }
+}

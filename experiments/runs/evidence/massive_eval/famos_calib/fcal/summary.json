@@ -1,0 +1,242 @@
+{
+ "calibration": {
+  "soggetti": 73,
+  "fold": [
+   15,
+   15,
+   15,
+   14,
+   14
+  ],
+  "mesh": 730,
+  "soggetti_tolti": []
+ },
+ "choices_nostro": {
+  "factorized_s1234": {
+   "shape": {
+    "params": {},
+    "auc_cv": 0.8156638142527666
+   },
+   "form": {
+    "params": {
+     "c": 1.0
+    },
+    "auc_cv": 0.8220604094036474
+   },
+   "wccn": {
+    "params": {
+     "lam": 0.1
+    },
+    "auc_cv": 0.9770860378704189
+   },
+   "lda": {
+    "params": {
+     "lam": 0.01,
+     "k": 16
+    },
+    "auc_cv": 0.9980094959009245
+   },
+   "wccn_taglia": {
+    "params": {
+     "g": 16.0
+    },
+    "auc_cv": 0.9715317648700506,
+    "base": {
+     "lam": 0.1
+    }
+   },
+   "lda_taglia": {
+    "params": {
+     "g": 16.0
+    },
+    "auc_cv": 0.9976607226001513,
+    "base": {
+     "lam": 0.01,
+     "k": 16
+    }
+   },
+   "form_c": {
+    "params": {
+     "c": 0.7071067811865476
+    },
+    "auc_cv": 0.8228725863906817
+   }
+  },
+  "massive_main": {
+   "shape": {
+    "params": {},
+    "auc_cv": 0.8446378057639009
+   },
+   "form": {
+    "params": {
+     "c": 1.0
+    },
+    "auc_cv": 0.864356176366843
+   },
+   "wccn": {
+    "params": {
+     "lam": 0.01
+    },
+    "auc_cv": 0.9836919371281276
+   },
+   "lda": {
+    "params": {
+     "lam": 0.01,
+     "k": 16
+    },
+    "auc_cv": 0.9982181154718297
+   },
+   "wccn_taglia": {
+    "params": {
+     "g": 1.4142135623730951
+    },
+    "auc_cv": 0.9841436137759947,
+    "base": {
+     "lam": 0.01
+    }
+   },
+   "lda_taglia": {
+    "params": {
+     "g": 2.8284271247461903
+    },
+    "auc_cv": 0.9982663043200185,
+    "base": {
+     "lam": 0.01,
+     "k": 16
+    }
+   },
+   "form_c": {
+    "params": {
+     "c": 0.7071067811865476
+    },
+    "auc_cv": 0.8682334233385662
+   }
+  },
+  "massive_open": {
+   "shape": {
+    "params": {},
+    "auc_cv": 0.8306031085528229
+   },
+   "form": {
+    "params": {
+     "c": 1.0
+    },
+    "auc_cv": 0.8388100870980871
+   },
+   "wccn": {
+    "params": {
+     "lam": 0.01
+    },
+    "auc_cv": 0.9878235547027927
+   },
+   "lda": {
+    "params": {
+     "lam": 0.001,
+     "k": 16
+    },
+    "auc_cv": 0.9988084899509662
+   },
+   "wccn_taglia": {
+    "params": {
+     "g": 1.0
+    },
+    "auc_cv": 0.9856770629300154,
+    "base": {
+     "lam": 0.01
+    }
+   },
+   "lda_taglia": {
+    "params": {
+     "g": 4.0
+    },
+    "auc_cv": 0.9987921389228056,
+    "base": {
+     "lam": 0.001,
+     "k": 16
+    }
+   },
+   "form_c": {
+    "params": {
+     "c": 0.25
+    },
+    "auc_cv": 0.85925127802004
+   }
+  }
+ },
+ "choices_competitors": {
+  "icp": {
+   "config": "rej_pulli",
+   "auc_cv": 0.9421097355272593,
+   "auc_cv_default": 0.9389039376707948
+  },
+  "now": {
+   "config": "lmk68",
+   "auc_cv": 0.9265025073550788,
+   "auc_cv_default": 0.9264146532550341
+  }
+ },
+ "terzili_expr_mm": [
+  0.8617977098666666,
+  3.315187471333333
+ ],
+ "controlli": {
+  "griglia_icp_default_vs_external": {
+   "n": 11175,
+   "nan": 0,
+   "max_abs": 9.414691248821327e-14,
+   "median_abs": 4.440892098500626e-15,
+   "p95_abs": 2.3092638912203256e-14,
+   "equal": 674
+  },
+  "griglia_now_default_vs_external": {
+   "n": 11175,
+   "nan": 0,
+   "max_abs": 0.0,
+   "median_abs": 0.0,
+   "p95_abs": 0.0,
+   "equal": 11175
+  },
+  "factorized_s1234_form_recomputed_vs_external": {
+   "n": 11175,
+   "nan": 0,
+   "max_abs": 0.0,
+   "median_abs": 0.0,
+   "p95_abs": 0.0,
+   "equal": 11175
+  },
+  "massive_main_form_recomputed_vs_external": {
+   "n": 11175,
+   "nan": 0,
+   "max_abs": 0.0,
+   "median_abs": 0.0,
+   "p95_abs": 0.0,
+   "equal": 11175
+  },
+  "massive_open_form_recomputed_vs_external": {
+   "n": 11175,
+   "nan": 0,
+   "max_abs": 0.0,
+   "median_abs": 0.0,
+   "p95_abs": 0.0,
+   "equal": 11175
+  },
+  "metrics_di_base_vs_external_max_abs": 0.0
+ },
+ "controlli_ok": {
+  "embed_factorized_s1234": true,
+  "embed_massive_main": true,
+  "embed_massive_open": true
+ },
+ "test": {
+  "scans": 150,
+  "soggetti": 15,
+  "coppie": 11175,
+  "same_person": 675
+ },
+ "replicates": 1000,
+ "seme": 1234,
+ "seconds": 290.75701999664307,
+ "host": "<host>",
+ "job": "<job>",
+ "date": "2026-10-19 14:52:22"
+}

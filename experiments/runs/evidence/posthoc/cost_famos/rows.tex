@@ -1,0 +1,25 @@
+% Rows written by forma_famos.py report (this folder) from the job measurements; do not edit by hand.
+% POST HOC, descriptive. Time 'FaMoS / synthetic': FaMoS = PROJECTION to 10,000 meshes from the 150 evaluated
+% FaMoS patches as fixed cost per process + steady-state rate (mean per mesh after the first 10 meshes), median
+% of 3 runs after a warm-up, same node type and allocation; synthetic = MEASURED end to end on 10,000 synthetic
+% meshes (the same rule returns it unchanged). + ICP adds the rigid-ICP verification time of App. cost;
+% ICP/row = full rigid ICP / row time.
+%
+% ---- Tab. 4 (tab:retrieve), rows to replace (FORMA-DGCNN = Compact s1234, as in the table):
+\ours{FORMA-Open} & 0.887 & 0.977 & 23.7\,min / 41.6\,min & 146 / 83$\times$ \\
+\quad + ICP, $k{=}10$ & 0.947 & 0.999 & 30.7\,min / 48.6\,min & 113 / 71$\times$ \\
+\ours{FORMA-DGCNN} & 0.860 & 1.000 & 1.0\,min / 1.2\,min & 3433 / 2763$\times$ \\
+\quad + ICP, $k{=}10$ & 0.933 & 1.000 & 8.0\,min / 8.2\,min & 433 / 420$\times$ \\
+%
+% ---- supp:tab:retrieve_ext, same rows with intervals:
+FORMA-Open & \ci{0.887}{0.840}{0.933} & \ci{0.977}{0.968}{0.985} & -- & \ci{0.692}{0.610}{0.771} & 23.7\,min / 41.6\,min & 146 / 83$\times$ \\
+\quad + rigid ICP, $k{=}10$ & \ci{0.947}{0.907}{0.980} & \ci{0.999}{0.997}{1.000} & 9.4\% / 1.4\% & \ci{0.721}{0.647}{0.792} & 30.7\,min / 48.6\,min & 113 / 71$\times$ \\
+FORMA-DGCNN & \ci{0.860}{0.807}{0.913} & \ci{1.000}{1.000}{1.000} & -- & \ci{0.695}{0.616}{0.777} & 1.0\,min / 1.2\,min & 3433 / 2763$\times$ \\
+\quad + rigid ICP, $k{=}10$ & \ci{0.933}{0.900}{0.967} & \ci{1.000}{1.000}{1.000} & 9.0\% / 1.4\% & \ci{0.718}{0.649}{0.788} & 8.0\,min / 8.2\,min & 433 / 420$\times$ \\
+%
+% ---- supp:tab:cost, section "measured resources" (N = 10,000): FaMoS rows, PROJECTED as above.
+% CPU (core-h) = CPU-only phases -- 1 core x wall clock (cuDSS host threads not counted, as for FORMA-DN
+% measured); GPU (h) = phases with the GPU; x FORMA = against FORMA-DN measured.
+10{,}000 & FORMA-Open, FaMoS scans (projected) & 0.0758--0.3951 & 0.3175 & 23.7\,min & 0.57 \\
+10{,}000 & FORMA-DGCNN-Open, FaMoS scans (projected) & 0.0042--0.0167 & 0.0106 & 1.0\,min & 0.02 \\
+10{,}000 & FORMA-DGCNN, FaMoS scans (projected) & 0.0042--0.0168 & 0.0107 & 1.0\,min & 0.02 \\

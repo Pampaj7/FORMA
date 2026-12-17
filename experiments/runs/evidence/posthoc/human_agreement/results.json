@@ -1,0 +1,1935 @@
+{
+ "label": "POST HOC, descriptive",
+ "reproduction": {
+  "rows": [
+   {
+    "what": "F_vs_S q",
+    "published": 0.227,
+    "recomputed": 0.227381,
+    "ok": true
+   },
+   {
+    "what": "F_vs_S ci_low",
+    "published": 0.189,
+    "recomputed": 0.188517,
+    "ok": true
+   },
+   {
+    "what": "F_vs_S ci_high",
+    "published": 0.266,
+    "recomputed": 0.266245,
+    "ok": true
+   },
+   {
+    "what": "F_vs_size q",
+    "published": 0.91,
+    "recomputed": 0.909524,
+    "ok": true
+   },
+   {
+    "what": "F_vs_size ci_low",
+    "published": 0.859,
+    "recomputed": 0.859259,
+    "ok": true
+   },
+   {
+    "what": "F_vs_size ci_high",
+    "published": 0.96,
+    "recomputed": 0.959788,
+    "ok": true
+   },
+   {
+    "what": "S_vs_maxabs q",
+    "published": 0.586,
+    "recomputed": 0.585714,
+    "ok": true
+   },
+   {
+    "what": "S_vs_maxabs ci_low",
+    "published": 0.49,
+    "recomputed": 0.489613,
+    "ok": true
+   },
+   {
+    "what": "S_vs_maxabs ci_high",
+    "published": 0.682,
+    "recomputed": 0.681815,
+    "ok": true
+   },
+   {
+    "what": "overall S",
+    "published": 0.764,
+    "recomputed": 0.764286,
+    "ok": true
+   },
+   {
+    "what": "overall F",
+    "published": 0.401,
+    "recomputed": 0.400794,
+    "ok": true
+   },
+   {
+    "what": "overall size_only",
+    "published": 0.256,
+    "recomputed": 0.255556,
+    "ok": true
+   },
+   {
+    "what": "fleiss_kappa",
+    "published": 0.471,
+    "recomputed": 0.471263,
+    "ok": true
+   },
+   {
+    "what": "n_participants",
+    "published": 70.0,
+    "recomputed": 70.0,
+    "ok": true
+   },
+   {
+    "what": "n_responses",
+    "published": 1260.0,
+    "recomputed": 1260.0,
+    "ok": true
+   },
+   {
+    "what": "n_triplets_seen",
+    "published": 347.0,
+    "recomputed": 347.0,
+    "ok": true
+   }
+  ],
+  "max_abs_diff_vs_analysis_20261021": 0.0,
+  "gt_matrix_choice_mismatches": {
+   "F": 0,
+   "S": 0,
+   "size_only": 0,
+   "unified": 0,
+   "maxabs": 0
+  },
+  "via_method_chain": {
+   "F": {
+    "F_vs_S": [
+     0.227381,
+     0.1884,
+     0.2664
+    ],
+    "F_vs_size": [
+     0.909524,
+     0.8584,
+     0.9607
+    ],
+    "S_vs_maxabs": [
+     0.585714,
+     0.4939,
+     0.6775
+    ],
+    "overall": [
+     0.400794,
+     0.3599,
+     0.4417
+    ]
+   },
+   "S": {
+    "F_vs_S": [
+     0.772619,
+     0.7336,
+     0.8116
+    ],
+    "F_vs_size": [
+     0.909524,
+     0.8584,
+     0.9607
+    ],
+    "S_vs_maxabs": [
+     0.585714,
+     0.4897,
+     0.6817
+    ],
+    "overall": [
+     0.764286,
+     0.7308,
+     0.7978
+    ]
+   },
+   "size_only": {
+    "F_vs_S": [
+     0.227381,
+     0.1884,
+     0.2664
+    ],
+    "F_vs_size": [
+     0.090476,
+     0.0393,
+     0.1416
+    ],
+    "S_vs_maxabs": [
+     0.533333,
+     0.4294,
+     0.6372
+    ],
+    "overall": [
+     0.255556,
+     0.221,
+     0.2901
+    ]
+   }
+  },
+  "ok": true,
+  "failures": []
+ },
+ "methods": {
+  "compact_s1234|dF": {
+   "F_vs_S": {
+    "q": 0.24523809523809523,
+    "ci_low": 0.20715478286436956,
+    "ci_high": 0.2833214076118209,
+    "se": 0.019192143600885787,
+    "df": 98.59489910367897,
+    "n_responses": 840,
+    "n_triplets": 196
+   },
+   "F_vs_size": {
+    "q": 0.9095238095238095,
+    "ci_low": 0.8583892142518563,
+    "ci_high": 0.9606584047957627,
+    "se": 0.02551639510101578,
+    "df": 55.06723000651465,
+    "n_responses": 210,
+    "n_triplets": 74
+   },
+   "S_vs_maxabs": {
+    "q": 0.6190476190476191,
+    "ci_low": 0.5287627958352549,
+    "ci_high": 0.7093324422599833,
+    "se": 0.04510614574760035,
+    "df": 58.14935621818182,
+    "n_responses": 210,
+    "n_triplets": 77
+   },
+   "overall": {
+    "q": 0.41825396825396827,
+    "ci_low": 0.376371301141139,
+    "ci_high": 0.46013663536679755,
+    "se": 0.021253680733547064,
+    "df": 224.0680642621505,
+    "n_responses": 1260,
+    "n_triplets": 347
+   },
+   "label": "FORMA-Compact, seed 1, $d_F$",
+   "group": "FORMA",
+   "ties_seen": 0,
+   "failures_seen": 0,
+   "ties_all": 0,
+   "failures_all": 0,
+   "ties_by_stratum": {
+    "F_vs_S": 0,
+    "F_vs_size": 0,
+    "S_vs_maxabs": 0
+   },
+   "failures_by_stratum": {
+    "F_vs_S": 0,
+    "F_vs_size": 0,
+    "S_vs_maxabs": 0
+   },
+   "agree_with_FR_seen": 0.9077809798270894
+  },
+  "compact_s1234|dP": {
+   "F_vs_S": {
+    "q": 0.7726190476190476,
+    "ci_low": 0.7336210460811908,
+    "ci_high": 0.8116170491569045,
+    "se": 0.01962008658346643,
+    "df": 86.84916823529537,
+    "n_responses": 840,
+    "n_triplets": 196
+   },
+   "F_vs_size": {
+    "q": 0.9095238095238095,
+    "ci_low": 0.8583892142518563,
+    "ci_high": 0.9606584047957627,
+    "se": 0.02551639510101578,
+    "df": 55.06723000651465,
+    "n_responses": 210,
+    "n_triplets": 74
+   },
+   "S_vs_maxabs": {
+    "q": 0.6095238095238096,
+    "ci_low": 0.5152612534631036,
+    "ci_high": 0.7037863655845156,
+    "se": 0.04716342408133495,
+    "df": 62.526376645578765,
+    "n_responses": 210,
+    "n_triplets": 77
+   },
+   "overall": {
+    "q": 0.7682539682539683,
+    "ci_low": 0.7352913068480973,
+    "ci_high": 0.8012166296598393,
+    "se": 0.016653714490178828,
+    "df": 123.88730482856951,
+    "n_responses": 1260,
+    "n_triplets": 347
+   },
+   "label": "FORMA-Compact, seed 1, $d_P$",
+   "group": "FORMA",
+   "ties_seen": 0,
+   "failures_seen": 0,
+   "ties_all": 0,
+   "failures_all": 0,
+   "ties_by_stratum": {
+    "F_vs_S": 0,
+    "F_vs_size": 0,
+    "S_vs_maxabs": 0
+   },
+   "failures_by_stratum": {
+    "F_vs_S": 0,
+    "F_vs_size": 0,
+    "S_vs_maxabs": 0
+   },
+   "agree_with_FR_seen": 0.3804034582132565
+  },
+  "compact_s2345|dF": {
+   "F_vs_S": {
+    "q": 0.2511904761904762,
+    "ci_low": 0.2104684264229381,
+    "ci_high": 0.2919125259580143,
+    "se": 0.02053014501206222,
+    "df": 101.87401044796819,
+    "n_responses": 840,
+    "n_triplets": 196
+   },
+   "F_vs_size": {
+    "q": 0.9095238095238095,
+    "ci_low": 0.8583892142518563,
+    "ci_high": 0.9606584047957627,
+    "se": 0.02551639510101578,
+    "df": 55.06723000651465,
+    "n_responses": 210,
+    "n_triplets": 74
+   },
+   "S_vs_maxabs": {
+    "q": 0.580952380952381,
+    "ci_low": 0.4865860014300398,
+    "ci_high": 0.6753187604747222,
+    "se": 0.0471956670549464,
+    "df": 61.2306595652778,
+    "n_responses": 210,
+    "n_triplets": 77
+   },
+   "overall": {
+    "q": 0.4158730158730159,
+    "ci_low": 0.37361220866340256,
+    "ci_high": 0.45813382308262923,
+    "se": 0.021430749011811214,
+    "df": 198.76825535823463,
+    "n_responses": 1260,
+    "n_triplets": 347
+   },
+   "label": "FORMA-Compact, seed 2, $d_F$",
+   "group": "FORMA",
+   "ties_seen": 0,
+   "failures_seen": 0,
+   "ties_all": 0,
+   "failures_all": 0,
+   "ties_by_stratum": {
+    "F_vs_S": 0,
+    "F_vs_size": 0,
+    "S_vs_maxabs": 0
+   },
+   "failures_by_stratum": {
+    "F_vs_S": 0,
+    "F_vs_size": 0,
+    "S_vs_maxabs": 0
+   },
+   "agree_with_FR_seen": 0.9048991354466859
+  },
+  "compact_s2345|dP": {
+   "F_vs_S": {
+    "q": 0.7726190476190476,
+    "ci_low": 0.7348824187251507,
+    "ci_high": 0.8103556765129446,
+    "se": 0.018983454106590296,
+    "df": 86.196757887717,
+    "n_responses": 840,
+    "n_triplets": 196
+   },
+   "F_vs_size": {
+    "q": 0.9095238095238095,
+    "ci_low": 0.8583892142518563,
+    "ci_high": 0.9606584047957627,
+    "se": 0.02551639510101578,
+    "df": 55.06723000651465,
+    "n_responses": 210,
+    "n_triplets": 74
+   },
+   "S_vs_maxabs": {
+    "q": 0.6238095238095238,
+    "ci_low": 0.5318477014504863,
+    "ci_high": 0.7157713461685613,
+    "se": 0.045986588270369784,
+    "df": 60.80528229544805,
+    "n_responses": 210,
+    "n_triplets": 77
+   },
+   "overall": {
+    "q": 0.7706349206349207,
+    "ci_low": 0.7373895373510679,
+    "ci_high": 0.8038803039187734,
+    "se": 0.016794514154218176,
+    "df": 122.38033531185516,
+    "n_responses": 1260,
+    "n_triplets": 347
+   },
+   "label": "FORMA-Compact, seed 2, $d_P$",
+   "group": "FORMA",
+   "ties_seen": 0,
+   "failures_seen": 0,
+   "ties_all": 0,
+   "failures_all": 0,
+   "ties_by_stratum": {
+    "F_vs_S": 0,
+    "F_vs_size": 0,
+    "S_vs_maxabs": 0
+   },
+   "failures_by_stratum": {
+    "F_vs_S": 0,
+    "F_vs_size": 0,
+    "S_vs_maxabs": 0
+   },
+   "agree_with_FR_seen": 0.3746397694524496
+  },
+  "full|dF": {
+   "F_vs_S": {
+    "q": 0.22738095238095238,
+    "ci_low": 0.18838295084309553,
+    "ci_high": 0.2663789539188092,
+    "se": 0.019620086583466426,
+    "df": 86.84916823529532,
+    "n_responses": 840,
+    "n_triplets": 196
+   },
+   "F_vs_size": {
+    "q": 0.9095238095238095,
+    "ci_low": 0.8583892142518563,
+    "ci_high": 0.9606584047957627,
+    "se": 0.02551639510101578,
+    "df": 55.06723000651465,
+    "n_responses": 210,
+    "n_triplets": 74
+   },
+   "S_vs_maxabs": {
+    "q": 0.6285714285714286,
+    "ci_low": 0.5348245314397759,
+    "ci_high": 0.7223183257030812,
+    "se": 0.04690884545054379,
+    "df": 62.758857232507296,
+    "n_responses": 210,
+    "n_triplets": 77
+   },
+   "overall": {
+    "q": 0.40793650793650793,
+    "ci_low": 0.3671610725885153,
+    "ci_high": 0.44871194328450054,
+    "se": 0.02068729593120034,
+    "df": 215.41815192879454,
+    "n_responses": 1260,
+    "n_triplets": 347
+   },
+   "label": "FORMA-Full, $d_F$",
+   "group": "FORMA",
+   "ties_seen": 0,
+   "failures_seen": 0,
+   "ties_all": 0,
+   "failures_all": 0,
+   "ties_by_stratum": {
+    "F_vs_S": 0,
+    "F_vs_size": 0,
+    "S_vs_maxabs": 0
+   },
+   "failures_by_stratum": {
+    "F_vs_S": 0,
+    "F_vs_size": 0,
+    "S_vs_maxabs": 0
+   },
+   "agree_with_FR_seen": 0.9452449567723343
+  },
+  "full|dP": {
+   "F_vs_S": {
+    "q": 0.7726190476190476,
+    "ci_low": 0.7336210460811908,
+    "ci_high": 0.8116170491569045,
+    "se": 0.01962008658346643,
+    "df": 86.84916823529537,
+    "n_responses": 840,
+    "n_triplets": 196
+   },
+   "F_vs_size": {
+    "q": 0.9095238095238095,
+    "ci_low": 0.8583892142518563,
+    "ci_high": 0.9606584047957627,
+    "se": 0.02551639510101578,
+    "df": 55.06723000651465,
+    "n_responses": 210,
+    "n_triplets": 74
+   },
+   "S_vs_maxabs": {
+    "q": 0.6285714285714286,
+    "ci_low": 0.5374385673973554,
+    "ci_high": 0.7197042897455017,
+    "se": 0.04555649056098163,
+    "df": 59.798619777234066,
+    "n_responses": 210,
+    "n_triplets": 77
+   },
+   "overall": {
+    "q": 0.7714285714285715,
+    "ci_low": 0.7371323251392738,
+    "ci_high": 0.8057248177178691,
+    "se": 0.017320516767649046,
+    "df": 119.03609655953895,
+    "n_responses": 1260,
+    "n_triplets": 347
+   },
+   "label": "FORMA-Full, $d_P$",
+   "group": "FORMA",
+   "ties_seen": 0,
+   "failures_seen": 0,
+   "ties_all": 0,
+   "failures_all": 0,
+   "ties_by_stratum": {
+    "F_vs_S": 0,
+    "F_vs_size": 0,
+    "S_vs_maxabs": 0
+   },
+   "failures_by_stratum": {
+    "F_vs_S": 0,
+    "F_vs_size": 0,
+    "S_vs_maxabs": 0
+   },
+   "agree_with_FR_seen": 0.345821325648415
+  },
+  "open|dF": {
+   "F_vs_S": {
+    "q": 0.22738095238095238,
+    "ci_low": 0.18838295084309553,
+    "ci_high": 0.2663789539188092,
+    "se": 0.019620086583466426,
+    "df": 86.84916823529532,
+    "n_responses": 840,
+    "n_triplets": 196
+   },
+   "F_vs_size": {
+    "q": 0.9095238095238095,
+    "ci_low": 0.8583892142518563,
+    "ci_high": 0.9606584047957627,
+    "se": 0.02551639510101578,
+    "df": 55.06723000651465,
+    "n_responses": 210,
+    "n_triplets": 74
+   },
+   "S_vs_maxabs": {
+    "q": 0.5857142857142857,
+    "ci_low": 0.49219704764661326,
+    "ci_high": 0.6792315237819582,
+    "se": 0.046760210225479396,
+    "df": 60.53847084889691,
+    "n_responses": 210,
+    "n_triplets": 77
+   },
+   "overall": {
+    "q": 0.4007936507936508,
+    "ci_low": 0.36007208786390293,
+    "ci_high": 0.4415152137233987,
+    "se": 0.020641261629050577,
+    "df": 185.666043719666,
+    "n_responses": 1260,
+    "n_triplets": 347
+   },
+   "label": "FORMA-Open, $d_F$",
+   "group": "FORMA",
+   "ties_seen": 0,
+   "failures_seen": 0,
+   "ties_all": 0,
+   "failures_all": 0,
+   "ties_by_stratum": {
+    "F_vs_S": 0,
+    "F_vs_size": 0,
+    "S_vs_maxabs": 0
+   },
+   "failures_by_stratum": {
+    "F_vs_S": 0,
+    "F_vs_size": 0,
+    "S_vs_maxabs": 0
+   },
+   "agree_with_FR_seen": 0.9654178674351584
+  },
+  "open|dP": {
+   "F_vs_S": {
+    "q": 0.7726190476190476,
+    "ci_low": 0.7336210460811908,
+    "ci_high": 0.8116170491569045,
+    "se": 0.01962008658346643,
+    "df": 86.84916823529537,
+    "n_responses": 840,
+    "n_triplets": 196
+   },
+   "F_vs_size": {
+    "q": 0.9095238095238095,
+    "ci_low": 0.8583892142518563,
+    "ci_high": 0.9606584047957627,
+    "se": 0.02551639510101578,
+    "df": 55.06723000651465,
+    "n_responses": 210,
+    "n_triplets": 74
+   },
+   "S_vs_maxabs": {
+    "q": 0.6190476190476191,
+    "ci_low": 0.5264993810496268,
+    "ci_high": 0.7115958570456113,
+    "se": 0.04627775018711291,
+    "df": 60.67075758423632,
+    "n_responses": 210,
+    "n_triplets": 77
+   },
+   "overall": {
+    "q": 0.7698412698412699,
+    "ci_low": 0.7360193863756871,
+    "ci_high": 0.8036631533068527,
+    "se": 0.01708329284734459,
+    "df": 120.64704814429182,
+    "n_responses": 1260,
+    "n_triplets": 347
+   },
+   "label": "FORMA-Open, $d_P$",
+   "group": "FORMA",
+   "ties_seen": 0,
+   "failures_seen": 0,
+   "ties_all": 0,
+   "failures_all": 0,
+   "ties_by_stratum": {
+    "F_vs_S": 0,
+    "F_vs_size": 0,
+    "S_vs_maxabs": 0
+   },
+   "failures_by_stratum": {
+    "F_vs_S": 0,
+    "F_vs_size": 0,
+    "S_vs_maxabs": 0
+   },
+   "agree_with_FR_seen": 0.3400576368876081
+  },
+  "dgcnn_open_s1234|dF": {
+   "F_vs_S": {
+    "q": 0.22738095238095238,
+    "ci_low": 0.18838295084309553,
+    "ci_high": 0.2663789539188092,
+    "se": 0.019620086583466426,
+    "df": 86.84916823529532,
+    "n_responses": 840,
+    "n_triplets": 196
+   },
+   "F_vs_size": {
+    "q": 0.9095238095238095,
+    "ci_low": 0.8583892142518563,
+    "ci_high": 0.9606584047957627,
+    "se": 0.02551639510101578,
+    "df": 55.06723000651465,
+    "n_responses": 210,
+    "n_triplets": 74
+   },
+   "S_vs_maxabs": {
+    "q": 0.6142857142857143,
+    "ci_low": 0.5230261064912066,
+    "ci_high": 0.705545322080222,
+    "se": 0.04561466540295159,
+    "df": 59.471132252359574,
+    "n_responses": 210,
+    "n_triplets": 77
+   },
+   "overall": {
+    "q": 0.40555555555555556,
+    "ci_low": 0.3647390623250238,
+    "ci_high": 0.4463720487860873,
+    "se": 0.020699127018533946,
+    "df": 200.0299245439499,
+    "n_responses": 1260,
+    "n_triplets": 347
+   },
+   "label": "FORMA-DGCNN-Open, seed 1, $d_F$",
+   "group": "FORMA",
+   "ties_seen": 0,
+   "failures_seen": 0,
+   "ties_all": 0,
+   "failures_all": 0,
+   "ties_by_stratum": {
+    "F_vs_S": 0,
+    "F_vs_size": 0,
+    "S_vs_maxabs": 0
+   },
+   "failures_by_stratum": {
+    "F_vs_S": 0,
+    "F_vs_size": 0,
+    "S_vs_maxabs": 0
+   },
+   "agree_with_FR_seen": 0.9596541786743515
+  },
+  "dgcnn_open_s1234|dP": {
+   "F_vs_S": {
+    "q": 0.7726190476190476,
+    "ci_low": 0.7336210460811908,
+    "ci_high": 0.8116170491569045,
+    "se": 0.01962008658346643,
+    "df": 86.84916823529537,
+    "n_responses": 840,
+    "n_triplets": 196
+   },
+   "F_vs_size": {
+    "q": 0.9095238095238095,
+    "ci_low": 0.8583892142518563,
+    "ci_high": 0.9606584047957627,
+    "se": 0.02551639510101578,
+    "df": 55.06723000651465,
+    "n_responses": 210,
+    "n_triplets": 74
+   },
+   "S_vs_maxabs": {
+    "q": 0.580952380952381,
+    "ci_low": 0.48782503201286054,
+    "ci_high": 0.6740797298919015,
+    "se": 0.046531057974329285,
+    "df": 58.43271323949548,
+    "n_responses": 210,
+    "n_triplets": 77
+   },
+   "overall": {
+    "q": 0.7634920634920634,
+    "ci_low": 0.7305097229788097,
+    "ci_high": 0.7964744040053172,
+    "se": 0.01666743284525496,
+    "df": 126.80062559036273,
+    "n_responses": 1260,
+    "n_triplets": 347
+   },
+   "label": "FORMA-DGCNN-Open, seed 1, $d_P$",
+   "group": "FORMA",
+   "ties_seen": 0,
+   "failures_seen": 0,
+   "ties_all": 0,
+   "failures_all": 0,
+   "ties_by_stratum": {
+    "F_vs_S": 0,
+    "F_vs_size": 0,
+    "S_vs_maxabs": 0
+   },
+   "failures_by_stratum": {
+    "F_vs_S": 0,
+    "F_vs_size": 0,
+    "S_vs_maxabs": 0
+   },
+   "agree_with_FR_seen": 0.345821325648415
+  },
+  "icp_mm": {
+   "F_vs_S": {
+    "q": 0.4452380952380952,
+    "ci_low": 0.3926571443885761,
+    "ci_high": 0.49781904608761435,
+    "se": 0.02659240255960046,
+    "df": 138.0893462420345,
+    "n_responses": 840,
+    "n_triplets": 196
+   },
+   "F_vs_size": {
+    "q": 0.8952380952380953,
+    "ci_low": 0.8409456367740008,
+    "ci_high": 0.9495305537021898,
+    "se": 0.02707996733535952,
+    "df": 53.98294538439188,
+    "n_responses": 210,
+    "n_triplets": 74
+   },
+   "S_vs_maxabs": {
+    "q": 0.638095238095238,
+    "ci_low": 0.5477943764752851,
+    "ci_high": 0.728396099715191,
+    "se": 0.045121530473439815,
+    "df": 58.600281940742704,
+    "n_responses": 210,
+    "n_triplets": 77
+   },
+   "overall": {
+    "q": 0.5523809523809524,
+    "ci_low": 0.5080034704962508,
+    "ci_high": 0.596758434265654,
+    "se": 0.022529008135295212,
+    "df": 242.54298554854176,
+    "n_responses": 1260,
+    "n_triplets": 347
+   },
+   "label": "Rigid ICP, mm",
+   "group": "registration",
+   "ties_seen": 0,
+   "failures_seen": 0,
+   "ties_all": 0,
+   "failures_all": 0,
+   "ties_by_stratum": {
+    "F_vs_S": 0,
+    "F_vs_size": 0,
+    "S_vs_maxabs": 0
+   },
+   "failures_by_stratum": {
+    "F_vs_S": 0,
+    "F_vs_size": 0,
+    "S_vs_maxabs": 0
+   },
+   "agree_with_FR_seen": 0.7262247838616714
+  },
+  "icp_cs": {
+   "F_vs_S": {
+    "q": 0.7583333333333333,
+    "ci_low": 0.7190275700054884,
+    "ci_high": 0.7976390966611782,
+    "se": 0.019800276586327336,
+    "df": 95.51919764879864,
+    "n_responses": 840,
+    "n_triplets": 196
+   },
+   "F_vs_size": {
+    "q": 0.9,
+    "ci_low": 0.8469063939939636,
+    "ci_high": 0.9530936060060364,
+    "se": 0.026481279505355407,
+    "df": 53.9185343250404,
+    "n_responses": 210,
+    "n_triplets": 74
+   },
+   "S_vs_maxabs": {
+    "q": 0.680952380952381,
+    "ci_low": 0.5990564525004256,
+    "ci_high": 0.7628483094043363,
+    "se": 0.04088912308575148,
+    "df": 56.46326377952624,
+    "n_responses": 210,
+    "n_triplets": 77
+   },
+   "overall": {
+    "q": 0.7690476190476191,
+    "ci_low": 0.7354567233849447,
+    "ci_high": 0.8026385147102935,
+    "se": 0.01697742585461923,
+    "df": 128.73979383226137,
+    "n_responses": 1260,
+    "n_triplets": 347
+   },
+   "label": "Rigid ICP, size-normalized",
+   "group": "registration",
+   "ties_seen": 0,
+   "failures_seen": 0,
+   "ties_all": 0,
+   "failures_all": 0,
+   "ties_by_stratum": {
+    "F_vs_S": 0,
+    "F_vs_size": 0,
+    "S_vs_maxabs": 0
+   },
+   "failures_by_stratum": {
+    "F_vs_S": 0,
+    "F_vs_size": 0,
+    "S_vs_maxabs": 0
+   },
+   "agree_with_FR_seen": 0.37752161383285304
+  },
+  "icp_comp": {
+   "F_vs_S": {
+    "q": 0.22738095238095238,
+    "ci_low": 0.18838295084309553,
+    "ci_high": 0.2663789539188092,
+    "se": 0.019620086583466426,
+    "df": 86.84916823529532,
+    "n_responses": 840,
+    "n_triplets": 196
+   },
+   "F_vs_size": {
+    "q": 0.861904761904762,
+    "ci_low": 0.7952927681680686,
+    "ci_high": 0.9285167556414553,
+    "se": 0.03328247536308698,
+    "df": 58.416796109293436,
+    "n_responses": 210,
+    "n_triplets": 74
+   },
+   "S_vs_maxabs": {
+    "q": 0.6190476190476191,
+    "ci_low": 0.5283308571673219,
+    "ci_high": 0.7097643809279163,
+    "se": 0.04531190148154358,
+    "df": 57.54900227826685,
+    "n_responses": 210,
+    "n_triplets": 77
+   },
+   "overall": {
+    "q": 0.3984126984126984,
+    "ci_low": 0.3580166173176845,
+    "ci_high": 0.43880877950771224,
+    "se": 0.02047398105737192,
+    "df": 182.54344240837955,
+    "n_responses": 1260,
+    "n_triplets": 347
+   },
+   "label": "Rigid ICP + composition",
+   "group": "registration",
+   "ties_seen": 0,
+   "failures_seen": 0,
+   "ties_all": 0,
+   "failures_all": 0,
+   "ties_by_stratum": {
+    "F_vs_S": 0,
+    "F_vs_size": 0,
+    "S_vs_maxabs": 0
+   },
+   "failures_by_stratum": {
+    "F_vs_S": 0,
+    "F_vs_size": 0,
+    "S_vs_maxabs": 0
+   },
+   "agree_with_FR_seen": 0.9048991354466859
+  },
+  "now": {
+   "F_vs_S": {
+    "q": 0.3952380952380952,
+    "ci_low": 0.34336522701928707,
+    "ci_high": 0.4471109634569034,
+    "se": 0.02623121404265122,
+    "df": 136.2785645953662,
+    "n_responses": 840,
+    "n_triplets": 196
+   },
+   "F_vs_size": {
+    "q": 0.9047619047619048,
+    "ci_low": 0.8533818735278993,
+    "ci_high": 0.9561419359959102,
+    "se": 0.025621239467457237,
+    "df": 53.43064890136671,
+    "n_responses": 210,
+    "n_triplets": 74
+   },
+   "S_vs_maxabs": {
+    "q": 0.6571428571428571,
+    "ci_low": 0.5654070543901006,
+    "ci_high": 0.7488786598956136,
+    "se": 0.045908209682589046,
+    "df": 63.15597640290041,
+    "n_responses": 210,
+    "n_triplets": 77
+   },
+   "overall": {
+    "q": 0.5238095238095238,
+    "ci_low": 0.4793398722983969,
+    "ci_high": 0.5682791753206508,
+    "se": 0.02257866593048057,
+    "df": 248.84355374803388,
+    "n_responses": 1260,
+    "n_triplets": 347
+   },
+   "label": "NoW metrical",
+   "group": "registration",
+   "ties_seen": 0,
+   "failures_seen": 0,
+   "ties_all": 0,
+   "failures_all": 0,
+   "ties_by_stratum": {
+    "F_vs_S": 0,
+    "F_vs_size": 0,
+    "S_vs_maxabs": 0
+   },
+   "failures_by_stratum": {
+    "F_vs_S": 0,
+    "F_vs_size": 0,
+    "S_vs_maxabs": 0
+   },
+   "agree_with_FR_seen": 0.7723342939481268
+  },
+  "fit_gnm|direct": {
+   "F_vs_S": {
+    "q": 0.2369047619047619,
+    "ci_low": 0.19836382373424688,
+    "ci_high": 0.2754457000752769,
+    "se": 0.019412948461189013,
+    "df": 94.74027812355236,
+    "n_responses": 840,
+    "n_triplets": 196
+   },
+   "F_vs_size": {
+    "q": 0.8714285714285714,
+    "ci_low": 0.8062057660877688,
+    "ci_high": 0.936651376769374,
+    "se": 0.0326334642537144,
+    "df": 62.508783530814775,
+    "n_responses": 210,
+    "n_triplets": 74
+   },
+   "S_vs_maxabs": {
+    "q": 0.6142857142857143,
+    "ci_low": 0.5238875868790211,
+    "ci_high": 0.7046838416924075,
+    "se": 0.04515283204121691,
+    "df": 57.55402340878817,
+    "n_responses": 210,
+    "n_triplets": 77
+   },
+   "overall": {
+    "q": 0.40555555555555556,
+    "ci_low": 0.3642909945791549,
+    "ci_high": 0.4468201165319562,
+    "se": 0.020950189968422427,
+    "df": 246.08225440896243,
+    "n_responses": 1260,
+    "n_triplets": 347
+   },
+   "label": "GNM fit, direct",
+   "group": "fit",
+   "ties_seen": 0,
+   "failures_seen": 0,
+   "ties_all": 0,
+   "failures_all": 0,
+   "ties_by_stratum": {
+    "F_vs_S": 0,
+    "F_vs_size": 0,
+    "S_vs_maxabs": 0
+   },
+   "failures_by_stratum": {
+    "F_vs_S": 0,
+    "F_vs_size": 0,
+    "S_vs_maxabs": 0
+   },
+   "agree_with_FR_seen": 0.8587896253602305
+  },
+  "fit_gnm|comp": {
+   "F_vs_S": {
+    "q": 0.24166666666666667,
+    "ci_low": 0.20304917570417477,
+    "ci_high": 0.2802841576291586,
+    "se": 0.019447888491622035,
+    "df": 93.3966266242667,
+    "n_responses": 840,
+    "n_triplets": 196
+   },
+   "F_vs_size": {
+    "q": 0.8857142857142857,
+    "ci_low": 0.8292939652903553,
+    "ci_high": 0.9421346061382161,
+    "se": 0.028134144572982064,
+    "df": 53.39026593784535,
+    "n_responses": 210,
+    "n_triplets": 74
+   },
+   "S_vs_maxabs": {
+    "q": 0.5952380952380952,
+    "ci_low": 0.5005408653505115,
+    "ci_high": 0.689935325125679,
+    "se": 0.047339040206437734,
+    "df": 59.844809154171536,
+    "n_responses": 210,
+    "n_triplets": 77
+   },
+   "overall": {
+    "q": 0.40793650793650793,
+    "ci_low": 0.36694031281290096,
+    "ci_high": 0.4489327030601149,
+    "se": 0.020816101153078425,
+    "df": 251.36472540907184,
+    "n_responses": 1260,
+    "n_triplets": 347
+   },
+   "label": "GNM fit + composition",
+   "group": "fit",
+   "ties_seen": 0,
+   "failures_seen": 0,
+   "ties_all": 0,
+   "failures_all": 0,
+   "ties_by_stratum": {
+    "F_vs_S": 0,
+    "F_vs_size": 0,
+    "S_vs_maxabs": 0
+   },
+   "failures_by_stratum": {
+    "F_vs_S": 0,
+    "F_vs_size": 0,
+    "S_vs_maxabs": 0
+   },
+   "agree_with_FR_seen": 0.8760806916426513
+  },
+  "fit_flame2023|direct": {
+   "F_vs_S": {
+    "q": 0.23333333333333334,
+    "ci_low": 0.19264324934626403,
+    "ci_high": 0.27402341732040264,
+    "se": 0.02048379429827581,
+    "df": 90.74458404998038,
+    "n_responses": 840,
+    "n_triplets": 196
+   },
+   "F_vs_size": {
+    "q": 0.8761904761904762,
+    "ci_low": 0.8124244856971474,
+    "ci_high": 0.939956466683805,
+    "se": 0.031895113861171755,
+    "df": 61.58409093549688,
+    "n_responses": 210,
+    "n_triplets": 74
+   },
+   "S_vs_maxabs": {
+    "q": 0.5952380952380952,
+    "ci_low": 0.5012233597568562,
+    "ci_high": 0.6892528307193343,
+    "se": 0.046994341880775795,
+    "df": 59.62823968761972,
+    "n_responses": 210,
+    "n_triplets": 77
+   },
+   "overall": {
+    "q": 0.4007936507936508,
+    "ci_low": 0.3602221588506925,
+    "ci_high": 0.44136514273660915,
+    "se": 0.020586877891647957,
+    "df": 221.22456607536492,
+    "n_responses": 1260,
+    "n_triplets": 347
+   },
+   "label": "FLAME 2023 fit, direct",
+   "group": "fit",
+   "ties_seen": 0,
+   "failures_seen": 0,
+   "ties_all": 0,
+   "failures_all": 0,
+   "ties_by_stratum": {
+    "F_vs_S": 0,
+    "F_vs_size": 0,
+    "S_vs_maxabs": 0
+   },
+   "failures_by_stratum": {
+    "F_vs_S": 0,
+    "F_vs_size": 0,
+    "S_vs_maxabs": 0
+   },
+   "agree_with_FR_seen": 0.8789625360230547
+  },
+  "fit_flame2023|comp": {
+   "F_vs_S": {
+    "q": 0.2761904761904762,
+    "ci_low": 0.22980786195509087,
+    "ci_high": 0.3225730904258616,
+    "se": 0.023408624345063415,
+    "df": 111.68561653416371,
+    "n_responses": 840,
+    "n_triplets": 196
+   },
+   "F_vs_size": {
+    "q": 0.8857142857142857,
+    "ci_low": 0.8292939652903553,
+    "ci_high": 0.9421346061382161,
+    "se": 0.028134144572982064,
+    "df": 53.39026593784535,
+    "n_responses": 210,
+    "n_triplets": 74
+   },
+   "S_vs_maxabs": {
+    "q": 0.6333333333333333,
+    "ci_low": 0.5426014893034488,
+    "ci_high": 0.7240651773632178,
+    "se": 0.045331313887230135,
+    "df": 58.26055718718118,
+    "n_responses": 210,
+    "n_triplets": 77
+   },
+   "overall": {
+    "q": 0.4373015873015873,
+    "ci_low": 0.39445585467468786,
+    "ci_high": 0.48014731992848675,
+    "se": 0.021742428775652203,
+    "df": 224.13082392584909,
+    "n_responses": 1260,
+    "n_triplets": 347
+   },
+   "label": "FLAME 2023 fit + composition",
+   "group": "fit",
+   "ties_seen": 0,
+   "failures_seen": 0,
+   "ties_all": 0,
+   "failures_all": 0,
+   "ties_by_stratum": {
+    "F_vs_S": 0,
+    "F_vs_size": 0,
+    "S_vs_maxabs": 0
+   },
+   "failures_by_stratum": {
+    "F_vs_S": 0,
+    "F_vs_size": 0,
+    "S_vs_maxabs": 0
+   },
+   "agree_with_FR_seen": 0.8559077809798271
+  },
+  "lpips": {
+   "F_vs_S": {
+    "q": 0.22738095238095238,
+    "ci_low": 0.18838295084309553,
+    "ci_high": 0.2663789539188092,
+    "se": 0.019620086583466426,
+    "df": 86.84916823529532,
+    "n_responses": 840,
+    "n_triplets": 196
+   },
+   "F_vs_size": {
+    "q": 0.8142857142857143,
+    "ci_low": 0.7278956442435418,
+    "ci_high": 0.9006757843278868,
+    "se": 0.043256903128849764,
+    "df": 64.99726143806528,
+    "n_responses": 210,
+    "n_triplets": 74
+   },
+   "S_vs_maxabs": {
+    "q": 0.5619047619047619,
+    "ci_low": 0.4651994934945707,
+    "ci_high": 0.6586100303149531,
+    "se": 0.048363872704269124,
+    "df": 61.133535788083044,
+    "n_responses": 210,
+    "n_triplets": 77
+   },
+   "overall": {
+    "q": 0.38095238095238093,
+    "ci_low": 0.3406594534277713,
+    "ci_high": 0.42124530847699054,
+    "se": 0.020405802979873617,
+    "df": 163.47382547621802,
+    "n_responses": 1260,
+    "n_triplets": 347
+   },
+   "label": "LPIPS (depth)",
+   "group": "rendered",
+   "ties_seen": 0,
+   "failures_seen": 0,
+   "ties_all": 0,
+   "failures_all": 0,
+   "ties_by_stratum": {
+    "F_vs_S": 0,
+    "F_vs_size": 0,
+    "S_vs_maxabs": 0
+   },
+   "failures_by_stratum": {
+    "F_vs_S": 0,
+    "F_vs_size": 0,
+    "S_vs_maxabs": 0
+   },
+   "agree_with_FR_seen": 0.8962536023054755
+  },
+  "dinov2": {
+   "F_vs_S": {
+    "q": 0.6607142857142857,
+    "ci_low": 0.6096157005150943,
+    "ci_high": 0.7118128709134771,
+    "se": 0.02582061326546631,
+    "df": 125.9108899787059,
+    "n_responses": 840,
+    "n_triplets": 196
+   },
+   "F_vs_size": {
+    "q": 0.8476190476190476,
+    "ci_low": 0.7741491154612583,
+    "ci_high": 0.9210889797768369,
+    "se": 0.03674261581802131,
+    "df": 61.06036699098242,
+    "n_responses": 210,
+    "n_triplets": 74
+   },
+   "S_vs_maxabs": {
+    "q": 0.5714285714285714,
+    "ci_low": 0.4747703575910524,
+    "ci_high": 0.6680867852660904,
+    "se": 0.048323159619013525,
+    "df": 60.07545785022996,
+    "n_responses": 210,
+    "n_triplets": 77
+   },
+   "overall": {
+    "q": 0.676984126984127,
+    "ci_low": 0.6374789108226583,
+    "ci_high": 0.7164893431455958,
+    "se": 0.020001751164202705,
+    "df": 158.04354620915015,
+    "n_responses": 1260,
+    "n_triplets": 347
+   },
+   "label": "DINOv2 (depth)",
+   "group": "rendered",
+   "ties_seen": 0,
+   "failures_seen": 0,
+   "ties_all": 0,
+   "failures_all": 0,
+   "ties_by_stratum": {
+    "F_vs_S": 0,
+    "F_vs_size": 0,
+    "S_vs_maxabs": 0
+   },
+   "failures_by_stratum": {
+    "F_vs_S": 0,
+    "F_vs_size": 0,
+    "S_vs_maxabs": 0
+   },
+   "agree_with_FR_seen": 0.4783861671469741
+  },
+  "clip": {
+   "F_vs_S": {
+    "q": 0.7321428571428571,
+    "ci_low": 0.6909303501706097,
+    "ci_high": 0.7733553641151045,
+    "se": 0.020787062730668403,
+    "df": 105.97030570835476,
+    "n_responses": 840,
+    "n_triplets": 196
+   },
+   "F_vs_size": {
+    "q": 0.8904761904761904,
+    "ci_low": 0.8312701010830013,
+    "ci_high": 0.9496822798693796,
+    "se": 0.029593333432986868,
+    "df": 59.48179210288385,
+    "n_responses": 210,
+    "n_triplets": 74
+   },
+   "S_vs_maxabs": {
+    "q": 0.6666666666666666,
+    "ci_low": 0.5828233476441601,
+    "ci_high": 0.7505099856891732,
+    "se": 0.04189970779068361,
+    "df": 58.9261898030519,
+    "n_responses": 210,
+    "n_triplets": 77
+   },
+   "overall": {
+    "q": 0.7476190476190476,
+    "ci_low": 0.7146073190960633,
+    "ci_high": 0.7806307761420319,
+    "se": 0.016698371522088057,
+    "df": 140.9052919418726,
+    "n_responses": 1260,
+    "n_triplets": 347
+   },
+   "label": "CLIP (shading)",
+   "group": "rendered",
+   "ties_seen": 0,
+   "failures_seen": 0,
+   "ties_all": 0,
+   "failures_all": 0,
+   "ties_by_stratum": {
+    "F_vs_S": 0,
+    "F_vs_size": 0,
+    "S_vs_maxabs": 0
+   },
+   "failures_by_stratum": {
+    "F_vs_S": 0,
+    "F_vs_size": 0,
+    "S_vs_maxabs": 0
+   },
+   "agree_with_FR_seen": 0.42939481268011526
+  },
+  "dreamsim": {
+   "F_vs_S": {
+    "q": 0.7595238095238095,
+    "ci_low": 0.7188430380308065,
+    "ci_high": 0.8002045810168125,
+    "se": 0.020486263330819304,
+    "df": 93.15418924961236,
+    "n_responses": 840,
+    "n_triplets": 196
+   },
+   "F_vs_size": {
+    "q": 0.8952380952380953,
+    "ci_low": 0.8379294305251771,
+    "ci_high": 0.9525467599510135,
+    "se": 0.028625218656304276,
+    "df": 57.57232346466972,
+    "n_responses": 210,
+    "n_triplets": 74
+   },
+   "S_vs_maxabs": {
+    "q": 0.6952380952380952,
+    "ci_low": 0.611620787991761,
+    "ci_high": 0.7788554024844294,
+    "se": 0.0417455858332499,
+    "df": 56.279077460689784,
+    "n_responses": 210,
+    "n_triplets": 77
+   },
+   "overall": {
+    "q": 0.7714285714285715,
+    "ci_low": 0.7386866197869549,
+    "ci_high": 0.804170523070188,
+    "se": 0.016539551391694374,
+    "df": 121.9042039603941,
+    "n_responses": 1260,
+    "n_triplets": 347
+   },
+   "label": "DreamSim (shading)",
+   "group": "rendered",
+   "ties_seen": 0,
+   "failures_seen": 0,
+   "ties_all": 0,
+   "failures_all": 0,
+   "ties_by_stratum": {
+    "F_vs_S": 0,
+    "F_vs_size": 0,
+    "S_vs_maxabs": 0
+   },
+   "failures_by_stratum": {
+    "F_vs_S": 0,
+    "F_vs_size": 0,
+    "S_vs_maxabs": 0
+   },
+   "agree_with_FR_seen": 0.43515850144092216
+  },
+  "arcface": {
+   "F_vs_S": {
+    "q": 0.725,
+    "ci_low": 0.684000550318449,
+    "ci_high": 0.765999449681551,
+    "se": 0.02068250386359988,
+    "df": 107.27502325382696,
+    "n_responses": 840,
+    "n_triplets": 196
+   },
+   "F_vs_size": {
+    "q": 0.9095238095238095,
+    "ci_low": 0.8607327865813471,
+    "ci_high": 0.9583148324662719,
+    "se": 0.02430028647014025,
+    "df": 50.73608371769897,
+    "n_responses": 210,
+    "n_triplets": 74
+   },
+   "S_vs_maxabs": {
+    "q": 0.638095238095238,
+    "ci_low": 0.5514187717953511,
+    "ci_high": 0.724771704395125,
+    "se": 0.04333969733118258,
+    "df": 60.53774336332612,
+    "n_responses": 210,
+    "n_triplets": 77
+   },
+   "overall": {
+    "q": 0.7412698412698413,
+    "ci_low": 0.706906022128427,
+    "ci_high": 0.7756336604112556,
+    "se": 0.017404026992487845,
+    "df": 164.66653748352053,
+    "n_responses": 1260,
+    "n_triplets": 347
+   },
+   "label": "ArcFace (normals)",
+   "group": "rendered",
+   "ties_seen": 0,
+   "failures_seen": 0,
+   "ties_all": 0,
+   "failures_all": 0,
+   "ties_by_stratum": {
+    "F_vs_S": 0,
+    "F_vs_size": 0,
+    "S_vs_maxabs": 0
+   },
+   "failures_by_stratum": {
+    "F_vs_S": 0,
+    "F_vs_size": 0,
+    "S_vs_maxabs": 0
+   },
+   "agree_with_FR_seen": 0.4697406340057637
+  },
+  "varifold": {
+   "F_vs_S": {
+    "q": 0.2357142857142857,
+    "ci_low": 0.1965134803454456,
+    "ci_high": 0.27491509108312584,
+    "se": 0.01974943924365028,
+    "df": 96.292890812809,
+    "n_responses": 840,
+    "n_triplets": 196
+   },
+   "F_vs_size": {
+    "q": 0.8809523809523809,
+    "ci_low": 0.8193003188604038,
+    "ci_high": 0.9426044430443581,
+    "se": 0.030810544116004358,
+    "df": 58.986020436792295,
+    "n_responses": 210,
+    "n_triplets": 74
+   },
+   "S_vs_maxabs": {
+    "q": 0.5761904761904761,
+    "ci_low": 0.47388517565840726,
+    "ci_high": 0.678495776722545,
+    "se": 0.05127462954147097,
+    "df": 68.4296032308837,
+    "n_responses": 210,
+    "n_triplets": 77
+   },
+   "overall": {
+    "q": 0.4,
+    "ci_low": 0.3593414952362055,
+    "ci_high": 0.44065850476379453,
+    "se": 0.020620063601566537,
+    "df": 201.72858216608918,
+    "n_responses": 1260,
+    "n_triplets": 347
+   },
+   "label": "Varifold, mm",
+   "group": "registration",
+   "ties_seen": 0,
+   "failures_seen": 0,
+   "ties_all": 0,
+   "failures_all": 0,
+   "ties_by_stratum": {
+    "F_vs_S": 0,
+    "F_vs_size": 0,
+    "S_vs_maxabs": 0
+   },
+   "failures_by_stratum": {
+    "F_vs_S": 0,
+    "F_vs_size": 0,
+    "S_vs_maxabs": 0
+   },
+   "agree_with_FR_seen": 0.9106628242074928
+  },
+  "size": {
+   "F_vs_S": {
+    "q": 0.22738095238095238,
+    "ci_low": 0.18838295084309553,
+    "ci_high": 0.2663789539188092,
+    "se": 0.019620086583466426,
+    "df": 86.84916823529532,
+    "n_responses": 840,
+    "n_triplets": 196
+   },
+   "F_vs_size": {
+    "q": 0.46190476190476193,
+    "ci_low": 0.3434602355605819,
+    "ci_high": 0.5803492882489419,
+    "se": 0.05934269370937812,
+    "df": 67.12288766973732,
+    "n_responses": 210,
+    "n_triplets": 74
+   },
+   "S_vs_maxabs": {
+    "q": 0.4714285714285714,
+    "ci_low": 0.37712484751033415,
+    "ci_high": 0.5657322953468087,
+    "se": 0.04716268217402065,
+    "df": 61.12459609589267,
+    "n_responses": 210,
+    "n_triplets": 77
+   },
+   "overall": {
+    "q": 0.30714285714285716,
+    "ci_low": 0.2676446550930295,
+    "ci_high": 0.34664105919268484,
+    "se": 0.019997561802777987,
+    "df": 157.39264436908405,
+    "n_responses": 1260,
+    "n_triplets": 347
+   },
+   "label": "Size alone",
+   "group": "control",
+   "ties_seen": 0,
+   "failures_seen": 0,
+   "ties_all": 0,
+   "failures_all": 0,
+   "ties_by_stratum": {
+    "F_vs_S": 0,
+    "F_vs_size": 0,
+    "S_vs_maxabs": 0
+   },
+   "failures_by_stratum": {
+    "F_vs_S": 0,
+    "F_vs_size": 0,
+    "S_vs_maxabs": 0
+   },
+   "agree_with_FR_seen": 0.7809798270893372
+  }
+ },
+ "references": {
+  "F": {
+   "label": "FR (form reference)",
+   "F_vs_S": {
+    "q": 0.22738095238095238,
+    "ci_low": 0.18838295084309553,
+    "ci_high": 0.2663789539188092,
+    "se": 0.019620086583466426,
+    "df": 86.84916823529532,
+    "n_responses": 840,
+    "n_triplets": 196,
+    "protocol": {
+     "q": 0.22738095238095238,
+     "ci_low": 0.18851679208402927,
+     "ci_high": 0.2662451126778755,
+     "source": "analysis_v2.json (21/10), crossed"
+    }
+   },
+   "F_vs_size": {
+    "q": 0.9095238095238095,
+    "ci_low": 0.8583892142518563,
+    "ci_high": 0.9606584047957627,
+    "se": 0.02551639510101578,
+    "df": 55.06723000651465,
+    "n_responses": 210,
+    "n_triplets": 74,
+    "protocol": {
+     "q": 0.9095238095238095,
+     "ci_low": 0.8592593020955901,
+     "ci_high": 0.9597883169520289,
+     "source": "analysis_v2.json (21/10), crossed"
+    }
+   },
+   "S_vs_maxabs": {
+    "q": 0.5857142857142857,
+    "ci_low": 0.49393287722391643,
+    "ci_high": 0.677495694204655,
+    "se": 0.04584711382086816,
+    "df": 57.7505979298394,
+    "n_responses": 210,
+    "n_triplets": 77
+   },
+   "overall": {
+    "q": 0.4007936507936508,
+    "ci_low": 0.35990941485826905,
+    "ci_high": 0.4416778867290326,
+    "se": 0.020723166705175673,
+    "df": 184.9153990815378,
+    "n_responses": 1260,
+    "n_triplets": 347
+   }
+  },
+  "S": {
+   "label": "SR (shape reference)",
+   "F_vs_S": {
+    "q": 0.7726190476190476,
+    "ci_low": 0.7336210460811908,
+    "ci_high": 0.8116170491569045,
+    "se": 0.01962008658346643,
+    "df": 86.84916823529537,
+    "n_responses": 840,
+    "n_triplets": 196,
+    "protocol": {
+     "q": 0.7726190476190476,
+     "ci_low": 0.7337548873221245,
+     "ci_high": 0.8114832079159707,
+     "source": "analysis_v2.json (21/10), crossed"
+    }
+   },
+   "F_vs_size": {
+    "q": 0.9095238095238095,
+    "ci_low": 0.8583892142518563,
+    "ci_high": 0.9606584047957627,
+    "se": 0.02551639510101578,
+    "df": 55.06723000651465,
+    "n_responses": 210,
+    "n_triplets": 74,
+    "protocol": {
+     "q": 0.9095238095238095,
+     "ci_low": 0.8592593020955901,
+     "ci_high": 0.9597883169520289,
+     "source": "analysis_v2.json (21/10), crossed"
+    }
+   },
+   "S_vs_maxabs": {
+    "q": 0.5857142857142857,
+    "ci_low": 0.48972309846519674,
+    "ci_high": 0.6817054729633748,
+    "se": 0.048023285081504115,
+    "df": 62.195164938487714,
+    "n_responses": 210,
+    "n_triplets": 77,
+    "protocol": {
+     "q": 0.5857142857142857,
+     "ci_low": 0.48961344185382866,
+     "ci_high": 0.6818151295747429,
+     "source": "analysis_v2.json (21/10), crossed"
+    }
+   },
+   "overall": {
+    "q": 0.7642857142857142,
+    "ci_low": 0.7307676561826262,
+    "ci_high": 0.7978037723888023,
+    "se": 0.016934831913222214,
+    "df": 124.27015909566587,
+    "n_responses": 1260,
+    "n_triplets": 347
+   }
+  },
+  "size_only": {
+   "label": "Size alone (study GT)",
+   "F_vs_S": {
+    "q": 0.22738095238095238,
+    "ci_low": 0.18838295084309553,
+    "ci_high": 0.2663789539188092,
+    "se": 0.019620086583466426,
+    "df": 86.84916823529532,
+    "n_responses": 840,
+    "n_triplets": 196,
+    "protocol": {
+     "q": 0.22738095238095238,
+     "ci_low": 0.18851679208402927,
+     "ci_high": 0.2662451126778755,
+     "source": "analysis_v2.json (21/10), crossed"
+    }
+   },
+   "F_vs_size": {
+    "q": 0.09047619047619047,
+    "ci_low": 0.039341595204237356,
+    "ci_high": 0.1416107857481436,
+    "se": 0.02551639510101578,
+    "df": 55.06723000651466,
+    "n_responses": 210,
+    "n_triplets": 74,
+    "protocol": {
+     "q": 0.09047619047619049,
+     "ci_low": 0.04021168304797107,
+     "ci_high": 0.1407406979044099,
+     "source": "analysis_v2.json (21/10), crossed"
+    }
+   },
+   "S_vs_maxabs": {
+    "q": 0.5333333333333333,
+    "ci_low": 0.42943082271459154,
+    "ci_high": 0.6372358439520751,
+    "se": 0.05206661450786956,
+    "df": 67.81260408132819,
+    "n_responses": 210,
+    "n_triplets": 77
+   },
+   "overall": {
+    "q": 0.25555555555555554,
+    "ci_low": 0.22102779309049972,
+    "ci_high": 0.2900833180206113,
+    "se": 0.017448037465497494,
+    "df": 126.52564051574046,
+    "n_responses": 1260,
+    "n_triplets": 347
+   }
+  }
+ },
+ "provenance": {
+  "compact_s1234": {
+   "checkpoint": "experiments/runs/evidence/trainer_v3/ablations/c3f_runs/factorized/v3_mixed_xtopo_xyz_dn_rank0.50_id0.25_z256_w128_b4_bs5_poolmeanmax_noise60_sampler-balanced_pooling-area_meanmax_inputnorm-global_areaweights-smooth_emadecay-0.999_head-factorized_seed1234__1f5d4a90/checkpoints/epoch072_ema.pth",
+   "c": 0.4052667604991996,
+   "embeddings": "datasets/HUMAN_STUDY_V2/methods/work/embed/eval_view/compact_s1234/embeddings.npz"
+  },
+  "compact_s2345": {
+   "checkpoint": "experiments/runs/evidence/trainer_v3/ablations/c3f_runs/factorized_s2345/v3_mixed_xtopo_xyz_dn_rank0.50_id0.25_z256_w128_b4_bs5_poolmeanmax_noise60_sampler-balanced_pooling-area_meanmax_inputnorm-global_areaweights-smooth_emadecay-0.999_head-factorized_seed2345__4de9be29/checkpoints/epoch072_ema.pth",
+   "c": 0.40544514090039896,
+   "embeddings": "datasets/HUMAN_STUDY_V2/methods/work/embed/eval_view/compact_s2345/embeddings.npz"
+  },
+  "full": {
+   "checkpoint": "experiments/runs/massive_release/main_a100/runs/v3_mixed_xtopo_xyz_dn_rank0.50_id0.25_z256_w128_b4_bs5_poolmeanmax_noise60_forward-groups_pooling-area_meanmax_inputnorm-global_areaweights-smooth_emadecay-0.999_head-factorized_seed1234__3153c6aa/checkpoints/epoch330_ema.pth",
+   "c": 0.4258494827801095,
+   "embeddings": "datasets/HUMAN_STUDY_V2/methods/work/embed/eval_view/full/embeddings.npz"
+  },
+  "open": {
+   "checkpoint": "experiments/runs/massive_release/release_open/runs/v3_mixed_xtopo_xyz_dn_rank0.50_id0.25_z256_w128_b4_bs5_poolmeanmax_noise60_forward-groups_pooling-area_meanmax_inputnorm-global_areaweights-smooth_emadecay-0.999_head-factorized_seed1234__de7684b8/checkpoints/epoch230_ema.pth",
+   "c": 0.2685675847166179,
+   "embeddings": "datasets/HUMAN_STUDY_V2/methods/work/embed/eval_view/open/embeddings.npz"
+  },
+  "dgcnn_open_s1234": {
+   "checkpoint": "<local-path>",
+   "c": 0.31014362273537033,
+   "embeddings": "datasets/HUMAN_STUDY_V2/methods/embed_dgcnn/dgcnnopen_s1234/embeddings.npz"
+  },
+  "icp": {
+   "k_icp_cs": 1.7075912151418042,
+   "cs_ref_mm": 66.72304040112434,
+   "L_mm": 94.92865652168953,
+   "S": "blmm.mesh_scalars cs"
+  },
+  "fit_gnm": {
+   "k_canonica": 1.5687833970360294,
+   "failed": 0
+  },
+  "fit_flame2023": {
+   "k_canonica": 1.5126420390560622,
+   "failed": 0
+  }
+ },
+ "n": {
+  "participants": 70,
+  "responses": 1260,
+  "test_triplets": 360,
+  "triplets_seen": 347,
+  "by_stratum": {
+   "F_vs_S": {
+    "triplets_seen": 196,
+    "responses": 840
+   },
+   "F_vs_size": {
+    "triplets_seen": 74,
+    "responses": 210
+   },
+   "S_vs_maxabs": {
+    "triplets_seen": 77,
+    "responses": 210
+   }
+  }
+ },
+ "rules": {
+  "tie_or_failure": "0.5 per response (chance)",
+  "se": "analyze_v2.crossed_se, 2000 replicates, seed 1234, Satterthwaite t",
+  "choice": "closer candidate to the reference by the method's distance"
+ },
+ "ceiling": {
+  "loo_majority": {
+   "F_vs_S": {
+    "q": 0.7196428571428571,
+    "ci_low": 0.6729412760155946,
+    "ci_high": 0.7663444382701197,
+    "se": 0.023640127987190486,
+    "df": 153.67150548431522,
+    "n_responses": 840,
+    "n_triplets": 196
+   },
+   "F_vs_size": {
+    "q": 0.8642857142857143,
+    "ci_low": 0.7943617429179324,
+    "ci_high": 0.9342096856534963,
+    "se": 0.034986288852425794,
+    "df": 62.56783865392923,
+    "n_responses": 210,
+    "n_triplets": 74
+   },
+   "S_vs_maxabs": {
+    "q": 0.7023809523809523,
+    "ci_low": 0.6189633816002891,
+    "ci_high": 0.7857985231616156,
+    "se": 0.041705200292616186,
+    "df": 60.18417789629773,
+    "n_responses": 210,
+    "n_triplets": 77
+   },
+   "overall": {
+    "q": 0.7408730158730159,
+    "ci_low": 0.7037589459188072,
+    "ci_high": 0.7779870858272246,
+    "se": 0.018837456911683915,
+    "df": 232.33144597422137,
+    "n_responses": 1260,
+    "n_triplets": 347
+   }
+  },
+  "split_half": {
+   "F_vs_S": {
+    "mean": 0.7819829542726272,
+    "p2.5": 0.7301587301587301,
+    "p97.5": 0.8333333333333334,
+    "triplets_mean": 124.957
+   },
+   "F_vs_size": {
+    "mean": 0.9266255590341526,
+    "p2.5": 0.8636363636363636,
+    "p97.5": 0.9762043189368771,
+    "triplets_mean": 40.795
+   },
+   "S_vs_maxabs": {
+    "mean": 0.7719375751064015,
+    "p2.5": 0.6666666666666666,
+    "p97.5": 0.875,
+    "triplets_mean": 35.813
+   },
+   "overall": {
+    "mean": 0.8091089363701595,
+    "p2.5": 0.7718446601941747,
+    "p97.5": 0.8480392156862745,
+    "triplets_mean": 201.565
+   }
+  }
+ },
+ "training_check": {
+  "study": {
+   "n": 100,
+   "k": 170,
+   "rule": "default_rng(1234), N(0, 1) non troncata (hs2.identity_weights)",
+   "pairwise_min": 14.64131186044975,
+   "pairwise_median": 18.445894816259752
+  },
+  "sets": {
+   "GNM_ZS pool (zero-shot test, not training)": {
+    "role": "test (zero-shot, earlier models)",
+    "n": 500,
+    "rule": "default_rng(1234).normal(size=(500, 170))",
+    "source": "experiments/zs3dmm/zs_identities.py:95-96, gnm_env.sh:33-36",
+    "min_dist": 0.0,
+    "median_min_dist": 0.0,
+    "coincident_lt_1e-6": 100
+   },
+   "GNM_DISTILL (FORMA-Compact training; held-out calibration ids id110000-id110099 included)": {
+    "role": "training + calibration (Compact)",
+    "n": 10100,
+    "rule": "SeedSequence([20261010, j]), j = id - 100000 (README); weights from shard manifests",
+    "source": "datasets/GNM_DISTILL/README.md, shards/*.tar manifest.json",
+    "min_dist": 14.169178263425723,
+    "median_min_dist": 15.180039428711957,
+    "coincident_lt_1e-6": 0
+   },
+   "MASSIVE_HELDOUT (FORMA-Full calibration)": {
+    "role": "calibration (held-out)",
+    "n": 32,
+    "rule": "SeedSequence([20261013, 2, i]), i < 32, sample_identity",
+    "source": "experiments/massive/heldout.py:98-107, datasets/MASSIVE_HELDOUT/heldout.json",
+    "min_dist": 15.803394352773854,
+    "median_min_dist": 18.01586636388641,
+    "coincident_lt_1e-6": 0
+   },
+   "MASSIVE_HELDOUT_OPEN (FORMA-Open, DGCNN-Open calibration)": {
+    "role": "calibration (held-out)",
+    "n": 32,
+    "rule": "SeedSequence([20261013, 2, i]), i < 32, sample_identity",
+    "source": "experiments/massive/heldout.py:98-107, datasets/MASSIVE_HELDOUT_OPEN/heldout.json",
+    "min_dist": 15.803394352773854,
+    "median_min_dist": 18.01586636388641,
+    "coincident_lt_1e-6": 0
+   },
+   "stream FORMA-Full (main_a100)": {
+    "role": "training",
+    "n": 23892,
+    "rule": "SeedSequence([seed0, seed1, seed2]) of each logged group, sample_identity (tails, |z| <= 3.5)",
+    "source": "experiments/runs/massive_release/main_a100/runs/v3_mixed_xtopo_xyz_dn_rank0.50_id0.25_z256_w128_b4_bs5_poolmeanmax_noise60_forward-groups_pooling-area_meanmax_inputnorm-global_areaweights-smooth_emadecay-0.999_head-factorized_seed1234__3153c6aa/views_used (996 files)",
+    "min_dist": 14.675526233624574,
+    "median_min_dist": 15.95782784688243,
+    "coincident_lt_1e-6": 0
+   },
+   "stream FORMA-Open (release_open)": {
+    "role": "training",
+    "n": 54026,
+    "rule": "SeedSequence([seed0, seed1, seed2]) of each logged group, sample_identity (tails, |z| <= 3.5)",
+    "source": "experiments/runs/massive_release/release_open/runs/v3_mixed_xtopo_xyz_dn_rank0.50_id0.25_z256_w128_b4_bs5_poolmeanmax_noise60_forward-groups_pooling-area_meanmax_inputnorm-global_areaweights-smooth_emadecay-0.999_head-factorized_seed1234__de7684b8/views_used (690 files)",
+    "min_dist": 14.91582270348559,
+    "median_min_dist": 15.801562705462892,
+    "coincident_lt_1e-6": 0
+   },
+   "stream FORMA-DGCNN-Open s1234 (release_open_dgcnn_geom)": {
+    "role": "training",
+    "n": 186015,
+    "rule": "SeedSequence([seed0, seed1, seed2]) of each logged group, sample_identity (tails, |z| <= 3.5)",
+    "source": "experiments/runs/massive_release/release_open_dgcnn_geom/runs/v3_mixed_xtopo_xyz_dn_rank0.50_id0.25_z256_w428_b4_bs5_poolmeanmax_noise60_forward-groups_pooling-area_meanmax_inputnorm-global_areaweights-smooth_emadecay-0.999_head-factorized_seed1234__d81dd183/views_used (690 files)",
+    "min_dist": 13.805310936459861,
+    "median_min_dist": 15.574009182499047,
+    "coincident_lt_1e-6": 0
+   }
+  },
+  "gnm_zs_pool_first100_equal_study": true,
+  "gnm_distill_seed_rule_check_max_abs": 1.1223460028020327e-07,
+  "compact_calibration_subjects": {
+   "n": 300,
+   "gnm_distill_ids": 100,
+   "gnm_id_range": [
+    "id110000",
+    "id110099"
+   ]
+  }
+ }
+}

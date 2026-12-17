@@ -1,0 +1,161 @@
+{
+ "meta": {
+  "host": "<host>",
+  "job": "<job>",
+  "passo": "dgcnn",
+  "cuda_disponibile": false,
+  "CUDA_VISIBLE_DEVICES": "",
+  "SLURM_JOB_GPUS": null,
+  "torch_thread": 1,
+  "cpu_fissate": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15
+  ],
+  "loadavg_inizio": [
+   6.13232421875,
+   7.029296875,
+   9.80517578125
+  ],
+  "inizio": "2026-10-30 14:49:53 UTC",
+  "env": {
+   "host": "<host>",
+   "job": "<job>",
+   "gpu": "no GPU",
+   "torch": "2.5.0a0+e000cf0ad9.nv24.10",
+   "cpu": "AMD EPYC 7302 16-Core Processor",
+   "cores_job": 32,
+   "date": "2026-10-30 14:49:53 UTC"
+  },
+  "loadavg_fine_misura": [
+   17.0361328125,
+   17.24951171875,
+   14.0888671875
+  ],
+  "fine_misura": "2026-10-30 14:58:44 UTC"
+ },
+ "n_mesh": 10000,
+ "coppie_ordered": 100000000,
+ "a_muro_s": 539.0486709140241,
+ "avvio_s": 11.46271956898272,
+ "mesh_a_muro_s": 513.1186897247098,
+ "coppie_s": 14.1291074748151,
+ "coppie_thread": 1,
+ "core_s_mesh": 8191.6063395775855,
+ "core_h": 2.2825550462837176,
+ "per_mesh_s": {
+  "n": 10000,
+  "somma": 8191.6063395775855,
+  "media": 0.8191606339577585,
+  "mediana": 0.8136300786864012,
+  "p90": 0.8299299816600978,
+  "max": 10.017221975140274
+ },
+ "fasi_s": {
+  "caricamento": {
+   "n": 10000,
+   "somma": 57.8668308602646,
+   "media": 0.00578668308602646,
+   "mediana": 0.005400164984166622,
+   "p90": 0.010968711972236634,
+   "max": 0.07010008301585913
+  },
+  "cornice": {
+   "n": 10000,
+   "somma": 19.089821765664965,
+   "media": 0.0019089821765664965,
+   "mediana": 0.0007015261799097061,
+   "p90": 0.0013286312576383354,
+   "max": 0.8781080171465874
+  },
+  "centratura": {
+   "n": 10000,
+   "somma": 37.386431883089244,
+   "media": 0.0037386431883089243,
+   "mediana": 0.0030411649495363235,
+   "p90": 0.006988053862005472,
+   "max": 0.22968036634847522
+  },
+  "campionamento": {
+   "n": 10000,
+   "somma": 42.561506069265306,
+   "media": 0.004256150606926531,
+   "mediana": 0.003768112976104021,
+   "p90": 0.007378108007833362,
+   "max": 0.24797063507139683
+  },
+  "forward": {
+   "n": 10000,
+   "somma": 8034.701748999301,
+   "media": 0.8034701748999301,
+   "mediana": 0.8001279442105442,
+   "p90": 0.8133535848930478,
+   "max": 10.004140700213611
+  }
+ },
+ "proiezione_N1e4": {
+  "a_muro_s": 537.9053774129134,
+  "coppie_s": 14.1291074748151,
+  "coppie_come": "MEASURED (N = 10,000)",
+  "mesh_s": 511.9753962235991,
+  "formula": "measured fixed parts + 10^4 x mean core-s per mesh / 16 + pairs at 10^4"
+ },
+ "checkpoint": "experiments/runs/evidence/trainer_v3/ablations/c3f_runs/factorizeddgcnnpure/v3_mixed_xtopo_xyz_dn_rank0.50_id0.25_z256_w428_b4_bs5_poolmeanmax_noise60_sampler-balanced_pooling-area_meanmax_inputnorm-global_areaweights-smooth_emadecay-0.999_head-factorized_seed1234__cc90c418/checkpoints/epoch072_ema.pth",
+ "c": 0.46432653768751175,
+ "Z_non_finiti": 0,
+ "controlli": {
+  "coppie": {
+   "dF_cal_max_rel": 5.9300453713764175e-08,
+   "dP_max_rel": 5.943974498483565e-08,
+   "dF_cal_max_abs": 9.313832798341082e-07,
+   "n": 19999
+  },
+  "cpu_vs_gpu": {
+   "mesh": 10000,
+   "Z_max_abs": 0.08307868242263794,
+   "Z_mediana_abs": 0.007509469985961914,
+   "log_s_max_abs": 0.021969318389892578,
+   "u_max_abs": 0.08307868242263794,
+   "dP_unita_u_max_abs": 0.20955536592486357,
+   "dP_unita_u_max_rel": 0.49277920941951353,
+   "dP_unita_u_mediana_rif": 0.8988751776107786,
+   "coppie_dP": 19998
+  },
+  "Z_gpu": "cost_comparison_ext/e2e_synth/Z_dgcnn.npz",
+  "cpu_seme1_vs_cpu_seme0_prime_n": {
+   "mesh": 1000,
+   "Z_max_abs": 0.055737584829330444,
+   "Z_mediana_abs": 0.0071992576122283936,
+   "log_s_max_abs": 0.022989273071289062,
+   "u_max_abs": 0.055737584829330444,
+   "dP_unita_u_max_abs": 0.19829831298682832,
+   "dP_unita_u_max_rel": 0.4180488136830931,
+   "dP_unita_u_mediana_rif": 0.6672088435625011,
+   "coppie_dP": 19981
+  },
+  "cpu_vs_gpu_prime_n": {
+   "mesh": 1000,
+   "Z_max_abs": 0.066192626953125,
+   "Z_mediana_abs": 0.006763670593500137,
+   "log_s_max_abs": 0.014689922332763672,
+   "u_max_abs": 0.066192626953125,
+   "dP_unita_u_max_abs": 0.17463493475106873,
+   "dP_unita_u_max_rel": 0.41657114951292945,
+   "dP_unita_u_mediana_rif": 0.6647797301227023,
+   "coppie_dP": 19981
+  }
+ }
+}

@@ -1,0 +1,40 @@
+diff --git a/v3_work/mm/model.py b/v3_work/mm/model.py
+--- a/v3_work/mm/model.py
++++ b/v3_work/mm/model.py
+@@ -4,7 +4,8 @@ A model is always restricted to its FACE REGION (the patch of the REMESH sets and
+ zero-shot): ``faces`` are the triangles of the patch with compacted indices, ``mean`` the mean neutral
+ patch, all in the NATIVE units and frame of the model file. The canonical frame (FLAME:
+ +x subject's left, +y up, +z out of the face, outward normals, millimetres) is given by
+-``canonical_transform``, which reads ``datasets/UNIFIED_GT/canonical_transforms.json`` if present.
++``canonical_transform``, which reads ``datasets/UNIFIED_GT/canonical_transforms.json`` if present (with
++``FORMA_UGT_SPACE=open`` that of the open space, ``datasets/UNIFIED_GT_OPEN``: v3_work/unified_gt/ugt.py).
+ 
+ Coefficients
+ ------------
+@@ -24,7 +25,9 @@ Roles
+ ``"train"``): with ``purpose="train"`` a ``dev`` or ``test`` model raises ``RoleError``
+ (``assert_trainable``, a real exception: an ``assert`` would disappear with ``python -O``). Whoever generates
+ an evaluation set says so explicitly with ``purpose="eval"``. ``mesh`` is not protected: it does not
+-sample anything.
++sample anything. ``purpose="release"``: the ONLY model to be released (decision of 13 October 2026,
++design notes (not included)), trained also on the dev and test models; never in the runs of the paper (only
++``v3_work/stream/sources.py`` asks for it, with ``release=True``).
+ """
+ 
+ from __future__ import annotations
+@@ -38,10 +41,13 @@ from pathlib import Path
+ import numpy as np
+ 
+ REPO_ROOT = Path(__file__).resolve().parents[2]
+-CANONICAL_JSON = REPO_ROOT / "datasets" / "UNIFIED_GT" / "canonical_transforms.json"
++# space of the unified GT (v3_work/unified_gt/ugt.py: FORMA_UGT_SPACE, empty = that of E8)
++UGT_SPACE = os.environ.get("FORMA_UGT_SPACE", "").strip()
++UGT_DIR = REPO_ROOT / "datasets" / (f"UNIFIED_GT_{UGT_SPACE.upper()}" if UGT_SPACE else "UNIFIED_GT")
++CANONICAL_JSON = UGT_DIR / "canonical_transforms.json"
+ 
+ ROLES = ("train", "dev", "test")
+-PURPOSES = ("train", "eval")
++PURPOSES = ("train", "eval", "release")
+ 
+ # Heavy tails (design notes (not included)): per COEFFICIENT, 80% N(0,1) and 20% N(0,2^2),
+ # truncated at 3.5 sigma by rejection (the sigma of the mode, i.e. |z| <= 3.5 in standard units).

@@ -1,0 +1,96 @@
+{
+ "compact": {
+  "domains": {
+   "hifi3d": {
+    "r_linear": 0.5167943106312125,
+    "r_size_only": 0.34389214012882297,
+    "C1": true,
+    "shape_linear_mm": 4.324341889015441,
+    "shape_size_only_mm": 4.21942579646484,
+    "shape_ratio": 1.0248650166187312,
+    "C2": false,
+    "C1_and_C2": false
+   },
+   "facescape": {
+    "r_linear": 0.38135749786517326,
+    "r_size_only": 0.19629381189798195,
+    "C1": false,
+    "shape_linear_mm": 3.7132558595351615,
+    "shape_size_only_mm": 3.41596364343463,
+    "shape_ratio": 1.0870302635310294,
+    "C2": false,
+    "C1_and_C2": false
+   },
+   "faceverse_neutral": {
+    "r_linear": 0.22956976368488732,
+    "r_size_only": 0.05925108126771051,
+    "C1": false,
+    "shape_linear_mm": 5.502286808537116,
+    "shape_size_only_mm": 5.56811986562822,
+    "shape_ratio": 0.9881767888120568,
+    "C2": false,
+    "C1_and_C2": false
+   },
+   "famos": {
+    "r_linear": 0.5993973498157843,
+    "r_size_only": 0.24230111508142804,
+    "C1": true,
+    "shape_linear_mm": 4.034739682235927,
+    "shape_size_only_mm": 2.9459252939510483,
+    "shape_ratio": 1.3696001356587597,
+    "C2": false,
+    "C1_and_C2": false
+   }
+  },
+  "n_pass": 0,
+  "verdict": "does not work",
+  "rule": "C1 and C2 on at least 3 of the 4 clean domains (PLAN sec. 4)"
+ },
+ "open": {
+  "domains": {
+   "hifi3d": {
+    "r_linear": 0.5052486693740611,
+    "r_size_only": 0.3425673036470228,
+    "C1": true,
+    "shape_linear_mm": 4.170606787048215,
+    "shape_size_only_mm": 4.181273085938473,
+    "shape_ratio": 0.9974490307925286,
+    "C2": false,
+    "C1_and_C2": false
+   },
+   "facescape": {
+    "r_linear": 0.578066527367279,
+    "r_size_only": 0.1969461812690837,
+    "C1": true,
+    "shape_linear_mm": 3.0765987613210077,
+    "shape_size_only_mm": 3.334339601904912,
+    "shape_ratio": 0.9227010828661074,
+    "C2": false,
+    "C1_and_C2": false
+   },
+   "faceverse_neutral": {
+    "r_linear": 0.2617132627863467,
+    "r_size_only": 0.05945199627158724,
+    "C1": false,
+    "shape_linear_mm": 5.086326448829389,
+    "shape_size_only_mm": 5.607869027065661,
+    "shape_ratio": 0.906998081495999,
+    "C2": false,
+    "C1_and_C2": false
+   },
+   "famos": {
+    "r_linear": 0.5922954998964804,
+    "r_size_only": 0.24280512693998785,
+    "C1": true,
+    "shape_linear_mm": 5.0580496154777705,
+    "shape_size_only_mm": 2.937168185776619,
+    "shape_ratio": 1.7220837539953018,
+    "C2": false,
+    "C1_and_C2": false
+   }
+  },
+  "n_pass": 0,
+  "verdict": "does not work",
+  "rule": "C1 and C2 on at least 3 of the 4 clean domains (PLAN sec. 4)"
+ }
+}

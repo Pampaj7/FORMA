@@ -1,0 +1,149 @@
+{
+ "label": "POST HOC, descriptive",
+ "n_points": 1478,
+ "repro": {
+  "sid": "id100000",
+  "n_points": 1478,
+  "shapes_gnm": {
+   "s_max_abs": 0.0,
+   "coords_max_abs_mm": 4.655181783164153e-06,
+   "coords_max_point_dist_mm": 5.0211664418707135e-06
+  },
+  "fr_train": {
+   "coords_max_abs_mm": 3.9653635468539505e-06,
+   "coords_max_point_dist_mm": 4.0552546462071326e-06
+  },
+  "s_train": {
+   "coords_max_abs_mm": 1.4983450412842103e-05,
+   "coords_max_point_dist_mm": 1.5461052231548334e-05
+  }
+ },
+ "flame": {
+  "bary_is_onehot_e0": true,
+  "vidx_col0_equals_flame_vidx": true,
+  "map_vs_vertices_max_abs_mm": 0.0
+ },
+ "residual": {
+  "flame": {
+   "region_1478": {
+    "median": 0.0,
+    "p95": 0.0,
+    "max": 0.0,
+    "n": 1478
+   },
+   "all_covered_in_region": 1
+  },
+  "bfm": {
+   "region_1478": {
+    "median": 0.16023307256934072,
+    "p95": 0.5916444408197481,
+    "max": 1.4649039584788952,
+    "n": 1478
+   },
+   "all_covered_in_region": 1,
+   "repro_chamfer_median": {
+    "saved": 0.16381148289981756,
+    "recomputed": 0.16381148289981756,
+    "abs_diff": 0.0
+   }
+  },
+  "ict": {
+   "region_1478": {
+    "median": 0.15331174146536233,
+    "p95": 0.49425748191000185,
+    "max": 1.0634727065378313,
+    "n": 1478
+   },
+   "all_covered_in_region": 1,
+   "repro_chamfer_median": {
+    "saved": 0.15724683385262408,
+    "recomputed": 0.15724683385262408,
+    "abs_diff": 0.0
+   }
+  },
+  "gnm": {
+   "region_1478": {
+    "median": 0.12448356547772452,
+    "p95": 0.46320620717467514,
+    "max": 1.3172734520099472,
+    "n": 1478
+   },
+   "all_covered_in_region": 1,
+   "repro_chamfer_median": {
+    "saved": 0.12685376649260371,
+    "recomputed": 0.12685376649260371,
+    "abs_diff": 0.0
+   }
+  },
+  "facescape": {
+   "region_1478": {
+    "median": 0.16927271217002587,
+    "p95": 0.6252891243353563,
+    "max": 1.637339501011764,
+    "n": 1478
+   },
+   "all_covered_in_region": 1,
+   "repro_chamfer_median": {
+    "saved": 0.17361850525202144,
+    "recomputed": 0.17361850525202144,
+    "abs_diff": 0.0
+   }
+  },
+  "hifi3d": {
+   "region_1478": {
+    "median": 0.16138180759899284,
+    "p95": 0.6037469899172563,
+    "max": 1.3893431227213267,
+    "n": 1478
+   },
+   "all_covered_in_region": 1,
+   "repro_chamfer_median": {
+    "saved": 0.16900202197161213,
+    "recomputed": 0.16900202197161213,
+    "abs_diff": 0.0
+   }
+  },
+  "faceverse": {
+   "region_1478": {
+    "median": 0.18006910459781264,
+    "p95": 0.6525901740718622,
+    "max": 1.7318578970223633,
+    "n": 1478
+   },
+   "all_covered_in_region": 1,
+   "repro_chamfer_median": {
+    "saved": 0.18652392613604862,
+    "recomputed": 0.18652392613604862,
+    "abs_diff": 0.0
+   }
+  },
+  "multiface": {
+   "region_1478": {
+    "median": 0.16428697321187002,
+    "p95": 0.5463223932166712,
+    "max": 1.6337336809403284,
+    "n": 1478
+   },
+   "all_covered_in_region": 1,
+   "repro_chamfer_median": {
+    "saved": 0.17371545985058923,
+    "recomputed": 0.17371545985058923,
+    "abs_diff": 0.0
+   }
+  },
+  "ava256": {
+   "region_1478": {
+    "median": 0.13695883302377426,
+    "p95": 0.4815883934268754,
+    "max": 1.305416952875299,
+    "n": 1478
+   },
+   "all_covered_in_region": 1,
+   "repro_unified_max": {
+    "saved": 1.305416952875299,
+    "recomputed": 1.305416952875299,
+    "abs_diff": 0.0
+   }
+  }
+ }
+}

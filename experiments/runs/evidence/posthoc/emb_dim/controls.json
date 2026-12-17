@@ -1,0 +1,113 @@
+{
+ "label": "POST HOC, DESCRIPTIVE",
+ "controlli": {
+  "hifi3d|factorized_s1234|dominio|pieno_vs_senza_pca_max_rel": 2.4898381600880962e-15,
+  "hifi3d|factorized_s1234|heldout|pieno_vs_senza_pca_max_rel": 2.8218165814331757e-15,
+  "hifi3d|massive_open|dominio|pieno_vs_senza_pca_max_rel": 2.809882076766516e-15,
+  "hifi3d|massive_open|heldout|pieno_vs_senza_pca_max_rel": 2.7058123702196083e-15,
+  "hifi3d|dgcnnopen_s1234|dominio|pieno_vs_senza_pca_max_rel": 1.4401626488795706e-15,
+  "hifi3d|factorized_s1234|vs_fonte": {
+   "fonte": "experiments/runs/evidence/full_matrix/spearman.csv",
+   "max_abs": 0.0
+  },
+  "hifi3d|massive_open|vs_fonte": {
+   "fonte": "experiments/runs/evidence/dgcnn_open/mm/s1234/spearman_dev.csv",
+   "max_abs": 0.0
+  },
+  "hifi3d|dgcnnopen_s1234|vs_fonte": {
+   "fonte": "experiments/runs/evidence/dgcnn_open/mm/s1234/spearman_dev.csv",
+   "max_abs": 0.0
+  },
+  "facescape|factorized_s1234|dominio|pieno_vs_senza_pca_max_rel": 3.0702758574500444e-15,
+  "facescape|factorized_s1234|heldout|pieno_vs_senza_pca_max_rel": 3.0244508446522823e-15,
+  "facescape|massive_open|dominio|pieno_vs_senza_pca_max_rel": 2.8658530187524055e-15,
+  "facescape|massive_open|heldout|pieno_vs_senza_pca_max_rel": 1.7195118112514431e-15,
+  "facescape|dgcnnopen_s1234|dominio|pieno_vs_senza_pca_max_rel": 1.881647013694374e-15,
+  "facescape|factorized_s1234|vs_fonte": {
+   "fonte": "experiments/runs/evidence/full_matrix/spearman.csv",
+   "max_abs": 0.0
+  },
+  "facescape|massive_open|vs_fonte": {
+   "fonte": "experiments/runs/evidence/dgcnn_open/mm/s1234/spearman_dev.csv",
+   "max_abs": 0.0
+  },
+  "facescape|dgcnnopen_s1234|vs_fonte": {
+   "fonte": "experiments/runs/evidence/dgcnn_open/mm/s1234/spearman_dev.csv",
+   "max_abs": 0.0
+  },
+  "faceverse|factorized_s1234|dominio|pieno_vs_senza_pca_max_rel": 2.1378230233823582e-15,
+  "faceverse|factorized_s1234|heldout|pieno_vs_senza_pca_max_rel": 2.0190550776388938e-15,
+  "faceverse|massive_open|dominio|pieno_vs_senza_pca_max_rel": 3.1405138623246953e-15,
+  "faceverse|massive_open|heldout|pieno_vs_senza_pca_max_rel": 1.6529020328024713e-15,
+  "faceverse|dgcnnopen_s1234|dominio|pieno_vs_senza_pca_max_rel": 2.138680822582063e-15,
+  "faceverse|factorized_s1234|vs_fonte": {
+   "fonte": "experiments/runs/evidence/full_matrix/spearman.csv",
+   "max_abs": 8.326672684688674e-17
+  },
+  "faceverse|massive_open|vs_fonte": {
+   "fonte": "experiments/runs/evidence/dgcnn_open/mm/s1234/spearman_dev.csv",
+   "max_abs": 5.551115123125783e-17
+  },
+  "faceverse|dgcnnopen_s1234|vs_fonte": {
+   "fonte": "experiments/runs/evidence/dgcnn_open/mm/s1234/spearman_dev.csv",
+   "max_abs": 5.551115123125783e-17
+  },
+  "famos|factorized_s1234|dominio|pieno_vs_senza_pca_max_rel": 1.6004843497671615e-15,
+  "famos|factorized_s1234|heldout|pieno_vs_senza_pca_max_rel": 1.9005751653485044e-15,
+  "famos|massive_open|dominio|pieno_vs_senza_pca_max_rel": 1.1710576624441305e-15,
+  "famos|massive_open|heldout|pieno_vs_senza_pca_max_rel": 1.4312926985428261e-15,
+  "famos|dgcnnopen_s1234|dominio|pieno_vs_senza_pca_max_rel": 1.592464843250792e-15,
+  "famos|factorized_s1234|vs_fonte": {
+   "fonte": "experiments/runs/evidence/full_matrix/spearman.csv",
+   "max_abs": 0.0
+  },
+  "famos|massive_open|vs_fonte": {
+   "fonte": "experiments/runs/evidence/dgcnn_open/mm/s1234/spearman_dev.csv",
+   "max_abs": 0.0
+  },
+  "famos|dgcnnopen_s1234|vs_fonte": {
+   "fonte": "experiments/runs/evidence/dgcnn_open/mm/s1234/spearman_dev.csv",
+   "max_abs": 1.1102230246251565e-16
+  },
+  "ava256|factorized_s1234|dominio|pieno_vs_senza_pca_max_rel": 1.6882575491279235e-15,
+  "ava256|factorized_s1234|heldout|pieno_vs_senza_pca_max_rel": 1.5944654630652611e-15,
+  "ava256|massive_open|dominio|pieno_vs_senza_pca_max_rel": 1.9654640588786625e-15,
+  "ava256|massive_open|heldout|pieno_vs_senza_pca_max_rel": 2.09649499613724e-15,
+  "ava256|dgcnnopen_s1234|dominio|pieno_vs_senza_pca_max_rel": 1.5973281211715502e-15,
+  "ava256|factorized_s1234|vs_fonte": {
+   "fonte": "experiments/runs/evidence/posthoc/decomp_diag/spearman.csv",
+   "max_abs": 0.0
+  },
+  "ava256|massive_open|vs_fonte": {
+   "fonte": "experiments/runs/evidence/posthoc/decomp_diag/spearman.csv",
+   "max_abs": 0.0
+  },
+  "ava256|dgcnnopen_s1234|vs_fonte": {
+   "fonte": "experiments/runs/evidence/posthoc/decomp_diag/spearman.csv",
+   "max_abs": 0.0
+  }
+ },
+ "tsne": {
+  "models": [
+   "factorized_s1234",
+   "dgcnnopen_s1234"
+  ],
+  "n_per_dominio": {
+   "hifi3d": 200,
+   "facescape": 200,
+   "faceverse": 200,
+   "famos": 200,
+   "ava256": 200
+  },
+  "perplexity": 30.0,
+  "init": "pca",
+  "learning_rate": "auto",
+  "metric": "Euclidean on u",
+  "seme": 20261030,
+  "sklearn": "1.5.2"
+ },
+ "stamp": {
+  "data": "2026-10-30",
+  "commit": "<commit>"
+ }
+}

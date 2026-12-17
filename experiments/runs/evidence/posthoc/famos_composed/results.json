@@ -1,0 +1,374 @@
+{
+ "note": "POST HOC, descriptive. FaMoS (15 subjects, 150 scans, 11,175 pairs): direct reading against composed reading with the k of compmech (no recalibration on FaMoS). Delta = composed - direct, 1000 replicates per subject, seed 1234, 95% percentile CI.",
+ "columns_rows_tex": "method & AUC & Delta AUC & rank-1 & Delta rank-1 & mAP & Delta mAP",
+ "reproduction": {
+  "celle": {
+   "icp|diretta|AUC": {
+    "fonte": "experiments/runs/evidence/external_famos_id/metrics.csv:28",
+    "valore": 0.8949853968253968,
+    "max_abs": 0.0
+   },
+   "icp|diretta|rank1": {
+    "fonte": "experiments/runs/evidence/external_famos_id/metrics.csv:26",
+    "valore": 0.9466666666666667,
+    "max_abs": 0.0
+   },
+   "icp|diretta|mAP": {
+    "fonte": "experiments/runs/evidence/external_famos_id/metrics.csv:27",
+    "valore": 0.8223721683327821,
+    "max_abs": 1.1102230246251565e-16
+   },
+   "icp|cs|AUC": {
+    "fonte": "experiments/runs/evidence/external_famos_id/metrics.csv:32",
+    "valore": 0.860475061728395,
+    "max_abs": 0.0
+   },
+   "icp|cs|rank1": {
+    "fonte": "experiments/runs/evidence/external_famos_id/metrics.csv:30",
+    "valore": 0.9133333333333333,
+    "max_abs": 0.0
+   },
+   "icp|cs|mAP": {
+    "fonte": "experiments/runs/evidence/external_famos_id/metrics.csv:31",
+    "valore": 0.7533219765993607,
+    "max_abs": 0.0
+   },
+   "gnm|composta|rank1": {
+    "fonte": "experiments/runs/evidence/posthoc/retrieve_ext/metrics.csv:44",
+    "valore": 0.96,
+    "max_abs": 0.0
+   },
+   "gnm|composta|mAP": {
+    "fonte": "experiments/runs/evidence/posthoc/retrieve_ext/metrics.csv:45",
+    "valore": 0.8398855540553894,
+    "max_abs": 0.0
+   },
+   "flame2023|composta|rank1": {
+    "fonte": "experiments/runs/evidence/posthoc/retrieve_ext/metrics.csv:54",
+    "valore": 0.9266666666666666,
+    "max_abs": 0.0
+   },
+   "flame2023|composta|mAP": {
+    "fonte": "experiments/runs/evidence/posthoc/retrieve_ext/metrics.csv:55",
+    "valore": 0.7706826615290999,
+    "max_abs": 0.0
+   }
+  },
+  "stringhe": {
+   "icp|diretta|AUC": {
+    "stampata": "0.895",
+    "rifatta": "0.895",
+    "uguale": true
+   },
+   "icp|diretta|rank1": {
+    "stampata": "0.947 [0.913, 0.980]",
+    "rifatta": "0.947 [0.913, 0.980]",
+    "uguale": true
+   },
+   "icp|diretta|mAP": {
+    "stampata": "0.822 [0.773, 0.873]",
+    "rifatta": "0.822 [0.773, 0.873]",
+    "uguale": true
+   },
+   "gnm|composta|rank1": {
+    "stampata": "0.960 [0.933, 0.987]",
+    "rifatta": "0.960 [0.933, 0.987]",
+    "uguale": true
+   },
+   "gnm|composta|mAP": {
+    "stampata": "0.840 [0.770, 0.896]",
+    "rifatta": "0.840 [0.770, 0.896]",
+    "uguale": true
+   },
+   "flame2023|composta|rank1": {
+    "stampata": "0.927 [0.880, 0.967]",
+    "rifatta": "0.927 [0.880, 0.967]",
+    "uguale": true
+   },
+   "flame2023|composta|mAP": {
+    "stampata": "0.771 [0.694, 0.836]",
+    "rifatta": "0.771 [0.694, 0.836]",
+    "uguale": true
+   },
+   "k|gnm": {
+    "stampata": "1.569",
+    "rifatta": "1.569",
+    "uguale": true
+   },
+   "k|flame2023": {
+    "stampata": "1.513",
+    "rifatta": "1.513",
+    "uguale": true
+   },
+   "k|icp": {
+    "stampata": "1.708",
+    "rifatta": "1.708",
+    "uguale": true
+   }
+  },
+  "ok": true
+ },
+ "controlli": {
+  "rv_load_non_finite": {
+   "factorized_s1234|form": 0,
+   "factorized_s2345|form": 0,
+   "massive_open|form_cal": 0,
+   "massive_main|form_cal": 0,
+   "massive_open|form": 0,
+   "massive_main|form": 0,
+   "icp|mm": 0,
+   "now_metrical|mm": 0
+  },
+  "icp_cs_non_finite": {
+   "icp|cs": 0
+  },
+  "cs_ref_vs_controllo_icp": 0.0,
+  "canonica|gnm": {
+   "identita_FR2_max_abs": 9.343636975245317e-12,
+   "copertura_area": 0.9981035271403299,
+   "points_inside": 1476,
+   "mesh": 150,
+   "S_mediana_mm": 58.02555934114177,
+   "mesh_senza_fit": 0
+  },
+  "canonica|flame2023": {
+   "identita_FR2_max_abs": 8.924416761146858e-12,
+   "copertura_area": 1.0,
+   "points_inside": 1478,
+   "mesh": 150,
+   "S_mediana_mm": 56.71393604711387,
+   "mesh_senza_fit": 0
+  }
+ },
+ "cs_ref_mm": 64.55107311330337,
+ "risultati": {
+  "gnm": {
+   "k": 1.5687833970360294,
+   "diretta": {
+    "AUC": {
+     "valore": 0.9166067019400352,
+     "ic": [
+      0.8602998993558776,
+      0.9602728400656235
+     ]
+    },
+    "rank1": {
+     "valore": 0.9533333333333334,
+     "ic": [
+      0.92,
+      0.9866666666666667
+     ]
+    },
+    "mAP": {
+     "valore": 0.8153349051644925,
+     "ic": [
+      0.7387265643943575,
+      0.8800817611311283
+     ]
+    }
+   },
+   "composta": {
+    "AUC": {
+     "valore": 0.9141480070546737,
+     "ic": [
+      0.8657008410493827,
+      0.9568294704270597
+     ]
+    },
+    "rank1": {
+     "valore": 0.96,
+     "ic": [
+      0.9333333333333333,
+      0.9866666666666667
+     ]
+    },
+    "mAP": {
+     "valore": 0.8398855540553894,
+     "ic": [
+      0.7695299128506868,
+      0.8960979334940977
+     ]
+    }
+   },
+   "delta_composta_meno_diretta": {
+    "AUC": {
+     "valore": -0.0024586948853615453,
+     "ic": [
+      -0.01580017211328979,
+      0.014115166055360732
+     ],
+     "quota_replicates_le_0": 0.645
+    },
+    "rank1": {
+     "valore": 0.006666666666666599,
+     "ic": [
+      0.0,
+      0.020000000000000018
+     ],
+     "quota_replicates_le_0": 0.37
+    },
+    "mAP": {
+     "valore": 0.024550648890896976,
+     "ic": [
+      0.002059595027084621,
+      0.04929649603000065
+     ],
+     "quota_replicates_le_0": 0.017
+    }
+   }
+  },
+  "flame2023": {
+   "k": 1.5126420390560622,
+   "diretta": {
+    "AUC": {
+     "valore": 0.8800386596119929,
+     "ic": [
+      0.816330492378987,
+      0.9381343166888748
+     ]
+    },
+    "rank1": {
+     "valore": 0.9,
+     "ic": [
+      0.8533333333333334,
+      0.9466666666666667
+     ]
+    },
+    "mAP": {
+     "valore": 0.7391168945790045,
+     "ic": [
+      0.6533621399901804,
+      0.810524064928629
+     ]
+    }
+   },
+   "composta": {
+    "AUC": {
+     "valore": 0.883193368606702,
+     "ic": [
+      0.8256226499690786,
+      0.9370131830654966
+     ]
+    },
+    "rank1": {
+     "valore": 0.9266666666666666,
+     "ic": [
+      0.88,
+      0.9666666666666667
+     ]
+    },
+    "mAP": {
+     "valore": 0.7706826615290999,
+     "ic": [
+      0.6940754571721648,
+      0.8361921218139415
+     ]
+    }
+   },
+   "delta_composta_meno_diretta": {
+    "AUC": {
+     "valore": 0.0031547089947090434,
+     "ic": [
+      -0.009726449143231156,
+      0.01925514981899183
+     ],
+     "quota_replicates_le_0": 0.356
+    },
+    "rank1": {
+     "valore": 0.026666666666666616,
+     "ic": [
+      0.0,
+      0.053333333333333344
+     ],
+     "quota_replicates_le_0": 0.045
+    },
+    "mAP": {
+     "valore": 0.031565766950095386,
+     "ic": [
+      0.01349966483435564,
+      0.05217461630858789
+     ],
+     "quota_replicates_le_0": 0.001
+    }
+   }
+  },
+  "icp": {
+   "k": 1.7075912151418042,
+   "diretta": {
+    "AUC": {
+     "valore": 0.8949853968253968,
+     "ic": [
+      0.8582193784820474,
+      0.9319186208265573
+     ]
+    },
+    "rank1": {
+     "valore": 0.9466666666666667,
+     "ic": [
+      0.9133333333333333,
+      0.98
+     ]
+    },
+    "mAP": {
+     "valore": 0.8223721683327821,
+     "ic": [
+      0.7725185313105893,
+      0.8731409562255388
+     ]
+    }
+   },
+   "composta": {
+    "AUC": {
+     "valore": 0.8927184479717813,
+     "ic": [
+      0.8431419064327486,
+      0.9382353913707522
+     ]
+    },
+    "rank1": {
+     "valore": 0.9466666666666667,
+     "ic": [
+      0.9066666666666666,
+      0.9801666666666665
+     ]
+    },
+    "mAP": {
+     "valore": 0.7911020097373376,
+     "ic": [
+      0.7338574238106903,
+      0.8500872363248251
+     ]
+    }
+   },
+   "delta_composta_meno_diretta": {
+    "AUC": {
+     "valore": -0.002266948853615447,
+     "ic": [
+      -0.02360808282611295,
+      0.017026610911987265
+     ],
+     "quota_replicates_le_0": 0.62
+    },
+    "rank1": {
+     "valore": 0.0,
+     "ic": [
+      -0.039999999999999925,
+      0.040000000000000036
+     ],
+     "quota_replicates_le_0": 0.638
+    },
+    "mAP": {
+     "valore": -0.031270158595444575,
+     "ic": [
+      -0.04607535259040536,
+      -0.015808003150951676
+     ],
+     "quota_replicates_le_0": 1.0
+    }
+   }
+  }
+ },
+ "host": "<host>",
+ "job": "<job>",
+ "date": "2026-11-05 11:59:11"
+}

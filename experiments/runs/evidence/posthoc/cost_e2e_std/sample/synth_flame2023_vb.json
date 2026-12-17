@@ -1,0 +1,138 @@
+{
+ "meta": {
+  "host": "<host>",
+  "job": "<job>",
+  "set": "synth",
+  "model": "flame2023",
+  "variant": "vb",
+  "cpu": "Intel(R) Xeon(R) Platinum 8168 CPU @ 2.70GHz",
+  "cpu_fissate": [
+   11,
+   14,
+   19,
+   20,
+   21,
+   22,
+   23,
+   28,
+   29,
+   30,
+   31,
+   32,
+   33,
+   34,
+   35,
+   39
+  ],
+  "loadavg_inizio": [
+   31.55908203125,
+   38.2265625,
+   39.84716796875
+  ],
+  "inizio": "2026-11-04 15:41:57",
+  "loadavg_fine_misura": [
+   39.466796875,
+   38.734375,
+   39.77490234375
+  ],
+  "fine_misura": "2026-11-04 15:44:41"
+ },
+ "n_mesh": 800,
+ "fallite": [],
+ "a_muro_s": 176.23009082116187,
+ "avvio_s": 17.14685870707035,
+ "mesh_a_muro_s": 158.79789153765887,
+ "coppie_s": 0.25290518440306187,
+ "coppie": 319600,
+ "core_s_mesh": 1010.9784773662686,
+ "core_h": 0.285660622571595,
+ "fasi_s": {
+  "caricamento": {
+   "n": 800,
+   "somma": 5.401505287736654,
+   "media": 0.006751881609670818,
+   "mediana": 0.00621802220121026,
+   "p90": 0.012924874015152455,
+   "max": 0.02741000521928072
+  },
+  "registrazione": {
+   "n": 800,
+   "somma": 526.2574144760147,
+   "media": 0.6578217680950184,
+   "mediana": 0.6434316392987967,
+   "p90": 0.8119469137862325,
+   "max": 1.2636263985186815
+  },
+  "coefficients": {
+   "n": 800,
+   "somma": 158.19378290884197,
+   "media": 0.19774222863605245,
+   "mediana": 0.20951903983950615,
+   "p90": 0.22933019753545522,
+   "max": 0.24057594407349825
+  },
+  "vB": {
+   "n": 800,
+   "somma": 312.11975049134344,
+   "media": 0.39014968811417927,
+   "mediana": 0.38608242105692625,
+   "p90": 0.4486206013709307,
+   "max": 0.5652025062590837
+  },
+  "mappa_allineamento": {
+   "n": 800,
+   "somma": 9.0060242023319,
+   "media": 0.011257530252914877,
+   "mediana": 0.010137747041881084,
+   "p90": 0.01552160754799843,
+   "max": 0.04828481189906597
+  }
+ },
+ "per_mesh_s": {
+  "n": 800,
+  "somma": 1010.9784773662686,
+  "media": 1.263723096707836,
+  "mediana": 1.264065241906792,
+  "p90": 1.4337488665245472,
+  "max": 1.9048737743869424
+ },
+ "proiezione_N1e4": {
+  "a_muro_s": 833.4760319192429,
+  "coppie_s": 26.502237769775093,
+  "coppie_come": "MISURATE a blocchi su 10000 righe (le 800 ripetute)",
+  "mesh_s": 789.8269354423975,
+  "formula": "startup + 10^4 x mean core-s per mesh / 16 + pairs at 10^4 (in blocks)"
+ },
+ "controlli": {
+  "fr_vs_ma_fits_max_abs": 2.4711854962333746e-07,
+  "comp_vs_ma_fits_max_abs": 2.2609713035137702e-07,
+  "mesh_controllate": 800,
+  "k_canonica": 1.5126420390560622,
+  "loop": {
+   "sigma": 2.0,
+   "tau": 5.0,
+   "iters": 5
+  },
+  "regione_vertici": {
+   "gnm": 1549,
+   "ict": 1736
+  },
+  "expression_libera": {
+   "gnm": false,
+   "ict": false
+  },
+  "ciclo_isolato": {
+   "coppie": 100000,
+   "s": 7.533913254737854,
+   "per_coppia_s": 7.533913254737854e-05,
+   "proiezione_tutte_le_coppie_10k_core_s": 3766.57993170619,
+   "fr_vs_blocco_max_abs": 1.1826678525395096e-11,
+   "comp_vs_blocco_max_abs": 1.1866896354462142e-11
+  },
+  "lista": "e2e.stage: first DG_E2E_N _GTready_ meshes of GNM_DISTILL and ICT_SCALE in shard order",
+  "n_per_dominio": {
+   "gnm": 400,
+   "ict": 400
+  }
+ }
+}

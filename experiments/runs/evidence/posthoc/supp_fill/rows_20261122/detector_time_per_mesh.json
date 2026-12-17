@@ -1,0 +1,53 @@
+{
+ "label": "POST HOC, descriptive",
+ "fonte": "cost_comparison_ext (cc.py det-render, cc_detect.py, now; measurement of 27/10), no new measurement",
+ "detector": "insightface buffalo_l: det_10g (640 x 640) + landmark_3d_68 (68 iBUG points), onnxruntime on CPU, intra_op_num_threads = 1; fallback to the box of the hit pixels if no face is found (0 on these meshes)",
+ "cpu": "Intel(R) Xeon(R) Platinum 8168 CPU @ 2.70GHz",
+ "thread": 1,
+ "gpu": "none",
+ "mesh": "HIFI3D, sample of the per-mesh times of supp:tab:cost (down8k, original, up60k; 20 per topology)",
+ "statistica": "per mesh and phase the median of 3 runs after 1 warm-up; then median and IQR (p25-p75) across the meshes",
+ "solo_detector": {
+  "n_mesh": 60,
+  "mediana_ms": 384.5109771937132,
+  "p25_ms": 379.74896072410047,
+  "p75_ms": 388.7477428652346,
+  "media_ms": 383.9562395354733
+ },
+ "render_detector_retroproiezione": {
+  "fasi": [
+   "render",
+   "scrittura_png",
+   "lettura_png",
+   "rilevamento",
+   "ripiego",
+   "retroproiezione"
+  ],
+  "n_mesh": 60,
+  "mediana_ms": 631.8860254250465,
+  "p25_ms": 622.3886584630233,
+  "p75_ms": 672.340556862764,
+  "media_ms": 642.9165099437035,
+  "note": "only the landmark chain, NOT the per-mesh cost of NoW"
+ },
+ "note_cost_per_mesh_now": {
+  "fasi": [
+   "caricamento",
+   "lettura_png",
+   "render",
+   "retroproiezione",
+   "rilevamento",
+   "ripiego",
+   "ritaglio",
+   "scrittura_png",
+   "superficie_A"
+  ],
+  "n_mesh": 60,
+  "mediana_ms": 637.234772322699,
+  "p25_ms": 627.0797366742042,
+  "p75_ms": 686.4530437160281,
+  "media_ms": 650.9896543032177,
+  "note": "all the per-mesh phases of NoW metrical (also loading, surface, crop): the row totale_cpu of results.md (637.2 ms)"
+ },
+ "controllo": "solo_detector reproduces the row of cost_comparison_ext/results.md (384.5 ms [379.7, 388.7]); the per-mesh total of NoW reproduces totale_cpu (637.2 ms)"
+}

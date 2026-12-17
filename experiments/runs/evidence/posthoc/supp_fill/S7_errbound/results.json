@@ -1,0 +1,1118 @@
+{
+ "label": "POST HOC, DESCRIPTIVE",
+ "esito": "OK",
+ "ctrl": {
+  "stamp": {
+   "data": "2026-11-18",
+   "commit": "<commit>"
+  },
+  "n_righe": 398000,
+  "n_soggetti": 200,
+  "seme_replicates": 20261011,
+  "replicates": 1000,
+  "costanti": {
+   "open": 0.2685675847166179,
+   "dgcnn_open": 0.31014362273537033,
+   "gnm": 1.5687833970360294,
+   "flame2023": 1.5126420390560622,
+   "icp": 1.7075912151418042,
+   "compact_s1": 0.4052667604991996,
+   "compact_s2": 0.40544514090039896,
+   "full": 0.4258494827801095,
+   "dgcnn_s1": 0.46432653768751175,
+   "dgcnn_s2": 0.4569422625389526,
+   "dgcnn_s3": 0.4604987013899177
+  },
+  "vs_errbound_results": {
+   "open": 0.0,
+   "dgcnn_open": 0.0,
+   "gnm": 0.0,
+   "flame2023": 0.0,
+   "icp": 0.0
+  },
+  "secondi": 996.7258670330048
+ },
+ "definizioni": "supp:tab:errbound (S7) with FORMA-Compact s1 and s2, FORMA-Full and FORMA-DGCNN (Compact recipe, mean of the 3 seeds per\nreplicate) next to the existing rows (POST HOC, DESCRIPTIVE; requested by the authors on 18/11/2026).\n\n    v3_work/unified_gt/run.sh experiments/runs/evidence/posthoc/supp_fill/S7_errbound/eb_fill.py run   (eb_fill.sbatch; READS THE GT of Ava-256)\n    v3_work/unified_gt/run.sh experiments/runs/evidence/posthoc/supp_fill/S7_errbound/eb_fill.py tex   (rows.tex and design notes (not included) from results.json)\n\nDefinitions, rows (nocrop of ``ma.load('ava256')``, 398,000 pairs), replicates (seed 20261011, 1,000) and statistics of\n``errbound/eb.py`` (imported: ``terms``, ``selftest``, ``load_methods``, ``SRC``), no new computation:\n  * FORMA-Compact s1/s2 and FORMA-Full: columns ``<p>|Sa/Sb/shape/form_cal`` of ``ma.ava_view`` and c of the spec, x = c d_P\n    (as FORMA-Open in eb.py);\n  * FORMA-DGCNN s1/s2/s3: embeddings of ``ava_embed.OUT`` and c_median of ``ava_embed.CALIB`` (as ``dg_ma.ava_view``),\n    ``fact_paired.distances``;\n  * FORMA-DGCNN (mean): every quantity of the table (shares of the terms included) computed per seed and per replicate, then\n    averaged across the 3 seeds replicate by replicate (as ``dg_ma.seed_mean``); 95% percentile CI of the mean. Maxima of SR,\n    k d^_P and effective constant: the maximum across the seeds.\nGate before any new number (as eb.py): MdAE [CI] of every d against the source <= 1e-9 (also the mean of the seeds against\n``dgcnn/mm/mean.csv``) and rebuilt d = column; then the values of the 5 existing rows against ``errbound/results.json``\n(<= 1e-9) and, in ``tex``, their LaTeX rows against those of the paper. Outputs here: ``results.json``, ``rows.tex``,\n``design notes (not included)``.\n",
+ "methods": {
+  "open": {
+   "label": "FORMA-Open",
+   "n_seeds": 1,
+   "values": {
+    "quota_condizione": {
+     "valore": 1.0,
+     "lo": 1.0,
+     "hi": 1.0
+    },
+    "bound|mediana_B1": {
+     "valore": 2.8260590738463423,
+     "lo": 2.6112726818043863,
+     "hi": 3.0633980400649845
+    },
+    "bound|mediana_rapporto": {
+     "valore": 0.33226085784079035,
+     "lo": 0.30846547967687493,
+     "hi": 0.35671118425573817
+    },
+    "bound|mediana_taglia": {
+     "valore": 1.8726534778284005,
+     "lo": 1.6940267116682766,
+     "hi": 2.078813096310906
+    },
+    "bound|quota_taglia": {
+     "valore": 0.6626377683180094,
+     "lo": 0.6267951400365894,
+     "hi": 0.6946802953847268
+    },
+    "bound|mediana_forma": {
+     "valore": 0.7818709112984222,
+     "lo": 0.7072245022251672,
+     "hi": 0.8670649360560355
+    },
+    "bound|quota_forma": {
+     "valore": 0.2766647443905958,
+     "lo": 0.2512732471453644,
+     "hi": 0.30258161949587803
+    },
+    "descr|mediana_B1": {
+     "valore": 2.168014306868716,
+     "lo": 2.0209755616960003,
+     "hi": 2.341566862415167
+    },
+    "descr|mediana_rapporto": {
+     "valore": 0.47584703057819494,
+     "lo": 0.449067119326672,
+     "hi": 0.5027701146560731
+    },
+    "descr|mediana_taglia_diff": {
+     "valore": 1.202664420195859,
+     "lo": 1.1027478700572781,
+     "hi": 1.320919118081401
+    },
+    "descr|quota_taglia_diff": {
+     "valore": 0.5547308504310005,
+     "lo": 0.5220029613580792,
+     "hi": 0.5868179095976529
+    },
+    "descr|mediana_forma": {
+     "valore": 0.7818709112984222,
+     "lo": 0.7072245022251672,
+     "hi": 0.8670649360560355
+    },
+    "descr|quota_forma": {
+     "valore": 0.36063918435468534,
+     "lo": 0.33446337901717166,
+     "hi": 0.3883091857669923
+    }
+   },
+   "controlli": {
+    "n_fuori_condizione": 0,
+    "max_SR": 0.20368680434792863,
+    "max_kdP": 0.22755688271690033,
+    "costante_effettiva": 1.0065362976644356
+   },
+   "reproduction_mdae": {
+    "label": "FORMA-Open",
+    "fonte": "experiments/runs/evidence/posthoc/mm_agreement/agreement.csv",
+    "mdae": [
+     0.8591401270084353,
+     0.782201957761808,
+     0.9453074975652936
+    ],
+    "scarto_vs_fonte": 0.0,
+    "printed": 0.86,
+    "arrotondato_ok": true,
+    "d_ricostruita_max_abs": 0.0
+   }
+  },
+  "dgcnn_open": {
+   "label": "FORMA-DGCNN-Open",
+   "n_seeds": 1,
+   "values": {
+    "quota_condizione": {
+     "valore": 1.0,
+     "lo": 1.0,
+     "hi": 1.0
+    },
+    "bound|mediana_B1": {
+     "valore": 3.572468757233281,
+     "lo": 3.3073337714884863,
+     "hi": 3.8571092037459422
+    },
+    "bound|mediana_rapporto": {
+     "valore": 0.31244490583124135,
+     "lo": 0.2863142134460496,
+     "hi": 0.34019545817862257
+    },
+    "bound|mediana_taglia": {
+     "valore": 2.4192241633476144,
+     "lo": 2.183493697966103,
+     "hi": 2.6572423698767818
+    },
+    "bound|quota_taglia": {
+     "valore": 0.6771855340790149,
+     "lo": 0.6449038872229961,
+     "hi": 0.7041766264906503
+    },
+    "bound|mediana_forma": {
+     "valore": 1.0423381641937197,
+     "lo": 0.94564459601105,
+     "hi": 1.1606892265139808
+    },
+    "bound|quota_forma": {
+     "valore": 0.2917697074560183,
+     "lo": 0.26550747116577517,
+     "hi": 0.3221818848321571
+    },
+    "descr|mediana_B1": {
+     "valore": 2.440975704891955,
+     "lo": 2.254933743985938,
+     "hi": 2.6423125685540945
+    },
+    "descr|mediana_rapporto": {
+     "valore": 0.5133688008786189,
+     "lo": 0.47788460612810474,
+     "hi": 0.5441674259071474
+    },
+    "descr|mediana_taglia_diff": {
+     "valore": 1.269823714498493,
+     "lo": 1.1558456746681591,
+     "hi": 1.4111478293769926
+    },
+    "descr|quota_taglia_diff": {
+     "valore": 0.5202115334264251,
+     "lo": 0.4907126684964012,
+     "hi": 0.5530746185985481
+    },
+    "descr|mediana_forma": {
+     "valore": 1.0423381641937197,
+     "lo": 0.94564459601105,
+     "hi": 1.1606892265139808
+    },
+    "descr|quota_forma": {
+     "valore": 0.42701701704968703,
+     "lo": 0.39202870906577236,
+     "hi": 0.46063620692211527
+    }
+   },
+   "controlli": {
+    "n_fuori_condizione": 0,
+    "max_SR": 0.20368680434792863,
+    "max_kdP": 0.19400881240607512,
+    "costante_effettiva": 1.0052267336791576
+   },
+   "reproduction_mdae": {
+    "label": "FORMA-DGCNN-Open",
+    "fonte": "experiments/runs/evidence/dgcnn_open/mm/s1234/agreement.csv",
+    "mdae": [
+     1.0849875524347201,
+     0.983040811864584,
+     1.1947837949520688
+    ],
+    "scarto_vs_fonte": 2.220446049250313e-16,
+    "printed": 1.08,
+    "arrotondato_ok": true,
+    "d_ricostruita_max_abs": 0.0
+   }
+  },
+  "gnm": {
+   "label": "GNM fit",
+   "n_seeds": 1,
+   "values": {
+    "quota_condizione": {
+     "valore": 1.0,
+     "lo": 1.0,
+     "hi": 1.0
+    },
+    "bound|mediana_B1": {
+     "valore": 4.773254886519718,
+     "lo": 4.368476462576672,
+     "hi": 5.188259135776958
+    },
+    "bound|mediana_rapporto": {
+     "valore": 0.23954786697141767,
+     "lo": 0.21936838846081747,
+     "hi": 0.2614915413492656
+    },
+    "bound|mediana_taglia": {
+     "valore": 3.621258326336303,
+     "lo": 3.2694040839573573,
+     "hi": 4.004599575905153
+    },
+    "bound|quota_taglia": {
+     "valore": 0.7586559721675873,
+     "lo": 0.7315786805867073,
+     "hi": 0.7842644158990975
+    },
+    "bound|mediana_forma": {
+     "valore": 0.9933195421987698,
+     "lo": 0.8964451693682537,
+     "hi": 1.1028231129695176
+    },
+    "bound|quota_forma": {
+     "valore": 0.20810108946916522,
+     "lo": 0.18565866062642444,
+     "hi": 0.23173663330503483
+    },
+    "descr|mediana_B1": {
+     "valore": 3.0336129617592364,
+     "lo": 2.7879296136422536,
+     "hi": 3.3063086768883228
+    },
+    "descr|mediana_rapporto": {
+     "valore": 0.4210936789009634,
+     "lo": 0.391962042291525,
+     "hi": 0.4500864177835726
+    },
+    "descr|mediana_taglia_diff": {
+     "valore": 1.8666241202525597,
+     "lo": 1.6622160922153653,
+     "hi": 2.0882123212634927
+    },
+    "descr|quota_taglia_diff": {
+     "valore": 0.6153138662652856,
+     "lo": 0.5832587915621092,
+     "hi": 0.6491495987217427
+    },
+    "descr|mediana_forma": {
+     "valore": 0.9933195421987698,
+     "lo": 0.8964451693682537,
+     "hi": 1.1028231129695176
+    },
+    "descr|quota_forma": {
+     "valore": 0.32743779602745676,
+     "lo": 0.2978452815304778,
+     "hi": 0.355008520756473
+    }
+   },
+   "controlli": {
+    "n_fuori_condizione": 0,
+    "max_SR": 0.20368680434792863,
+    "max_kdP": 0.24996098434939332,
+    "costante_effettiva": 1.0079027647950873
+   },
+   "reproduction_mdae": {
+    "label": "GNM fit",
+    "fonte": "experiments/runs/evidence/posthoc/mm_agreement/fits/agreement.csv",
+    "mdae": [
+     1.1077598109965159,
+     1.0044258550092062,
+     1.2264060755615052
+    ],
+    "scarto_vs_fonte": 5.797584634592567e-13,
+    "printed": 1.11,
+    "arrotondato_ok": true,
+    "d_ricostruita_max_abs": 0.0
+   }
+  },
+  "flame2023": {
+   "label": "FLAME fit",
+   "n_seeds": 1,
+   "values": {
+    "quota_condizione": {
+     "valore": 1.0,
+     "lo": 1.0,
+     "hi": 1.0
+    },
+    "bound|mediana_B1": {
+     "valore": 5.62825880210785,
+     "lo": 5.151310008900352,
+     "hi": 6.144090883879138
+    },
+    "bound|mediana_rapporto": {
+     "valore": 0.20914637088660573,
+     "lo": 0.189847070812078,
+     "hi": 0.23380878182764117
+    },
+    "bound|mediana_taglia": {
+     "valore": 4.445935770166955,
+     "lo": 3.9874960948117613,
+     "hi": 4.911940577231687
+    },
+    "bound|quota_taglia": {
+     "valore": 0.7899309407204052,
+     "lo": 0.764496533052769,
+     "hi": 0.8118855423973312
+    },
+    "bound|mediana_forma": {
+     "valore": 1.028429868055783,
+     "lo": 0.9246719080480779,
+     "hi": 1.154052352287263
+    },
+    "bound|quota_forma": {
+     "valore": 0.1827261155209536,
+     "lo": 0.16127457606882786,
+     "hi": 0.2075207048191784
+    },
+    "descr|mediana_B1": {
+     "valore": 3.0046193421886986,
+     "lo": 2.7654050496490354,
+     "hi": 3.253022539351635
+    },
+    "descr|mediana_rapporto": {
+     "valore": 0.4441404117782602,
+     "lo": 0.41012261365030067,
+     "hi": 0.47947132250484215
+    },
+    "descr|mediana_taglia_diff": {
+     "valore": 1.7830478531408005,
+     "lo": 1.6018768745258065,
+     "hi": 1.9796412957979002
+    },
+    "descr|quota_taglia_diff": {
+     "valore": 0.593435523796485,
+     "lo": 0.5612850341908405,
+     "hi": 0.6287493787313068
+    },
+    "descr|mediana_forma": {
+     "valore": 1.028429868055783,
+     "lo": 0.9246719080480779,
+     "hi": 1.154052352287263
+    },
+    "descr|quota_forma": {
+     "valore": 0.3422829153814303,
+     "lo": 0.3113407301795103,
+     "hi": 0.3747196039337453
+    }
+   },
+   "controlli": {
+    "n_fuori_condizione": 0,
+    "max_SR": 0.20368680434792863,
+    "max_kdP": 0.27391944834132803,
+    "costante_effettiva": 1.0095130280042441
+   },
+   "reproduction_mdae": {
+    "label": "FLAME fit",
+    "fonte": "experiments/runs/evidence/posthoc/mm_agreement/fits/agreement.csv",
+    "mdae": [
+     1.1569125615549,
+     1.041138760314953,
+     1.2876126971610802
+    ],
+    "scarto_vs_fonte": 4.2366110619695974e-13,
+    "printed": 1.16,
+    "arrotondato_ok": true,
+    "d_ricostruita_max_abs": 0.0
+   }
+  },
+  "icp": {
+   "label": "Rigid ICP",
+   "n_seeds": 1,
+   "values": {
+    "quota_condizione": {
+     "valore": 1.0,
+     "lo": 1.0,
+     "hi": 1.0
+    },
+    "bound|mediana_B1": {
+     "valore": 15.185894516350324,
+     "lo": 14.722426473464093,
+     "hi": 15.686227581868598
+    },
+    "bound|mediana_rapporto": {
+     "valore": 0.0536232746372961,
+     "lo": 0.0497131528196854,
+     "hi": 0.05843497076037839
+    },
+    "bound|mediana_taglia": {
+     "valore": 13.76209986844706,
+     "lo": 13.35241609130752,
+     "hi": 14.180550805616388
+    },
+    "bound|quota_taglia": {
+     "valore": 0.906242293045675,
+     "lo": 0.8957821457488958,
+     "hi": 0.9150826572273417
+    },
+    "bound|mediana_forma": {
+     "valore": 1.2462814125089399,
+     "lo": 1.1203857778710051,
+     "hi": 1.3935515544697006
+    },
+    "bound|quota_forma": {
+     "valore": 0.08206835699846958,
+     "lo": 0.07410985359879291,
+     "hi": 0.09077348636867737
+    },
+    "descr|mediana_B1": {
+     "valore": 2.8594099040326855,
+     "lo": 2.6320569718628946,
+     "hi": 3.1123507494366063
+    },
+    "descr|mediana_rapporto": {
+     "valore": 0.3249184177424437,
+     "lo": 0.30860224828312466,
+     "hi": 0.3435327870708687
+    },
+    "descr|mediana_taglia_diff": {
+     "valore": 1.4160531231701725,
+     "lo": 1.2842002103687844,
+     "hi": 1.572735487653655
+    },
+    "descr|quota_taglia_diff": {
+     "valore": 0.4952256481916368,
+     "lo": 0.463743769441774,
+     "hi": 0.5280663911554263
+    },
+    "descr|mediana_forma": {
+     "valore": 1.2462814125089399,
+     "lo": 1.1203857778710051,
+     "hi": 1.3935515544697006
+    },
+    "descr|quota_forma": {
+     "valore": 0.43585265993213607,
+     "lo": 0.3991145388291432,
+     "hi": 0.4682556727272778
+    }
+   },
+   "controlli": {
+    "n_fuori_condizione": 0,
+    "max_SR": 0.20368680434792863,
+    "max_kdP": 0.16898806965726806,
+    "costante_effettiva": 1.0052267336791576
+   },
+   "reproduction_mdae": {
+    "label": "Rigid ICP",
+    "fonte": "experiments/runs/evidence/posthoc/composition_mech/agreement.csv",
+    "mdae": [
+     0.8221072979111455,
+     0.7504134642356023,
+     0.9131331870113045
+    ],
+    "scarto_vs_fonte": 1.1102230246251565e-16,
+    "printed": 0.82,
+    "arrotondato_ok": true,
+    "d_ricostruita_max_abs": 0.0
+   }
+  },
+  "compact_s1": {
+   "label": "FORMA-Compact s1",
+   "n_seeds": 1,
+   "values": {
+    "quota_condizione": {
+     "valore": 1.0,
+     "lo": 1.0,
+     "hi": 1.0
+    },
+    "bound|mediana_B1": {
+     "valore": 6.424048315341446,
+     "lo": 5.983181632535358,
+     "hi": 6.892967959260973
+    },
+    "bound|mediana_rapporto": {
+     "valore": 0.1669702801528499,
+     "lo": 0.14929842708529334,
+     "hi": 0.18862651067332986
+    },
+    "bound|mediana_taglia": {
+     "valore": 5.420009211497302,
+     "lo": 5.0110885481598695,
+     "hi": 5.887930005519667
+    },
+    "bound|quota_taglia": {
+     "valore": 0.8437061717847963,
+     "lo": 0.8210094165146641,
+     "hi": 0.8637075367046795
+    },
+    "bound|mediana_forma": {
+     "valore": 0.794852810287051,
+     "lo": 0.709262854751436,
+     "hi": 0.9005209079001996
+    },
+    "bound|quota_forma": {
+     "valore": 0.12373082692868938,
+     "lo": 0.10907555140585529,
+     "hi": 0.14179282192780018
+    },
+    "descr|mediana_B1": {
+     "valore": 2.754180294591644,
+     "lo": 2.5086305086846457,
+     "hi": 3.0699943655996975
+    },
+    "descr|mediana_rapporto": {
+     "valore": 0.45209884745218537,
+     "lo": 0.4197469104321665,
+     "hi": 0.48534094250886667
+    },
+    "descr|mediana_taglia_diff": {
+     "valore": 1.8164408021602654,
+     "lo": 1.6307888255266965,
+     "hi": 2.0416926893540057
+    },
+    "descr|quota_taglia_diff": {
+     "valore": 0.6595213849025032,
+     "lo": 0.6300907264027433,
+     "hi": 0.6858817335897269
+    },
+    "descr|mediana_forma": {
+     "valore": 0.794852810287051,
+     "lo": 0.709262854751436,
+     "hi": 0.9005209079001996
+    },
+    "descr|quota_forma": {
+     "valore": 0.2885986846423582,
+     "lo": 0.26390745713427627,
+     "hi": 0.3186268417716858
+    }
+   },
+   "controlli": {
+    "n_fuori_condizione": 0,
+    "max_SR": 0.20368680434792863,
+    "max_kdP": 0.23985845048848686,
+    "costante_effettiva": 1.0072700279261575
+   },
+   "reproduction_mdae": {
+    "label": "FORMA-Compact s1",
+    "fonte": "experiments/runs/evidence/posthoc/mm_agreement/agreement.csv",
+    "mdae": [
+     1.0604460235203828,
+     0.9445868115812949,
+     1.1928151125778181
+    ],
+    "scarto_vs_fonte": 1.887379141862766e-15,
+    "printed": 1.06,
+    "arrotondato_ok": true,
+    "d_ricostruita_max_abs": 0.0
+   }
+  },
+  "compact_s2": {
+   "label": "FORMA-Compact s2",
+   "n_seeds": 1,
+   "values": {
+    "quota_condizione": {
+     "valore": 1.0,
+     "lo": 1.0,
+     "hi": 1.0
+    },
+    "bound|mediana_B1": {
+     "valore": 7.116768931442109,
+     "lo": 6.703608739509154,
+     "hi": 7.568316671306824
+    },
+    "bound|mediana_rapporto": {
+     "valore": 0.14911822947103495,
+     "lo": 0.13365362106136772,
+     "hi": 0.1697756986687693
+    },
+    "bound|mediana_taglia": {
+     "valore": 6.1135549884368885,
+     "lo": 5.664366727753966,
+     "hi": 6.557093175460432
+    },
+    "bound|quota_taglia": {
+     "valore": 0.859035195231225,
+     "lo": 0.8350491888749908,
+     "hi": 0.8793094525490832
+    },
+    "bound|mediana_forma": {
+     "valore": 0.7887888416732686,
+     "lo": 0.6991398964692846,
+     "hi": 0.9020571833615479
+    },
+    "bound|quota_forma": {
+     "valore": 0.11083524690374233,
+     "lo": 0.0976956130989107,
+     "hi": 0.12823598069745104
+    },
+    "descr|mediana_B1": {
+     "valore": 2.7601974746355005,
+     "lo": 2.5031933870635323,
+     "hi": 3.0644773817262214
+    },
+    "descr|mediana_rapporto": {
+     "valore": 0.454663470017522,
+     "lo": 0.42394433835282835,
+     "hi": 0.4891453796813781
+    },
+    "descr|mediana_taglia_diff": {
+     "valore": 1.7932833592903847,
+     "lo": 1.6004581422680482,
+     "hi": 2.0200807625718085
+    },
+    "descr|quota_taglia_diff": {
+     "valore": 0.64969386276509,
+     "lo": 0.6182653094327509,
+     "hi": 0.680492837831015
+    },
+    "descr|mediana_forma": {
+     "valore": 0.7887888416732686,
+     "lo": 0.6991398964692846,
+     "hi": 0.9020571833615479
+    },
+    "descr|quota_forma": {
+     "valore": 0.2857726118952531,
+     "lo": 0.26164580246255686,
+     "hi": 0.3148436724014811
+    }
+   },
+   "controlli": {
+    "n_fuori_condizione": 0,
+    "max_SR": 0.20368680434792863,
+    "max_kdP": 0.24216024650381554,
+    "costante_effettiva": 1.0074117932920936
+   },
+   "reproduction_mdae": {
+    "label": "FORMA-Compact s2",
+    "fonte": "experiments/runs/evidence/posthoc/mm_agreement/agreement.csv",
+    "mdae": [
+     1.068908044967201,
+     0.9596543297196503,
+     1.199854640906928
+    ],
+    "scarto_vs_fonte": 2.6645352591003757e-15,
+    "printed": 1.07,
+    "arrotondato_ok": true,
+    "d_ricostruita_max_abs": 0.0
+   }
+  },
+  "full": {
+   "label": "FORMA-Full",
+   "n_seeds": 1,
+   "values": {
+    "quota_condizione": {
+     "valore": 1.0,
+     "lo": 1.0,
+     "hi": 1.0
+    },
+    "bound|mediana_B1": {
+     "valore": 2.9250695694274427,
+     "lo": 2.685236479202602,
+     "hi": 3.198120982669624
+    },
+    "bound|mediana_rapporto": {
+     "valore": 0.3180577277416348,
+     "lo": 0.29476691619342227,
+     "hi": 0.3423713491224919
+    },
+    "bound|mediana_taglia": {
+     "valore": 2.0040273588461517,
+     "lo": 1.8074109991258438,
+     "hi": 2.217078846671929
+    },
+    "bound|quota_taglia": {
+     "valore": 0.6851212633682497,
+     "lo": 0.6526546050503738,
+     "hi": 0.7128917500233374
+    },
+    "bound|mediana_forma": {
+     "valore": 0.7620705927335375,
+     "lo": 0.6892638382833989,
+     "hi": 0.8554097729236905
+    },
+    "bound|quota_forma": {
+     "valore": 0.26053075820781463,
+     "lo": 0.2344382714664805,
+     "hi": 0.2895849506289928
+    },
+    "descr|mediana_B1": {
+     "valore": 2.19871920329251,
+     "lo": 2.0308741689726078,
+     "hi": 2.41270549507072
+    },
+    "descr|mediana_rapporto": {
+     "valore": 0.46660588233326783,
+     "lo": 0.4367392535506595,
+     "hi": 0.4991147329762015
+    },
+    "descr|mediana_taglia_diff": {
+     "valore": 1.2653728491664467,
+     "lo": 1.1434876700651375,
+     "hi": 1.4096234547890059
+    },
+    "descr|quota_taglia_diff": {
+     "valore": 0.5755045243028725,
+     "lo": 0.5423044270043625,
+     "hi": 0.6080696627482617
+    },
+    "descr|mediana_forma": {
+     "valore": 0.7620705927335375,
+     "lo": 0.6892638382833989,
+     "hi": 0.8554097729236905
+    },
+    "descr|quota_forma": {
+     "valore": 0.34659750621742047,
+     "lo": 0.31583478280172234,
+     "hi": 0.37891801447791307
+    }
+   },
+   "controlli": {
+    "n_fuori_condizione": 0,
+    "max_SR": 0.20368680434792863,
+    "max_kdP": 0.1972331279617836,
+    "costante_effettiva": 1.0052267336791576
+   },
+   "reproduction_mdae": {
+    "label": "FORMA-Full",
+    "fonte": "experiments/runs/evidence/posthoc/mm_agreement/agreement.csv",
+    "mdae": [
+     0.8669752623893521,
+     0.7790871394124813,
+     0.9602320372612934
+    ],
+    "scarto_vs_fonte": 2.6645352591003757e-15,
+    "printed": 0.87,
+    "arrotondato_ok": true,
+    "d_ricostruita_max_abs": 0.0
+   }
+  },
+  "dgcnn_s1": {
+   "label": "FORMA-DGCNN s1",
+   "n_seeds": 1,
+   "values": {
+    "quota_condizione": {
+     "valore": 1.0,
+     "lo": 1.0,
+     "hi": 1.0
+    },
+    "bound|mediana_B1": {
+     "valore": 6.431108643047857,
+     "lo": 6.006635236466709,
+     "hi": 6.873071713334247
+    },
+    "bound|mediana_rapporto": {
+     "valore": 0.17555771181456573,
+     "lo": 0.15874030972641812,
+     "hi": 0.1970720899341943
+    },
+    "bound|mediana_taglia": {
+     "valore": 5.392435518714798,
+     "lo": 4.95143941495526,
+     "hi": 5.849075191541507
+    },
+    "bound|quota_taglia": {
+     "valore": 0.8384923685816001,
+     "lo": 0.8165161518136171,
+     "hi": 0.8585402509558104
+    },
+    "bound|mediana_forma": {
+     "valore": 0.878812184500278,
+     "lo": 0.7937865805637203,
+     "hi": 0.9767836072820086
+    },
+    "bound|quota_forma": {
+     "valore": 0.1366501847936109,
+     "lo": 0.12329711347271624,
+     "hi": 0.1531453104338859
+    },
+    "descr|mediana_B1": {
+     "valore": 2.8578063984065554,
+     "lo": 2.604676953199367,
+     "hi": 3.1382688287307805
+    },
+    "descr|mediana_rapporto": {
+     "valore": 0.46239892238479724,
+     "lo": 0.42835441060470764,
+     "hi": 0.49456333590088863
+    },
+    "descr|mediana_taglia_diff": {
+     "valore": 1.8188331288307609,
+     "lo": 1.6226661006247176,
+     "hi": 2.048461041373307
+    },
+    "descr|quota_taglia_diff": {
+     "valore": 0.6364437877404497,
+     "lo": 0.605141376204145,
+     "hi": 0.6675391600149071
+    },
+    "descr|mediana_forma": {
+     "valore": 0.878812184500278,
+     "lo": 0.7937865805637203,
+     "hi": 0.9767836072820086
+    },
+    "descr|quota_forma": {
+     "valore": 0.30751284796278805,
+     "lo": 0.2811619227698362,
+     "hi": 0.3357742148664585
+    }
+   },
+   "controlli": {
+    "n_fuori_condizione": 0,
+    "max_SR": 0.20368680434792863,
+    "max_kdP": 0.2079794524615521,
+    "costante_effettiva": 1.005451182898319
+   },
+   "reproduction_mdae": {
+    "label": "FORMA-DGCNN s1",
+    "fonte": "experiments/runs/evidence/posthoc/dgcnn/mm/agreement.csv",
+    "mdae": [
+     1.124712702230838,
+     1.0191529651850935,
+     1.2418756629621315
+    ],
+    "scarto_vs_fonte": 4.440892098500626e-15,
+    "printed": 1.12,
+    "arrotondato_ok": true,
+    "d_ricostruita_max_abs": 0.0
+   }
+  },
+  "dgcnn_s2": {
+   "label": "FORMA-DGCNN s2",
+   "n_seeds": 1,
+   "values": {
+    "quota_condizione": {
+     "valore": 1.0,
+     "lo": 1.0,
+     "hi": 1.0
+    },
+    "bound|mediana_B1": {
+     "valore": 5.7240851841737665,
+     "lo": 5.307690419698101,
+     "hi": 6.153313371124369
+    },
+    "bound|mediana_rapporto": {
+     "valore": 0.20106844618950867,
+     "lo": 0.18152867156483934,
+     "hi": 0.2261004041563156
+    },
+    "bound|mediana_taglia": {
+     "valore": 4.65831348610358,
+     "lo": 4.2455189892451655,
+     "hi": 5.08404276591647
+    },
+    "bound|quota_taglia": {
+     "valore": 0.8138092526965034,
+     "lo": 0.7881905232018457,
+     "hi": 0.834724569397053
+    },
+    "bound|mediana_forma": {
+     "valore": 0.871503948779058,
+     "lo": 0.7852331661500279,
+     "hi": 0.9692415178026735
+    },
+    "bound|quota_forma": {
+     "valore": 0.15225209282151062,
+     "lo": 0.13656694570181954,
+     "hi": 0.17152685990598585
+    },
+    "descr|mediana_B1": {
+     "valore": 2.9163556466783795,
+     "lo": 2.6558683218797534,
+     "hi": 3.2098016892695584
+    },
+    "descr|mediana_rapporto": {
+     "valore": 0.45590713901562335,
+     "lo": 0.4248889471285071,
+     "hi": 0.48926875377341666
+    },
+    "descr|mediana_taglia_diff": {
+     "valore": 1.8799878499779936,
+     "lo": 1.6707332864742204,
+     "hi": 2.1184986215353425
+    },
+    "descr|quota_taglia_diff": {
+     "valore": 0.6446360038835558,
+     "lo": 0.6141364432175752,
+     "hi": 0.6726138660697754
+    },
+    "descr|mediana_forma": {
+     "valore": 0.871503948779058,
+     "lo": 0.7852331661500279,
+     "hi": 0.9692415178026735
+    },
+    "descr|quota_forma": {
+     "valore": 0.29883322007439955,
+     "lo": 0.27187424384401737,
+     "hi": 0.3288730716988289
+    }
+   },
+   "controlli": {
+    "n_fuori_condizione": 0,
+    "max_SR": 0.20368680434792863,
+    "max_kdP": 0.22141051270510437,
+    "costante_effettiva": 1.0061847337771033
+   },
+   "reproduction_mdae": {
+    "label": "FORMA-DGCNN s2",
+    "fonte": "experiments/runs/evidence/posthoc/dgcnn/mm/agreement.csv",
+    "mdae": [
+     1.1312364577367164,
+     1.0107444550107052,
+     1.2542381629117185
+    ],
+    "scarto_vs_fonte": 4.440892098500626e-15,
+    "printed": 1.13,
+    "arrotondato_ok": true,
+    "d_ricostruita_max_abs": 0.0
+   }
+  },
+  "dgcnn_s3": {
+   "label": "FORMA-DGCNN s3",
+   "n_seeds": 1,
+   "values": {
+    "quota_condizione": {
+     "valore": 1.0,
+     "lo": 1.0,
+     "hi": 1.0
+    },
+    "bound|mediana_B1": {
+     "valore": 5.775986091254595,
+     "lo": 5.336988670867893,
+     "hi": 6.192545277890541
+    },
+    "bound|mediana_rapporto": {
+     "valore": 0.196480044324069,
+     "lo": 0.1766551057483829,
+     "hi": 0.22218612545982874
+    },
+    "bound|mediana_taglia": {
+     "valore": 4.7668582853835275,
+     "lo": 4.320283149475959,
+     "hi": 5.193459659316495
+    },
+    "bound|quota_taglia": {
+     "valore": 0.8252890865857546,
+     "lo": 0.7989605296907022,
+     "hi": 0.8476084104762746
+    },
+    "bound|mediana_forma": {
+     "valore": 0.8020647967413094,
+     "lo": 0.7253059342312552,
+     "hi": 0.8990694240743106
+    },
+    "bound|quota_forma": {
+     "valore": 0.13886196816777546,
+     "lo": 0.12378101963363015,
+     "hi": 0.15757814684950347
+    },
+    "descr|mediana_B1": {
+     "valore": 2.984631004949142,
+     "lo": 2.7152519532313684,
+     "hi": 3.2701466368363614
+    },
+    "descr|mediana_rapporto": {
+     "valore": 0.44519786920448706,
+     "lo": 0.4136254116063386,
+     "hi": 0.4810445658321356
+    },
+    "descr|mediana_taglia_diff": {
+     "valore": 1.9905519882890133,
+     "lo": 1.7886565228650722,
+     "hi": 2.2173178448165354
+    },
+    "descr|quota_taglia_diff": {
+     "valore": 0.6669340313721402,
+     "lo": 0.6367941065887711,
+     "hi": 0.6955728826923029
+    },
+    "descr|mediana_forma": {
+     "valore": 0.8020647967413094,
+     "lo": 0.7253059342312552,
+     "hi": 0.8990694240743106
+    },
+    "descr|quota_forma": {
+     "valore": 0.2687316440160671,
+     "lo": 0.2462799294153617,
+     "hi": 0.2961193301055926
+    }
+   },
+   "controlli": {
+    "n_fuori_condizione": 0,
+    "max_SR": 0.20368680434792863,
+    "max_kdP": 0.227780695413889,
+    "costante_effettiva": 1.0065492881372218
+   },
+   "reproduction_mdae": {
+    "label": "FORMA-DGCNN s3",
+    "fonte": "experiments/runs/evidence/posthoc/dgcnn/mm/agreement.csv",
+    "mdae": [
+     1.1115418627726648,
+     0.9987594628509179,
+     1.2340035675214456
+    ],
+    "scarto_vs_fonte": 1.1102230246251565e-16,
+    "printed": 1.11,
+    "arrotondato_ok": true,
+    "d_ricostruita_max_abs": 0.0
+   }
+  },
+  "dgcnn": {
+   "label": "FORMA-DGCNN (mean of 3 seeds)",
+   "n_seeds": 3,
+   "values": {
+    "quota_condizione": {
+     "valore": 1.0,
+     "lo": 1.0,
+     "hi": 1.0
+    },
+    "bound|mediana_B1": {
+     "valore": 5.977059972825406,
+     "lo": 5.564074924684895,
+     "hi": 6.3988547458171965
+    },
+    "bound|mediana_rapporto": {
+     "valore": 0.19103540077604778,
+     "lo": 0.1726285469130371,
+     "hi": 0.21483586352530873
+    },
+    "bound|mediana_taglia": {
+     "valore": 4.939202430067302,
+     "lo": 4.536339943349009,
+     "hi": 5.366175558838274
+    },
+    "bound|quota_taglia": {
+     "valore": 0.8258635692879528,
+     "lo": 0.8024699817528763,
+     "hi": 0.8460023995155098
+    },
+    "bound|mediana_forma": {
+     "valore": 0.8507936433402151,
+     "lo": 0.7705532990920604,
+     "hi": 0.9456627936292687
+    },
+    "bound|quota_forma": {
+     "valore": 0.14258808192763234,
+     "lo": 0.12847356415379363,
+     "hi": 0.1599315859549129
+    },
+    "descr|mediana_B1": {
+     "valore": 2.9195976833446924,
+     "lo": 2.656184321106214,
+     "hi": 3.1990952207576386
+    },
+    "descr|mediana_rapporto": {
+     "valore": 0.4545013102016359,
+     "lo": 0.4237038523860188,
+     "hi": 0.48692072355116217
+    },
+    "descr|mediana_taglia_diff": {
+     "valore": 1.8964576556992558,
+     "lo": 1.7021396855865434,
+     "hi": 2.123741102583553
+    },
+    "descr|quota_taglia_diff": {
+     "valore": 0.6493379409987153,
+     "lo": 0.6198281312566915,
+     "hi": 0.6773794186146507
+    },
+    "descr|mediana_forma": {
+     "valore": 0.8507936433402151,
+     "lo": 0.7705532990920604,
+     "hi": 0.9456627936292687
+    },
+    "descr|quota_forma": {
+     "valore": 0.29169257068441823,
+     "lo": 0.2670369255075906,
+     "hi": 0.3185306389680877
+    }
+   },
+   "controlli": {
+    "n_fuori_condizione": 0,
+    "max_SR": 0.20368680434792863,
+    "max_kdP": 0.227780695413889,
+    "costante_effettiva": 1.0065492881372218
+   },
+   "reproduction_mdae": {
+    "label": "FORMA-DGCNN (mean of 3 seeds)",
+    "fonte": "experiments/runs/evidence/posthoc/dgcnn/mm/mean.csv",
+    "mdae": [
+     1.122497007580073,
+     1.0125617950392531,
+     1.2400646687995918
+    ],
+    "scarto_vs_fonte": 1.5543122344752192e-15,
+    "printed": 1.12,
+    "arrotondato_ok": true,
+    "d_ricostruita_max_abs": 0.0
+   }
+  }
+ }
+}

@@ -1,0 +1,212 @@
+{
+ "stamp": {
+  "data": "2026-10-29",
+  "commit": "<commit>"
+ },
+ "mesh": 1200,
+ "factorizeddgcnnpurenative_s1234|c": 0.46432653768751175,
+ "factorizeddgcnnpurenative_s2345|c": 0.4569422625389526,
+ "factorizeddgcnnpurenative_s3456|c": 0.4604987013899177,
+ "gnm": {
+  "identita_FR2_max_abs": 1.3486101124726702e-11,
+  "copertura_area": 0.9789102322391011,
+  "points_inside": 1272,
+  "mesh": 1000,
+  "S_mediana_mm": 56.22020310083839,
+  "k_canonica": 1.5687833970360294,
+  "mesh_con_fit": 1000,
+  "mesh_con_fit_crop": 0,
+  "k_modello": 1.6980957571420483
+ },
+ "flame2023": {
+  "identita_FR2_max_abs": 1.3281820088195673e-11,
+  "copertura_area": 0.989698632780931,
+  "points_inside": 1302,
+  "mesh": 1000,
+  "S_mediana_mm": 55.465441864491,
+  "k_canonica": 1.5126420390560622,
+  "mesh_con_fit": 1000,
+  "mesh_con_fit_crop": 0,
+  "k_modello": 1.6095664203411926
+ },
+ "spearman_vs_fonti": {
+  "d_F DGCNN-Compact s1": {
+   "rho": 0.6405652945834588,
+   "fonte": 0.6405652945834588,
+   "righe": 398000,
+   "righe_fonte": 398000,
+   "abs": 0.0,
+   "non_finite": 0
+  },
+  "d_F DGCNN-Compact s2": {
+   "rho": 0.6363481793230729,
+   "fonte": 0.6363481793230729,
+   "righe": 398000,
+   "righe_fonte": 398000,
+   "abs": 0.0,
+   "non_finite": 0
+  },
+  "d_F DGCNN-Compact s3": {
+   "rho": 0.624607992162695,
+   "fonte": 0.6246079921626951,
+   "righe": 398000,
+   "righe_fonte": 398000,
+   "abs": 1.1102230246251565e-16,
+   "non_finite": 0
+  },
+  "GNM Head fit, canonical S + k d_P": {
+   "rho": 0.657094495156834,
+   "fonte": 0.657094495156834,
+   "righe": 398000,
+   "righe_fonte": 398000,
+   "abs": 0.0,
+   "non_finite": 0
+  },
+  "GNM Head fit, model region S + k d_P": {
+   "rho": 0.6445480495360948,
+   "fonte": 0.6445480495360949,
+   "righe": 398000,
+   "righe_fonte": 398000,
+   "abs": 1.1102230246251565e-16,
+   "non_finite": 0
+  },
+  "FLAME 2023 fit, canonical S + k d_P": {
+   "rho": 0.6581894909367042,
+   "fonte": 0.6581894909367043,
+   "righe": 398000,
+   "righe_fonte": 398000,
+   "abs": 1.1102230246251565e-16,
+   "non_finite": 0
+  },
+  "FLAME 2023 fit, model region S + k d_P": {
+   "rho": 0.6427923367130737,
+   "fonte": 0.6427923367130738,
+   "righe": 398000,
+   "righe_fonte": 398000,
+   "abs": 1.1102230246251565e-16,
+   "non_finite": 0
+  }
+ },
+ "icp_campione_nocrop_violazioni": 536,
+ "matrici_esaustivo": {
+  "d_F Compact s1": {
+   "finite": true,
+   "asimmetria_max_abs": 0.0,
+   "min_fuori_diagonale": 0.2613655442455675
+  },
+  "d_P Compact s1": {
+   "finite": true,
+   "asimmetria_max_abs": 0.0,
+   "min_fuori_diagonale": 0.011602277269181635
+  },
+  "d_F Full": {
+   "finite": true,
+   "asimmetria_max_abs": 0.0,
+   "min_fuori_diagonale": 0.8321189493352177
+  },
+  "d_P Full": {
+   "finite": true,
+   "asimmetria_max_abs": 0.0,
+   "min_fuori_diagonale": 0.03318524833132281
+  },
+  "d_F Open": {
+   "finite": true,
+   "asimmetria_max_abs": 0.0,
+   "min_fuori_diagonale": 0.7048225127538033
+  },
+  "d_P Open": {
+   "finite": true,
+   "asimmetria_max_abs": 0.0,
+   "min_fuori_diagonale": 0.04276449610989615
+  },
+  "d_F DGCNN-Compact s1": {
+   "finite": true,
+   "asimmetria_max_abs": 0.0,
+   "min_fuori_diagonale": 0.36145963294737554
+  },
+  "d_P DGCNN-Compact s1": {
+   "finite": true,
+   "asimmetria_max_abs": 0.0,
+   "min_fuori_diagonale": 0.015075566752280587
+  },
+  "d_F DGCNN-Compact s2": {
+   "finite": true,
+   "asimmetria_max_abs": 0.0,
+   "min_fuori_diagonale": 0.36646782609904877
+  },
+  "d_P DGCNN-Compact s2": {
+   "finite": true,
+   "asimmetria_max_abs": 0.0,
+   "min_fuori_diagonale": 0.013954256405289172
+  },
+  "d_F DGCNN-Compact s3": {
+   "finite": true,
+   "asimmetria_max_abs": 0.0,
+   "min_fuori_diagonale": 0.37043573885899694
+  },
+  "d_P DGCNN-Compact s3": {
+   "finite": true,
+   "asimmetria_max_abs": 0.0,
+   "min_fuori_diagonale": 0.014121927284777114
+  },
+  "GNM Head fit, canonical S + k d_P": {
+   "finite": true,
+   "asimmetria_max_abs": 0.0,
+   "min_fuori_diagonale": 0.1081197046077047
+  },
+  "GNM Head fit, model region S + k d_P": {
+   "finite": true,
+   "asimmetria_max_abs": 0.0,
+   "min_fuori_diagonale": 0.14014838793697829
+  },
+  "FLAME 2023 fit, canonical S + k d_P": {
+   "finite": true,
+   "asimmetria_max_abs": 0.0,
+   "min_fuori_diagonale": 0.13690027513480227
+  },
+  "FLAME 2023 fit, model region S + k d_P": {
+   "finite": true,
+   "asimmetria_max_abs": 0.0,
+   "min_fuori_diagonale": 0.15313775005890817
+  },
+  "ICP rigid, mm, symmetrized mean": {
+   "finite": true,
+   "asimmetria_max_abs": 0.0,
+   "min_fuori_diagonale": 1.097938591366496
+  }
+ },
+ "icp_campione_nocrop_g_axioms": 536,
+ "seme": 20261029,
+ "n_terne": 100000,
+ "tol": 1e-09,
+ "vs_g_axioms": {
+  "d_F Compact s1 | triangle, unordered triple (three sides)": 0.0,
+  "d_F Compact s1 | symmetry": 0.0,
+  "d_F Compact s1 | identita'": 1.3877787807814457e-15,
+  "d_P Compact s1 | triangle, unordered triple (three sides)": 0.0,
+  "d_P Compact s1 | symmetry": 0.0,
+  "d_P Compact s1 | identita'": 3.469446951953614e-17,
+  "d_F Full | triangle, unordered triple (three sides)": 0.0,
+  "d_F Full | symmetry": 0.0,
+  "d_F Full | identita'": 0.0,
+  "d_P Full | triangle, unordered triple (three sides)": 0.0,
+  "d_P Full | symmetry": 0.0,
+  "d_P Full | identita'": 6.938893903907228e-18,
+  "d_F Open | triangle, unordered triple (three sides)": 0.0,
+  "d_F Open | symmetry": 0.0,
+  "d_F Open | identita'": 0.0,
+  "d_P Open | triangle, unordered triple (three sides)": 0.0,
+  "d_P Open | symmetry": 0.0,
+  "d_P Open | identita'": 4.85722573273506e-17
+ },
+ "max_abs_vs_g_axioms": 1.3877787807814457e-15,
+ "terne_distinte": {
+  "tutte": 99998,
+  "nocrop": 99994
+ },
+ "terne_distinte_g_controls": {
+  "tutte": 99998,
+  "nocrop": 99994
+ },
+ "k_json": "experiments/runs/evidence/posthoc/mm_agreement/fits/k.json"
+}

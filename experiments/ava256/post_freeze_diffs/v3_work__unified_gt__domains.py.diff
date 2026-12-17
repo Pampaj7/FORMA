@@ -1,0 +1,49 @@
+diff --git a/v3_work/unified_gt/domains.py b/v3_work/unified_gt/domains.py
+--- a/v3_work/unified_gt/domains.py
++++ b/v3_work/unified_gt/domains.py
+@@ -16,7 +16,9 @@ (whole head, not the face patch of the evaluation views, so the coverage
+ depends on the crop of each protocol); for BFM and Multiface, which exist only as meshes, the
+ topology of the meshes.
+ 
+-Domains: flame, bfm, ict, gnm, facescape, hifi3d, faceverse, multiface.
++Domains: flame, bfm, ict, gnm, facescape, hifi3d, faceverse, multiface. In the open spaces (``ugt.OPEN``,
++``FORMA_UGT_SPACE=open*``) ``flame`` is FLAME 2023 Open and the domains of the space are flame, ict, gnm (the other
++templates can still be loaded, to measure coverage).
+ """
+ 
+ from __future__ import annotations
+@@ -28,12 +30,15 @@ from pathlib import Path
+ 
+ import numpy as np
+ 
+-from ugt import REPO_ROOT, largest_component, umeyama, apply_sim
++from ugt import OPEN, REPO_ROOT, largest_component, umeyama, apply_sim
+ 
+ HOME = Path.home()
+ DATASETS = REPO_ROOT / "datasets"
+ DOMAINS = ("flame", "bfm", "ict", "gnm", "facescape", "hifi3d", "faceverse", "multiface")
+ TRAIN_DOMAINS = ("flame", "bfm", "ict", "gnm", "facescape")
++if OPEN:
++    DOMAINS = TRAIN_DOMAINS = ("flame", "ict", "gnm")
++FLAME2023_PKL = REPO_ROOT / "v2_work" / "genflame" / "official" / "FLAME2023Open" / "flame2023_Open.pkl"
+ 
+ GNM_NPZ = HOME / "data" / "gnm_head" / "gnm_head.npz"
+ HIFI_MAT = HOME / "data" / "hifi3d" / "files" / "AI-NEXT-Shape.mat"
+@@ -61,10 +66,14 @@ def _pack(name, V, F_target, F_render=None, basis=None, units="", frame="", note
+ def flame() -> dict:
+     from flame_model import N_SHAPE, load_flame, model_path
+ 
+-    m = load_flame(model_path())
++    if OPEN:
++        m = load_flame(str(FLAME2023_PKL))
++        note = "FLAME 2023 Open flame2023_Open.pkl (CC BY 4.0, v2_work/genflame/flame_model.py), 300 modes"
++    else:
++        m = load_flame(model_path())
++        note = "official FLAME 2020 generic_model.pkl (v2_work/genflame/flame_model.py), 300 modes"
+     return _pack("flame", m["v_template"], m["f"], m["f"], m["shapedirs"][:, :, :N_SHAPE],
+-                 units="metres", frame="FLAME: +y up, +z nose",
+-                 note="official FLAME 2020 generic_model.pkl (v2_work/genflame/flame_model.py), 300 modes")
++                 units="metres", frame="FLAME: +y up, +z nose", note=note)
+ 
+ 
+ # -------------------------------------------------------------------------------- BFM
