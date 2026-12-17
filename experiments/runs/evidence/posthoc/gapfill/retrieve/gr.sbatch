@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-#SBATCH --job-name=anon-gf-retrieve
+#SBATCH --job-name=forma-gf-retrieve
 #SBATCH --chdir=<local-path>
 #SBATCH --output=<local-path>
 #SBATCH --error=<local-path>

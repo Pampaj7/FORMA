@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-#SBATCH --job-name=anon-cap-mind
+#SBATCH --job-name=forma-cap-mind
 #SBATCH --chdir=<local-path>
 #SBATCH --output=<local-path>
 #SBATCH --error=<local-path>

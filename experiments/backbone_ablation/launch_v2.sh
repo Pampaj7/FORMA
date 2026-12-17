@@ -29,7 +29,7 @@ ARMS_C="factorizedpointnetpure factorizeddgcnnpure factorizedpointnet factorized
 # privileged user queued at the same priority, FIFO). Training in normal while there are slots, then
 # <qos> (train.sbatch has --requeue and resumes from last.pth).
 NODE="${BB_C_NODE-<host>}"   # BB_C_NODE= (empty): any V100, if the store is on both
-export FORMA_V3_STORE="<local-raid>/$USER/anon_v3_store_c3f"
+export FORMA_V3_STORE="<local-raid>/$USER/forma_v3_store_c3f"
 ON=(-p "<partition>" ${NODE:+--nodelist="$NODE"})
 # the container does not mount <local-raid> by itself (store <job>: "Read-only file system: '<local-raid>'", like smoke <job> of E1);
 # only in the part A modes: the jobs on the other nodes (A10 of part B) have no <local-raid>
@@ -58,7 +58,7 @@ case "${1:?pilot | pilot-move | compact | compact-arms | compact-smoke | clean |
       d="$ROOT/$N" a="${N%_s[0-9]*}" s=1234
       [[ "$N" == *_s[0-9]* ]] && s="${N##*_s}"
       code=$(readlink "$d/code")
-      old=$(squeue -u "$USER" -h -t PD -n "anon-sp-run-bb-$N" -o %i)
+      old=$(squeue -u "$USER" -h -t PD -n "forma-sp-run-bb-$N" -o %i)
       [[ -n "$old" && -n "$code" ]] || { echo "$N: no queued job or no frozen copy" >&2; exit 2; }
       deps=$(squeue -u "$USER" -h -t PD -o "%i %E" | awk -v j="afterany:$old(" 'index($2, j) == 1 {print $1}' | xargs)
       [[ -z "$deps" ]] || scontrol hold $deps
@@ -86,7 +86,7 @@ case "${1:?pilot | pilot-move | compact | compact-arms | compact-smoke | clean |
     "$0" clean ;;
   compact-smoke)  # <store job> [arm]: 1,172 steps with test crash and resume; the trainings wait for its afterok
     # BB_C_CPUS / BB_C_MEM as the trainings (26 October: 4 vs 8 CPUs measured with two smokes, SMOKE_TAG)
-    sbatch --parsable ${2:+--dependency="afterok:$2"} --kill-on-invalid-dep=yes -J "anon-v3-c3f-bb-smoke${SMOKE_TAG:+-$SMOKE_TAG}" \
+    sbatch --parsable ${2:+--dependency="afterok:$2"} --kill-on-invalid-dep=yes -J "forma-v3-c3f-bb-smoke${SMOKE_TAG:+-$SMOKE_TAG}" \
       "${ON[@]}" --qos="<qos>" --requeue --gres=gpu:v100:1 -c "${BB_C_CPUS:-8}" --mem="${BB_C_MEM:-130G}" \
       --time=02:00:00 -o "experiments/logs/%x-%j.out" \
       --wrap "cd $PWD && bash experiments/backbone_ablation/smoke_compact.sh ${3:-factorizedpointnetpure}" ;;
@@ -106,16 +106,16 @@ case "${1:?pilot | pilot-move | compact | compact-arms | compact-smoke | clean |
         # --time: ~8 h expected on V100 (E1 C3F <job>: 1.3-1.4 s/step); a TIMEOUT is not requeued by itself
         T=$(FORMA_V3_ARM="$a" FORMA_V3_SEED="$s" experiments/submit.sh $C3F/train.sbatch "${ON[@]}" --qos="$q" --gres=gpu:v100:1 \
             --cpus-per-task="${BB_C_CPUS:-8}" --mem="${BB_C_MEM:-130G}" --time=20:00:00 ${S:+--dependency="afterok:$S"} \
-            --kill-on-invalid-dep=yes --job-name="anon-v3-c3f-bb-$a-$s" --parsable)
+            --kill-on-invalid-dep=yes --job-name="forma-v3-c3f-bb-$a-$s" --parsable)
         echo "$a seed $s: training $T ($q)"
       done
     done ;;
   clean)   # deletes the store on <local-raid> after ALL the queued part A jobs, only if they end well: afterok. With
            # afterany the failed smoke <job> got the trainings and then the store deleted (26 October); if a job fails
            # the store stays and is deleted by hand
-    J=$(squeue -u "$USER" -h -o "%i %j" | awk '$2 ~ /^(anon-v3-store-c3f|anon-v3-c3f-bb-|anon-v3-c3f-eval-bb-|anon-calib-bb-)/ {print $1}' | paste -sd:)
+    J=$(squeue -u "$USER" -h -o "%i %j" | awk '$2 ~ /^(forma-v3-store-c3f|forma-v3-c3f-bb-|forma-v3-c3f-eval-bb-|forma-calib-bb-)/ {print $1}' | paste -sd:)
     [[ -n "$J" ]] || { echo "no part A job in the queue" >&2; exit 2; }
-    C=$(sbatch --parsable --dependency="afterok:$J" --kill-on-invalid-dep=yes -J anon-bb-store-rm "${ON[@]}" --qos=normal -c 1 --mem=1G \
+    C=$(sbatch --parsable --dependency="afterok:$J" --kill-on-invalid-dep=yes -J forma-bb-store-rm "${ON[@]}" --qos=normal -c 1 --mem=1G \
         --time=00:30:00 -o "experiments/logs/%x-%j.out" --wrap "rm -rf '$FORMA_V3_STORE' && echo removed $FORMA_V3_STORE; df -h <local-raid>")
     echo "store cleanup $C on $NODE, after $(tr ':' ' ' <<< "$J" | wc -w) jobs" ;;
   ct)
@@ -128,7 +128,7 @@ case "${1:?pilot | pilot-move | compact | compact-arms | compact-smoke | clean |
     done ;;
   paper)
     for st in matrix xdisc rs; do
-      sbatch --parsable -J "anon-bbc-$st" -p "<partition>" --qos="<qos>" --requeue -c 64 --mem=192G --time=04:00:00 \
+      sbatch --parsable -J "forma-bbc-$st" -p "<partition>" --qos="<qos>" --requeue -c 64 --mem=192G --time=04:00:00 \
         -o "experiments/logs/%x-%j.out" --wrap "cd $PWD && v3_work/unified_gt/run.sh -u experiments/backbone_ablation/bb_compact.py $st --workers 64"
     done ;;
   cost)
@@ -136,7 +136,7 @@ case "${1:?pilot | pilot-move | compact | compact-arms | compact-smoke | clean |
     CC_CKPTS="$*" sbatch --parsable experiments/cost_comparison/cc_points.sbatch ;;
   promote)
     free=$(( "<gpu-limit>" - $(squeue -u "$USER" -h -q "<qos>" -o "%b" | grep -c gpu || true) ))
-    for j in $(squeue -u "$USER" -h -t PD -q "<qos>" -o "%i %j" | awk '$2 ~ /^anon-sp-run-bb-/ {print $1}'); do
+    for j in $(squeue -u "$USER" -h -t PD -q "<qos>" -o "%i %j" | awk '$2 ~ /^forma-sp-run-bb-/ {print $1}'); do
       (( free > 0 )) || break
       scontrol update jobid="$j" qos=normal && free=$(( free - 1 )) && echo "$j -> normal"
     done ;;

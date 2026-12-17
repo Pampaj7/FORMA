@@ -2,7 +2,7 @@
 """Evaluated subjects of a zero-shot domain and their meshes, ready for the operators on /tmp.
 
     experiments/run.sh experiments/zs3dmm/zs_stage.py --view-dir datasets/HIFI3D/eval_view/npz \\
-        --out-dir /tmp/anon_zs_hifi_joint/in --seed 1234
+        --out-dir /tmp/forma_zs_hifi_joint/in --seed 1234
 
 The subjects are those that the ranking scripts would draw from the whole pool with the
 ``common_args`` of eval_common.sh (``--subject_split eval --eval_fraction 0.2 --max_subjects

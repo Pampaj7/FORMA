@@ -15,7 +15,7 @@ where sec. 2 says so.
   start of singularity on <host>, and job 1068067 with the repeated attempts);
 - embeddings of C3M e123 on neutral FaceVerse (job 1068067, step `fvn` of `eval_body.sh`); that step also writes, by
   default, `d3/fvn/form/v3factorizedc3me123/form_spearman.csv` and `form_eval.json` (Spearman of d_P and d_F of the arm,
-  REFERENCE values, not of a head): they were not read;
+  REFERENCE values, not of a head): they were not read when this amendment was written;
 - technical probes: job 1068062 (loading of the domains and fit timings, no Spearman printed), job 1068087 (coverage of
   the scale tables and non-evaluated subjects of the pools, sec. 3);
 - the `stats` job of the old design (1068068) was cancelled before it started: no log, no output.

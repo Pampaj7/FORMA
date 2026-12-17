@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-#SBATCH --job-name=anon-hadg
+#SBATCH --job-name=forma-hadg
 #SBATCH --chdir=<local-path>
 #SBATCH --output=<local-path>
 #SBATCH --error=<local-path>

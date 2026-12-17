@@ -361,7 +361,7 @@ generators are redrawn from the seeds.
 
 Protocols: the documents listed in `PROTOCOLS.md` are kept as registered, with their amendments. They are translated
 and edited only to remove identifying information, local paths and notes on the internal organisation of the work
-(reviews within the team are called "internal review"); methods, decisions, numbers and dates are unchanged. The
+(reviews made during the work are called "internal review"); methods, decisions, numbers and dates are unchanged. The
 committed SHA-256 refers to the original files; `PROTOCOLS.md` also gives the SHA-256 of each copy in this repository. One editorial change was made for this release: in
 `experiments/human_study_v2/PROTOCOL.md`, the references to two files that are not included (the page of the study and
 the file with the hash) are reworded; the hash is in `PROTOCOLS.md`.
@@ -919,4 +919,4 @@ sha256sum -c SHA256SUMS
 
 Local paths, host names, cluster partitions, job and commit identifiers and personal names are replaced with
 placeholders (`<local-path>`, `<host>`, `<partition>`, `<job>`, `<commit>`, `anonymous`); the experiment folder is named
-`experiments/` and the project `ANON`.
+`experiments/` and the project `FORMA`.

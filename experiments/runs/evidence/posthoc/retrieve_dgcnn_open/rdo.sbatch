@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-#SBATCH --job-name=anon-rdo
+#SBATCH --job-name=forma-rdo
 #SBATCH --chdir=<local-path>
 #SBATCH --output=<local-path>
 #SBATCH --error=<local-path>

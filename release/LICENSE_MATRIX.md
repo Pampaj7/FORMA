@@ -1,6 +1,6 @@
 # License matrix and provenance
 
-Licenses of the sources used by the work, what this archive contains from each of them, and the attributions that
+Licenses of the sources used by the work, what this repository contains from each of them, and the attributions that
 apply. "Not verified" marks a point that depends on the exact package downloaded and that was not checked against it;
 it does not mean permission. This matrix does not replace any license text. No URLs are given: each source is named
 with its official distributor, and the references are in the paper.

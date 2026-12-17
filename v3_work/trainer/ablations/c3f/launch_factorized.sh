@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # C3F arms of the factorized mode (internal design note, not included), PREPARED AND NOT LAUNCHED:
 # a protocol amendment (factorized versus robal comparison, rule) with its sha256 recorded is needed first.
-# The store in /tmp/anon_v3_store_c3f (job <job>) no longer exists (the <host> epilogue cleaned /tmp when the
+# The store in /tmp/forma_v3_store_c3f (job <job>) no longer exists (the <host> epilogue cleaned /tmp when the
 # keepers <job> and <job> ended): it is rebuilt with the same recipe (build_store.sbatch, ~2.6 h on 224 CPUs);
 # both arms read the SAME new store, so factorized and robal have the same operators.
 #   1. arm data (build_factorized_data.sbatch, CPU) and store, in parallel;
@@ -23,9 +23,9 @@ echo "$(date +%F_%T) store=$S (rebuilt, same recipe as <job>)" | tee -a "$LOG"
 TRAIN=()
 for arm in ${FORMA_V3_FACT_ARMS:-robal factorized}; do
   T=$(FORMA_V3_ARM="$arm" "$EXPERIMENTS_DIR/submit.sh" "$D/train.sbatch" --dependency="afterok:$S$DEP" --kill-on-invalid-dep=yes \
-      --job-name="anon-v3-c3f-$arm" --parsable)
+      --job-name="forma-v3-c3f-$arm" --parsable)
   E=$(FORMA_V3_ARM="$arm" "$EXPERIMENTS_DIR/submit.sh" "$D/eval.sbatch" --dependency="afterok:$T" --kill-on-invalid-dep=yes \
-      --job-name="anon-v3-c3f-eval-$arm" --parsable)
+      --job-name="forma-v3-c3f-eval-$arm" --parsable)
   TRAIN+=("$T")
   echo "$(date +%F_%T) $arm training=$T eval=$E" | tee -a "$LOG"
 done

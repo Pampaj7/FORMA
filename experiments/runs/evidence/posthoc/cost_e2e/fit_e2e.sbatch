@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-#SBATCH --job-name=anon-fit-e2e
+#SBATCH --job-name=forma-fit-e2e
 #SBATCH --chdir=<local-path>
 #SBATCH --output=<local-path>
 #SBATCH --partition=<partition>
@@ -37,7 +37,7 @@ echo "[fit-e2e] host=$(hostname) job=${SLURM_JOB_ID:-none} set=$SET configs=$CON
 lscpu | grep -E "Model name|Thread\(s\) per core" || true
 WA=()
 if [[ "$SET" == synth ]]; then
-  WD="/tmp/anon_fite2e_${SLURM_JOB_ID:-manual}"
+  WD="/tmp/forma_fite2e_${SLURM_JOB_ID:-manual}"
   trap 'rm -rf "$WD"' EXIT
   mkdir -p "$WD"
   experiments/run.sh -u experiments/point_variants/dgcnn/e2e.py stage --work "$WD"      # the FORMA meshes, not timed

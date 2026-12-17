@@ -9,7 +9,7 @@
 set -euo pipefail
 cd "$(dirname "$0")/../.."
 JOB="${1:?job of the store}" LANE="${2:?A|B}"; shift 2
-D="$PWD/experiments/scratch/bb_partA" STORE="<local-raid>/$USER/anon_v3_store_c3f" NB=5
+D="$PWD/experiments/scratch/bb_partA" STORE="<local-raid>/$USER/forma_v3_store_c3f" NB=5
 SPEC=experiments/runs/evidence/trainer_v3/ablations/c3f/spec.json
 case "$LANE" in   # node:CPU (free CPUs measured with sinfo at 17:10 UTC, leaving a share to the others)
   A) NODES="<host>:110 <host>:120 <host>:150" ;;
@@ -30,7 +30,7 @@ for k in "$@"; do
     out="$D/ops/b${k}_$n/ops"; mkdir -p "$out"
     printf '%s\n' "${S[@]:i:m}" > "$D/ops/b${k}_$n/subjects.txt"; i=$(( i + m ))
     part=(-p "<partition>" --qos=normal); [[ $n == "<host>" ]] && part=(-p "<partition>" --qos="<qos>" --requeue)
-    ids+=("$(sbatch --parsable -J "anon-bb-ops-b$k" -w "$n" "${part[@]}" -c "$c" --mem=120G --time=02:00:00 \
+    ids+=("$(sbatch --parsable -J "forma-bb-ops-b$k" -w "$n" "${part[@]}" -c "$c" --mem=120G --time=02:00:00 \
       -o "experiments/logs/%x-$n-%j.out" --wrap "cd $PWD && OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 EXPERIMENTS_NV= \
       experiments/run.sh v3_work/trainer/prepass_v3.py --out-dir $out --subjects $D/ops/b${k}_$n/subjects.txt \
       --convention areanorm --n-proc $c --tar-index $IDX --tars $TARS")")

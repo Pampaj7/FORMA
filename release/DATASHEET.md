@@ -39,7 +39,7 @@ augmentations of the trainer (noise, rigid perturbations), which are drawn from 
 **Representativeness.** The data are samples of parametric models, not a representative sample of the human
 population. No demographic attribute is inferred or recorded.
 
-**Personal data.** None in the training data of FORMA-Open. The archive also includes, for the evaluation, the
+**Personal data.** None in the training data of FORMA-Open. The repository also includes, for the evaluation, the
 subject identifiers of the FaMoS, Ava-256 and Multiface splits, not their data.
 
 ## 3. Generation

@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-#SBATCH --job-name=anon-gf-g1
+#SBATCH --job-name=forma-gf-g1
 #SBATCH --chdir=<local-path>
 #SBATCH --output=<local-path>
 #SBATCH --partition=<partition>

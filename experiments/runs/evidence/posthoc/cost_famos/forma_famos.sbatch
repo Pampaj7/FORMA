@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-#SBATCH --job-name=anon-forma-famos
+#SBATCH --job-name=forma-forma-famos
 #SBATCH --chdir=<local-path>
 #SBATCH --output=<local-path>
 #SBATCH --partition=<partition>
@@ -22,7 +22,7 @@ source "${FORMA_ROOT:-$PWD}/experiments/env.sh"
 cd "$FORMA_ROOT"
 export OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 UGT_THREADS=1
 D=experiments/runs/evidence/posthoc/cost_famos
-W="/tmp/anon_ffamos_${SLURM_JOB_ID:-manual}"
+W="/tmp/forma_ffamos_${SLURM_JOB_ID:-manual}"
 trap 'rm -rf "$W"' EXIT
 mkdir -p "$W"
 state() {  # load of the node and of the GPU, as e2e.sbatch

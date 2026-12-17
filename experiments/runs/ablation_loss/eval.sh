@@ -57,7 +57,7 @@ MODE="${1:?all | a4 | embed | xd | delta}"; shift || true
 case "$MODE" in
   all|a4)
     # no evaluation while arm trainings are still in the queue, orphan continuations included (PLAN.md:208-209)
-    P='^anon-sp-run-lossA[0-3]-'; [[ $MODE == a4 ]] && P='^anon-sp-run-lossA4-'
+    P='^forma-sp-run-lossA[0-3]-'; [[ $MODE == a4 ]] && P='^forma-sp-run-lossA4-'
     Q=$(squeue -u "$USER" -h -o "%i %j %T %r" | awk -v p="$P" '$2 ~ p') || { echo "squeue failed" >&2; exit 1; }
     if [[ -n "$Q" ]]; then
       printf '%s\n' "arm trainings still in the queue: wait for the end; orphan continuations" \

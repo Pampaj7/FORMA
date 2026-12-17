@@ -28,7 +28,7 @@ from pathlib import Path
 THIS = Path(__file__).resolve().parent
 REPO = THIS.parents[1]
 # one log per step (pid of the first conf_run.py); the children launched with subprocess inherit it from the environment
-LOG = os.environ.setdefault("CONF_IMPORT_LOG", f"/tmp/anon_conf_imports_{os.environ.get('SLURM_JOB_ID', 'x')}_{os.getpid()}.txt")
+LOG = os.environ.setdefault("CONF_IMPORT_LOG", f"/tmp/forma_conf_imports_{os.environ.get('SLURM_JOB_ID', 'x')}_{os.getpid()}.txt")
 
 
 class Tracer(importlib.abc.MetaPathFinder):

@@ -7,7 +7,7 @@ amendment replaces the rule of `PROTOCOL.md` (sha256 8b775a93..., commit <commit
 
 **This is not a preregistration.** When I wrote it I had ALREADY computed and read the FR/SR/maxabs numbers of k64 and
 k128 (`results.md` generated at 16:10 UTC with the ladder rule of `PROTOCOL.md`, which gave k* = 64). The rule below is
-the one indicated by the lead author, not chosen by me after the numbers; it must nevertheless be read as a rule
+the one indicated by the lead author, not chosen after the numbers; it must nevertheless be read as a rule
 declared a posteriori.
 
 ## What changes

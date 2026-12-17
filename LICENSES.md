@@ -23,5 +23,5 @@ Not included, with the reason (the loaders in `v3_work/mm/` read the official re
 | `FLAME_masks.pkl` (FLAME 2023 `face` region) | terms not declared |
 | Ground-truth matrices and the unified reference space | derived from the sources above; the included code recomputes them (`README.md`) |
 | FORMA-Compact and FORMA-Full weights | trained also on BFM 2009 (Compact) or on BFM 2019, FaMoS and other non-open sources (Full) |
-| Other seeds of FORMA-DGCNN-Open | only seed 1234, the one of the paper rows and of the calibration, is included |
+| FORMA-DGCNN-Open seeds other than 1234 | not planned for release; seed 1234 (the paper rows and the calibration) is pending license review |
 | Responses and stimuli of the human study | personal data of the participants |

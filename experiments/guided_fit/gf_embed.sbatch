@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-#SBATCH --job-name=anon-gf-embed
+#SBATCH --job-name=forma-gf-embed
 #SBATCH --chdir=<local-path>
 #SBATCH --output=<local-path>
 #SBATCH --partition=<partition>
@@ -29,7 +29,7 @@ W=experiments/runs/guided_fit
 OUT=${GF_EMB_OUT:-$W/embed_open/embeddings.npz}
 [[ -s $OUT ]] && { echo "[gf-embed] $OUT already exists"; exit 0; }
 CK=$(sed -n 's/^ckpt=//p' experiments/runs/evidence/trainer_v3/ablations/c3f_eval/form_hifi/data_328f2bfc1a/scale_v3factorizedmassopenfulle230_embed/eval_key.txt)
-T="/tmp/anon_gf_embed_${SLURM_JOB_ID:-manual}"
+T="/tmp/forma_gf_embed_${SLURM_JOB_ID:-manual}"
 trap 'rm -rf "$T"' EXIT
 mkdir -p "$T/in" "$T/ops" "$(dirname "$OUT")"
 echo "[gf-embed] host=$(hostname) job=${SLURM_JOB_ID:-none} $(date +%T) ckpt=$CK"

@@ -2,7 +2,7 @@
 # Submits one of the sbatch files of experiments/ from any directory.
 #
 #   experiments/submit.sh train_remesh.sbatch
-#   ~/ANON-FaceEmbedding/experiments/submit.sh eval_sigma.sbatch --time=24:00:00
+#   ~/FORMA/experiments/submit.sh eval_sigma.sbatch --time=24:00:00
 #
 # Needed because the #SBATCH directives are static: --output/--error/--chdir in the files
 # hold for the checkout in $FORMA_ROOT, and if someone moves the repo or submits from

@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-#SBATCH --job-name=anon-v3-store-c3f
+#SBATCH --job-name=forma-v3-store-c3f
 #SBATCH --chdir=<local-path>
 #SBATCH --output=<local-path>
 #SBATCH --error=<local-path>
@@ -21,7 +21,7 @@ source "${FORMA_ROOT:-$PWD}/experiments/env.sh"
 cd "$FORMA_ROOT"
 export EXPERIMENTS_NV=
 C="$EXPERIMENTS_RUNS/evidence/trainer_v3/ablations/c3f"
-STORE="${FORMA_V3_STORE:-/tmp/anon_v3_store_c3f}"
+STORE="${FORMA_V3_STORE:-/tmp/forma_v3_store_c3f}"
 echo "[store-c3f] $(date +%T) host=$(hostname) restart=${SLURM_RESTART_COUNT:-0} -> $STORE"
 mkdir -p "$(dirname "$STORE")" && df -h "$(dirname "$STORE")"     # FORMA_V3_STORE on <local-raid> of the V100s (backbone ablation)
 "$EXPERIMENTS_DIR/run.sh" v3_work/trainer/tools/build_store.py --spec "$C/spec.json" --split "$C/split.json" --out "$STORE" \

@@ -31,7 +31,7 @@ What enters the weights, from the code of the run (`v3_work/stream/producer.py`,
   maps were not measured in this way.
 - The other non-open inputs of the run (`--size-table`, `--scale-table`, `--dist_npz`, `--data_dir`, all derived from
   BFM 2009 meshes) serve only the online evaluation and the arguments checks: the training batches come from the stream
-  and these inputs do not enter the weights. The released checkpoint is the last EMA by a rule fixed before training,
+  and these inputs do not enter the weights. The checkpoint is the last EMA by a rule fixed before training,
   not a checkpoint selected on the online evaluation.
 - The topology of every FLAME 2023 view is the `face` region of `FLAME_masks.pkl` (1,787 vertices), a separate file of
   the official FLAME website ("vertex indices for different masks for the publicly available FLAME head model"; no
@@ -49,6 +49,7 @@ The training identities and meshes are drawn from:
 
 The weights are a derivative of these sources and of the reference space above; they are not included in this release, pending
 license review, and no license is granted for them.
+
 ## Units and calibration
 
 - `stream_gt_mm` = 0.24411710201003828 in `config.json`: d_P per unit of `||u_i - u_j||` (the unit of the size-free target

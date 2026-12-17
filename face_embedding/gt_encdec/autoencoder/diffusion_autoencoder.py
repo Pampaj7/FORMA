@@ -489,7 +489,7 @@ class DiffusionAutoencoder(nn.Module):
         # - This is a compact identity embedding used for:
         #       - comparing identities
         #       - computing latent distances
-        #       - Pearson/Spearman/ANON-style metrics
+        #       - Pearson/Spearman/FORMA-style metrics
         #       - verifying latent space structure
         #
         # We return it only for analysis, logging, and metric learning.

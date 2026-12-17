@@ -381,7 +381,7 @@ def load_flame(name: str = "flame2020") -> MorphableModel:
 # ----------------------------------------------------------------------------- FaceScape
 
 def _cache_dir() -> Path:
-    return Path(os.environ.get("FORMA_MM_CACHE", Path.home() / ".cache" / "anon_mm"))
+    return Path(os.environ.get("FORMA_MM_CACHE", Path.home() / ".cache" / "forma_mm"))
 
 
 def _facescape50_expr_mix(path50: Path, core50: np.ndarray, id_mean50_0: float) -> tuple[np.ndarray, dict]:
@@ -389,7 +389,7 @@ def _facescape50_expr_mix(path50: Path, core50: np.ndarray, id_mean50_0: float) 
 
     File 50 has PCA on the expressions too: the neutral is not an axis, it is row 0 of U.
     U is derived ONCE from file 300 (which is needed only for this) and cached outside the
-    repo (``FORMA_MM_CACHE``, default ~/.cache/anon_mm): it is data derived from FaceScape. The
+    repo (``FORMA_MM_CACHE``, default ~/.cache/forma_mm): it is data derived from FaceScape. The
     sign: the first identity factor (the mean shape, 1/sqrt(847)) has opposite sign in the two
     files (``id_mean[0]`` -0.0344 in the 300, +0.0344 in the 50), and least squares dumps it on U;
     without the correction the neutral of file 50 comes out flipped (selftest, job <job>)."""

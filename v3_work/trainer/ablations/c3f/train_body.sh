@@ -10,7 +10,7 @@ cd "$FORMA_ROOT"
 source "$EXPERIMENTS_DIR/data_scale/recipe_v1.sh"
 ARM="${FORMA_V3_ARM:?FORMA_V3_ARM=ctrl|area|arearobust|bal|ugtmix}"
 C="$EXPERIMENTS_RUNS/evidence/trainer_v3/ablations/c3f"
-STORE="${FORMA_V3_STORE:-/tmp/anon_v3_store_c3f}"
+STORE="${FORMA_V3_STORE:-/tmp/forma_v3_store_c3f}"
 GT="$C/gt.npz"
 # backbone ablation on the Compact recipe (experiments/backbone_ablation/PLAN_v2.md): factorized<encoder> = the factorized
 # arm with --backbone (point_v3.py) and the width that matches the parameters (as experiments/scaling_pilot/launch.sh)

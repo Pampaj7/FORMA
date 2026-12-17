@@ -7,7 +7,7 @@
 #   bash experiments/backbone_ablation/store_copy.sh src|dst <stage>        (inside a job on the right node)
 set -euo pipefail
 MODE="${1:?src|dst}" STAGE="${2:?stage on shared storage}"
-STORE="${BB_STORE:-<local-raid>/$USER/anon_v3_store_c3f}" P=32 NS=64   # BB_STORE: only for the test
+STORE="${BB_STORE:-<local-raid>/$USER/forma_v3_store_c3f}" P=32 NS=64   # BB_STORE: only for the test
 mkdir -p "$STAGE"
 for (( k = 0; k * P < NS; k++ )); do
   d="$STAGE/p$k" sh=$(seq -f "shards/shard_%03g" $(( k * P )) $(( (k + 1) * P - 1 )) | sed 's/$/.bin/;p;s/\.bin$/.json/' | sort)

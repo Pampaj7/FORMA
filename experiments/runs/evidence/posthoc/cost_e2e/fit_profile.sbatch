@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-#SBATCH --job-name=anon-fit-profile
+#SBATCH --job-name=forma-fit-profile
 #SBATCH --chdir=<local-path>
 #SBATCH --output=<local-path>
 #SBATCH --partition=<partition>
@@ -17,7 +17,7 @@ source "${FORMA_ROOT:-$PWD}/experiments/env.sh"
 cd "$FORMA_ROOT"
 export OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 UGT_THREADS=1
 lscpu | grep -E "Model name" || true
-WD="/tmp/anon_fitprof_${SLURM_JOB_ID:-manual}"
+WD="/tmp/forma_fitprof_${SLURM_JOB_ID:-manual}"
 trap 'rm -rf "$WD"' EXIT
 mkdir -p "$WD"
 DG_E2E_N=8 experiments/run.sh -u experiments/point_variants/dgcnn/e2e.py stage --work "$WD"

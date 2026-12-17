@@ -20,7 +20,7 @@ Outputs per topology pair and overall:
   - ranking_summary.csv    : Spearman/Pearson vs GT per metric per topology pair
   - overall_summary.csv    : aggregated across all topology pairs
 
-Usage (from repo root, anon-twotower-robust env):
+Usage (from repo root, forma-twotower-robust env):
   python faceBench/latentVSpipeline/run_facebench_remesh.py \\
     --npz_root datasets/REMESH/npz_data_topo_500 \\
     --withops_root datasets/REMESH/npz_data_topo_500_withops \\

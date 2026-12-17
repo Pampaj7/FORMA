@@ -19,9 +19,9 @@ MODE="${1:?smoke | main | a100}"
 # without --release (no test 3DMM, no FaMoS), held-out restricted to those domains, run dir release_open
 SET="${RELEASE_SET:-full}"
 case "$SET" in
-  full) export STREAM_SOURCES=release STREAM_RELEASE=1; NAME=anon-massive-release; SUB=main ;;
+  full) export STREAM_SOURCES=release STREAM_RELEASE=1; NAME=forma-massive-release; SUB=main ;;
   open) export STREAM_SOURCES=open_core STREAM_RELEASE=0 STREAM_STEP_JSONL=1 STREAM_HELDOUT_DOMAINS=gnm,ict,flame2023
-        NAME=anon-massive-release-open; SUB=release_open ;;
+        NAME=forma-massive-release-open; SUB=release_open ;;
   *) echo "RELEASE_SET=$SET (full | open)" >&2; exit 2 ;;
 esac
 export STREAM_ARM=factorized STREAM_RECIPE=c3m STREAM_EXPR_FRAC=0.5
@@ -36,7 +36,7 @@ case "$MODE" in
     export STREAM_LR_STEPS="$(( T * 9 / 10 )):1e-5"
     export STREAM_OUT="${STREAM_OUT:-$PWD/experiments/runs/massive_release/smoke_$(date +%m%d_%H%M)}"
     [[ "$GPU" == l40s ]] || export STREAM_TRAIN_CPUS_PER_RANK=4      # code trial on small GPUs
-    sbatch -J anon-massive-rel-smoke "${COMMON[@]}" --nodes=1 --gpus-per-node="$GPU:$N" --mem-per-gpu=40G \
+    sbatch -J forma-massive-rel-smoke "${COMMON[@]}" --nodes=1 --gpus-per-node="$GPU:$N" --mem-per-gpu=40G \
       --time=02:00:00 v3_work/stream/slurm/massive.sbatch ;;
   main)
     NN="${2:?nodes}" G="${3:?gpus per node}" T="${4:?steps}" TIME="${5:?time}"
@@ -44,7 +44,7 @@ case "$MODE" in
     export STREAM_STEPS="$T" STREAM_SPE=1000 STREAM_SAVE_EVERY=8 STREAM_CKPT_MIN=20
     export STREAM_LR_STEPS="$(( T * 9 / 10 )):1e-5"
     export STREAM_OUT="${STREAM_OUT:-$PWD/experiments/runs/massive_release/main}"
-    sbatch -J anon-massive-release "${COMMON[@]}" --nodes="$NN" --gpus-per-node="l40s:$G" --mem-per-gpu=40G \
+    sbatch -J forma-massive-release "${COMMON[@]}" --nodes="$NN" --gpus-per-node="l40s:$G" --mem-per-gpu=40G \
       --time="$TIME" v3_work/stream/slurm/massive.sbatch ;;
   a100)
     G="${2:?gpu}" T="${3:?steps}" TIME="${4:?time}"
