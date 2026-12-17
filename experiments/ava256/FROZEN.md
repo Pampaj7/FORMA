@@ -1,4 +1,4 @@
-> English translation of the original protocol file experiments/ava256/FROZEN.md; original SHA-256 5275e4d5623eb2cd1afee7631190b53f83096efbcd7ed3f317c721525570122c. This translation is not hashed.
+> English translation of the original protocol file experiments/ava256/FROZEN.md; original SHA-256 5275e4d5623eb2cd1afee7631190b53f83096efbcd7ed3f317c721525570122c. The SHA-256 of this translated copy is listed in `PROTOCOLS.md`.
 
 # Ava-256: freeze of the confirmatory test
 

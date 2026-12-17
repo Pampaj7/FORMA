@@ -1,4 +1,4 @@
-> English translation of the original protocol file experiments/runs/evidence/diagnostics/PROTOCOL_D5.md; original SHA-256 3c2f7e7f87889f873412f1c9d0a7573a9a77aafe5b4f7da6bec9f87a678a560b. This translation is not hashed.
+> English translation of the original protocol file experiments/runs/evidence/diagnostics/PROTOCOL_D5.md; original SHA-256 3c2f7e7f87889f873412f1c9d0a7573a9a77aafe5b4f7da6bec9f87a678a560b. The SHA-256 of this translated copy is listed in `PROTOCOLS.md`.
 
 # Diagnostic D5: few-shot adaptation of the metric head to a new generator (protocol, written BEFORE the numbers)
 

@@ -1,4 +1,4 @@
-> English translation of the original protocol file experiments/massive/PREREG_dgcnn_open_ava.md; original SHA-256 0ae4e571f183467f820b060ed17c24ce5fcc3f50dee7c3ffe4a0f81cc7c86123. This translation is not hashed.
+> English translation of the original protocol file experiments/massive/PREREG_dgcnn_open_ava.md; original SHA-256 0ae4e571f183467f820b060ed17c24ce5fcc3f50dee7c3ffe4a0f81cc7c86123. The SHA-256 of this translated copy is listed in `PROTOCOLS.md`.
 
 # FORMA-DGCNN-Open against FORMA-DN-Open on Ava-256: preregistration (28 October)
 
@@ -92,7 +92,7 @@ No choice of seed, checkpoint, c or reading by looking at development or Ava; no
 
 - The verdict is decided only on the 95% percentile CI (1000 replicates, per-subject bootstrap), as in lines 49–50 of the original PREREG_dgcnn_open_ava.md. The point estimate is reported but does not enter the rule.
 - If the estimate falls outside its own CI, the work does not stop: the verdict is issued according to the CI and the case is flagged in the facts file, with the bootstrap distribution saved.
-- Non-finite difference or a number of replicates different from 1000: stop, and no verdict until I decide. This applies only to computation errors, never to the value of the estimate.
+- Non-finite difference or a number of replicates different from 1000: stop, and no verdict until the authors decide. This applies only to computation errors, never to the value of the estimate.
 - No change to code or rule after the start of 1126993.
 
 ## Amendment of 29/10/2026 11:40 UTC, fixed by the authors before any DGCNN-Open result on Ava

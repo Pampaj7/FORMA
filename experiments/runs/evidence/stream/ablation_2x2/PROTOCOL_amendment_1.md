@@ -1,4 +1,4 @@
-> English translation of the original protocol file experiments/runs/evidence/stream/ablation_2x2/PROTOCOL_amendment_1.md; original SHA-256 df3a79432318ae52fb72224b20f66f5659ee5c548b66da396ecac3add65ea2ea. This translation is not hashed.
+> English translation of the original protocol file experiments/runs/evidence/stream/ablation_2x2/PROTOCOL_amendment_1.md; original SHA-256 df3a79432318ae52fb72224b20f66f5659ee5c548b66da396ecac3add65ea2ea. The SHA-256 of this translated copy is listed in `PROTOCOLS.md`.
 
 # 2x2 ablation of the stream: amendment 1 to the protocol (written BEFORE the numbers)
 

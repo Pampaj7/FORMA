@@ -1,4 +1,4 @@
-> English translation of the original protocol file experiments/ava256/PROTOCOL_CONFIRMATORY_candidate.md; original SHA-256 8690afbe6c8d7b6530cc928ca9a78a79416e82e0c133b213ce6ed64096a2c7d2. This translation is not hashed.
+> English translation of the original protocol file experiments/ava256/PROTOCOL_CONFIRMATORY_candidate.md; original SHA-256 8690afbe6c8d7b6530cc928ca9a78a79416e82e0c133b213ce6ed64096a2c7d2. The SHA-256 of this translated copy is listed in `PROTOCOLS.md`.
 
 # Ava-256: protocol of the confirmatory test (v9, FROZEN on 13 October 2026; frozen code `<commit>`)
 

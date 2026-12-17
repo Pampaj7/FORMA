@@ -1,13 +1,13 @@
-> English translation of the original protocol file experiments/runs/evidence/trainer_v3/ablations/k_ablation/PROTOCOL_amendment_1.md; original SHA-256 e74f66c0e95b1d05b9c278f2770066d7ec9e681b48d03a4b223f256981877c71. This translation is not hashed.
+> English translation of the original protocol file experiments/runs/evidence/trainer_v3/ablations/k_ablation/PROTOCOL_amendment_1.md; original SHA-256 e74f66c0e95b1d05b9c278f2770066d7ec9e681b48d03a4b223f256981877c71. The SHA-256 of this translated copy is listed in `PROTOCOLS.md`.
 
 # k_eig ablation, amendment 1 (10 October 2026): only k64 against k128
 
 Decision of the authors, relayed by the lead author on 10 October at about 16:20 UTC: **k256 is not tried**. This
 amendment replaces the rule of `PROTOCOL.md` (sha256 8b775a93..., commit <commit>), which stays unchanged.
 
-**This is not a preregistration.** When I wrote it I had ALREADY computed and read the FR/SR/maxabs numbers of k64 and
+**This is not a preregistration.** When it was written, its author had ALREADY computed and read the FR/SR/maxabs numbers of k64 and
 k128 (`results.md` generated at 16:10 UTC with the ladder rule of `PROTOCOL.md`, which gave k* = 64). The rule below is
-the one indicated by the lead author, not chosen after the numbers; it must nevertheless be read as a rule
+the one indicated by the lead author, not chosen by the author of this amendment after the numbers; it must nevertheless be read as a rule
 declared a posteriori.
 
 ## What changes

@@ -1,4 +1,4 @@
-> English translation of the original protocol file experiments/runs/evidence/trainer_v3/ablation_protocol.md; original SHA-256 b68df254bdaeca12d6f705f4033be649c6d30df4e08b766646ca524019354f13. This translation is not hashed.
+> English translation of the original protocol file experiments/runs/evidence/trainer_v3/ablation_protocol.md; original SHA-256 b68df254bdaeca12d6f705f4033be649c6d30df4e08b766646ca524019354f13. The SHA-256 of this translated copy is listed in `PROTOCOLS.md`.
 
 # Ablations of trainer v3: protocol declared before the numbers
 

@@ -5,7 +5,7 @@ Written and committed BEFORE running G1-bis. Code: `gf_opt.ShapeProblem`, `gf_op
 `select-e5`). The specification of E5 (points 1-5) fixes the method. Here there are only
 the detailed choices.
 
-1. **Rotation inside the loss.** I use the weighted closed-form rotation (SVD, determinant correction,
+1. **Rotation inside the loss.** The loss uses the weighted closed-form rotation (SVD, determinant correction,
    differentiable) of each pre-shape towards mu, the canonical mean, which is the reference of the judge. The weights are W·ψ_i,
    where ψ_i are the Tukey weights of `Canon.rigid_robust` computed at the vB β and frozen.
    - Reason: the SR of the judge is the distance between pre-shapes rotated with the ROBUST rigid alignment towards mu (`train_fr_sr`), not
@@ -14,7 +14,7 @@ the detailed choices.
      "closed-form Procrustes instead of the periodic realignment".
 2. **Size and centre.** The centring and the unit size use the full W weights, as in the definition of the judge, WITH
    gradient through the normalization. The distance d_SR inside E_rel uses renormalized W_in (amendment 5). The
-   check against the judge uses full W. I report the median ratio SR_in/SR of vB (`e5check`).
+   check against the judge uses full W. The median ratio SR_in/SR of vB is reported (`e5check`).
 3. **Scale of the term.** E_rel_SR = CS(mu)² × mean Huber_δs(d_SR − target), with δs = 0.01 in units of d_P (A4).
    CS(mu) is the centroid size of the canonical mean, a constant.
    - Reason: E_data is in mm², d_P is dimensionless (about 0.07). Without the factor the term would be about CS(mu)² ≈ 3·10³
@@ -51,5 +51,5 @@ the detailed choices.
 11. **Checkpoint fingerprint.** It now includes: the canonical geometry (sha of M0, Bm in the GT-F frame, W, mu),
     the alignment (periodic, or Procrustes with the sha of the frozen ψ weights), the sha256 of `gf_opt.py`, the scale of the
     term and the target.
-12. **Cost.** I record three values: elapsed time, CPU time of the process (`time.process_time`, all threads) and the
+12. **Cost.** Three values are recorded: elapsed time, CPU time of the process (`time.process_time`, all threads) and the
     step from which the optimization restarted (`passo_iniziale_cache` > 0 means a reused checkpoint).

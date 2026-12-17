@@ -76,4 +76,4 @@ This repository: seeds, records and code (licenses in `LICENSES.md`). Each sourc
 
 ## 7. Maintenance
 
-The data, code and weights are versioned together; corrections come as new versions with a list of changes.
+The data, code and documentation are versioned together, and the weights will be once published; corrections come as new versions with a list of changes.

@@ -1,4 +1,4 @@
-> English translation of the original protocol file experiments/runs/evidence/late_interaction/RULES.md; original SHA-256 d16981a28ec22af01ac7e87d4fc9212afc4a215812942c305b206e2130cd3dce. This translation is not hashed.
+> English translation of the original protocol file experiments/runs/evidence/late_interaction/RULES.md; original SHA-256 d16981a28ec22af01ac7e87d4fc9212afc4a215812942c305b206e2130cd3dce. The SHA-256 of this translated copy is listed in `PROTOCOLS.md`.
 
 # Late interaction on per-vertex features: rules (written BEFORE the numbers)
 
@@ -7,8 +7,8 @@ comparing the PER-VERTEX features (late interaction, ColBERT style) instead of o
 retraining. Code `experiments/late_interaction/` (`li_common.py`, `li_tokens.py`, `li_dist.py`, `li_eval.py`, `li_cost.py`,
 `li.sbatch`).
 
-This file and the code are in the commit of the rules, before any number with the GT. Before writing them I only ran
-two technical shakedowns on 20-40 HELD-OUT meshes of the training generators (no GT read, no test domain; A10, jobs
+This file and the code are in the commit of the rules, before any number with the GT. Before they were written, only
+two technical shakedowns were run on 20-40 HELD-OUT meshes of the training generators (no GT read, no test domain; A10, jobs
 1072557 and 1072947): timings and convergence, which fixed `N_SUB` and the Sinkhorn solver (sec. 3).
 
 ## 1. Scope

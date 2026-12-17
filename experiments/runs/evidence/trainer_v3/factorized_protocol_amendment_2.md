@@ -1,4 +1,4 @@
-> English translation of the original protocol file experiments/runs/evidence/trainer_v3/factorized_protocol_amendment_2.md; original SHA-256 57c6878b9c6a8056b0b2ed16e629d2df8d82e5c28780152a3fbf81afa7d69ce8. This translation is not hashed.
+> English translation of the original protocol file experiments/runs/evidence/trainer_v3/factorized_protocol_amendment_2.md; original SHA-256 57c6878b9c6a8056b0b2ed16e629d2df8d82e5c28780152a3fbf81afa7d69ce8. The SHA-256 of this translated copy is listed in `PROTOCOLS.md`.
 
 # factorized_protocol.md, amendment 2 (9 October 2026, 13:15 UTC, BEFORE any number from the protocol runs)
 

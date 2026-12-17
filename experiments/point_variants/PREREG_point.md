@@ -1,4 +1,4 @@
-> English translation of the original protocol file experiments/point_variants/PREREG_point.md; original SHA-256 e09983df430a2a3cf99a535c272ec7f5f1811f55cd95389f818343353023d83d. This translation is not hashed.
+> English translation of the original protocol file experiments/point_variants/PREREG_point.md; original SHA-256 e09983df430a2a3cf99a535c272ec7f5f1811f55cd95389f818343353023d83d. The SHA-256 of this translated copy is listed in `PROTOCOLS.md`.
 
 # Variants of FORMA without spectral operators: preregistration (27 October)
 

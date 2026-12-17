@@ -32,7 +32,7 @@ All POST HOC, pilot only: HIFI3D, 40 synthetic identities, 780 pairs, no test da
 - The mechanism works when the teacher is good; the limit is the quality of the teacher, above all on the shape.
 - The non-transductive variant (C_anchor, 10 identities against 30 anchors) reproduces the joint fit: ρ_FR 0.7466 in both cases (`G1bis_anchor_diag.json`).
 
-## Reservations of the internal review
+## Objections of the internal review
 - Power of the rule: even the SR oracle at λ=1 beats C_self-SR only by +0.011, so the 0.01 threshold was barely reachable even with a perfect teacher. It is a property of the rule, not an error.
 
 ## Commits

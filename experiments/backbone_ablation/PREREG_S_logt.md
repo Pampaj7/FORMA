@@ -1,4 +1,4 @@
-> English translation of the original protocol file experiments/backbone_ablation/PREREG_S_logt.md; original SHA-256 0c83bf56d8f04757cbadfa2eb3e959e7aaa9fb6dcec88f2792cdfbf97306ebc3. This translation is not hashed.
+> English translation of the original protocol file experiments/backbone_ablation/PREREG_S_logt.md; original SHA-256 0c83bf56d8f04757cbadfa2eb3e959e7aaa9fb6dcec88f2792cdfbf97306ebc3. The SHA-256 of this translated copy is listed in `PROTOCOLS.md`.
 
 # Arm S_logt (`--backbone dn_logt`): pre-set criterion, written before the launch
 

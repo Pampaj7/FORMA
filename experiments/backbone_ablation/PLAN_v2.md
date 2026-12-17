@@ -1,4 +1,4 @@
-> English translation of the original protocol file experiments/backbone_ablation/PLAN_v2.md; original SHA-256 61dcead71f87cdde3e507ab1efef245e6f62a4a38f35e62d1a5be91b0c1fd80a. This translation is not hashed.
+> English translation of the original protocol file experiments/backbone_ablation/PLAN_v2.md; original SHA-256 61dcead71f87cdde3e507ab1efef245e6f62a4a38f35e62d1a5be91b0c1fd80a. The SHA-256 of this translated copy is listed in `PROTOCOLS.md`.
 
 # Backbone ablation v2: analysis plan (revised on 24 October, before any result of the new arms)
 

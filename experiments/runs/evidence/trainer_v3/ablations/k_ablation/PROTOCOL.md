@@ -1,4 +1,4 @@
-> English translation of the original protocol file experiments/runs/evidence/trainer_v3/ablations/k_ablation/PROTOCOL.md; original SHA-256 8b775a93b1b099c01c22b2818ebc15f86fc8814c99fc3e310d1b69be69c05389. This translation is not hashed.
+> English translation of the original protocol file experiments/runs/evidence/trainer_v3/ablations/k_ablation/PROTOCOL.md; original SHA-256 8b775a93b1b099c01c22b2818ebc15f86fc8814c99fc3e310d1b69be69c05389. The SHA-256 of this translated copy is listed in `PROTOCOLS.md`.
 
 # k_eig ablation 64 / 128 / 256: protocol declared before the FR/SR numbers
 
@@ -6,9 +6,9 @@ Written on 10 October 2026 at the request of the lead author, BEFORE computing a
 metric of the k arms. The sha256 fingerprint of this file is in the message of the commit that adds it; every later
 change goes into a dated, separate amendment, without touching this file.
 
-What was already visible when I wrote it: the seconds per step of k64 and k128 (0.82 and 0.99 s/step, A100) and the
-final lines of the training logs of robal_k128 (online BFM eval: sp_clean 0.769, aucR 0.972 at 21,096 steps). I did
-not open the metrics of the old evals of k64 and k128 (maxabs GT, `c3f_eval/*/scale_v3robal_k*`), nor any number with
+What was already visible when this protocol was written: the seconds per step of k64 and k128 (0.82 and 0.99 s/step, A100) and the
+final lines of the training logs of robal_k128 (online BFM eval: sp_clean 0.769, aucR 0.972 at 21,096 steps). Not
+opened: the metrics of the old evals of k64 and k128 (maxabs GT, `c3f_eval/*/scale_v3robal_k*`), nor any number with
 the FR or SR GT of these arms.
 
 ## Question
@@ -67,7 +67,7 @@ Otherwise k* is kept. The checkpoint at 10,548 steps and the rest are descriptiv
   training: a difference of 0.03 can be of the same order as that between two seeds of the same recipe. A positive
   outcome is an indication to be confirmed with a second seed before the massive run, not a proof.
 - k64 is a truncation of k128 and k128 coincides with the first 128 of k256 within the ARPACK tolerance (checked on a
-  sample in `bench_k256.json`, measurement in progress as I write): the arms differ only in k, not in the computation
+  sample in `bench_k256.json`, measurement in progress at the time of writing): the arms differ only in k, not in the computation
   of the eigenvectors. If the check fails, this is declared in the results.
 - The head is the standard one (single z, maxabs GT in training): FR and SR measure how well the same z orders the
   pairs according to the two GTs, not a factorized head.

@@ -1,4 +1,4 @@
-> English translation of the original protocol file experiments/runs/evidence/diagnostics/PROTOCOL_D3.md; original SHA-256 c75619e65f35ee04d32245d47838eac0a0cecf05d8d08ef4ca0b740c063b30bc. This translation is not hashed.
+> English translation of the original protocol file experiments/runs/evidence/diagnostics/PROTOCOL_D3.md; original SHA-256 c75619e65f35ee04d32245d47838eac0a0cecf05d8d08ef4ca0b740c063b30bc. The SHA-256 of this translated copy is listed in `PROTOCOLS.md`.
 
 # Diagnostic D3: does a linear metric head transfer across domains? (protocol, written BEFORE the numbers)
 

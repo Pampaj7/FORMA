@@ -1,4 +1,4 @@
-> English translation of the original protocol file experiments/runs/evidence/baselines_param/PROTOCOL.md; original SHA-256 0d7444e622c7295fe620467e5e0c136dd0f06d348e35de16de09a65e8566cda1. This translation is not hashed.
+> English translation of the original protocol file experiments/runs/evidence/baselines_param/PROTOCOL.md; original SHA-256 0d7444e622c7295fe620467e5e0c136dd0f06d348e35de16de09a65e8566cda1. The SHA-256 of this translated copy is listed in `PROTOCOLS.md`.
 
 # Parametric competitors (GNM Head, FLAME 2023 Open) and varifold distance: protocol
 

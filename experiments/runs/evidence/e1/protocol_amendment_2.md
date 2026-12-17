@@ -1,4 +1,4 @@
-> English translation of the original protocol file experiments/runs/evidence/e1/protocol_amendment_2.md; original SHA-256 4eae8b24c6a7fb3ee2ed89a69b15881707d1463a27b7f444b74e91fd7bb627b4. This translation is not hashed.
+> English translation of the original protocol file experiments/runs/evidence/e1/protocol_amendment_2.md; original SHA-256 4eae8b24c6a7fb3ee2ed89a69b15881707d1463a27b7f444b74e91fd7bb627b4. The SHA-256 of this translated copy is listed in `PROTOCOLS.md`.
 
 # E1, amendment 2: C3F-UGT with the CALIBRATED unified GT (9 October 2026, before any number of the new cells)
 

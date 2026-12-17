@@ -1,4 +1,4 @@
-> English translation of the original protocol file experiments/runs/evidence/diagnostics/PROTOCOL_D.md; original SHA-256 b9f5378ab00c108575a41300eb322f51ef243d83ebf3cd7ab82605b1948ecd23. This translation is not hashed.
+> English translation of the original protocol file experiments/runs/evidence/diagnostics/PROTOCOL_D.md; original SHA-256 b9f5378ab00c108575a41300eb322f51ef243d83ebf3cd7ab82605b1948ecd23. The SHA-256 of this translated copy is listed in `PROTOCOLS.md`.
 
 # Diagnostic D: what limits the learned metric (protocol, written BEFORE the numbers)
 

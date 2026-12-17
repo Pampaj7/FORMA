@@ -1,4 +1,4 @@
-> English translation of the original protocol file experiments/cross_template/PLAN.md; original SHA-256 dfbd8f0a05389a7a2d73a4b57300b4e2e63a94629d2661256d845ba458e2e324. This translation is not hashed.
+> English translation of the original protocol file experiments/cross_template/PLAN.md; original SHA-256 dfbd8f0a05389a7a2d73a4b57300b4e2e63a94629d2661256d845ba458e2e324. The SHA-256 of this translated copy is listed in `PROTOCOLS.md`.
 
 # Cross-template benchmark: PLAN (written BEFORE any number)
 
@@ -180,7 +180,7 @@ EVALUATION only, no training, no mesh released (the transferred meshes stay loca
 ## Amendments of 21 October 2026, 15:10 UTC (after the internal review, BEFORE any number of the methods)
 
 Seen up to here: only the residuals of 22 transfers of pilot A (HIFI3D 2 identities, FaceScape 3, templates flame2023,
-multiface, ict, bfm2019, gnm, hifi3d) and the timings. No embedding computed. Correction (21/10, 15:57 UTC): it is NOT true that no distance had been computed: at 15:04 UTC job 1112143 of the internal review computed 10 ICP distances on the pilot meshes (then deleted) to check the asymmetry of ICP (E1); no number compared with the GT. The meshes
+multiface, ict, bfm2019, gnm, hifi3d) and the timings. No embedding computed by the author of this entry. Correction (21/10, 15:57 UTC): it is NOT true that no distance had been computed: at 15:04 UTC job 1112143 of the internal review computed 10 ICP distances on the pilot meshes (then deleted) to check the asymmetry of ICP (E1); no number compared with the GT. The meshes
 of the pilot have been deleted: they are redone with the amended code.
 
 E1. **ICP in both directions.** The p2p of `blmm.pair_metrics` is one-directional (X brought onto Y, mean over X): for
