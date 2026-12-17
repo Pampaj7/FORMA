@@ -15,7 +15,7 @@ chmod +x "$OLD"
 mkdir "$T/bin"
 cat > "$T/bin/sbatch" <<'EOF'
 #!/usr/bin/env bash
-{ printf '%s\n' "$@"; env | grep -E '^(STREAM|SP|ANON|EXPERIMENTS)_' | sort; } > "$DUMP"
+{ printf '%s\n' "$@"; env | grep -E '^(STREAM|SP|FORMA|EXPERIMENTS)_' | sort; } > "$DUMP"
 echo 4242
 EOF
 chmod +x "$T/bin/sbatch"

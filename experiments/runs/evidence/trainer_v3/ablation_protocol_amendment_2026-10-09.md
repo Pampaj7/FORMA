@@ -27,7 +27,7 @@ previous conclusion "the loss should not be changed" is withdrawn until this arm
 - Everything else IDENTICAL to ctrl: same launch line as `v3_work/trainer/ablations/c3f/train_body.sh` (same data,
   split, spec, blocks, order, seed 1234, recipe v1, EMA 0.999, maxabs GT `c3f/gt.npz` with `--gt-keep-scale`), same
   steps (T = 21,096, S = 293, checkpoints and eval at steps 10,548 and 21,096), same shared operator store
-  (`/tmp/anon_v3_store_c3f` on <host>, job 1062011), same eval (`c3f/eval.sbatch`, same pipelines and same sets).
+  (`/tmp/forma_v3_store_c3f` on <host>, job 1062011), same eval (`c3f/eval.sbatch`, same pipelines and same sets).
   Run dir `ablations/c3f_runs/loginv`.
 - The recipe flags that concern only the v2 loss (`--lambda_subject`, `--lambda_mesh`, `--lambda_rank`,
   `--rank_*`, `--use_id_loss`, `--lambda_id`) stay on the line but have no effect: `log+inv` replaces the whole v2
@@ -50,7 +50,7 @@ margins and the stress weigh differently from ctrl and differently across domain
 reported for the unified GT in the evaluations.
 
 A CALIBRATED unified GT (per-domain medians aligned to the maxabs one,
-`datasets/UNIFIED_GT/train/gt_unified_bfm_ict_gnm_calib.npz`) is being prepared by another automated assistant, but at
+`datasets/UNIFIED_GT/train/gt_unified_bfm_ict_gnm_calib.npz`) is being prepared separately, but at
 22:42 UTC on 8 October the file does not exist, and `ugtmix` (job 1061984) has been running since 2026-10-08 21:35 UTC:
 the arm is NOT changed. Consequence declared now: an outcome of `ugtmix` different from ctrl (in one direction or the
 other) is not attributed to the choice of the GT as target alone, because it is confounded with the effective scale of

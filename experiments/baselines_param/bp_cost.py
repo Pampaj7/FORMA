@@ -98,7 +98,7 @@ def run_ops(workers: int, n_subjects: int = 0) -> None:
     subj = blmm.subjects("hifi3d")[:n_subjects] if n_subjects > 0 else blmm.subjects("hifi3d")
     files = [blmm.mesh_path("hifi3d", s, t) for s in subj for t in blmm.TOPOLOGIES]
     tag = "ops" if n_subjects <= 0 else f"ops_{n_subjects}s_{workers}w"
-    tmp = Path(f"/tmp/anon_bp_cost_{os.environ.get('SLURM_JOB_ID', 'manual')}")
+    tmp = Path(f"/tmp/forma_bp_cost_{os.environ.get('SLURM_JOB_ID', 'manual')}")
     tmp.mkdir(parents=True, exist_ok=True)
     t0 = time.time()
     with mp.get_context("fork").Pool(workers) as pool:

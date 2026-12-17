@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-#SBATCH --job-name=anon-ugt
+#SBATCH --job-name=forma-ugt
 #SBATCH --chdir=<local-path>
 #SBATCH --output=<local-path>
 #SBATCH --error=<local-path>

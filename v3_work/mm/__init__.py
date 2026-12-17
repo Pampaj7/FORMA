@@ -23,7 +23,7 @@ LICENSES: no model file is in the repo, nor ends up there. The paths are those o
 ``loaders.DEFAULT_PATHS`` (FLAME in v2_work/genflame/official/ and BFM 2019 in external_data/bfm2019/,
 ignored by git; FaceScape, HIFI3D, FaceVerse and GNM in ~/data). BFM 2019 is read from the npz of
 ``bfm2019_convert.py`` (next to the .h5): the venv has no h5py. The U_exp cache of FaceScape 50 is in
-~/.cache/anon_mm.
+~/.cache/forma_mm.
 """
 
 from __future__ import annotations

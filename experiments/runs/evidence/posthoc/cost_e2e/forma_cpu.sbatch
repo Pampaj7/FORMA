@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-#SBATCH --job-name=anon-forma-cpu
+#SBATCH --job-name=forma-forma-cpu
 #SBATCH --chdir=<local-path>
 #SBATCH --output=<local-path>
 #SBATCH --partition=<partition>
@@ -33,7 +33,7 @@ state() {
 }
 echo "[forma-cpu] host=$(hostname) job=${SLURM_JOB_ID:-none}"
 lscpu | grep -E "Model name|Thread\(s\) per core" || true
-WD="/tmp/anon_formacpu_${SLURM_JOB_ID:-manual}"
+WD="/tmp/forma_formacpu_${SLURM_JOB_ID:-manual}"
 trap 'rm -rf "$WD"' EXIT
 mkdir -p "$WD"
 experiments/run.sh -u experiments/point_variants/dgcnn/e2e.py stage --work "$WD"        # the FORMA meshes, not timed

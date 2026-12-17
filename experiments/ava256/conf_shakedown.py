@@ -777,11 +777,11 @@ def guard_check(worktree: Path) -> None:
         os.unlink(fh.name)
     case("conf_head.py fit on the wrong node", False, ["experiments/ava256/conf_head.py", "fit", "--spec", spec_full])
     case("conf_desc.py arcface on the wrong node", False, ["experiments/ava256/conf_desc.py", "arcface", "--spec", spec_full,
-                                                            "--stage", "/tmp/anon_guard_arc"])
+                                                            "--stage", "/tmp/forma_guard_arc"])
     # v8: modified diffusion-net clone (copy of the clone in place of the worktree link)
     link = wt / "diffusion-net"
     target = link.resolve()
-    tmp = Path(tempfile.mkdtemp(prefix="anon_guard_dn_", dir=str(Path.home() / "scratch_assistant")))
+    tmp = Path(tempfile.mkdtemp(prefix="forma_guard_dn_", dir=str(Path.home() / "scratch_assistant")))
     copy = tmp / "diffusion-net"
     subprocess.run(["git", "clone", "-q", "--no-checkout", str(target), str(copy)], check=True)
     subprocess.run(["git", "-C", str(copy), "checkout", "-q", conf_common.EXTERNAL_CLONES["diffusion-net"]], check=True)

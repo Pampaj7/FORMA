@@ -42,7 +42,7 @@ license review, and no license is granted for them.
 
 ## Loading
 
-From the root of the archive, in the environment described in `README.md`:
+From the root of the repository, in the environment described in `README.md`:
 
 ```bash
 python3 - <<'PY'

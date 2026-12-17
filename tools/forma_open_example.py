@@ -3,7 +3,7 @@
 
     FORMA_MM_GNM=<path>/gnm_head.npz python3 tools/forma_open_example.py [--seed 0] [--device cpu] [--model open]
 
-Run from the root of the archive. Meshes: two GNM Head identities drawn from the model with ``--seed``, on the working
+Run from the root of the repository. Meshes: two GNM Head identities drawn from the model with ``--seed``, on the working
 topology of the producers; A = identity 1 (``original``), B = identity 1 (``remesh``, another discretization),
 C = identity 2 (``original``). Each view goes through the same steps as a training or held-out view:
 ``views.make_view`` (discretization, operators with k_eig 128, ``area_mm2``), the serving of

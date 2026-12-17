@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-#SBATCH --job-name=anon-fzs
+#SBATCH --job-name=forma-fzs
 #SBATCH --chdir=<local-path>
 #SBATCH --output=<local-path>
 #SBATCH --partition=cpu,<partition>

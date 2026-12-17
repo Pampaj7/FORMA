@@ -4,14 +4,15 @@ This guide explains how to obtain the third-party assets and how the included co
 the evaluation identities and the references. It provides no restricted model or scan. Placeholders in angle
 brackets must be replaced with local paths, after acquiring the necessary rights.
 
-What was run for this archive, from the extracted archive itself: the FORMA-Open and FORMA-DGCNN-Open examples on GNM Head
+What was run for the supplementary archive from which this repository is derived (it also held the two Open
+checkpoints), from the extracted archive itself: the FORMA-Open and FORMA-DGCNN-Open examples on GNM Head
 meshes (`tools/forma_open_example.py`, outputs in `README.md`); the table generators on the included results;
 `sha256sum -c SHA256SUMS`; the loading of the FORMA-Open and FORMA-DGCNN-Open weights, whose tensors are identical to those
 of the training checkpoints; the lossless unpacking of `training_records/FORMA-Open/views_used.npz` against the 690 original logs.
 The regeneration of three logged FORMA-Open groups (18 views, one group per generator) from their seeds with
 `training_records/FORMA-Open/recipe.json` and `--views-only`, following Sec. 3: label, expression, vertex count and area
 equal the logged values. Not run
-for this archive: the download of the assets, the regeneration of the whole training set, the training, the
+for this repository: the download of the assets, the regeneration of the whole training set, the training, the
 recomputation of the references and the evaluation on licensed data.
 
 ## 1. Assets to obtain from their distributors
@@ -46,15 +47,15 @@ ones (FLAME 2020 for the common region and the maps). They are not included, for
 FORMA-Open was trained only on identities and meshes of GNM Head, ICT-FaceKit and FLAME 2023 Open; its target is
 defined on the reference space above, built from several templates including non-open sources (BFM, FLAME 2020,
 FaceScape, HIFI3D, FaceVerse, Multiface). The data inputs of the run that are not open (size table, scale table,
-`dist_npz`, `data_dir`) do not enter the weights. The weights (and those of FORMA-DGCNN-Open, same sources and target) are included for review
-only, not for redistribution (`weights/FORMA-Open/README.md`, `weights/FORMA-DGCNN-Open/README.md`).
+`dist_npz`, `data_dir`) do not enter the weights. The weights (and those of FORMA-DGCNN-Open, same sources and target) are not included in this
+release, pending license review (`weights/FORMA-Open/README.md`, `weights/FORMA-DGCNN-Open/README.md`).
 
 FaMoS views are built on FLAME 2023 by `sources.build_sources(release=True)`; the preprocessing of FaMoS
 (`experiments/famos/famos_subsample.py`) and of Ava-256 (`experiments/ava256/ava_corr.py`, `ava_gt.py`,
 `ava_views.py`) uses the same reference space.
 
 The launchers contain placeholders for the paths and the cluster settings; set them for your own system. The
-scripts write their outputs next to the archive, under `datasets/` and `experiments/runs/`.
+scripts write their outputs next to the repository, under `datasets/` and `experiments/runs/`.
 
 ## 3. Stream: seeds, provenance and replay
 
@@ -83,13 +84,13 @@ similarity of each generator is read from `release/regen/canonical_transforms_op
 FLAME 2023 Open; `FORMA_MM_CANONICAL_JSON`) and the millimeter factor from
 `experiments/runs/evidence/e12/frames.json`. Without the canonical file the views come out in another frame.
 FLAME 2023 Open also needs the `face` mask (`FORMA_MM_FLAME_MASKS`) and a landmark file that is not included:
-`assets/utils/FLAME-face.json` under the root of the archive (the path read by `v3_work/mm/loaders.py`), a JSON with
+`assets/utils/FLAME-face.json` under the root of the repository (the path read by `v3_work/mm/loaders.py`), a JSON with
 `Npoints` (1787, the vertices of the `face` region) and `lmk_indices` (the 51 iBUG landmarks 17-67 as indices into
 that region). It is derived from the FLAME assets and no included script writes it. GNM Head and ICT-FaceKit views
 do not need it.
 
 ```bash
-# From the root of the archive.
+# From the root of the repository.
 export FORMA_MM_GNM="<licensed-data>/gnm_head.npz"
 export FORMA_MM_ICT="<licensed-data>/FaceXModel"
 export FORMA_MM_FLAME2023="<licensed-data>/flame2023_Open.pkl"
@@ -107,7 +108,7 @@ python3 v3_work/stream/regen.py --shard "<shard>" --group "<group-index>"
 
 The seed tuple of a group is `seed0, seed1, seed2` = base seed of the run, producer process, group index within the
 process. To list the tuples available for each generator, unpack the log and read it with `v3_work/stream/views_log.py`
-(from the root of the archive, inside the environment):
+(from the root of the repository, inside the environment):
 
 ```bash
 python3 tools/pack_views.py unpack training_records/FORMA-Open/views_used.npz "<local-output>/run/views_used"

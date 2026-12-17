@@ -2,7 +2,7 @@
 
 # Human study v2: protocol (9 October 2026, revision 4, BEFORE any human response)
 
-No response to v2 exists: the study page (not included in this archive) has never been distributed, and the
+No response to v2 exists: the study page (not included in this repository) has never been distributed, and the
 only responses analysed are the simulated ones. The previous revisions, all discarded before collection:
 - 1 (`0c7ed04d...`): BFM REMESH;
 - 2 (`9336b3aa...`): GNM, 2 strata;
@@ -16,7 +16,7 @@ Revision 4 changes:
 - the power statement;
 - the consent, which now also declares `localStorage`.
 
-The SHA-256 of this file is listed in `PROTOCOLS.md` at the root of the archive. Every later change goes into a dated amendment at the end, without
+The SHA-256 of this file is listed in `PROTOCOLS.md` at the root of the repository. Every later change goes into a dated amendment at the end, without
 looking at the data.
 
 ## 0. Purpose and declared readings

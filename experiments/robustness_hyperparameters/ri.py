@@ -666,7 +666,7 @@ def check_now_node(vname: str, workers: int) -> None:
 
 
 # Pairwise NICP in mm of the matrix, HIFI3D: the node that computed each ordered pair of topologies without crop
-# (claims per topology pair; logs experiments/logs/anon-blmm-n-hifi3d-mm-10660{39..44}.out and anon-blmm-multi-10661{79,80}.out)
+# (claims per topology pair; logs experiments/logs/forma-blmm-n-hifi3d-mm-10660{39..44}.out and forma-blmm-multi-10661{79,80}.out)
 _NC = ("original", "remesh", "down8k", "up60k", "noisy")
 MATRIX_NICP_HOST = {"hifi3d": {**{f"{a}>{b}": "<host>" for a in ("down8k", "original", "up60k") for b in _NC if b != a},
                                "noisy>down8k": "<host>", "remesh>down8k": "<host>",

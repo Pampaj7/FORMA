@@ -78,8 +78,8 @@ this; the quantity readings must be read accordingly.
 # E1, amendment 1 to the protocol (written BEFORE any number of the new cells)
 
 8 October 2026, evening. It refers to `protocol.md` (sha256 493941994cd41864d2d2b815ca257e53bf6cc46913b075c1aec7155a3deb29f6,
-recorded in `protocol.sha256` at 13:30 UTC), which stays unchanged. Written after an independent
-audit (blocking objections on the design) and the decisions of the authors, when no new E1 cell had a checkpoint or a
+recorded in `protocol.sha256` at 13:30 UTC), which stays unchanged. Written after an internal
+review (blocking objections on the design) and the decisions of the authors, when no new E1 cell had a checkpoint or a
 number yet: the only existing numbers are those of C3M on L40S (at-scale run <job>, already in
 `experiments/runs/data_scale_ood/curve.md`) and those of the plumbing smoke tests (which produce no test metrics). Where this
 file and the original version diverge, this file prevails. The sha256 of this file is in `protocol_amendment.sha256`.
@@ -137,7 +137,7 @@ C3M - C2M and C3F - C2F (the original comparison) remain reported, as descriptiv
 
 All cells are evaluated with BOTH GTs, `maxabs` and unified, on the same rows and replicates:
 - HIFI3D: `datasets/UNIFIED_GT/gt/hifi3d_unified.npz`;
-- FaceScape dev and FLAME: with the unified GT of the evaluation set, if its automated assistant provides it in the
+- FaceScape dev and FLAME: with the unified GT of the evaluation set, if it is provided in the
   format of `experiments/zs3dmm`; otherwise "-".
 
 **Declared question:** when training on the unified GT, does the model reach the baselines with alignment on that GT?

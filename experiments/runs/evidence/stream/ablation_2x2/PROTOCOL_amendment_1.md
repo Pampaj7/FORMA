@@ -123,8 +123,8 @@ next to the order of magnitude of C3M (0.225-0.257). Descriptive: no rule change
 - `ablation_2x2_summary_em1.sbatch`, outside the container, before any computation: for each file, sha256 of the
   working tree = frozen value = sha256 of the blob at the fixed commit, otherwise it exits with an error; commit, HEAD
   and git status in `code_state.json`. Inside, `eval_ablation_em1.py` rechecks the files and that every imported module
-  is the expected one (path and sha256) and writes everything in `controls.json`. The lead author asked the coding
-  assistant of D3 not to touch `diag.py` and `d1_stats.py`.
+  is the expected one (path and sha256) and writes everything in `controls.json`. The lead author asked that the D3 work
+  not touch `diag.py` and `d1_stats.py`.
 
 ## 8. Chain and operational risk (internal review, point 8)
 

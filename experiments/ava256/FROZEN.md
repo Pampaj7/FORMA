@@ -12,7 +12,7 @@
 Only from a worktree at the commit of the frozen code, with the commit in the environment of every job:
 
 ```bash
-cd ~/ANON-FaceEmbedding
+cd ~/FORMA
 experiments/ava256/conf_worktree.sh <commit> ~/wt_ava256_frozen
 cd ~/wt_ava256_frozen
 export CONF_FROZEN_COMMIT=<commit>

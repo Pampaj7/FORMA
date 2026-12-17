@@ -61,7 +61,7 @@ C3M - C2M and C3F - C2F (the original comparison) remain reported, as descriptiv
 
 All cells are evaluated with BOTH GTs, `maxabs` and unified, on the same rows and replicates:
 - HIFI3D: `datasets/UNIFIED_GT/gt/hifi3d_unified.npz`;
-- FaceScape dev and FLAME: with the unified GT of the evaluation set, if its automated assistant provides it in the
+- FaceScape dev and FLAME: with the unified GT of the evaluation set, if it is provided in the
   format of `experiments/zs3dmm`; otherwise "-".
 
 **Declared question:** when training on the unified GT, does the model reach the baselines with alignment on that GT?

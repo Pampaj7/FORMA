@@ -14,8 +14,8 @@ sha256 fingerprint of this file is in the message of the commit that introduces 
 
 1. **The lambda grid was too narrow.** The penalty lambda ||W||^2 / alpha0^2 (`d3_head.py`) acts on non-standardized
    x: with lambda >= 1e-2 W goes to zero, and of the 5 preregistered values {1e-4, ..., 1} only the edge 1e-4 leaves a
-   correction. In the preregistered run all choices with r > 0 were on that edge (reported as "edge"). The independent
-   audit, with lambda = 1e-5, finds r = 32 or 64 chosen in all 8 primary settings, with a CV gain from +0.017 to
+   correction. In the preregistered run all choices with r > 0 were on that edge (reported as "edge"). The internal
+   review, with lambda = 1e-5, finds r = 32 or 64 chosen in all 8 primary settings, with a CV gain from +0.017 to
    +0.055. So "the CV often chooses r = 0", the flat curve of s2345 and the "contribution of FaMoS" of the
    preregistered run are partly artefacts of the grid.
 2. **The loss uses a single scale for sources with different alpha0.** alpha0 (scale of d_P on the GT, per source)

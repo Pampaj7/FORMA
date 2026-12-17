@@ -21,7 +21,7 @@ grep -q '^OMP_NUM_THREADS=8 MKL_NUM_THREADS=8 true' "$B" || { echo "trainer not 
 line() {   # arm seed -> generated launch.txt, with the real root and store
   EXPERIMENTS_RUNS="$T/runs" FORMA_V3_CODE="$T/code" FORMA_V3_STORE="$T/store" FORMA_V3_ARM="$1" FORMA_V3_SEED="$2" bash "$B" > /dev/null 2>&1
   local d="$T/runs/evidence/trainer_v3/ablations/c3f_runs/$1"; [[ "$2" == 1234 ]] || d+="_s$2"
-  sed "s|$T/runs|$PWD/experiments/runs|g;s|$T/store|/tmp/anon_v3_store_c3f|g;s|$T/code/|CODICE_CONGELATO/|g" "$d/launch.txt"
+  sed "s|$T/runs|$PWD/experiments/runs|g;s|$T/store|/tmp/forma_v3_store_c3f|g;s|$T/code/|CODICE_CONGELATO/|g" "$d/launch.txt"
 }
 for s in 1234 2345; do
   sfx=""; [[ "$s" == 1234 ]] || sfx="_s$s"

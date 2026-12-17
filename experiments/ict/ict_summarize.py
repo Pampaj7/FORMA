@@ -63,7 +63,7 @@ def load_bootstrap_module():
     """Loads scripts/compute_bootstrap_ci.py as a module (the dir is not a package)."""
     if not BOOTSTRAP_SRC.exists():
         raise FileNotFoundError(f"bootstrap of the repo not found: {BOOTSTRAP_SRC}")
-    spec = importlib.util.spec_from_file_location("anon_compute_bootstrap_ci", BOOTSTRAP_SRC)
+    spec = importlib.util.spec_from_file_location("forma_compute_bootstrap_ci", BOOTSTRAP_SRC)
     module = importlib.util.module_from_spec(spec)
     sys.modules[spec.name] = module
     spec.loader.exec_module(module)

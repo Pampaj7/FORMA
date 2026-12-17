@@ -59,7 +59,7 @@ Checks of the trial: FR / composite vs `ma_fits.canonical` max 5.30e-7 mm; isola
 
 ### Full measurement (job <job>, <host>, 29/10 17:35-21:02 UTC, MEASURED)
 
-Sources: `synth/synth_<modello>_<variant>.json`, log `anon-fit-e2e-<job>.out` (not in git). Xeon Platinum 8168,
+Sources: `synth/synth_<modello>_<variant>.json`, log `forma-fit-e2e-<job>.out` (not in git). Xeon Platinum 8168,
 physical cores 16-31 (`cpu_fissate`), 10,000 meshes (5,000 GNM + 5,000 ICT), 49,995,000 pairs, 0 failed or non-finite fits
 in all four configurations. Node shared with other users' jobs. Load of the other users = 1-min load minus our 16 processes: about
 19-24 at the start of the configurations (`state` in the log: load 34.8-40.2) and 23-30 at the end of the measurement
@@ -275,7 +275,7 @@ memory, I/O or PCIe).
 ## 8. FORMA on CPU only and fits on GPU (POST HOC, 30/10)
 
 Code `forma_cpu.py` / `forma_cpu.sbatch` (FORMA on CPU), `fit_profile.py` / `fit_profile.sbatch` (profile of the fits),
-`fit_e2e.sbatch` unchanged (fits on 800 meshes). Outputs in `cpu/`; logs `anon-*-<job>.out` (not in git).
+`fit_e2e.sbatch` unchanged (fits on 800 meshes). Outputs in `cpu/`; logs `forma-*-<job>.out` (not in git).
 
 ### Node: NOT the requested one
 
